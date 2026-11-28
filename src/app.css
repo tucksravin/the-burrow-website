@@ -1,0 +1,129 @@
+/* Fraunces with every axis (the headings use SOFT and WONK), Newsreader with its optical size. Self-hosted. */
+@import '@fontsource-variable/fraunces/full.css';
+@import '@fontsource-variable/fraunces/full-italic.css';
+@import '@fontsource-variable/newsreader/opsz.css';
+@import '@fontsource-variable/newsreader/opsz-italic.css';
+
+/* The Burrow's own look: the card back's night frame, gilt, pale planed wood, burnt ink and five orbs. */
+:root {
+  color-scheme: light;
+  --night: #15100a; --bark: #2a1a0e; --walnut: #5c3f2c; --walnut-deep: #47301f;
+  --wood: #e6d3ac; --paper: #f3e8cf; --paper-2: #eadbb9;
+  --ink: #2a1206; --ink-soft: #6a4a2c; --ember: #9a3412; --gilt: #b8963e; --gilt-pale: #d8c07a;
+  --oW: #f4e7b8; --oU: #5cc4d6; --oB: #6b625a; --oR: #e8603c; --oG: #9cc23e;
+  --display: "Fraunces Variable", "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --text: "Newsreader Variable", "Newsreader", "Iowan Old Style", Georgia, serif;
+  --gutter-l: max(20px, env(safe-area-inset-left, 0px)); --gutter-r: max(20px, env(safe-area-inset-right, 0px));
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 19px; line-height: 1.55; font-optical-sizing: auto; -webkit-text-size-adjust: 100%; }
+img { max-width: 100%; height: auto; display: block; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+section.wrap { padding-block: 72px; }
+a { color: var(--ember); }
+:focus-visible { outline: 3px solid var(--gilt); outline-offset: 3px; border-radius: 4px; }
+
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap: balance; font-variation-settings: "SOFT" 100, "WONK" 1; }
+h1 { font-size: clamp(56px, 11vw, 128px); line-height: 0.92; letter-spacing: -0.02em; font-weight: 300; }
+h2 { font-size: clamp(32px, 4.6vw, 50px); line-height: 1.05; letter-spacing: -0.01em; margin-bottom: 20px; max-width: 18em; }
+h3 { font-size: 25px; line-height: 1.15; }
+p { margin: 0 0 14px 0; }
+.eyebrow { font-family: var(--text); font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember); margin: 0 0 12px 0; }
+.prose { max-width: 34em; }
+.prose p { text-wrap: pretty; }
+.sub { max-width: 36em; color: var(--ink-soft); margin-bottom: 32px; }
+.aside { font-style: italic; color: var(--ink-soft); border-left: 3px solid var(--gilt); padding-left: 16px; }
+
+/* five orbs: the five colours of Magic, as on the card back */
+.orb { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--bark); box-shadow: inset 2px 2px 3px rgba(255, 255, 255, 0.55), inset -2px -2px 3px rgba(0, 0, 0, 0.22); }
+.oW { background: var(--oW); } .oU { background: var(--oU); } .oB { background: var(--oB); } .oR { background: var(--oR); } .oG { background: var(--oG); }
+.orbrow { display: flex; justify-content: center; gap: 14px; padding: 4px 0; }
+.orbrow .orb { width: 11px; height: 11px; }
+
+/* hero: the burrow at night */
+.hero { background: radial-gradient(120% 90% at 78% 40%, #3a2613 0%, var(--bark) 38%, var(--night) 78%); color: var(--paper); overflow: hidden; padding-top: env(safe-area-inset-top, 0px); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 40px; align-items: center; padding-block: 72px 80px; }
+.hero .eyebrow { color: var(--gilt-pale); }
+.hero h1 { color: #f6e9c9; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35); }
+.lead { font-size: clamp(20px, 2.3vw, 25px); line-height: 1.4; max-width: 24em; margin: 24px 0 28px 0; color: #eadfc4; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+.btn { display: inline-block; font-family: var(--text); font-size: 18px; font-weight: 600; text-decoration: none; cursor: pointer; padding: 12px 22px; border-radius: 999px; border: 1.5px solid var(--gilt); background: var(--gilt); color: var(--night); transition: transform 0.15s ease, background 0.15s ease; }
+.btn:hover { background: var(--gilt-pale); transform: translateY(-1px); }
+.btn.quiet { background: transparent; color: var(--gilt-pale); }
+.btn.quiet:hover { background: rgba(216, 192, 122, 0.12); }
+.status { font-size: 16px; font-style: italic; color: #cbb98f; max-width: 28em; margin: 0; }
+.status.dark { color: var(--ink-soft); }
+.fan { position: relative; height: 460px; min-width: 0; }
+.fan img { position: absolute; width: 56%; border-radius: 4.6% / 3.3%; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55); }
+.fan .f1 { left: 2%; top: 9%; transform: rotate(-13deg); }
+.fan .f2 { right: 2%; top: 7%; transform: rotate(11deg); }
+.fan .f3 { left: 22%; top: 0; transform: rotate(-1.5deg); }
+
+/* the idea */
+.three { list-style: none; padding: 0; margin: 40px 0 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.three li { border-top: 2px solid var(--gilt); padding-top: 16px; min-width: 0; }
+.three h3 { margin-bottom: 8px; }
+.three p { margin: 0; font-size: 18px; }
+
+/* a lid: pale planed wood in a walnut frame, the animal burned in */
+.lid { aspect-ratio: 148 / 86; background: repeating-linear-gradient(94deg, rgba(120, 78, 36, 0.07) 0 2px, rgba(255, 255, 255, 0) 2px 11px), repeating-linear-gradient(88deg, rgba(120, 78, 36, 0.05) 0 1px, rgba(255, 255, 255, 0) 1px 27px), var(--wood);
+  border: 9px solid var(--walnut); border-radius: 5px; box-shadow: inset 0 0 0 1px var(--walnut-deep), 0 1px 0 rgba(255, 255, 255, 0.4), 0 10px 22px rgba(42, 18, 6, 0.18); display: grid; place-items: center; padding: 9% 13%; color: #3a2416; }
+.lid svg { width: 100%; height: 100%; }
+
+.decks { display: grid; grid-template-columns: repeat(auto-fill, minmax(228px, 1fr)); gap: 40px 24px; }
+.deck { min-width: 0; }
+.deck-text { padding: 16px 2px 0 2px; }
+.who { font-style: italic; color: var(--ink-soft); margin: 2px 0 8px 0; font-size: 17px; }
+.meta { display: flex; align-items: center; gap: 8px; margin: 0 0 10px 0; }
+.orbs { display: inline-flex; gap: 5px; }
+.colours { font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
+.line { margin: 0 0 10px 0; }
+details { border-top: 1px solid rgba(92, 63, 44, 0.3); }
+summary { cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--ember); list-style-position: inside; }
+details[open] { padding-bottom: 8px; }
+details ol { margin: 0 0 16px 0; padding-left: 22px; }
+details li { margin-bottom: 4px; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pair a { display: block; }
+.pairnote { font-size: 14px; font-style: italic; color: var(--ink-soft); margin: 8px 0 0 0; }
+.pair img, .strip img, .backfig img { border-radius: 4.6% / 3.3%; box-shadow: 0 8px 18px rgba(42, 18, 6, 0.25); }
+
+/* the cards and the boxes */
+.split { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 48px; align-items: center; }
+.split.rev { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+figure { margin: 0; }
+figcaption, .cap { font-size: 15px; font-style: italic; color: var(--ink-soft); margin-top: 12px; line-height: 1.4; }
+.backfig { max-width: 300px; justify-self: center; }
+.strip { display: flex; gap: 20px; overflow-x: auto; padding: 36px 4px 18px 4px; margin-top: 28px; scroll-snap-type: x proximity; }
+.strip figure { flex: 0 0 min(250px, 68vw); scroll-snap-align: start; }
+.strip figcaption { font-style: normal; }
+.facts { padding-left: 20px; margin: 0 0 18px 0; }
+.facts li { margin-bottom: 10px; }
+.biglid { min-width: 0; }
+
+/* your thoughts */
+.thoughts { background: var(--paper-2); border-top: 1px solid rgba(92, 63, 44, 0.25); padding-block: 72px; }
+.thoughts .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+form { display: grid; gap: 16px; background: var(--paper); border: 1px solid rgba(92, 63, 44, 0.35); border-radius: 10px; padding: 24px; min-width: 0; }
+label { display: grid; gap: 6px; font-size: 16px; font-weight: 600; }
+input, select, textarea { font: inherit; font-weight: 400; font-size: 18px; color: var(--ink); background: #fbf5e4; border: 1.5px solid rgba(92, 63, 44, 0.5); border-radius: 6px; padding: 10px 12px; width: 100%; min-width: 0; }
+textarea { resize: vertical; }
+form .btn { justify-self: start; }
+.hp { position: absolute; left: -9999px; }
+.formnote { margin: 0; min-height: 1.5em; font-style: italic; color: var(--ink-soft); }
+
+footer { background: var(--night); color: #cbb98f; padding: 48px 0 calc(48px + env(safe-area-inset-bottom, 0px)); font-size: 15px; text-align: center; }
+footer p { max-width: 44em; margin: 0 auto; }
+footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; margin: 16px auto 10px auto; font-variation-settings: "SOFT" 100, "WONK" 1; }
+
+@media (max-width: 860px) {
+  body { font-size: 18px; }
+  section.wrap, .thoughts { padding-block: 52px; }
+  .hero-grid { grid-template-columns: 1fr; padding-block: 48px 36px; gap: 28px; }
+  .fan { height: min(92vw, 420px); max-width: 420px; width: 100%; margin: 0 auto; }
+  .three { grid-template-columns: 1fr; gap: 20px; }
+  .split, .split.rev, .thoughts .split { grid-template-columns: 1fr; gap: 28px; }
+  .decks { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }

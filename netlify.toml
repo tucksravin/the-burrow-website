@@ -1,0 +1,7 @@
+# A push to main builds and deploys. Every page is prerendered, so Netlify serves plain files.
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "24"

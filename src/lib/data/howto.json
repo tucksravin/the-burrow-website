@@ -1,0 +1,396 @@
+{
+ "bears": {
+  "title": "The Bears",
+  "commander": "Ayula, Queen Among Bears",
+  "plan": "Fill the board with bears and attack; many have no rules text. Each new bear lets Ayula grow a bear or have one fight an enemy creature.",
+  "each_turn": [
+   "Cast one or two bears.",
+   "Each new bear: two +1/+1 counters on a bear, or a fight.",
+   "Attack with the bears that are bigger than their blockers."
+  ],
+  "look_for": [
+   {
+    "card": "Beorn the Fierce",
+    "why": "Your other bears get +2/+2."
+   },
+   {
+    "card": "Vanquisher's Banner",
+    "why": "Choose Bear: +1/+1, and each bear cast draws."
+   },
+   {
+    "card": "Grizzly Fate",
+    "why": "Two bears, or four with seven graveyard cards."
+   }
+  ],
+  "remember": [
+   "In a fight, each creature deals damage equal to its power to the other.",
+   "Bear tokens are bears too: each one that enters triggers Ayula."
+  ],
+  "words": [
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "haste",
+    "means": "It can attack and tap the turn it enters."
+   },
+   {
+    "word": "hexproof",
+    "means": "Opponents' spells and abilities can't target it."
+   },
+   {
+    "word": "indestructible",
+    "means": "Damage and 'destroy' effects don't destroy it."
+   },
+   {
+    "word": "mill",
+    "means": "Put cards from the top of your library into your graveyard."
+   }
+  ]
+ },
+ "bello": {
+  "title": "Bello's Furniture",
+  "commander": "Bello, Bard of the Brambles",
+  "plan": "With Bello out, on your turn your artifacts and enchantments costing 4 or more are 4/4 creatures with haste. Attack with them; each one that hits a player draws you a card.",
+  "each_turn": [
+   "Use your mana creatures and artifacts to cast big cards early.",
+   "Keep Bello alive; without him nothing comes alive.",
+   "Attack with every 4/4; they have haste and indestructible."
+  ],
+  "look_for": [
+   {
+    "card": "Akroma's Memorial",
+    "why": "Your creatures gain flying, trample, haste and more."
+   },
+   {
+    "card": "Gratuitous Violence",
+    "why": "Your creatures deal double damage."
+   },
+   {
+    "card": "Swiftfoot Boots",
+    "why": "Stops opponents targeting Bello; equip it to him."
+   }
+  ],
+  "remember": [
+   "Equipment and Auras never come alive. Off your turn your furniture is only what its card says; most can't block."
+  ],
+  "words": [
+   {
+    "word": "haste",
+    "means": "It can attack and tap the turn it enters."
+   },
+   {
+    "word": "indestructible",
+    "means": "Damage and 'destroy' effects don't destroy it."
+   },
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "hexproof",
+    "means": "Opponents' spells and abilities can't target it."
+   },
+   {
+    "word": "expend",
+    "means": "Triggers as you spend your fourth (or eighth) mana on spells this turn."
+   }
+  ]
+ },
+ "cats": {
+  "title": "The Cats",
+  "commander": "Arahbo, Roar of the World",
+  "plan": "Build an army of cats and attack. Arahbo works even from the command zone: at each combat on your turn, another cat of yours gets +3/+3.",
+  "each_turn": [
+   "Cast cats, cheap ones first.",
+   "At combat, give Arahbo's +3/+3 to one cat.",
+   "Attack with cats that can survive their blockers."
+  ],
+  "look_for": [
+   {
+    "card": "King of the Pride",
+    "why": "Your other cats get +2/+1."
+   },
+   {
+    "card": "Arahbo, the First Fang",
+    "why": "Other cats +1/+1; non-token cats entering make a 1/1."
+   },
+   {
+    "card": "Regal Caracal",
+    "why": "Two lifelink cats; other cats get +1/+1, lifelink."
+   }
+  ],
+  "remember": [
+   "Once Arahbo is out, when another cat attacks you may pay {1}{G}{W}: it gains trample and +X/+X, X its power."
+  ],
+  "words": [
+   {
+    "word": "first strike",
+    "means": "Deals combat damage before creatures without first strike."
+   },
+   {
+    "word": "double strike",
+    "means": "Deals first-strike damage and then regular combat damage."
+   },
+   {
+    "word": "lifelink",
+    "means": "Damage it deals also gains you that much life."
+   },
+   {
+    "word": "flying",
+    "means": "Can be blocked only by creatures with flying or reach."
+   },
+   {
+    "word": "equip",
+    "means": "In your main phase, pay the cost to attach it to your creature."
+   }
+  ]
+ },
+ "fox": {
+  "title": "The Fox",
+  "commander": "Pearl-Ear, Imperial Advisor",
+  "plan": "Stack Auras on one or two creatures and attack with them. Pearl-Ear makes your enchantments cost {1} less for each Aura you control.",
+  "each_turn": [
+   "Cast a creature, then put Auras on it.",
+   "Put more Auras on a creature that already has one.",
+   "Attack with your enchanted creature; keep others back."
+  ],
+  "look_for": [
+   {
+    "card": "Ethereal Armor",
+    "why": "+1/+1 per enchantment you control, and first strike."
+   },
+   {
+    "card": "Kor Spiritdancer",
+    "why": "+2/+2 per Aura on it; Auras you cast draw."
+   },
+   {
+    "card": "Daybreak Coronet",
+    "why": "+3/+3, first strike, vigilance, lifelink; needs another Aura."
+   }
+  ],
+  "remember": [
+   "Pearl-Ear draws a card when you cast an Aura on your creature that has an Aura, Equipment or counter.",
+   "If the creature leaves play, its Auras go to the graveyard."
+  ],
+  "words": [
+   {
+    "word": "Aura",
+    "means": "An enchantment that attaches to a creature and changes it."
+   },
+   {
+    "word": "protection",
+    "means": "Can't be damaged, enchanted, blocked or targeted by the named thing."
+   },
+   {
+    "word": "flash",
+    "means": "You may cast it any time, even on another player's turn."
+   },
+   {
+    "word": "hexproof",
+    "means": "Opponents' spells and abilities can't target it."
+   },
+   {
+    "word": "first strike",
+    "means": "Deals combat damage before creatures without first strike."
+   }
+  ]
+ },
+ "frogs": {
+  "title": "The Frogs",
+  "commander": "Clement, the Worrywort",
+  "plan": "Your creatures do something when they enter; Clement returns cheaper ones to your hand to cast again. Reuse them, then attack.",
+  "each_turn": [
+   "With Clement out, tap frogs for mana; it only casts creatures.",
+   "Cast a creature; Clement may return a cheaper one to your hand.",
+   "Recast the returned creature to repeat its effect, then attack."
+  ],
+  "look_for": [
+   {
+    "card": "Pond Prophet",
+    "why": "Draws a card every time it enters."
+   },
+   {
+    "card": "Dour Port-Mage",
+    "why": "Draws when your creatures leave without dying."
+   },
+   {
+    "card": "Three Tree Scribe",
+    "why": "Your creatures leave without dying: a +1/+1 counter."
+   }
+  ],
+  "remember": [
+   "Clement's return is optional, and only takes a creature cheaper than the one entering.",
+   "Without haste, a creature can't tap for mana the turn it enters."
+  ],
+  "words": [
+   {
+    "word": "reach",
+    "means": "Can block creatures with flying."
+   },
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "flash",
+    "means": "You may cast it any time, even on another player's turn."
+   },
+   {
+    "word": "gift",
+    "means": "You may give an opponent something as you cast it."
+   }
+  ]
+ },
+ "mice": {
+  "title": "The Mice",
+  "commander": "Mabel, Heir to Cragflame",
+  "plan": "Your mice get bonuses when your own spells and abilities target them; attack with them every turn. Mabel gives other mice +1/+1 and, when she enters, makes Cragflame, an Equipment token.",
+  "each_turn": [
+   "Cast cheap mice early.",
+   "Equip a mouse or pump it to trigger valiant.",
+   "Attack with mice bigger than their blockers."
+  ],
+  "look_for": [
+   {
+    "card": "Heartfire Hero",
+    "why": "Grows when targeted; on death, hits each opponent."
+   },
+   {
+    "card": "Mabel's Mettle",
+    "why": "Targets two creatures: two valiant triggers."
+   },
+   {
+    "card": "Bloodforged Battle-Axe",
+    "why": "Copies itself each time it hits a player."
+   }
+  ],
+  "remember": [
+   "Valiant triggers only the first time each turn you target that creature.",
+   "Cragflame: equip {2}; +1/+1, vigilance, trample and haste. It stays if Mabel leaves."
+  ],
+  "words": [
+   {
+    "word": "valiant",
+    "means": "A bonus the first time each turn your spell or ability targets it."
+   },
+   {
+    "word": "equip",
+    "means": "In your main phase, pay the cost to attach it to your creature."
+   },
+   {
+    "word": "gift",
+    "means": "You may give an opponent something as you cast it."
+   },
+   {
+    "word": "offspring",
+    "means": "Pay extra to also make a 1/1 token copy."
+   },
+   {
+    "word": "haste",
+    "means": "It can attack and tap the turn it enters."
+   }
+  ]
+ },
+ "otters": {
+  "title": "The Otters",
+  "commander": "Bria, Riptide Rogue",
+  "plan": "Cast cheap spells before you attack. With Bria out, each noncreature spell gives all your creatures +1/+1 this turn and makes one of them unblockable.",
+  "each_turn": [
+   "Play creatures early so they can attack later.",
+   "Before combat, cast noncreature spells to pump your team.",
+   "Attack, with your biggest creature made unblockable."
+  ],
+  "look_for": [
+   {
+    "card": "Stormcatch Mentor",
+    "why": "Your instants and sorceries cost {1} less."
+   },
+   {
+    "card": "Young Pyromancer",
+    "why": "Each instant or sorcery makes a 1/1."
+   },
+   {
+    "card": "Coruscation Mage",
+    "why": "Each noncreature spell deals 1 to each opponent."
+   }
+  ],
+  "remember": [
+   "Prowess counts only noncreature spells, artifacts and enchantments included, and lasts until end of turn.",
+   "Every creature's prowess triggers separately, so one spell pumps your whole team."
+  ],
+  "words": [
+   {
+    "word": "prowess",
+    "means": "Each noncreature spell you cast gives it +1/+1 this turn."
+   },
+   {
+    "word": "scry",
+    "means": "Look at the top cards; put any of them on the bottom."
+   },
+   {
+    "word": "surveil",
+    "means": "Look at the top cards; put any into your graveyard."
+   },
+   {
+    "word": "flashback",
+    "means": "Cast it again from your graveyard for that cost, then exile it."
+   },
+   {
+    "word": "Class",
+    "means": "Pay a level cost to add the card's next ability."
+   }
+  ]
+ },
+ "squirrels": {
+  "title": "The Squirrels",
+  "commander": "Chatterfang, Squirrel General",
+  "plan": "Whenever you make tokens, Chatterfang adds that many 1/1 squirrels, so Food and squirrel cards build a big army. Attack with the swarm and sacrifice spare squirrels for value.",
+  "each_turn": [
+   "Cast token makers; Chatterfang adds a squirrel for each token.",
+   "Sacrifice Food to forage, or pay {2} to gain 3 life.",
+   "Attack with squirrels when you outnumber the blockers."
+  ],
+  "look_for": [
+   {
+    "card": "Squirrel Sovereign",
+    "why": "Your other squirrels get +1/+1."
+   },
+   {
+    "card": "The Odd Acorn Gang",
+    "why": "Squirrels hit a player: draw a card."
+   },
+   {
+    "card": "Chitterspitter",
+    "why": "Makes squirrels; feed it tokens to pump them all."
+   }
+  ],
+  "remember": [
+   "Chatterfang: pay {B} and sacrifice X squirrels to give a creature +X/-X this turn.",
+   "Food is a token, so each Food also brings a squirrel."
+  ],
+  "words": [
+   {
+    "word": "sacrifice",
+    "means": "Put your own permanent into your graveyard."
+   },
+   {
+    "word": "Food",
+    "means": "A token: pay {2}, tap and sacrifice it to gain 3 life."
+   },
+   {
+    "word": "forage",
+    "means": "Exile three cards from your graveyard, or sacrifice a Food."
+   },
+   {
+    "word": "menace",
+    "means": "Can't be blocked except by two or more creatures."
+   },
+   {
+    "word": "reach",
+    "means": "Can block creatures with flying."
+   }
+  ]
+ }
+}

@@ -127,3 +127,54 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
   .decks { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+/* links from the front page to each deck's own page */
+.deck h3 a { color: inherit; text-decoration: none; }
+.deck h3 a:hover { color: var(--ember); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.lidlink { display: block; border-radius: 5px; transition: transform 0.15s ease; }
+.lidlink:hover { transform: translateY(-2px); }
+.btn.dark { background: var(--walnut); border-color: var(--walnut); color: var(--paper); }
+.btn.dark:hover { background: var(--walnut-deep); }
+
+/* the four that were cut */
+.cutnote { max-width: 36em; color: var(--ink-soft); margin: 56px 0 28px 0; border-top: 2px solid var(--gilt); padding-top: 16px; }
+.cutnote h3 { color: var(--ink); margin-bottom: 8px; }
+.decks.cut .lid { filter: saturate(0.55); opacity: 0.82; }
+
+/* a deck's own page */
+.crumb { font-size: 15px; margin: 0; padding-top: 22px; color: #cbb98f; }
+.crumb a { color: var(--gilt-pale); }
+.deckhero .hero-grid { padding-block: 40px 64px; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
+.deckhero h1 { font-size: clamp(48px, 8vw, 96px); }
+.deckhero .who { color: #cbb98f; font-size: 21px; margin: 12px 0 14px 0; }
+.deckhero .colours { color: #cbb98f; }
+.deckhero .orb { border-color: #0b0805; }
+.deckhero .lead { margin: 18px 0 20px 0; }
+.big { font-size: clamp(21px, 2.2vw, 24px); line-height: 1.45; }
+.split.plan { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+.plan h3 { margin: 28px 0 10px 0; }
+.plan .prose > h3:first-child { margin-top: 0; }
+.plan ol { margin: 0; padding-left: 22px; }
+.plan ol li { margin-bottom: 8px; }
+.terms { margin: 0; }
+.terms dt { font-weight: 600; }
+.terms dd { margin: 0 0 12px 0; color: var(--ink-soft); }
+.cardpair { max-width: 620px; }
+.cardpair .pair { gap: 20px; }
+.listlink { margin: 32px 0 0 0; }
+.turn { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding-block: 8px 64px; }
+.turn a { display: block; text-decoration: none; font-family: var(--display); font-size: 22px; line-height: 1.2; color: var(--ink); border-top: 2px solid var(--gilt); padding-top: 12px; }
+.turn a:hover { color: var(--ember); }
+.turn a span { display: block; font-family: var(--text); font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember); margin-bottom: 4px; }
+.turn a:nth-child(2) { text-align: center; }
+.turn a:last-child { text-align: right; }
+.thoughts.ask { text-align: center; }
+.thoughts.ask h2 { margin-inline: auto; }
+.thoughts.ask p { margin: 0; }
+
+@media (max-width: 860px) {
+  .deckhero .hero-grid, .split.plan { grid-template-columns: 1fr; }
+  .deckhero .hero-grid { padding-block: 28px 44px; }
+  .turn a { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .lidlink { transition: none; } }

@@ -1,4 +1,54 @@
 {
+ "bats": {
+  "title": "The Bats",
+  "commander": "Zoraline, Cosmos Caller",
+  "plan": "Your flying bats attack, and many cards drain opponents or reward gaining life. With Zoraline out, each attacking bat gains you 1 life.",
+  "each_turn": [
+   "Cast bats; most cost three or less.",
+   "Attack with your bats every turn.",
+   "At your end step, check cards that ask if your life changed."
+  ],
+  "look_for": [
+   {
+    "card": "Starscape Cleric",
+    "why": "When you gain life, each opponent loses 1."
+   },
+   {
+    "card": "Moonstone Harbinger",
+    "why": "Life changes on your turn: bats get +1/+0, deathtouch."
+   },
+   {
+    "card": "Valley Questcaller",
+    "why": "Your other bats get +1/+1."
+   }
+  ],
+  "remember": [
+   "Zoraline enters or attacks: pay {W}{B}, 2 life: a non-land permanent costing 3 or less returns from graveyard to play.",
+   "It returns with a finality counter: if it would die, exile it."
+  ],
+  "words": [
+   {
+    "word": "flying",
+    "means": "Can be blocked only by creatures with flying or reach."
+   },
+   {
+    "word": "lifelink",
+    "means": "Damage it deals also gains you that much life."
+   },
+   {
+    "word": "deathtouch",
+    "means": "Any damage it deals to a creature destroys that creature."
+   },
+   {
+    "word": "scry",
+    "means": "Look at the top cards; put any of them on the bottom."
+   },
+   {
+    "word": "sacrifice",
+    "means": "Put your own permanent into your graveyard."
+   }
+  ]
+ },
  "bears": {
   "title": "The Bears",
   "commander": "Ayula, Queen Among Bears",
@@ -98,6 +148,52 @@
    }
   ]
  },
+ "birds": {
+  "title": "The Birds",
+  "commander": "Kastral, the Windcrested",
+  "plan": "Almost every creature here is a flying bird. Attack every turn; with Kastral out, birds that hit a player earn you a reward.",
+  "each_turn": [
+   "Cast birds, cheapest first.",
+   "Attack with your birds when blockers can't kill them.",
+   "When birds hit a player, choose one of Kastral's rewards."
+  ],
+  "look_for": [
+   {
+    "card": "Empyrean Eagle",
+    "why": "Your other fliers get +1/+1."
+   },
+   {
+    "card": "Steel-Plume Marshal",
+    "why": "When it attacks, your other attacking fliers get +2/+2."
+   },
+   {
+    "card": "Airborne Aid",
+    "why": "Draw a card for each bird in play."
+   }
+  ],
+  "remember": [
+   "Kastral's choice: a bird from hand or graveyard onto the battlefield, a +1/+1 counter on each of your birds, or draw.",
+   "That bird gets a finality counter: if it would die, it is exiled instead."
+  ],
+  "words": [
+   {
+    "word": "flying",
+    "means": "Can be blocked only by creatures with flying or reach."
+   },
+   {
+    "word": "vigilance",
+    "means": "Attacking does not tap it."
+   },
+   {
+    "word": "flash",
+    "means": "You may cast it any time, even on another player's turn."
+   },
+   {
+    "word": "scry",
+    "means": "Look at the top cards; put any of them on the bottom."
+   }
+  ]
+ },
  "cats": {
   "title": "The Cats",
   "commander": "Arahbo, Roar of the World",
@@ -144,6 +240,52 @@
    {
     "word": "equip",
     "means": "In your main phase, pay the cost to attach it to your creature."
+   }
+  ]
+ },
+ "circus": {
+  "title": "The Circus",
+  "commander": "Juri, Master of the Revue",
+  "plan": "Sacrifice your performers; other cards drain or damage opponents when they die. Juri grows with each sacrifice, and when Juri dies it deals its power as damage to any target.",
+  "each_turn": [
+   "Cast creatures that leave something behind when they die.",
+   "Sacrifice them for cards, Treasure or damage.",
+   "Aim damage and drain at the same opponent until they fall."
+  ],
+  "look_for": [
+   {
+    "card": "Goblin Bombardment",
+    "why": "Sacrifice a creature: 1 damage to any target."
+   },
+   {
+    "card": "Blood Artist",
+    "why": "Any creature's death drains a player for 1."
+   },
+   {
+    "card": "Mayhem Devil",
+    "why": "Any player sacrifices: 1 damage to any target."
+   }
+  ],
+  "remember": [
+   "Spending a Treasure sacrifices it, so Juri grows then too.",
+   "A sacrificed creature dies, so your death triggers happen."
+  ],
+  "words": [
+   {
+    "word": "sacrifice",
+    "means": "Put your own permanent into your graveyard."
+   },
+   {
+    "word": "Treasure",
+    "means": "A token: tap and sacrifice it for one mana of any color."
+   },
+   {
+    "word": "haste",
+    "means": "It can attack and tap the turn it enters."
+   },
+   {
+    "word": "scry",
+    "means": "Look at the top cards; put any of them on the bottom."
    }
   ]
  },
@@ -340,6 +482,52 @@
    {
     "word": "Class",
     "means": "Pay a level cost to add the card's next ability."
+   }
+  ]
+ },
+ "rats": {
+  "title": "The Rats",
+  "commander": "Lord Skitter, Sewer King",
+  "plan": "Flood the board with rats; many grow with every rat you control. Lord Skitter adds a 1/1 rat at each of your combats, and the swarm attacks.",
+  "each_turn": [
+   "Cast rats; Rat Colony grows with each other rat.",
+   "At combat, Lord Skitter makes a 1/1 rat.",
+   "Attack; swap an unblocked rat for a ninja."
+  ],
+  "look_for": [
+   {
+    "card": "Rat Colony",
+    "why": "You have thirteen; each gets +1/+0 per other rat."
+   },
+   {
+    "card": "Marrow-Gnawer",
+    "why": "Tap, sacrifice a rat: a 1/1 rat per rat."
+   },
+   {
+    "card": "Echoing Return",
+    "why": "Returns all your Rat Colonies from graveyard to hand."
+   }
+  ],
+  "remember": [
+   "Lord Skitter: when another rat of yours enters, you may exile a card from an opponent's graveyard.",
+   "His rat tokens can't block; keep other creatures home."
+  ],
+  "words": [
+   {
+    "word": "ninjutsu",
+    "means": "Return your unblocked attacker to hand; this enters tapped and attacking."
+   },
+   {
+    "word": "deathtouch",
+    "means": "Any damage it deals to a creature destroys that creature."
+   },
+   {
+    "word": "menace",
+    "means": "Can't be blocked except by two or more creatures."
+   },
+   {
+    "word": "sacrifice",
+    "means": "Put your own permanent into your graveyard."
    }
   ]
  },

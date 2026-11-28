@@ -1,6 +1,7 @@
 <script>
-	import { decks, deck, LISTS } from '#lib/data/decks.js';
+	import { decks, cutDecks, deck, LISTS } from '#lib/data/decks.js';
 	import Deck from '#lib/components/Deck.svelte';
+	import Footer from '#lib/components/Footer.svelte';
 	import Lid from '#lib/components/Lid.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
 	import ThoughtsForm from '#lib/components/ThoughtsForm.svelte';
@@ -94,11 +95,21 @@
 		<h2>Eight animals</h2>
 		<p class="sub">
 			The drawing on each is the one that goes on its box lid. The dots are the deck's colours. Open one to see how it
-			plays and the help card that comes with it. Every card in every deck is on
+			plays and the help card that comes with it, or follow its name to its own page. Every card in every deck is on
 			<a href={LISTS} target="_blank" rel="noopener">the lists page</a>.
 		</p>
 		<div class="decks">
 			{#each decks as d (d.key)}<Deck deck={d} />{/each}
+		</div>
+		<div class="cutnote" id="cut">
+			<h3>Four that were cut</h3>
+			<p>
+				The set started as twelve. These four came out to keep the table even, and they might come back some day. Each
+				has a page that says why it went and how it played.
+			</p>
+		</div>
+		<div class="decks cut">
+			{#each cutDecks as d (d.key)}<Deck deck={d} />{/each}
 		</div>
 	</section>
 
@@ -201,7 +212,7 @@
 			<p>
 				Two decks, the birds and the bats, won far more than that. Almost nothing else in the set flies, so nobody
 				could block them, and no amount of tuning the others would fix it. They came out, along with two decks that
-				never found their feet, a circus and a nest of rats.
+				never found their feet, a circus and a nest of rats. <a href="#cut">Each of the four has its own page.</a>
 			</p>
 			<p>
 				The eight that are left are close. Where a deck's all-animal list was too gentle, a stronger list was measured
@@ -238,14 +249,4 @@
 	</section>
 </main>
 
-<footer>
-	<div class="wrap">
-		<OrbRow />
-		<p class="sign">The Burrow</p>
-		<p>
-			A fan project for a home table. Magic: The Gathering, its card names and its rules belong to Wizards of the
-			Coast, and this page is not affiliated with them. The lid drawings are after Kuwagata Keisai (1764 to 1824), from
-			The Metropolitan Museum of Art's open-access scans. An Incidental Fox production.
-		</p>
-	</div>
-</footer>
+<Footer />

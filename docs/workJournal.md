@@ -2,6 +2,20 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, about 4:00pm PT: a page for each deck, and the four that were cut
+
+The operator asked for a page for each deck and for the decks that were cut, which might come back some day. On the branch `deck-pages` (which also carries `docs-netlify-live`), not merged.
+
+- `/decks/<key>` for twelve decks: the plan, each turn, what to remember, cards to look for, the words on its cards, its how-to card, and for the eight a link to the full list. Cut decks open with why they were cut. Before, next and all-decks links at the foot.
+- The front page links each deck's name and lid to its page, and has a new part under the eight, "Four that were cut".
+- The reasons and numbers for the cuts are from the workspace decision file on the cuts: birds 40% and bats 37% against an even 25%, 45 and 38 flyers against 8 flyers and 15 with reach in the other eight; the rats 18%, then 14% on the stronger list; the circus unmeasured and the one deck with no animal leading it. The one-line descriptions of the four cut decks are mine.
+- New data: `howto.json` is now the whole file; lids for the birds and bats from `brush-keisai`, for the circus and rats from the earlier `brush` set; eight help-card pictures rendered with `render.py howto bats birds circus rats` and cropped like the others.
+- Mana symbols in the how-to text are now said in words for colours too ("white and black mana").
+- Also done on Netlify, at his word: an email to him on each new form submission.
+- Checked: `npm run check` and `npm run build` clean; all twelve pages answer; frogs, birds, circus and the front page at 1280 and 390 wide with no sideways scroll and no errors; a link from the front page reaches a deck page.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, about 3:35pm PT: live at the-burrow.tuckerlemos.com
 
 The operator accepted the draft as a start and chose to merge; `main` is at `42aa9c5`. He then said to do the Netlify side from the session, with the token in its environment.

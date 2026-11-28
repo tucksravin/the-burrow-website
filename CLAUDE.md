@@ -1,0 +1,14 @@
+# CLAUDE.md
+
+The Burrow's website: one SvelteKit page for `the-burrow.tuckerlemos.com`. `README.md` says what is where.
+
+- **A push to `main` deploys** (Netlify, once linked). Work on a branch and ask the operator before merging.
+- **Never run `netlify deploy`.** Linking the repo, the domain and form detection are the operator's to do in Netlify.
+- **This repo is public.** No secrets, no names or addresses, nothing from the operator's other work.
+- **Only cards that are ours are pictured.** No Magic card art.
+- **The look is the Burrow's own** (`src/app.css`), not the Incidental Fox kit's.
+- **The site builds on its own.** The how-to text, lid drawings and pictures are copies; `README.md` says where each came from. Change them at the source and copy again, not here.
+- **The facts on the page come from the operator's `workspace` repo** (deck count, the games played, the state of the boxes). Check them there before changing a number.
+- **SvelteKit 3**: config lives in `vite.config.js`, and `src/lib` is imported as `#lib/...`.
+- **Before a push**: `npm run check` and `npm run build` must pass.
+- **Journal** code work in `docs/workJournal.md`, newest first, times in PT.

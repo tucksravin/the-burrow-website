@@ -6,11 +6,14 @@
 	import plan from '#lib/data/box/plan.svg?raw';
 	import Lid from '#lib/components/Lid.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
+	import Stump from '#lib/components/Stump.svelte';
 
 	const title = 'The box · The Burrow';
 	const description = 'The plan of the wooden box each Burrow deck lives in: three layers of laser-cut sheet, a window for the commander and five for the colours.';
 	const [w, d, h] = facts.outside;
 	const inches = (mm) => (mm / 25.4).toFixed(1);
+	const [slotW, slotD, slotH] = facts.slot;
+	const [magnetD, magnetT] = facts.slot_magnet;
 </script>
 
 <svelte:head>
@@ -130,6 +133,34 @@
 						can get round a handful of cards.
 					</li>
 				</ul>
+			</div>
+		</div>
+	</section>
+
+	<OrbRow />
+
+	<section class="wrap" id="stump">
+		<p class="eyebrow">Where the boxes will live</p>
+		<h2>One day, a stump</h2>
+		<div class="split holder">
+			<div class="bigstump"><Stump label="The Burrow's stump" /></div>
+			<div class="prose">
+				<p class="big">
+					The holder I have in mind for the eight boxes is a real tree stump, with a gap cut into it for each box.
+				</p>
+				<ul class="facts">
+					<li><b>Treat it.</b> Dry the stump and treat the wood so it stays sound indoors.</li>
+					<li><b>Stain it.</b> Dark, to sit with the boxes' outer wood.</li>
+					<li><b>Probably epoxy.</b> A clear pour to seal it and fill its cracks.</li>
+					<li>
+						<b>Cut the gaps.</b> One for each box, each the slot in the drawing above: {slotW} × {slotD} mm across and
+						at least {slotH} mm deep, with two {magnetD} × {magnetT} mm magnets in its floor to meet the two in the
+						box's base.
+					</li>
+				</ul>
+				<p class="status dark">
+					This is an idea, not a drawing. No stump is chosen, and how the gaps are laid out depends on the stump.
+				</p>
 			</div>
 		</div>
 	</section>

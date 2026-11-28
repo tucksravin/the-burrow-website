@@ -2,6 +2,16 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, about 5:10pm PT: the stump holder joins the box plan
+
+The operator's idea, in his words: the eventual holder is "a stump that I treat stain and probably epoxy, and then cut out box sized gaps". On the branch `stump-holder`, not merged.
+
+- `/box` has a new section, "One day, a stump": treat, stain, probably epoxy, cut a gap for each box. The gap's size is the slot the box script already defines (92 x 158 mm, at least 119 deep, two 8 x 3 mm magnets), now exported in `facts.json`. It says plainly that this is an idea: no stump is chosen and nothing is drawn. "Dry it", "dark" and "to seal it and fill its cracks" are my glosses on his words.
+- The front page's boxes list has one line pointing at the idea.
+- Checked: `npm run check` and `npm run build` clean; the box page at 1280 and 390 wide, no sideways scroll, no errors.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, about 4:55pm PT: the logo, a favicon, a bar across the top, the box plan, names or pictures
 
 The operator asked for a favicon, the logo, some sort of nav, the box plan, and a switch between names and pictures that opens on names with the hover. On the branch `nav-logo-box`, not merged.

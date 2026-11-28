@@ -272,3 +272,9 @@ footer .sign .stump { color: var(--gilt-pale); width: 44px; height: 44px; }
 .numbers span { font-size: 15px; color: var(--ink-soft); }
 .boxhero .hero-grid { padding-block: 48px 64px; }
 .boxhero h1 { font-size: clamp(48px, 8vw, 96px); }
+
+/* the stump the boxes will live in */
+.split.holder { grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); align-items: center; }
+.bigstump { color: var(--walnut); max-width: 320px; justify-self: center; width: 100%; }
+.bigstump .stump { width: 100%; height: auto; display: block; }
+@media (max-width: 860px) { .split.holder { grid-template-columns: 1fr; } .bigstump { max-width: 200px; } }

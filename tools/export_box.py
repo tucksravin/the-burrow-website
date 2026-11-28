@@ -22,7 +22,8 @@ for name in ("section", "front", "plan"):
     open(os.path.join(OUT, name + ".svg"), "w", encoding="utf-8").write(getattr(B, "fig_" + name)())
 facts = dict(outside=[B.OUT_W, B.OUT_D, round(B.OUT_H if hasattr(B, "OUT_H") else B.BODY_H + 3 * B.T, 1)],
              inside=[B.IN_W, B.IN_D, B.IN_H], sheet=B.T, cards=B.CARDS,
-             bays=dict(deck=B.DECK_BAY, middle=B.MID_BAY, dice=B.DICE_BAY))
+             bays=dict(deck=B.DECK_BAY, middle=B.MID_BAY, dice=B.DICE_BAY),
+             slot=[B.SLOT_W, B.SLOT_D, B.SLOT_H], slot_magnet=[B.MAG_D, B.MAG_T])
 json.dump(facts, open(os.path.join(OUT, "facts.json"), "w"), indent=1)
 shutil.copy(os.path.join(WS, "tools", "commander-print", "backs", "stumps", "S1.svg"), os.path.join(HERE, "src", "lib", "assets", "stump.svg"))
 print(facts)

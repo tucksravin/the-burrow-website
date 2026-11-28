@@ -189,6 +189,10 @@
 						a sloped floor so they roll to your fingers.
 					</li>
 					<li><b>Magnets, no hinges.</b> The lid lifts off and snaps back.</li>
+					<li>
+						<b>A stump to hold them, one day.</b> The plan is a real tree stump, stained and sealed, with a gap cut
+						for each box.
+					</li>
 				</ul>
 				<p class="status dark">
 					One test box is drawn and ready to order. None has been cut, so every fit is still on paper.

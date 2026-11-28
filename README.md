@@ -18,7 +18,7 @@ Node 22.17 or newer (`.nvmrc` says 24).
 | Path | What it is |
 |---|---|
 | `src/routes/+page.svelte` | The front page: its sections and its words |
-| `src/routes/box/+page.svelte` | The plan of the deck box at `/box`: its sizes, three drawings and how it works |
+| `src/routes/box/+page.svelte` | The plan of the deck box at `/box`: its sizes, three drawings, how it works, and the operator's idea for the holder (a real stump, treated, stained, probably epoxied, with a gap cut for each box) |
 | `src/routes/+layout.svelte` | The bar across the top (`Nav`) and the footer, on every page |
 | `src/routes/decks/[key]/` | A page for each deck at `/decks/<key>`, twelve in all. Cut decks also say why they were cut |
 | `src/routes/+layout.js` | Turns on prerendering for every page |

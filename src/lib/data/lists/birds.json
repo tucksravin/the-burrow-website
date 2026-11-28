@@ -1,0 +1,486 @@
+{
+ "commanders": [
+  {
+   "name": "Kastral, the Windcrested",
+   "img": "https://cards.scryfall.io/normal/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg"
+  }
+ ],
+ "groups": [
+  {
+   "name": "Creatures",
+   "count": 45,
+   "cards": [
+    {
+     "name": "Aerial Extortionist",
+     "img": "https://cards.scryfall.io/normal/front/5/3/5353bcb9-800d-4d74-95fa-42350a0f25de.jpg"
+    },
+    {
+     "name": "Ambrosia Whiteheart",
+     "img": "https://cards.scryfall.io/normal/front/f/2/f2596767-7d19-4110-86ed-3cfc93ac7483.jpg"
+    },
+    {
+     "name": "Augury Owl",
+     "img": "https://cards.scryfall.io/normal/front/4/e/4e5b8297-406e-4aef-ba46-867c1bf4cc8e.jpg"
+    },
+    {
+     "name": "Aven Gagglemaster",
+     "img": "https://cards.scryfall.io/normal/front/c/5/c5b57247-81cc-44ec-b5a9-0702111a98a8.jpg"
+    },
+    {
+     "name": "Aven Interrupter",
+     "img": "https://cards.scryfall.io/normal/front/d/3/d3ca43a4-d194-440f-8099-f1fa103a108d.jpg"
+    },
+    {
+     "name": "Battlefield Raptor",
+     "img": "https://cards.scryfall.io/normal/front/3/8/389f0045-218d-41cd-bdca-8a9a0ab1b31b.jpg"
+    },
+    {
+     "name": "Clinquant Skymage",
+     "img": "https://cards.scryfall.io/normal/front/3/6/36012810-0e83-4640-8ba7-7262229f1b84.jpg"
+    },
+    {
+     "name": "Cloudfin Raptor",
+     "img": "https://cards.scryfall.io/normal/front/5/4/54bb0672-adb4-4aad-a4c0-77a0e7373bac.jpg"
+    },
+    {
+     "name": "Combat Calligrapher",
+     "img": "https://cards.scryfall.io/normal/front/3/c/3c154814-72e4-4cca-a927-66c58602ae80.jpg"
+    },
+    {
+     "name": "Curiosity Crafter",
+     "img": "https://cards.scryfall.io/normal/front/9/3/930d830b-5e6a-422a-806e-fd7275517deb.jpg"
+    },
+    {
+     "name": "Empyrean Eagle",
+     "img": "https://cards.scryfall.io/normal/front/5/7/577e99a7-4a55-4314-8f08-2ae0c33b85c7.jpg"
+    },
+    {
+     "name": "Esior, Wardwing Familiar",
+     "img": "https://cards.scryfall.io/normal/front/8/6/86958821-76eb-43a5-974b-7c945e826a66.jpg"
+    },
+    {
+     "name": "Gwaihir the Windlord",
+     "img": "https://cards.scryfall.io/normal/front/1/a/1a42c951-1146-4f49-a690-7d385962b191.jpg"
+    },
+    {
+     "name": "Gwaihir, Greatest of the Eagles",
+     "img": "https://cards.scryfall.io/normal/front/9/c/9c17c3bb-aa20-43b0-8a28-b46a18b060ef.jpg"
+    },
+    {
+     "name": "Harrier Strix",
+     "img": "https://cards.scryfall.io/normal/front/7/0/70ca61a9-8938-41bf-bd14-5759f4de6521.jpg"
+    },
+    {
+     "name": "Healer's Hawk",
+     "img": "https://cards.scryfall.io/normal/front/0/6/069cfaa5-bba4-4503-b54e-b98fa9f0a0fc.jpg"
+    },
+    {
+     "name": "Ishai, Ojutai Dragonspeaker",
+     "img": "https://cards.scryfall.io/normal/front/2/e/2e89ce6a-6bc9-427f-a8b2-c07a9fc3218f.jpg"
+    },
+    {
+     "name": "Jackdaw Savior",
+     "img": "https://cards.scryfall.io/normal/front/1/2/121af600-6143-450a-9f87-12ce4833f1ec.jpg"
+    },
+    {
+     "name": "Jhoira's Familiar",
+     "img": "https://cards.scryfall.io/normal/front/7/b/7b89a074-9aca-4f7f-953a-b401199be1cb.jpg"
+    },
+    {
+     "name": "Judge's Familiar",
+     "img": "https://cards.scryfall.io/normal/front/e/d/ed363208-cf66-4205-8512-b999b67227d3.jpg"
+    },
+    {
+     "name": "Kangee's Lieutenant",
+     "img": "https://cards.scryfall.io/normal/front/a/0/a0f431b3-6f4e-40a5-b9d1-f2c67b70544d.jpg"
+    },
+    {
+     "name": "Kangee, Sky Warden",
+     "img": "https://cards.scryfall.io/normal/front/9/9/99988f41-99b4-4423-be5f-9dc4ec7d813b.jpg"
+    },
+    {
+     "name": "Keeper of the Nine Gales",
+     "img": "https://cards.scryfall.io/normal/front/f/7/f75eef50-b474-44bb-8222-3e473928304a.jpg"
+    },
+    {
+     "name": "Knightfisher",
+     "img": "https://cards.scryfall.io/normal/front/c/7/c7fb7f4f-2153-4527-8f11-adbf508d3533.jpg"
+    },
+    {
+     "name": "Ledger Shredder",
+     "img": "https://cards.scryfall.io/normal/front/7/e/7ea4b5bc-18a4-45db-a56a-ab3f8bd2fb0d.jpg"
+    },
+    {
+     "name": "Lifecreed Duo",
+     "img": "https://cards.scryfall.io/normal/front/c/a/ca543405-5e12-48a0-9a77-082ac9bcb2f2.jpg"
+    },
+    {
+     "name": "Miner's Guidewing",
+     "img": "https://cards.scryfall.io/normal/front/9/0/9048cd9d-df3f-4705-a5f4-e5b09760c631.jpg"
+    },
+    {
+     "name": "Mockingbird",
+     "img": "https://cards.scryfall.io/normal/front/a/d/ade32396-8841-4ba4-8852-d11146607f21.jpg"
+    },
+    {
+     "name": "Nesting Dovehawk",
+     "img": "https://cards.scryfall.io/normal/front/c/5/c58ff93f-7135-40af-92ce-358da48694dc.jpg"
+    },
+    {
+     "name": "Plumecreed Escort",
+     "img": "https://cards.scryfall.io/normal/front/f/7/f71320ed-2f30-49ce-bcb0-19aebba3f0e8.jpg"
+    },
+    {
+     "name": "Senu, Keen-Eyed Protector",
+     "img": "https://cards.scryfall.io/normal/front/5/6/5671a03d-0858-41e7-976c-60825c29af04.jpg"
+    },
+    {
+     "name": "Shrike Force",
+     "img": "https://cards.scryfall.io/normal/front/3/0/306fec2c-d8b7-4f4b-8f58-10e3b9f3158f.jpg"
+    },
+    {
+     "name": "Silver Raven",
+     "img": "https://cards.scryfall.io/normal/front/a/6/a671ec19-32f4-4fde-8ee0-1224471e79db.jpg"
+    },
+    {
+     "name": "Soaring Lightbringer",
+     "img": "https://cards.scryfall.io/normal/front/f/c/fc7895bf-a5fe-45bd-bc57-c4abe0703900.jpg"
+    },
+    {
+     "name": "Soulcatcher",
+     "img": "https://cards.scryfall.io/normal/front/3/3/3333fa0e-32d5-4c3f-a89a-637ab982d61a.jpg"
+    },
+    {
+     "name": "Steel-Plume Marshal",
+     "img": "https://cards.scryfall.io/normal/front/d/d/ddbcb165-0a60-493a-8cbb-ba8b36c527da.jpg"
+    },
+    {
+     "name": "Stormscape Familiar",
+     "img": "https://cards.scryfall.io/normal/front/8/6/865e5cdd-566c-4bed-a392-583b71ec2718.jpg"
+    },
+    {
+     "name": "Strix Lookout",
+     "img": "https://cards.scryfall.io/normal/front/3/b/3b0c77ab-15cd-49d8-ac5b-7b8b968d14cd.jpg"
+    },
+    {
+     "name": "The Lord of the Eagles",
+     "img": "https://cards.scryfall.io/normal/front/f/a/fa0554fc-9448-4ae2-8712-4f4f7af3c7b4.jpg"
+    },
+    {
+     "name": "Thieving Magpie",
+     "img": "https://cards.scryfall.io/normal/front/1/f/1f9a1760-d681-471d-b3a2-ca5051b8bed3.jpg"
+    },
+    {
+     "name": "Thrummingbird",
+     "img": "https://cards.scryfall.io/normal/front/f/1/f10db847-6598-49a5-8f10-67afd5187d32.jpg"
+    },
+    {
+     "name": "Vexing Radgull",
+     "img": "https://cards.scryfall.io/normal/front/9/1/91580910-fe0e-4cd9-9e73-821af23abfe7.jpg"
+    },
+    {
+     "name": "Warden of Evos Isle",
+     "img": "https://cards.scryfall.io/normal/front/4/0/40d26ee1-5264-4f5a-ac01-8304888589aa.jpg"
+    },
+    {
+     "name": "Watcher of the Spheres",
+     "img": "https://cards.scryfall.io/normal/front/3/5/354b9ea4-3d55-48cc-b426-c46b1d1bb397.jpg"
+    },
+    {
+     "name": "Wingmate Roc",
+     "img": "https://cards.scryfall.io/normal/front/1/6/16930385-796e-4e11-b439-d0dbda63d72d.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Instants",
+   "count": 7,
+   "cards": [
+    {
+     "name": "Generous Gift",
+     "img": "https://cards.scryfall.io/normal/front/c/3/c3f9b454-97e9-4c77-b37a-e974221ae385.jpg"
+    },
+    {
+     "name": "Get Lost",
+     "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
+    },
+    {
+     "name": "Lofty Denial",
+     "img": "https://cards.scryfall.io/normal/front/6/4/64832674-beb1-446e-b2f7-8a5e271139a5.jpg"
+    },
+    {
+     "name": "Perch Protection",
+     "img": "https://cards.scryfall.io/normal/front/f/3/f3afb862-c156-495b-a0df-4c4ed0bbc869.jpg"
+    },
+    {
+     "name": "Rally of Wings",
+     "img": "https://cards.scryfall.io/normal/front/a/8/a88827db-a52a-44ef-8e49-8c32bb37cbfe.jpg"
+    },
+    {
+     "name": "Strix Serenade",
+     "img": "https://cards.scryfall.io/normal/front/4/2/42ac5ac7-b2f9-4e6f-af41-7e42ac816374.jpg"
+    },
+    {
+     "name": "Swords to Plowshares",
+     "img": "https://cards.scryfall.io/normal/front/4/6/4645eebf-c9fc-4ee7-b646-61dc1205b4b0.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Sorceries",
+   "count": 5,
+   "cards": [
+    {
+     "name": "Airborne Aid",
+     "img": "https://cards.scryfall.io/normal/front/0/a/0aaa43b0-601f-4b99-a328-541b04d5696d.jpg"
+    },
+    {
+     "name": "Battle Screech",
+     "img": "https://cards.scryfall.io/normal/front/9/0/90301f8c-f7af-4179-8faf-9901931bba8d.jpg"
+    },
+    {
+     "name": "Distant Melody",
+     "img": "https://cards.scryfall.io/normal/front/f/1/f1d7e8c9-0936-47eb-8996-309e7a7edcad.jpg"
+    },
+    {
+     "name": "Raise the Palisade",
+     "img": "https://cards.scryfall.io/normal/front/7/9/7966eb7a-0ef7-470f-9769-0d5f45f0395b.jpg"
+    },
+    {
+     "name": "Winged Words",
+     "img": "https://cards.scryfall.io/normal/front/4/b/4b1ec48d-46d6-4921-9937-ae7ac7154adf.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Artifacts",
+   "count": 5,
+   "cards": [
+    {
+     "name": "Arcane Signet",
+     "img": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg"
+    },
+    {
+     "name": "Azorius Signet",
+     "img": "https://cards.scryfall.io/normal/front/a/f/af690536-b0bc-4d85-8bb8-f6856b9f927b.jpg"
+    },
+    {
+     "name": "Sol Ring",
+     "img": "https://cards.scryfall.io/normal/front/f/c/fc817e07-c1f3-469f-9cf7-0945dea7400f.jpg"
+    },
+    {
+     "name": "Talisman of Progress",
+     "img": "https://cards.scryfall.io/normal/front/5/f/5fd601c4-44a9-45d0-a2a4-03a2eca700c7.jpg"
+    },
+    {
+     "name": "Thought Vessel",
+     "img": "https://cards.scryfall.io/normal/front/d/f/df44b703-e025-480d-9c7b-55873407bdf4.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Enchantments",
+   "count": 1,
+   "cards": [
+    {
+     "name": "Soulcatchers' Aerie",
+     "img": "https://cards.scryfall.io/normal/front/b/3/b30df994-bb09-4d16-8443-223c6ce342dc.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Lands",
+   "count": 36,
+   "cards": [
+    {
+     "name": "Adarkar Wastes",
+     "img": "https://cards.scryfall.io/normal/front/4/2/42e0aa15-639a-4e88-9bd8-ce5e7c7d7649.jpg"
+    },
+    {
+     "name": "Command Tower",
+     "img": "https://cards.scryfall.io/normal/front/a/7/a73297d2-580c-4174-a427-265f6916d09f.jpg"
+    },
+    {
+     "name": "Deserted Beach",
+     "img": "https://cards.scryfall.io/normal/front/5/6/56dae4c4-3e71-4a32-979b-4e26d9c9e96c.jpg"
+    },
+    {
+     "name": "Floodfarm Verge",
+     "img": "https://cards.scryfall.io/normal/front/d/5/d53ed0db-1199-44b3-8eda-8189dfcf53d1.jpg"
+    },
+    {
+     "name": "Glacial Fortress",
+     "img": "https://cards.scryfall.io/normal/front/d/3/d306154a-7adb-4b35-b0cf-9c8d2fc1f72f.jpg"
+    },
+    {
+     "name": "Hallowed Fountain",
+     "img": "https://cards.scryfall.io/normal/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg"
+    },
+    {
+     "name": "Island",
+     "q": 9
+    },
+    {
+     "name": "Lilypad Village",
+     "img": "https://cards.scryfall.io/normal/front/7/e/7e95a7cc-ed77-4ca4-80db-61c0fc68bf50.jpg"
+    },
+    {
+     "name": "Lupinflower Village",
+     "img": "https://cards.scryfall.io/normal/front/8/a/8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d.jpg"
+    },
+    {
+     "name": "Path of Ancestry",
+     "img": "https://cards.scryfall.io/normal/front/4/a/4ac05a29-0722-4d8b-80e9-a46c38491c14.jpg"
+    },
+    {
+     "name": "Plains",
+     "q": 10
+    },
+    {
+     "name": "Port Town",
+     "img": "https://cards.scryfall.io/normal/front/3/3/33cdd576-d115-48c0-a903-dcd0ed8ee5ab.jpg"
+    },
+    {
+     "name": "Prairie Stream",
+     "img": "https://cards.scryfall.io/normal/front/d/d/dd3d841f-9bac-4b4d-bf21-2dfadd1397fc.jpg"
+    },
+    {
+     "name": "Reliquary Tower",
+     "img": "https://cards.scryfall.io/normal/front/1/3/13caa07e-3b72-4ee2-92c6-f119d02341f9.jpg"
+    },
+    {
+     "name": "Restless Anchorage",
+     "img": "https://cards.scryfall.io/normal/front/1/0/109900a9-6dcb-4f89-b84c-0ce0a0175e8f.jpg"
+    },
+    {
+     "name": "Sea of Clouds",
+     "img": "https://cards.scryfall.io/normal/front/f/7/f74c8ecf-cc03-40b5-9fad-15a2952727f7.jpg"
+    },
+    {
+     "name": "Seaside Haven",
+     "img": "https://cards.scryfall.io/normal/front/9/c/9c940a6b-3c5e-4ce2-92b6-63e2cb575c15.jpg"
+    },
+    {
+     "name": "Skycloud Expanse",
+     "img": "https://cards.scryfall.io/normal/front/d/4/d4985fcd-d9d4-418c-a7ca-20233fcfa2b5.jpg"
+    },
+    {
+     "name": "Three Tree City",
+     "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
+    }
+   ]
+  }
+ ],
+ "total": 100,
+ "sideboard": [
+  {
+   "name": "Cyclonic Rift",
+   "img": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg"
+  },
+  {
+   "name": "Rhystic Study",
+   "img": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg"
+  },
+  {
+   "name": "Teferi's Protection",
+   "img": "https://cards.scryfall.io/normal/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg"
+  },
+  {
+   "name": "Urza's Incubator",
+   "img": "https://cards.scryfall.io/normal/front/c/4/c4589226-6072-409b-b598-ebd87f675a6a.jpg"
+  },
+  {
+   "name": "Roaming Throne",
+   "img": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg"
+  },
+  {
+   "name": "Akroma's Will",
+   "img": "https://cards.scryfall.io/normal/front/6/0/608cdbdb-6f7e-438a-bab0-0e7782435f0f.jpg"
+  },
+  {
+   "name": "Windbrisk Raptor",
+   "img": "https://cards.scryfall.io/normal/front/5/d/5df7b710-d44c-4ebc-be5b-f81d697086c4.jpg"
+  },
+  {
+   "name": "Falcon and Redwing",
+   "img": "https://cards.scryfall.io/normal/front/e/5/e565fb47-acca-4348-87bb-afdadbf55e8a.jpg"
+  },
+  {
+   "name": "True Conviction",
+   "img": "https://cards.scryfall.io/normal/front/9/e/9e5dc58b-f486-4b9f-9138-33efa31a05e4.jpg"
+  },
+  {
+   "name": "Kindred Discovery",
+   "img": "https://cards.scryfall.io/normal/front/1/9/19bdedb2-768b-4adf-8193-917a10c8f729.jpg"
+  },
+  {
+   "name": "Bident of Thassa",
+   "img": "https://cards.scryfall.io/normal/front/9/4/94751d5e-7693-44af-b1b5-e440677dc7a2.jpg"
+  },
+  {
+   "name": "Counterspell",
+   "img": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg"
+  },
+  {
+   "name": "Swan Song",
+   "img": "https://cards.scryfall.io/normal/front/8/3/83d0b761-d694-4232-9f40-5bd8c82a05f1.jpg"
+  },
+  {
+   "name": "Dovin's Veto",
+   "img": "https://cards.scryfall.io/normal/front/5/d/5d6b5054-2224-4f68-9d82-3ed17c5dacc4.jpg"
+  },
+  {
+   "name": "Reconnaissance Mission",
+   "img": "https://cards.scryfall.io/normal/front/9/f/9fdd83d4-b473-498f-b45e-174f025e1259.jpg"
+  },
+  {
+   "name": "Herald's Horn",
+   "img": "https://cards.scryfall.io/normal/front/e/8/e8fcf84c-0c2e-42c4-b860-622227e3cde3.jpg"
+  },
+  {
+   "name": "Lightning Greaves",
+   "img": "https://cards.scryfall.io/normal/front/6/5/659ef698-96ea-4fa9-b63c-0da93a2d1e78.jpg"
+  },
+  {
+   "name": "Favorable Winds",
+   "img": "https://cards.scryfall.io/normal/front/1/d/1de89026-13a6-4ae3-9059-460bdd657285.jpg"
+  },
+  {
+   "name": "Gravitational Shift",
+   "img": "https://cards.scryfall.io/normal/front/b/a/bad32b9f-0aa4-4036-90e6-c087cffd52e7.jpg"
+  },
+  {
+   "name": "Murmuration",
+   "img": "https://cards.scryfall.io/normal/front/5/6/561c9c4e-942e-40e8-b5f2-ac709a502f18.jpg"
+  },
+  {
+   "name": "Sephara, Sky's Blade",
+   "img": "https://cards.scryfall.io/normal/front/7/2/729ee848-6c27-4202-b2bc-605f45209468.jpg"
+  },
+  {
+   "name": "Jubilant Skybonder",
+   "img": "https://cards.scryfall.io/normal/front/7/f/7f8f2d69-fba9-40e5-8ef7-75e14ef4070a.jpg"
+  },
+  {
+   "name": "Patchwork Banner",
+   "img": "https://cards.scryfall.io/normal/front/5/3/537ea7e7-e8e8-4736-bdd9-1085f1a7c259.jpg"
+  },
+  {
+   "name": "Dawn's Truce",
+   "img": "https://cards.scryfall.io/normal/front/8/f/8f72bfa0-efef-48ce-aff8-d5818ed71ba6.jpg"
+  },
+  {
+   "name": "Teshar, Ancestor's Apostle",
+   "img": "https://cards.scryfall.io/normal/front/6/e/6e80198c-cfae-46f9-84cb-584d091014c5.jpg"
+  },
+  {
+   "name": "Junk Diver",
+   "img": "https://cards.scryfall.io/normal/front/6/b/6b5d53cb-bf80-43b0-b839-b11a64ff4c1b.jpg"
+  },
+  {
+   "name": "Vega, the Watcher",
+   "img": "https://cards.scryfall.io/normal/front/2/8/28fced7f-3078-4a54-8f76-0ef14c732e97.jpg"
+  }
+ ],
+ "tokens": null
+}

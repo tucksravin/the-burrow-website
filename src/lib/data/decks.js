@@ -4,8 +4,8 @@ import howto from './howto.json';
 
 const svgs = import.meta.glob('./lids/*.svg', { query: '?raw', import: 'default', eager: true });
 
-/** Every card, sideboard and token of the eight decks in the set. Each deck's list is at `${LISTS}#<key>`. */
-export const LISTS = 'https://claude.ai/artifact/P5QGcms7qSNXENzHiFbXwP';
+/** Whether a card's name in a list shows its picture, from Scryfall, when pointed at or tapped. The operator's call. */
+export const CARD_PICTURES = true;
 
 export const COLOURS = { W: 'white', U: 'blue', B: 'black', R: 'red', G: 'green' };
 

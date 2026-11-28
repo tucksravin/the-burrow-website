@@ -1,5 +1,5 @@
 <script>
-	import { decks, cutDecks, deck, LISTS } from '#lib/data/decks.js';
+	import { decks, cutDecks, deck } from '#lib/data/decks.js';
 	import Deck from '#lib/components/Deck.svelte';
 	import Footer from '#lib/components/Footer.svelte';
 	import Lid from '#lib/components/Lid.svelte';
@@ -95,8 +95,8 @@
 		<h2>Eight animals</h2>
 		<p class="sub">
 			The drawing on each is the one that goes on its box lid. The dots are the deck's colours. Open one to see how it
-			plays and the help card that comes with it, or follow its name to its own page. Every card in every deck is on
-			<a href={LISTS} target="_blank" rel="noopener">the lists page</a>.
+			plays and the help card that comes with it, or follow its name to its own page, where every card in the deck is
+			listed.
 		</p>
 		<div class="decks">
 			{#each decks as d (d.key)}<Deck deck={d} />{/each}
@@ -168,8 +168,8 @@
 			<div class="biglid">
 				<Lid deck={deck('squirrels')} />
 				<p class="cap">
-					The squirrels' lid. The drawings are made with one brush, over animals from Kuwagata Keisai's drawing books
-					of the 1790s.
+					The squirrels' lid. Every drawing is made with one brush. Half of them follow animals from Kuwagata Keisai's
+					drawing books of the 1790s; the squirrel is one of the others, drawn freehand.
 				</p>
 			</div>
 			<div class="prose">

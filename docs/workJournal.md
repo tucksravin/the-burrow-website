@@ -2,6 +2,18 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, about 4:25pm PT: full lists on the deck pages; the lid credits made true
+
+The operator asked for the full decklist back and for the footer to be true for the circus and rats lids. On the branch `decklists`, not merged.
+
+- Each deck page has "The full list": the commander, the hundred cards by type, a button that copies the list as text, the sideboard, and for the eight the tokens to print. The front page and the fold-outs no longer link to the lists artifact, which was private, so friends could not open it.
+- Pointing at a card name, or tapping it, shows the card from Scryfall's image server. No card art is in the repo. `CARD_PICTURES` in `decks.js` turns it off. This changes the earlier rule that no Magic card is pictured; that rule was the first session's, and whether pictures stay is asked of him.
+- `tools/export_lists.py` writes the lists from the workspace repo: the print path's own sleeves, sideboards and tokens for the eight, and the full-theme lists the cut decks had. Every list counts to 100. Between one and eight cards a deck have no picture address and show as plain names.
+- The credits: checked against the bench's `lids.py`. Only six lids follow Keisai (birds, bats, cats, foxes, otters, Bello). The bears, mice, squirrels and frogs follow no one plate, and the circus and rats are from the freehand brush set. The footer says that now, and so does the caption under the squirrels' lid, which had also been wrong.
+- Checked: `npm run check` and `npm run build` clean. The frogs and the rats at 1280 and 390 wide: no sideways scroll, no errors. The preview shows on hover at desktop width and on tap at phone width and stays on screen; the copy button put 84 lines counting to 100 on the clipboard.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, about 4:00pm PT: a page for each deck, and the four that were cut
 
 The operator asked for a page for each deck and for the decks that were cut, which might come back some day. On the branch `deck-pages` (which also carries `docs-netlify-live`), not merged.

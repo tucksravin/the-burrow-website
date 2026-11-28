@@ -1,0 +1,464 @@
+{
+ "commanders": [
+  {
+   "name": "Juri, Master of the Revue",
+   "img": "https://cards.scryfall.io/normal/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg"
+  }
+ ],
+ "groups": [
+  {
+   "name": "Creatures",
+   "count": 34,
+   "cards": [
+    {
+     "name": "Academy Manufactor",
+     "img": "https://cards.scryfall.io/normal/front/7/6/76480f4d-ad6d-4ed6-82c6-fa12abc22557.jpg"
+    },
+    {
+     "name": "Accursed Marauder",
+     "img": "https://cards.scryfall.io/normal/front/5/d/5da14d86-0780-4821-a799-96f64b377df4.jpg"
+    },
+    {
+     "name": "Blood Artist",
+     "img": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg"
+    },
+    {
+     "name": "Callous Sell-Sword",
+     "img": "https://cards.scryfall.io/normal/front/7/7/770ee3da-d33e-466f-9a2e-ad2d08ef5012.jpg"
+    },
+    {
+     "name": "Carrion Feeder",
+     "img": "https://cards.scryfall.io/normal/front/0/a/0a19da90-880e-4eca-8cf7-6d7baf090d53.jpg"
+    },
+    {
+     "name": "Charmbreaker Devils",
+     "img": "https://cards.scryfall.io/normal/front/1/7/179eb5aa-3882-4dea-9ddf-beb09f4b7d97.jpg"
+    },
+    {
+     "name": "Crime Novelist",
+     "img": "https://cards.scryfall.io/normal/front/1/4/14a5cd7c-b0b1-4ffa-a806-bb0e73baffad.jpg"
+    },
+    {
+     "name": "Devilish Valet",
+     "img": "https://cards.scryfall.io/normal/front/4/5/45d3fc69-6c5e-4ede-9f8d-c1cee096a78a.jpg"
+    },
+    {
+     "name": "Fain, the Broker",
+     "img": "https://cards.scryfall.io/normal/front/7/f/7f1ff9e5-3d69-43a9-965c-2d87951cfd2b.jpg"
+    },
+    {
+     "name": "Fiendish Duo",
+     "img": "https://cards.scryfall.io/normal/front/5/0/50569696-be95-47f6-833a-d49b73e84801.jpg"
+    },
+    {
+     "name": "Gev, Scaled Scorch",
+     "img": "https://cards.scryfall.io/normal/front/1/3/131ea976-289e-4f32-896d-27bbfd423ba9.jpg"
+    },
+    {
+     "name": "Greedy Freebooter",
+     "img": "https://cards.scryfall.io/normal/front/6/9/692fe4e8-13b4-4bec-938e-a8073a7fbd71.jpg"
+    },
+    {
+     "name": "Harmonic Prodigy",
+     "img": "https://cards.scryfall.io/normal/front/6/3/63a565e3-d7a8-469d-898f-49fef634c107.jpg"
+    },
+    {
+     "name": "Hellrider",
+     "img": "https://cards.scryfall.io/normal/front/7/b/7bbfd905-8c71-4389-9174-6e84bcbcf05c.jpg"
+    },
+    {
+     "name": "Impulsive Pilferer",
+     "img": "https://cards.scryfall.io/normal/front/0/f/0f020359-5ad1-43c4-8588-172be635cccc.jpg"
+    },
+    {
+     "name": "Jadar, Ghoulcaller of Nephalia",
+     "img": "https://cards.scryfall.io/normal/front/4/9/49d5d62b-72ed-446a-b280-ad04c38bdd0c.jpg"
+    },
+    {
+     "name": "Judith, the Scourge Diva",
+     "img": "https://cards.scryfall.io/normal/front/d/6/d6fb929c-1b8d-4d1d-aa69-ac6189cd7ebf.jpg"
+    },
+    {
+     "name": "Mahadi, Emporium Master",
+     "img": "https://cards.scryfall.io/normal/front/c/3/c3da2b1a-76c5-4d36-bdf8-025b86f61eb5.jpg"
+    },
+    {
+     "name": "Marionette Apprentice",
+     "img": "https://cards.scryfall.io/normal/front/d/1/d16f8670-f038-400a-83e7-a53a7f8c47ac.jpg"
+    },
+    {
+     "name": "Mayhem Devil",
+     "img": "https://cards.scryfall.io/normal/front/6/7/674f3a8a-4552-4289-b92a-06ce158f115c.jpg"
+    },
+    {
+     "name": "Mirkwood Bats",
+     "img": "https://cards.scryfall.io/normal/front/1/5/15f035df-784a-4dc8-b7f5-77139a4e6e99.jpg"
+    },
+    {
+     "name": "Morbid Opportunist",
+     "img": "https://cards.scryfall.io/normal/front/0/8/08838865-a9b6-4323-96a2-0d3a7aba9d3d.jpg"
+    },
+    {
+     "name": "Ophiomancer",
+     "img": "https://cards.scryfall.io/normal/front/b/a/baf793b6-9612-43f3-9f1b-2e53e81cb89f.jpg"
+    },
+    {
+     "name": "Pain Distributor",
+     "img": "https://cards.scryfall.io/normal/front/3/a/3a3a0170-444e-4147-96b6-b14bb5649108.jpg"
+    },
+    {
+     "name": "Reassembling Skeleton",
+     "img": "https://cards.scryfall.io/normal/front/4/d/4d431445-d7db-4ce1-b422-41494d9be1b4.jpg"
+    },
+    {
+     "name": "Ruthless Technomancer",
+     "img": "https://cards.scryfall.io/normal/front/5/a/5a9832da-b790-47a7-b19a-360e5f90dc25.jpg"
+    },
+    {
+     "name": "Spiteful Prankster",
+     "img": "https://cards.scryfall.io/normal/front/d/5/d59ee7a6-3dfa-44c7-8f00-0183137c4d31.jpg"
+    },
+    {
+     "name": "Squee, the Immortal",
+     "img": "https://cards.scryfall.io/normal/front/a/8/a8232acd-4645-489c-8cf1-4efdc75d9322.jpg"
+    },
+    {
+     "name": "Viscera Seer",
+     "img": "https://cards.scryfall.io/normal/front/f/5/f511830b-1c1f-4d30-aa5d-4314726d142e.jpg"
+    },
+    {
+     "name": "Witty Roastmaster",
+     "img": "https://cards.scryfall.io/normal/front/7/1/71d13f19-482b-4a2e-9692-b7d7caf2f9f5.jpg"
+    },
+    {
+     "name": "Woe Strider",
+     "img": "https://cards.scryfall.io/normal/front/f/4/f458ae68-5cda-4c40-a348-47b4196fba02.jpg"
+    },
+    {
+     "name": "Xorn",
+     "img": "https://cards.scryfall.io/normal/front/f/7/f73fdf76-e3a6-49d0-bfb0-4b7cdbd4271e.jpg"
+    },
+    {
+     "name": "Zulaport Cutthroat",
+     "img": "https://cards.scryfall.io/normal/front/c/4/c43609fb-3cee-44e0-98d0-3ecaba1d5767.jpg"
+    },
+    {
+     "name": "Zurzoth, Chaos Rider",
+     "img": "https://cards.scryfall.io/normal/front/c/6/c62990d7-a337-4fc3-859c-63bc1dade1b9.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Planeswalkers",
+   "count": 1,
+   "cards": [
+    {
+     "name": "Chandra, Acolyte of Flame",
+     "img": "https://cards.scryfall.io/normal/front/2/c/2cabfcfe-012e-4cab-bba2-24052eac0946.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Instants",
+   "count": 12,
+   "cards": [
+    {
+     "name": "Bedevil",
+     "img": "https://cards.scryfall.io/normal/front/9/8/985b9779-b8f6-4d7e-9490-5d2b91ee8db2.jpg"
+    },
+    {
+     "name": "Big Score",
+     "img": "https://cards.scryfall.io/normal/front/3/3/3383a939-4ab3-4546-9995-6c65cd3f4441.jpg"
+    },
+    {
+     "name": "Corrupted Conviction",
+     "img": "https://cards.scryfall.io/normal/front/8/0/8046f892-3317-4ef7-9cf7-97b9060540c8.jpg"
+    },
+    {
+     "name": "Deadly Dispute",
+     "img": "https://cards.scryfall.io/normal/front/d/8/d86fa72c-25c1-43ef-9cb0-fe76f7568ed3.jpg"
+    },
+    {
+     "name": "Fling",
+     "img": "https://cards.scryfall.io/normal/front/a/8/a8beb929-b502-4ed5-940a-d6de233c09a6.jpg"
+    },
+    {
+     "name": "Kazuul's Fury",
+     "img": "https://cards.scryfall.io/normal/front/7/5/75240bbc-adc7-48ff-9523-c79776d710d3.jpg"
+    },
+    {
+     "name": "Malakir Rebirth",
+     "img": "https://cards.scryfall.io/normal/front/6/0/609d3ecf-f88d-4268-a8d3-4bf2bcf5df60.jpg"
+    },
+    {
+     "name": "Rakdos Charm",
+     "img": "https://cards.scryfall.io/normal/front/6/4/64b67170-1602-4050-80c0-ade2a6cac211.jpg"
+    },
+    {
+     "name": "Soul's Fire",
+     "img": "https://cards.scryfall.io/normal/front/2/3/239a9f2e-145b-4f31-8128-4d376af1079d.jpg"
+    },
+    {
+     "name": "Terminate",
+     "img": "https://cards.scryfall.io/normal/front/a/3/a3666439-e859-417b-b39e-5f14dbef81d8.jpg"
+    },
+    {
+     "name": "Unleash Fury",
+     "img": "https://cards.scryfall.io/normal/front/e/2/e2957a81-f6f8-4515-804c-57a2957f0bc8.jpg"
+    },
+    {
+     "name": "Village Rites",
+     "img": "https://cards.scryfall.io/normal/front/4/2/42ed35e9-51cd-468a-86a9-9412553cf50d.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Sorceries",
+   "count": 5,
+   "cards": [
+    {
+     "name": "Blasphemous Act",
+     "img": "https://cards.scryfall.io/normal/front/7/d/7d4b1d44-126e-4987-9a9f-f0f9627a09cb.jpg"
+    },
+    {
+     "name": "Blood Money",
+     "img": "https://cards.scryfall.io/normal/front/b/b/bbbc5c9d-110a-44cd-a2c9-8bad7dac4b5f.jpg"
+    },
+    {
+     "name": "Chandra's Ignition",
+     "img": "https://cards.scryfall.io/normal/front/9/6/960f45a3-f9cf-41e6-b813-f3dee620a944.jpg"
+    },
+    {
+     "name": "Feed the Swarm",
+     "img": "https://cards.scryfall.io/normal/front/2/2/2246c098-1071-4cc3-a60a-802406e2827b.jpg"
+    },
+    {
+     "name": "Thud",
+     "img": "https://cards.scryfall.io/normal/front/1/1/11bed78a-c579-424a-8fcc-322ce2630dbc.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Artifacts",
+   "count": 7,
+   "cards": [
+    {
+     "name": "Animation Module",
+     "img": "https://cards.scryfall.io/normal/front/3/4/34bdc973-db45-46a6-ac48-ce88fb59920a.jpg"
+    },
+    {
+     "name": "Arcane Signet",
+     "img": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg"
+    },
+    {
+     "name": "Rakdos Signet",
+     "img": "https://cards.scryfall.io/normal/front/a/2/a263e71d-953f-4648-b326-33133cfa7e00.jpg"
+    },
+    {
+     "name": "Sol Ring",
+     "img": "https://cards.scryfall.io/normal/front/f/c/fc817e07-c1f3-469f-9cf7-0945dea7400f.jpg"
+    },
+    {
+     "name": "Tarrian's Soulcleaver",
+     "img": "https://cards.scryfall.io/normal/front/9/9/99413817-1218-4947-b12f-9a952b095a89.jpg"
+    },
+    {
+     "name": "The Ozolith",
+     "img": "https://cards.scryfall.io/normal/front/9/3/9341ed06-53db-4604-b60a-3ea9129afbc2.jpg"
+    },
+    {
+     "name": "Urabrask's Forge",
+     "img": "https://cards.scryfall.io/normal/front/6/8/68f9f9d8-9ea0-4608-a79c-a09a87918186.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Enchantments",
+   "count": 5,
+   "cards": [
+    {
+     "name": "Bastion of Remembrance",
+     "img": "https://cards.scryfall.io/normal/front/6/f/6fe6ccad-e303-48f9-9dfa-0db7c1878031.jpg"
+    },
+    {
+     "name": "Goblin Bombardment",
+     "img": "https://cards.scryfall.io/normal/front/e/2/e262f55e-9239-4a97-a19e-9b08fb34502e.jpg"
+    },
+    {
+     "name": "Obsessive Pursuit",
+     "img": "https://cards.scryfall.io/normal/front/e/8/e837e29c-d241-43c8-8f45-05056e082b60.jpg"
+    },
+    {
+     "name": "Rakdos Joins Up",
+     "img": "https://cards.scryfall.io/normal/front/c/7/c7154dca-7e10-4c34-aa56-9f200c6277d1.jpg"
+    },
+    {
+     "name": "Revel in Riches",
+     "img": "https://cards.scryfall.io/normal/front/7/9/79b0e035-8716-469d-99ae-a530cd96ef09.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Lands",
+   "count": 35,
+   "cards": [
+    {
+     "name": "Blackcleave Cliffs",
+     "img": "https://cards.scryfall.io/normal/front/f/7/f75715ce-744f-409c-aeb1-e66eb9186a74.jpg"
+    },
+    {
+     "name": "Blazemire Verge",
+     "img": "https://cards.scryfall.io/normal/front/d/1/d151c8e2-d715-470d-868a-f45191db9fa0.jpg"
+    },
+    {
+     "name": "Blood Crypt",
+     "img": "https://cards.scryfall.io/normal/front/1/b/1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316.jpg"
+    },
+    {
+     "name": "Bojuka Bog",
+     "img": "https://cards.scryfall.io/normal/front/5/5/55b5b094-9d2d-4d96-b90c-78fecdae725a.jpg"
+    },
+    {
+     "name": "Canyon Slough",
+     "img": "https://cards.scryfall.io/normal/front/5/8/5879b2da-c783-4f87-b4ec-d13eefda30a7.jpg"
+    },
+    {
+     "name": "Command Tower",
+     "img": "https://cards.scryfall.io/normal/front/a/7/a73297d2-580c-4174-a427-265f6916d09f.jpg"
+    },
+    {
+     "name": "Dragonskull Summit",
+     "img": "https://cards.scryfall.io/normal/front/3/3/33e29673-5cf3-4b63-b526-0d9865873d64.jpg"
+    },
+    {
+     "name": "Foreboding Ruins",
+     "img": "https://cards.scryfall.io/normal/front/5/b/5b2047ac-1e87-4b25-b0ff-c8ef51a7d06f.jpg"
+    },
+    {
+     "name": "Graven Cairns",
+     "img": "https://cards.scryfall.io/normal/front/7/4/74a13fea-4f48-428b-b42b-4ba63d4752ed.jpg"
+    },
+    {
+     "name": "Haunted Ridge",
+     "img": "https://cards.scryfall.io/normal/front/a/4/a4e4966b-8963-4fac-a8bf-e778e063c7dd.jpg"
+    },
+    {
+     "name": "High Market",
+     "img": "https://cards.scryfall.io/normal/front/8/9/894aa6b6-0d08-4c43-8734-9cb7b31359c6.jpg"
+    },
+    {
+     "name": "Luxury Suite",
+     "img": "https://cards.scryfall.io/normal/front/3/c/3c409d1e-f634-44a2-8fcf-dcdcb0babc3f.jpg"
+    },
+    {
+     "name": "Mountain",
+     "q": 8
+    },
+    {
+     "name": "Phyrexian Tower",
+     "img": "https://cards.scryfall.io/normal/front/0/b/0b47f6d2-9f65-47a4-bfc4-15619befe53d.jpg"
+    },
+    {
+     "name": "Rogue's Passage",
+     "img": "https://cards.scryfall.io/normal/front/c/8/c84f49bb-3780-4f92-8db2-b27605ceefed.jpg"
+    },
+    {
+     "name": "Smoldering Marsh",
+     "img": "https://cards.scryfall.io/normal/front/e/f/efcacf88-b6f2-4acd-948e-04dad8ea472d.jpg"
+    },
+    {
+     "name": "Sulfurous Springs",
+     "img": "https://cards.scryfall.io/normal/front/b/e/be340a1c-f1e7-446e-ae91-86ecb884479c.jpg"
+    },
+    {
+     "name": "Swamp",
+     "q": 9
+    },
+    {
+     "name": "Tainted Peak",
+     "img": "https://cards.scryfall.io/normal/front/7/e/7e6f1a55-0fec-4b94-9640-9110ca8d0212.jpg"
+    },
+    {
+     "name": "Temple of Malice",
+     "img": "https://cards.scryfall.io/normal/front/3/3/33d15edb-8d85-4fb4-a9e8-957105ca4511.jpg"
+    }
+   ]
+  }
+ ],
+ "total": 100,
+ "sideboard": [
+  {
+   "name": "Jeska's Will",
+   "img": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg"
+  },
+  {
+   "name": "Orcish Bowmasters",
+   "img": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg"
+  },
+  {
+   "name": "Dark Ritual",
+   "img": "https://cards.scryfall.io/normal/front/1/1/11e12a84-e7be-4afc-a230-c2e644743fa8.jpg"
+  },
+  {
+   "name": "Grave Pact",
+   "img": "https://cards.scryfall.io/normal/front/f/5/f5a4970b-2ba6-4c91-a301-369369cdf360.jpg"
+  },
+  {
+   "name": "Gravecrawler",
+   "img": "https://cards.scryfall.io/normal/front/6/9/6987d609-ba0f-42bf-9b61-bdfb943c03b5.jpg"
+  },
+  {
+   "name": "Drivnod, Carnage Dominus",
+   "img": "https://cards.scryfall.io/normal/front/6/b/6bc26bca-c4d8-4e8b-a96a-9529fc2daed7.jpg"
+  },
+  {
+   "name": "Pawn of Ulamog",
+   "img": "https://cards.scryfall.io/normal/front/c/1/c1b0377c-efd6-4fab-89f0-b219ca2c4c22.jpg"
+  },
+  {
+   "name": "Deadly Rollick",
+   "img": "https://cards.scryfall.io/normal/front/0/e/0e13f735-54fa-42b6-aea4-ced33811d7d4.jpg"
+  },
+  {
+   "name": "Witty Roastmaster",
+   "img": "https://cards.scryfall.io/normal/front/7/1/71d13f19-482b-4a2e-9692-b7d7caf2f9f5.jpg"
+  },
+  {
+   "name": "Devilish Valet",
+   "img": "https://cards.scryfall.io/normal/front/4/5/45d3fc69-6c5e-4ede-9f8d-c1cee096a78a.jpg"
+  },
+  {
+   "name": "Fiendish Duo",
+   "img": "https://cards.scryfall.io/normal/front/5/0/50569696-be95-47f6-833a-d49b73e84801.jpg"
+  },
+  {
+   "name": "Zurzoth, Chaos Rider",
+   "img": "https://cards.scryfall.io/normal/front/c/6/c62990d7-a337-4fc3-859c-63bc1dade1b9.jpg"
+  },
+  {
+   "name": "Hellrider",
+   "img": "https://cards.scryfall.io/normal/front/7/b/7bbfd905-8c71-4389-9174-6e84bcbcf05c.jpg"
+  },
+  {
+   "name": "Pain Distributor",
+   "img": "https://cards.scryfall.io/normal/front/3/a/3a3a0170-444e-4147-96b6-b14bb5649108.jpg"
+  },
+  {
+   "name": "Spiteful Prankster",
+   "img": "https://cards.scryfall.io/normal/front/d/5/d59ee7a6-3dfa-44c7-8f00-0183137c4d31.jpg"
+  },
+  {
+   "name": "Charmbreaker Devils",
+   "img": "https://cards.scryfall.io/normal/front/1/7/179eb5aa-3882-4dea-9ddf-beb09f4b7d97.jpg"
+  },
+  {
+   "name": "Flayer of the Hatebound",
+   "img": "https://cards.scryfall.io/normal/front/6/2/620e8ec3-aeea-498b-a54a-acd922c4bb60.jpg"
+  },
+  {
+   "name": "Raphael, Fiendish Savior",
+   "img": "https://cards.scryfall.io/normal/front/c/c/cc6902a4-2db0-47fe-ace8-0c890675bf19.jpg"
+  }
+ ],
+ "tokens": null
+}

@@ -1,0 +1,547 @@
+{
+ "commanders": [
+  {
+   "name": "Chatterfang, Squirrel General",
+   "img": "https://cards.scryfall.io/normal/front/1/7/1785cf85-1ac0-4246-9b89-1a8221a8e1b2.jpg"
+  }
+ ],
+ "groups": [
+  {
+   "name": "Creatures",
+   "count": 34,
+   "cards": [
+    {
+     "name": "Bakersbane Duo",
+     "img": "https://cards.scryfall.io/normal/front/5/3/5309354f-1ff4-4fa9-9141-01ea2f7588ab.jpg"
+    },
+    {
+     "name": "Bonebind Orator",
+     "img": "https://cards.scryfall.io/normal/front/f/a/faf226fa-ca09-4468-8804-87b2a7de2c66.jpg"
+    },
+    {
+     "name": "Bonecache Overseer",
+     "img": "https://cards.scryfall.io/normal/front/8/2/82defb87-237f-4b77-9673-5bf00607148f.jpg"
+    },
+    {
+     "name": "Bushy Bodyguard",
+     "img": "https://cards.scryfall.io/normal/front/0/d/0de60cf7-fa82-4b6f-9f88-6590fba5c863.jpg"
+    },
+    {
+     "name": "Camellia, the Seedmiser",
+     "img": "https://cards.scryfall.io/normal/front/2/c/2c16eaec-924c-42f6-9fea-07edd7ed93b9.jpg"
+    },
+    {
+     "name": "Corpseberry Cultivator",
+     "img": "https://cards.scryfall.io/normal/front/c/9/c911a759-ed7b-452b-88a3-663478357610.jpg"
+    },
+    {
+     "name": "Curious Forager",
+     "img": "https://cards.scryfall.io/normal/front/6/4/64653b4a-e139-45f9-a915-ab49afb6b795.jpg"
+    },
+    {
+     "name": "Daggerfang Duo",
+     "img": "https://cards.scryfall.io/normal/front/c/e/cea2bb34-e328-44fb-918a-72208c9457e4.jpg"
+    },
+    {
+     "name": "Deep Forest Hermit",
+     "img": "https://cards.scryfall.io/normal/front/3/2/3287775f-7bec-4e8f-bb8d-daf5ce92e4a8.jpg"
+    },
+    {
+     "name": "Deranged Hermit",
+     "img": "https://cards.scryfall.io/normal/front/c/2/c25df202-0dd4-448d-8cb3-11fd7df0d505.jpg"
+    },
+    {
+     "name": "Drey Keeper",
+     "img": "https://cards.scryfall.io/normal/front/9/9/995529d1-e2b0-4cce-bd40-56c7ef3c33da.jpg"
+    },
+    {
+     "name": "Elvish Mystic",
+     "img": "https://cards.scryfall.io/normal/front/0/8/08b9a296-3b76-4f8f-9d71-7c9af92bb3b4.jpg"
+    },
+    {
+     "name": "Frog-Squirrels",
+     "img": "https://cards.scryfall.io/normal/front/7/3/73f4c4b7-5c05-48a5-adb2-ca850df8cd03.jpg"
+    },
+    {
+     "name": "Hazel of the Rootbloom",
+     "img": "https://cards.scryfall.io/normal/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg"
+    },
+    {
+     "name": "Hazel's Brewmaster",
+     "img": "https://cards.scryfall.io/normal/front/5/2/52af8b70-a9c8-40d7-99da-fa51dc293688.jpg"
+    },
+    {
+     "name": "Honored Dreyleader",
+     "img": "https://cards.scryfall.io/normal/front/b/c/bc5ee537-52e1-474a-9326-dfacc2a758ab.jpg"
+    },
+    {
+     "name": "Jaheira, Friend of the Forest",
+     "img": "https://cards.scryfall.io/normal/front/f/e/feb7ad1b-4466-48f7-b46d-cc83d4e22b51.jpg"
+    },
+    {
+     "name": "Krosan Beast",
+     "img": "https://cards.scryfall.io/normal/front/a/f/af822507-fd4c-454b-ab07-106c81c535bf.jpg"
+    },
+    {
+     "name": "Llanowar Elves",
+     "img": "https://cards.scryfall.io/normal/front/6/a/6a0b230b-d391-4998-a3f7-7b158a0ec2cd.jpg"
+    },
+    {
+     "name": "Nested Shambler",
+     "img": "https://cards.scryfall.io/normal/front/9/8/9851f290-f502-49f8-9b48-67f7966d4e34.jpg"
+    },
+    {
+     "name": "Nut Collector",
+     "img": "https://cards.scryfall.io/normal/front/3/2/32980fc5-32ef-4f6d-8972-7a9e122c02e2.jpg"
+    },
+    {
+     "name": "Osteomancer Adept",
+     "img": "https://cards.scryfall.io/normal/front/7/d/7d8238dd-858f-466c-96de-986bd66861d7.jpg"
+    },
+    {
+     "name": "Ravenous Squirrel",
+     "img": "https://cards.scryfall.io/normal/front/9/f/9f44a15c-1bb4-4fb8-88a0-e4d3f2dee1b4.jpg"
+    },
+    {
+     "name": "Scurrid Colony",
+     "img": "https://cards.scryfall.io/normal/front/c/9/c9c0a096-870d-443c-92d3-f7ec1f362616.jpg"
+    },
+    {
+     "name": "Scurry Oak",
+     "img": "https://cards.scryfall.io/normal/front/0/f/0fb48c2e-ee0f-4fae-9c22-247870c10d5b.jpg"
+    },
+    {
+     "name": "Scurry of Squirrels",
+     "img": "https://cards.scryfall.io/normal/front/0/7/0739248e-a76f-4713-84ab-95a0f8c15f4f.jpg"
+    },
+    {
+     "name": "Squirrel Mob",
+     "img": "https://cards.scryfall.io/normal/front/f/a/fa6bfc95-ec7e-46dd-88fd-b0e1ba48bfbc.jpg"
+    },
+    {
+     "name": "Squirrel Sovereign",
+     "img": "https://cards.scryfall.io/normal/front/8/f/8f739d55-30d6-4879-872a-82c6778113de.jpg"
+    },
+    {
+     "name": "The Odd Acorn Gang",
+     "img": "https://cards.scryfall.io/normal/front/7/9/791d9ea0-c70a-47a6-b8a3-0f5d36a5c44d.jpg"
+    },
+    {
+     "name": "The Unbeatable Squirrel Girl",
+     "img": "https://cards.scryfall.io/normal/front/d/8/d8b94ebb-0b3a-4e68-8c0c-3a61ac32f3ef.jpg"
+    },
+    {
+     "name": "Toski, Bearer of Secrets",
+     "img": "https://cards.scryfall.io/normal/front/e/8/e82e61d1-488d-4627-a54c-d8496a967814.jpg"
+    },
+    {
+     "name": "Treetop Sentries",
+     "img": "https://cards.scryfall.io/normal/front/e/1/e16d4d6e-1fe5-4ff6-9877-8c849a24f5e0.jpg"
+    },
+    {
+     "name": "Valley Rotcaller",
+     "img": "https://cards.scryfall.io/normal/front/4/d/4da80a9a-b1d5-4fc5-92f7-36946195d0c7.jpg"
+    },
+    {
+     "name": "Vinereap Mentor",
+     "img": "https://cards.scryfall.io/normal/front/2/9/29b615ba-45c4-42a1-8525-1535f0b55300.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Planeswalkers",
+   "count": 1,
+   "cards": [
+    {
+     "name": "Garruk, Cursed Huntsman",
+     "img": "https://cards.scryfall.io/normal/front/a/b/abef512f-8f1d-4257-b16f-c0eed58670ec.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Instants",
+   "count": 8,
+   "cards": [
+    {
+     "name": "Deadly Dispute",
+     "img": "https://cards.scryfall.io/normal/front/d/8/d86fa72c-25c1-43ef-9cb0-fe76f7568ed3.jpg"
+    },
+    {
+     "name": "Heroic Intervention",
+     "img": "https://cards.scryfall.io/normal/front/2/e/2ed6abbe-3ec0-48a9-94ad-e62660a63de0.jpg"
+    },
+    {
+     "name": "Plumb the Forbidden",
+     "img": "https://cards.scryfall.io/normal/front/7/9/79c27df1-0c05-4208-a80c-73185ab35424.jpg"
+    },
+    {
+     "name": "Putrefy",
+     "img": "https://cards.scryfall.io/normal/front/a/d/ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc.jpg"
+    },
+    {
+     "name": "Saw in Half",
+     "img": "https://cards.scryfall.io/normal/front/0/5/05e6a7bc-a35a-4e68-99a0-be264553b5de.jpg"
+    },
+    {
+     "name": "Second Harvest",
+     "img": "https://cards.scryfall.io/normal/front/a/a/aaecd005-b849-4e75-a8e0-24231bf2a0c9.jpg"
+    },
+    {
+     "name": "Tear Asunder",
+     "img": "https://cards.scryfall.io/normal/front/e/4/e408c673-4a1f-45db-827a-75c501e1b3d6.jpg"
+    },
+    {
+     "name": "Verdant Command",
+     "img": "https://cards.scryfall.io/normal/front/8/3/83031ea8-a6c9-4318-af16-bba701dd76bb.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Sorceries",
+   "count": 7,
+   "cards": [
+    {
+     "name": "Acorn Harvest",
+     "img": "https://cards.scryfall.io/normal/front/3/2/32987720-cc0c-416b-b79b-217d3b37542d.jpg"
+    },
+    {
+     "name": "Chatter of the Squirrel",
+     "img": "https://cards.scryfall.io/normal/front/5/f/5f7e1991-9ffa-4a57-b8eb-ebe542a47f09.jpg"
+    },
+    {
+     "name": "Chatterstorm",
+     "img": "https://cards.scryfall.io/normal/front/b/3/b34f0ac1-6894-4761-b62c-b85d927acf09.jpg"
+    },
+    {
+     "name": "For the Common Good",
+     "img": "https://cards.scryfall.io/normal/front/3/e/3ec72a27-b622-47d7-bdf3-970ccaef0d2a.jpg"
+    },
+    {
+     "name": "Maelstrom Pulse",
+     "img": "https://cards.scryfall.io/normal/front/6/6/66f17263-b916-40f4-b175-fcfd5630103d.jpg"
+    },
+    {
+     "name": "Rootcast Apprenticeship",
+     "img": "https://cards.scryfall.io/normal/front/0/0/00756441-a734-4960-9c69-f03a508a1522.jpg"
+    },
+    {
+     "name": "Swarmyard Massacre",
+     "img": "https://cards.scryfall.io/normal/front/8/4/8486f472-afad-4fdd-a57a-d20d8871b543.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Artifacts",
+   "count": 8,
+   "cards": [
+    {
+     "name": "Acorn Catapult",
+     "img": "https://cards.scryfall.io/normal/front/8/3/834354a3-f984-4882-bc71-080112107e64.jpg"
+    },
+    {
+     "name": "Arcane Signet",
+     "img": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg"
+    },
+    {
+     "name": "Cauldron of Essence",
+     "img": "https://cards.scryfall.io/normal/front/b/7/b7091740-e70c-4cf2-8d3d-b8e1ac1fbbdd.jpg"
+    },
+    {
+     "name": "Chitterspitter",
+     "img": "https://cards.scryfall.io/normal/front/7/e/7ee33ff3-d3d6-4519-9d9f-72e342d8b215.jpg"
+    },
+    {
+     "name": "Golgari Signet",
+     "img": "https://cards.scryfall.io/normal/front/9/5/95103b4c-d0c0-40fa-9ddd-c7416455ca0c.jpg"
+    },
+    {
+     "name": "Idol of Oblivion",
+     "img": "https://cards.scryfall.io/normal/front/c/b/cbc25725-1485-4d98-abe1-906520f868d8.jpg"
+    },
+    {
+     "name": "Sol Ring",
+     "img": "https://cards.scryfall.io/normal/front/f/c/fc817e07-c1f3-469f-9cf7-0945dea7400f.jpg"
+    },
+    {
+     "name": "Talisman of Resilience",
+     "img": "https://cards.scryfall.io/normal/front/e/f/eff598b0-0b32-41d0-b980-584576e58626.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Enchantments",
+   "count": 6,
+   "cards": [
+    {
+     "name": "Animal Friend",
+     "img": "https://cards.scryfall.io/normal/front/a/f/af31a045-0387-44ff-b735-54e19b04d925.jpg"
+    },
+    {
+     "name": "Druid's Call",
+     "img": "https://cards.scryfall.io/normal/front/e/2/e22318a5-80c8-4fa3-ad05-8d3035caf336.jpg"
+    },
+    {
+     "name": "Growing Rites of Itlimoc",
+     "img": "https://cards.scryfall.io/normal/front/0/0/004524bf-b249-4dac-9c10-44d57143feb9.jpg"
+    },
+    {
+     "name": "Moldervine Reclamation",
+     "img": "https://cards.scryfall.io/normal/front/f/3/f3e93085-ffcb-4f48-8649-3fcbc5e97699.jpg"
+    },
+    {
+     "name": "Squirrel Nest",
+     "img": "https://cards.scryfall.io/normal/front/6/f/6f2aa025-e041-4ed5-a046-9debc474fda0.jpg"
+    },
+    {
+     "name": "Squirrel Sanctuary",
+     "img": "https://cards.scryfall.io/normal/front/e/d/ed6ab503-5e9a-4339-a0e7-a909b2908f41.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Lands",
+   "count": 35,
+   "cards": [
+    {
+     "name": "Bojuka Bog",
+     "img": "https://cards.scryfall.io/normal/front/5/5/55b5b094-9d2d-4d96-b90c-78fecdae725a.jpg"
+    },
+    {
+     "name": "Command Tower",
+     "img": "https://cards.scryfall.io/normal/front/a/7/a73297d2-580c-4174-a427-265f6916d09f.jpg"
+    },
+    {
+     "name": "Deathcap Glade",
+     "img": "https://cards.scryfall.io/normal/front/7/8/78897104-80e1-4d8a-9958-145b40f679e8.jpg"
+    },
+    {
+     "name": "Exotic Orchard",
+     "img": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg"
+    },
+    {
+     "name": "Forest",
+     "q": 8
+    },
+    {
+     "name": "Golgari Rot Farm",
+     "img": "https://cards.scryfall.io/normal/front/4/2/42486edd-24b7-4299-84fa-50559917b2a8.jpg"
+    },
+    {
+     "name": "Llanowar Wastes",
+     "img": "https://cards.scryfall.io/normal/front/2/6/266316d3-3bbc-4283-aab8-69629855909f.jpg"
+    },
+    {
+     "name": "Mudflat Village",
+     "img": "https://cards.scryfall.io/normal/front/5/3/53ec4ad3-9cf0-4f1b-a9db-d63feee594ab.jpg"
+    },
+    {
+     "name": "Necroblossom Snarl",
+     "img": "https://cards.scryfall.io/normal/front/4/3/4355ba23-de6a-4f18-baf4-82ae47cc2965.jpg"
+    },
+    {
+     "name": "Oakhollow Village",
+     "img": "https://cards.scryfall.io/normal/front/0/d/0d49b016-b02b-459f-85e9-c04f6bdcb94e.jpg"
+    },
+    {
+     "name": "Oran-Rief, the Vastwood",
+     "img": "https://cards.scryfall.io/normal/front/d/4/d46d3ef7-b81f-42f4-9c1b-fa53f11eae65.jpg"
+    },
+    {
+     "name": "Overgrown Tomb",
+     "img": "https://cards.scryfall.io/normal/front/a/d/ad7e18e2-c033-4b6c-86e8-d0e5cc824cfd.jpg"
+    },
+    {
+     "name": "Path of Ancestry",
+     "img": "https://cards.scryfall.io/normal/front/4/a/4ac05a29-0722-4d8b-80e9-a46c38491c14.jpg"
+    },
+    {
+     "name": "Swamp",
+     "q": 6
+    },
+    {
+     "name": "Swarmyard",
+     "img": "https://cards.scryfall.io/normal/front/b/8/b89329f2-d386-40a7-9098-6d80beeb8843.jpg"
+    },
+    {
+     "name": "Tainted Wood",
+     "img": "https://cards.scryfall.io/normal/front/3/d/3da7ab6b-b10a-4786-b1eb-92de7e66690e.jpg"
+    },
+    {
+     "name": "Temple of Malady",
+     "img": "https://cards.scryfall.io/normal/front/1/c/1ca36218-db87-4e44-8606-2a516504ed20.jpg"
+    },
+    {
+     "name": "Three Tree City",
+     "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
+    },
+    {
+     "name": "Twilight Mire",
+     "img": "https://cards.scryfall.io/normal/front/3/c/3cc8186b-b46f-46c0-8dfb-9e423e430048.jpg"
+    },
+    {
+     "name": "Undergrowth Stadium",
+     "img": "https://cards.scryfall.io/normal/front/f/2/f25aa8aa-e2f7-4634-8a96-2082e76c6503.jpg"
+    },
+    {
+     "name": "Viridescent Bog",
+     "img": "https://cards.scryfall.io/normal/front/5/4/54d852fc-0f3a-4791-a147-b21ca6964763.jpg"
+    },
+    {
+     "name": "Woodland Cemetery",
+     "img": "https://cards.scryfall.io/normal/front/4/d/4d6f6c96-f813-4864-b4e1-b2a0aa8be1e8.jpg"
+    },
+    {
+     "name": "Yavimaya, Cradle of Growth",
+     "img": "https://cards.scryfall.io/normal/front/4/e/4e4b6e22-93b2-4896-bba5-0ceaa5d8ea3c.jpg"
+    }
+   ]
+  }
+ ],
+ "total": 100,
+ "sideboard": [
+  {
+   "name": "Beastmaster Ascension",
+   "img": "https://cards.scryfall.io/normal/front/f/4/f404d133-fc1a-4751-ac72-554e6553e486.jpg"
+  },
+  {
+   "name": "Craterhoof Behemoth",
+   "img": "https://cards.scryfall.io/normal/front/2/7/276f5cee-a501-4658-bd4d-7a044bf1ccbc.jpg"
+  },
+  {
+   "name": "Parallel Lives",
+   "img": "https://cards.scryfall.io/normal/front/0/1/01033dae-fec1-41f2-b7f2-cc6a43331790.jpg"
+  },
+  {
+   "name": "Zulaport Cutthroat",
+   "img": "https://cards.scryfall.io/normal/front/c/4/c43609fb-3cee-44e0-98d0-3ecaba1d5767.jpg"
+  },
+  {
+   "name": "Blood Artist",
+   "img": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg"
+  },
+  {
+   "name": "Bastion of Remembrance",
+   "img": "https://cards.scryfall.io/normal/front/6/f/6fe6ccad-e303-48f9-9dfa-0db7c1878031.jpg"
+  },
+  {
+   "name": "Door of Destinies",
+   "img": "https://cards.scryfall.io/normal/front/e/5/e571a82f-812d-4eaf-bf87-9179018d0faf.jpg"
+  },
+  {
+   "name": "Vanquisher's Banner",
+   "img": "https://cards.scryfall.io/normal/front/e/f/efa6944e-b5e2-4584-ae37-f5b59a8ec75e.jpg"
+  },
+  {
+   "name": "Adaptive Automaton",
+   "img": "https://cards.scryfall.io/normal/front/e/3/e35e614c-51a9-4d5c-b7fa-1a0a87108785.jpg"
+  },
+  {
+   "name": "Metallic Mimic",
+   "img": "https://cards.scryfall.io/normal/front/2/6/2623640e-51bb-4aba-a31f-1b6d170f58f6.jpg"
+  },
+  {
+   "name": "Icon of Ancestry"
+  },
+  {
+   "name": "Scute Swarm",
+   "img": "https://cards.scryfall.io/normal/front/5/0/50a6e8fd-180c-40f8-b03b-3b2d5a2c7277.jpg"
+  },
+  {
+   "name": "Mirkwood Bats",
+   "img": "https://cards.scryfall.io/normal/front/1/5/15f035df-784a-4dc8-b7f5-77139a4e6e99.jpg"
+  },
+  {
+   "name": "Nadier's Nightblade",
+   "img": "https://cards.scryfall.io/normal/front/b/c/bc9926d7-91b7-4067-b590-a0430bf68d16.jpg"
+  },
+  {
+   "name": "Seedborn Muse",
+   "img": "https://cards.scryfall.io/normal/front/7/6/76f58441-5674-4f1e-af9b-94e14ab7e619.jpg"
+  },
+  {
+   "name": "Bolas's Citadel",
+   "img": "https://cards.scryfall.io/normal/front/d/2/d2124603-d20e-40eb-97f0-a66323397ac2.jpg"
+  },
+  {
+   "name": "Bloodroot Apothecary",
+   "img": "https://cards.scryfall.io/normal/front/d/3/d39e0024-9a91-49d6-bfbf-9dbf7d228687.jpg"
+  },
+  {
+   "name": "Tippy-Toe, Terrific Partner",
+   "img": "https://cards.scryfall.io/normal/front/6/0/6082ab9f-290e-4230-84a0-46c7f8ed712d.jpg"
+  },
+  {
+   "name": "Xenosquirrels",
+   "img": "https://cards.scryfall.io/normal/front/1/7/17fc45cb-0bf5-423d-adeb-112b24c4d57f.jpg"
+  },
+  {
+   "name": "Squirrelanoids",
+   "img": "https://cards.scryfall.io/normal/front/b/e/be08d2b0-375b-434f-9e6d-060809e0ed34.jpg"
+  },
+  {
+   "name": "Academy Manufactor",
+   "img": "https://cards.scryfall.io/normal/front/7/6/76480f4d-ad6d-4ed6-82c6-fa12abc22557.jpg"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "img": "https://cards.scryfall.io/normal/front/5/d/5dbc2162-238d-492b-b629-94f771230d92.jpg"
+  },
+  {
+   "name": "Shamanic Revelation",
+   "img": "https://cards.scryfall.io/normal/front/b/3/b3784eff-ab7b-4fd4-9a07-fbc852d116bf.jpg"
+  },
+  {
+   "name": "Skullclamp",
+   "img": "https://cards.scryfall.io/normal/front/e/1/e1da8b79-249b-439a-a0ad-c8784bd716df.jpg"
+  },
+  {
+   "name": "Black Market Connections",
+   "img": "https://cards.scryfall.io/normal/front/9/d/9d9ca869-e68a-4f53-9f52-85c714dac6f3.jpg"
+  },
+  {
+   "name": "Doubling Season",
+   "img": "https://cards.scryfall.io/normal/front/f/2/f2c4f80e-84a0-463b-82c3-5c6503809351.jpg"
+  },
+  {
+   "name": "Gaea's Cradle",
+   "img": "https://cards.scryfall.io/normal/front/2/5/25b0b816-0583-44aa-9dc5-f3ff48993a51.jpg"
+  }
+ ],
+ "tokens": [
+  {
+   "name": "Copy",
+   "what": "colourless Token",
+   "copies": 2
+  },
+  {
+   "name": "Eldrazi",
+   "what": "10/10 colourless Creature — Eldrazi",
+   "copies": 2
+  },
+  {
+   "name": "Squirrel",
+   "what": "1/1 green Creature — Squirrel",
+   "copies": 2
+  },
+  {
+   "name": "Wolf",
+   "what": "2/2 black and green Creature — Wolf: When this creature dies, put a loyalty counter on each Garruk you control.",
+   "copies": 2
+  },
+  {
+   "name": "Bushy Bodyguard",
+   "what": "1/1 green Creature — Squirrel Warrior: When this creature enters, you may forage. If you do, put two +1/+1 counters on it.",
+   "copies": 1
+  },
+  {
+   "name": "Food",
+   "what": "colourless Artifact — Food: {2}, {T}, Sacrifice this token: You gain 3 life.",
+   "copies": 1
+  },
+  {
+   "name": "Treasure",
+   "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
+   "copies": 1
+  }
+ ]
+}

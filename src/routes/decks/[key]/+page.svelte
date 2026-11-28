@@ -1,5 +1,6 @@
 <script>
-	import { allDecks, colourNames, deck as find, LISTS } from '#lib/data/decks.js';
+	import { allDecks, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
+	import DeckList from '#lib/components/DeckList.svelte';
 	import Footer from '#lib/components/Footer.svelte';
 	import HowToCard from '#lib/components/HowToCard.svelte';
 	import Lid from '#lib/components/Lid.svelte';
@@ -111,11 +112,23 @@
 			{/if}
 		</p>
 		<div class="cardpair"><HowToCard {deck} /></div>
-		{#if !deck.cut}
-			<p class="listlink">
-				<a class="btn dark" href="{LISTS}#{deck.key}" target="_blank" rel="noopener">The full list of a hundred cards</a>
-			</p>
-		{/if}
+	</section>
+
+	<OrbRow />
+
+	<section class="wrap" id="list">
+		<p class="eyebrow">Every card</p>
+		<h2>{deck.cut ? 'The list it had' : 'The full list'}</h2>
+		<p class="sub">
+			{#if deck.cut}
+				The hundred cards as they stood when the deck was cut: its all-animal list.
+			{:else}
+				The hundred cards that go in the sleeves, as they will be printed.
+			{/if}
+			{#if CARD_PICTURES}Point at a name, or tap it, to see the card.{/if}
+		</p>
+		<DeckList {deck} list={data.list} pictures={CARD_PICTURES} />
+		{#if CARD_PICTURES}<p class="picnote">Card pictures are served by Scryfall and belong to Wizards of the Coast.</p>{/if}
 	</section>
 
 	<nav class="wrap turn" aria-label="Other decks">

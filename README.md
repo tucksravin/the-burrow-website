@@ -20,9 +20,10 @@ Node 22.17 or newer (`.nvmrc` says 24).
 | `src/routes/+page.svelte` | The front page: its sections and its words |
 | `src/routes/decks/[key]/` | A page for each deck at `/decks/<key>`, twelve in all. Cut decks also say why they were cut |
 | `src/routes/+layout.js` | Turns on prerendering for every page |
-| `src/lib/components/` | `Deck` (one deck on the front page), `HowToCard` (a deck's help card, front and back), `Lid` (a box lid with its drawing), `Orb` and `OrbRow` (the five colours), `ThoughtsForm` (the form), `Footer` |
+| `src/lib/components/` | `Deck` (one deck on the front page), `HowToCard` (a deck's help card, front and back), `DeckList` (a deck's full list, sideboard and tokens, with a copy button and card pictures on pointing or tapping), `Lid` (a box lid with its drawing), `Orb` and `OrbRow` (the five colours), `ThoughtsForm` (the form), `Footer` |
 | `src/lib/data/decks.js` | The decks: name, colours and one line each, and for the four cut decks why they went, joined to the how-to text and lid drawings |
-| `src/lib/data/howto.json`, `src/lib/data/lids/` | Copied data; see below |
+| `src/lib/data/howto.json`, `src/lib/data/lids/`, `src/lib/data/lists/` | Copied data; see below |
+| `tools/export_lists.py` | Copies each deck's full list out of the `workspace` repo into `src/lib/data/lists/` |
 | `src/app.css` | The whole look |
 | `static/img/` | The pictures of the cards that are ours |
 | `vite.config.js` | SvelteKit 3 is configured here; there is no `svelte.config.js` |
@@ -44,11 +45,16 @@ The site builds on its own. These were copied from the operator's `workspace` re
 | The eight deck keys in `IN_THE_SET` in `src/lib/data/decks.js` | `DECKS` in `tools/commander-print/fetch.py` |
 | The reasons and numbers in `CUT` in `src/lib/data/decks.js` | `decisions/2026-11-28-1730-commander-cut-to-ten.md` |
 | `src/lib/data/lids/<deck>.svg` | `the-bench/projects/commander-deck-carousel/art/brush-keisai/<deck>.svg`. The circus and the rats were cut before that set was drawn, so theirs are from `art/brush/`, the earlier brush set, which is not drawn over Keisai |
+| `src/lib/data/lists/<deck>.json` | Written by `python3 tools/export_lists.py /path/to/workspace`. For the eight: the sleeve and sideboard the print path builds (`pools()` in `tools/commander-print/fetch.py`) and the tokens in `tools/commander-print/tokens.json`. For the four cut decks: the full-theme list and sideboard in `tools/commander-sim/page/work/decks/final_page.json`; their tokens were never counted. Card types and picture addresses are from `decks/scry.json` and `hover/urls.json` beside it |
 | `static/img/*.jpg` | The print path's renders, cropped to the cut line (36 of 822 pixels off each edge) and sized to 520 wide for help cards: `back.jpg` from `render.py backs plain`, the six reference-card sides from `render.py reference`, each deck's help card from `render.py howto <deck>` |
 
 `decks.js` stops the build if a deck has no how-to text or no lid drawing, or if `howto.json` holds a deck the site does not show. To bring a cut deck back, move its row from `CUT` to `IN_THE_SET`.
 
-Only cards that are ours are pictured. No Magic card art is on the site. Each of the eight links to its full list on the lists page (`LISTS` in `decks.js`); the cut decks are not on that page.
+Every deck's page carries its full list. No Magic card art is stored in this repo: the only pictures here are of cards that are ours. With `CARD_PICTURES` on in `decks.js`, pointing at a card's name in a list, or tapping it, shows the card from Scryfall's image server (`cards.scryfall.io`); a few newer cards have no picture address and show as plain names. Turn `CARD_PICTURES` off and the lists are names only.
+
+## The lid credits
+
+The birds, bats, cats, foxes, otters and Bello follow Keisai's drawings; the bears, mice, squirrels and frogs follow no one plate (`OWN` in the bench's `doc-src/lids.py`), and the circus and rats are from the freehand brush set. The footer and the boxes caption say so. If a lid is redrawn, check them.
 
 ## The form
 

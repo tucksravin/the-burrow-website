@@ -1,5 +1,5 @@
 <script>
-	import { colourNames, LISTS } from '#lib/data/decks.js';
+	import { colourNames } from '#lib/data/decks.js';
 	import HowToCard from './HowToCard.svelte';
 	import Lid from './Lid.svelte';
 	import Orb from './Orb.svelte';
@@ -32,9 +32,7 @@
 				<HowToCard {deck} />
 				<p class="pairnote">Its how-to card, front and back. Tap one to read it full size.</p>
 				<p class="pairnote"><a href="/decks/{deck.key}">The deck's own page</a></p>
-				<p class="pairnote">
-					<a href="{LISTS}#{deck.key}" target="_blank" rel="noopener">The full list of a hundred cards</a>
-				</p>
+				<p class="pairnote"><a href="/decks/{deck.key}#list">The full list of a hundred cards</a></p>
 			</details>
 		{/if}
 	</div>

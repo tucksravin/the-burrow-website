@@ -5,7 +5,7 @@ The Burrow's website: one SvelteKit page for `the-burrow.tuckerlemos.com`. `READ
 - **A push to `main` deploys** (Netlify site `the-burrow-decks`, linked 28 November 2026). Work on a branch and ask the operator before merging.
 - **Never run `netlify deploy`.** Deploys come from pushes to `main`. Changing the site's settings in Netlify needs the operator's say.
 - **This repo is public.** No secrets, no names or addresses, nothing from the operator's other work.
-- **Only cards that are ours are pictured.** No Magic card art.
+- **No Magic card art is stored here.** The pictures in `static/img/` are of cards that are ours. Card pictures in the deck lists come from Scryfall when a name is pointed at; `CARD_PICTURES` in `src/lib/data/decks.js` turns that off.
 - **The look is the Burrow's own** (`src/app.css`), not the Incidental Fox kit's.
 - **The site builds on its own.** The how-to text, lid drawings and pictures are copies; `README.md` says where each came from. Change them at the source and copy again, not here.
 - **The facts on the page come from the operator's `workspace` repo** (deck count, the games played, the state of the boxes). Check them there before changing a number.

@@ -1,0 +1,499 @@
+{
+ "commanders": [
+  {
+   "name": "Bria, Riptide Rogue",
+   "img": "https://cards.scryfall.io/normal/front/3/9/390c96b3-68da-4a42-89ab-d9ccc79ce0dd.jpg"
+  }
+ ],
+ "groups": [
+  {
+   "name": "Creatures",
+   "count": 21,
+   "cards": [
+    {
+     "name": "Alania's Pathmaker",
+     "img": "https://cards.scryfall.io/normal/front/d/3/d3871fe6-e26e-4ab4-bd81-7e3c7b8135c1.jpg"
+    },
+    {
+     "name": "Alania, Divergent Storm",
+     "img": "https://cards.scryfall.io/normal/front/4/3/436d6a84-4cea-4ca7-94aa-9d08280652af.jpg"
+    },
+    {
+     "name": "Coruscation Mage",
+     "img": "https://cards.scryfall.io/normal/front/d/c/dc2c1de0-6233-469a-be72-a050b97d2c8f.jpg"
+    },
+    {
+     "name": "Daring Waverider",
+     "img": "https://cards.scryfall.io/normal/front/1/9/19422406-0c1a-497e-bed1-708bc556491a.jpg"
+    },
+    {
+     "name": "Frolicking Familiar",
+     "img": "https://cards.scryfall.io/normal/front/6/4/64c432d5-4f5b-44ac-9d61-891e78460d58.jpg"
+    },
+    {
+     "name": "Harnesser of Storms",
+     "img": "https://cards.scryfall.io/normal/front/b/5/b56beeb6-88ca-475e-8654-1d4e8b4aa3c0.jpg"
+    },
+    {
+     "name": "Kindlespark Duo",
+     "img": "https://cards.scryfall.io/normal/front/a/8/a839fba3-1b66-4dd1-bf43-9b015b44fc81.jpg"
+    },
+    {
+     "name": "Kitsa, Otterball Elite",
+     "img": "https://cards.scryfall.io/normal/front/c/8/c8ff751a-ec64-41d5-b22c-2a483ad9a9b2.jpg"
+    },
+    {
+     "name": "Lightshell Duo",
+     "img": "https://cards.scryfall.io/normal/front/b/b/bb75315c-ea8f-4eb0-899e-c73ef75fc396.jpg"
+    },
+    {
+     "name": "Lutri, the Spellchaser",
+     "img": "https://cards.scryfall.io/normal/front/f/b/fb1189c9-7842-466e-8238-1e02677d8494.jpg"
+    },
+    {
+     "name": "Muddle, the Ever-Changing",
+     "img": "https://cards.scryfall.io/normal/front/9/1/916d3e31-3243-47b3-b7d2-ce9a6dd47aba.jpg"
+    },
+    {
+     "name": "Otter-Penguin",
+     "img": "https://cards.scryfall.io/normal/front/4/8/480b6279-bb34-4b3f-a639-868b52af92b9.jpg"
+    },
+    {
+     "name": "Rapid Augmenter",
+     "img": "https://cards.scryfall.io/normal/front/c/4/c4643565-a462-45ce-b5ed-f19b796a64c5.jpg"
+    },
+    {
+     "name": "Stormcatch Mentor",
+     "img": "https://cards.scryfall.io/normal/front/f/1/f1bbb5ad-a293-48f3-a3d0-7ac85a7b8467.jpg"
+    },
+    {
+     "name": "Stormsplitter",
+     "img": "https://cards.scryfall.io/normal/front/5/6/56f214d3-6b93-40db-a693-55e491c8a283.jpg"
+    },
+    {
+     "name": "Tempest Angler",
+     "img": "https://cards.scryfall.io/normal/front/8/5/850daae4-f0b7-4604-95e7-ad044ec165c3.jpg"
+    },
+    {
+     "name": "Thieving Otter",
+     "img": "https://cards.scryfall.io/normal/front/5/2/52a258be-39e3-4689-b2d0-7c353ce7d574.jpg"
+    },
+    {
+     "name": "Third Path Iconoclast",
+     "img": "https://cards.scryfall.io/normal/front/c/a/ca29f373-7051-4cbe-bda8-e711fda4f9bb.jpg"
+    },
+    {
+     "name": "Thundertrap Trainer",
+     "img": "https://cards.scryfall.io/normal/front/9/c/9cf3af94-b7c8-415c-a5a1-d89967fd0bba.jpg"
+    },
+    {
+     "name": "Valley Floodcaller",
+     "img": "https://cards.scryfall.io/normal/front/9/0/90b12da0-f666-471d-95f5-15d8c9b31c92.jpg"
+    },
+    {
+     "name": "Young Pyromancer",
+     "img": "https://cards.scryfall.io/normal/front/c/0/c0d74ecd-a595-4012-81b4-083264b40c94.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Planeswalkers",
+   "count": 1,
+   "cards": [
+    {
+     "name": "Ral, Crackling Wit",
+     "img": "https://cards.scryfall.io/normal/front/a/c/acfde780-899a-4c5b-a39b-f4a3ff129103.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Instants",
+   "count": 21,
+   "cards": [
+    {
+     "name": "Abrade",
+     "img": "https://cards.scryfall.io/normal/front/8/4/847b4081-25c9-4a9a-a2f3-d5fdadbfe81b.jpg"
+    },
+    {
+     "name": "An Offer You Can't Refuse",
+     "img": "https://cards.scryfall.io/normal/front/a/8/a829747f-cf9b-4d81-ba66-9f0630ed4565.jpg"
+    },
+    {
+     "name": "Arcane Denial",
+     "img": "https://cards.scryfall.io/normal/front/5/e/5eb843ef-b223-40d0-a461-54b16d188d0e.jpg"
+    },
+    {
+     "name": "Brainstorm",
+     "img": "https://cards.scryfall.io/normal/front/1/e/1ede3080-8c47-48a0-b757-92c3fa91fac0.jpg"
+    },
+    {
+     "name": "Consider",
+     "img": "https://cards.scryfall.io/normal/front/4/f/4f28e706-c488-4525-ad8a-977a5fa77f80.jpg"
+    },
+    {
+     "name": "Counterspell",
+     "img": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg"
+    },
+    {
+     "name": "Dire Downdraft",
+     "img": "https://cards.scryfall.io/normal/front/f/1/f1931f22-974c-43ad-911e-684bf3f9995d.jpg"
+    },
+    {
+     "name": "Expedite",
+     "img": "https://cards.scryfall.io/normal/front/b/8/b86c0628-0b61-44f2-91cc-1c3c309631ce.jpg"
+    },
+    {
+     "name": "Flashback",
+     "img": "https://cards.scryfall.io/normal/front/1/b/1b832fda-d7c4-4566-884c-2a8b6da15488.jpg"
+    },
+    {
+     "name": "Frantic Search",
+     "img": "https://cards.scryfall.io/normal/front/4/5/4547db5f-f031-4dc1-8a61-532c9be4533a.jpg"
+    },
+    {
+     "name": "Into the Flood Maw",
+     "img": "https://cards.scryfall.io/normal/front/5/0/50b9575a-53d9-4df7-b86c-cda021107d3f.jpg"
+    },
+    {
+     "name": "Lightning Bolt",
+     "img": "https://cards.scryfall.io/normal/front/7/6/7673784e-db4b-43a1-8d55-1bb9fc1e284f.jpg"
+    },
+    {
+     "name": "Negate",
+     "img": "https://cards.scryfall.io/normal/front/c/5/c57ee875-5ce7-4c47-841c-9639d622fe00.jpg"
+    },
+    {
+     "name": "Opt",
+     "img": "https://cards.scryfall.io/normal/front/b/b/bbc99a51-1501-4525-a3cc-f48249b64bed.jpg"
+    },
+    {
+     "name": "Pongify",
+     "img": "https://cards.scryfall.io/normal/front/2/9/299aa687-97a4-4fdd-8e73-2069e20fae43.jpg"
+    },
+    {
+     "name": "Rapid Hybridization",
+     "img": "https://cards.scryfall.io/normal/front/c/c/ccda5bda-5afd-4548-bd48-12c780bfa68b.jpg"
+    },
+    {
+     "name": "Reality Shift",
+     "img": "https://cards.scryfall.io/normal/front/f/d/fd88231c-f193-4f11-8f1f-ff8d66ed9d8a.jpg"
+    },
+    {
+     "name": "Sazacap's Brew",
+     "img": "https://cards.scryfall.io/normal/front/6/d/6d963080-b3ec-467d-82f7-39db6ecd6bbc.jpg"
+    },
+    {
+     "name": "Shore Up",
+     "img": "https://cards.scryfall.io/normal/front/4/d/4dc3b49e-3674-494c-bdea-4374cefd10f4.jpg"
+    },
+    {
+     "name": "Snap",
+     "img": "https://cards.scryfall.io/normal/front/f/1/f13406c6-f208-402a-94d3-a94a24f03563.jpg"
+    },
+    {
+     "name": "Spellgyre",
+     "img": "https://cards.scryfall.io/normal/front/f/6/f6f6620a-1d40-429d-9a0c-aaeb62adaa71.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Sorceries",
+   "count": 10,
+   "cards": [
+    {
+     "name": "Crash Through",
+     "img": "https://cards.scryfall.io/normal/front/9/e/9eb16918-6363-4849-8d74-e26822a0ddf7.jpg"
+    },
+    {
+     "name": "Expressive Iteration",
+     "img": "https://cards.scryfall.io/normal/front/9/6/96f866ec-a163-4095-b088-d93fa0b6f6f7.jpg"
+    },
+    {
+     "name": "Faithless Looting",
+     "img": "https://cards.scryfall.io/normal/front/f/c/fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c.jpg"
+    },
+    {
+     "name": "Otterball Antics",
+     "img": "https://cards.scryfall.io/normal/front/3/f/3ff83ff7-e428-4ccc-8341-f223dab76bd1.jpg"
+    },
+    {
+     "name": "Pearl of Wisdom",
+     "img": "https://cards.scryfall.io/normal/front/1/3/13cb9575-1138-4f99-8e90-0eaf00bdf4a1.jpg"
+    },
+    {
+     "name": "Playful Shove",
+     "img": "https://cards.scryfall.io/normal/front/0/7/07956edf-34c1-4218-9784-ddbca13e380c.jpg"
+    },
+    {
+     "name": "Preordain",
+     "img": "https://cards.scryfall.io/normal/front/d/d/dd29a0e5-c1de-4e8a-8866-715e9f9cde1f.jpg"
+    },
+    {
+     "name": "Serum Visions",
+     "img": "https://cards.scryfall.io/normal/front/5/b/5b75eb6b-d76c-4b92-b042-13493f9ef164.jpg"
+    },
+    {
+     "name": "Sleight of Hand",
+     "img": "https://cards.scryfall.io/normal/front/8/0/80dea5c0-ada3-488a-9f2b-f895b92c762f.jpg"
+    },
+    {
+     "name": "Vandalblast",
+     "img": "https://cards.scryfall.io/normal/front/7/1/71067239-d46f-4201-a91c-6aa4c41fa8b1.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Artifacts",
+   "count": 7,
+   "cards": [
+    {
+     "name": "Arcane Signet",
+     "img": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg"
+    },
+    {
+     "name": "Izzet Signet",
+     "img": "https://cards.scryfall.io/normal/front/d/5/d5e141ad-5cb8-416b-9acf-bce1baeb6b6b.jpg"
+    },
+    {
+     "name": "Resonating Lute",
+     "img": "https://cards.scryfall.io/normal/front/6/e/6ef168d6-28f2-4c24-9bfa-82c35663b729.jpg"
+    },
+    {
+     "name": "Sol Ring",
+     "img": "https://cards.scryfall.io/normal/front/f/c/fc817e07-c1f3-469f-9cf7-0945dea7400f.jpg"
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "img": "https://cards.scryfall.io/normal/front/3/b/3b69b12e-ef29-455c-8939-eacf44c6c3f6.jpg"
+    },
+    {
+     "name": "Talisman of Creativity",
+     "img": "https://cards.scryfall.io/normal/front/2/0/201a1c88-4faa-4fb2-86e8-706c2745b942.jpg"
+    },
+    {
+     "name": "Thought Vessel",
+     "img": "https://cards.scryfall.io/normal/front/d/f/df44b703-e025-480d-9c7b-55873407bdf4.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Enchantments",
+   "count": 4,
+   "cards": [
+    {
+     "name": "Artist's Talent",
+     "img": "https://cards.scryfall.io/normal/front/8/b/8b9e51d9-189b-4dd6-87cb-628ea6373e81.jpg"
+    },
+    {
+     "name": "Sorcerer Class",
+     "img": "https://cards.scryfall.io/normal/front/f/7/f754b385-a28d-48de-a91f-2b4f33cc47f7.jpg"
+    },
+    {
+     "name": "Stormchaser's Talent",
+     "img": "https://cards.scryfall.io/normal/front/a/3/a36e682d-b43d-4e08-bf5b-70d7e924dbe5.jpg"
+    },
+    {
+     "name": "Sugar Coat",
+     "img": "https://cards.scryfall.io/normal/front/f/c/fcacbe71-efb0-49e1-b2d0-3ee65ec6cf8b.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Lands",
+   "count": 35,
+   "cards": [
+    {
+     "name": "Cascade Bluffs",
+     "img": "https://cards.scryfall.io/normal/front/2/2/22acccd2-4e9d-46de-a060-863b08152e50.jpg"
+    },
+    {
+     "name": "Command Tower",
+     "img": "https://cards.scryfall.io/normal/front/a/7/a73297d2-580c-4174-a427-265f6916d09f.jpg"
+    },
+    {
+     "name": "Exotic Orchard",
+     "img": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg"
+    },
+    {
+     "name": "Ferrous Lake",
+     "img": "https://cards.scryfall.io/normal/front/9/2/92fa559c-a99b-4bc1-86c4-0c5eeeac9f4f.jpg"
+    },
+    {
+     "name": "Frostboil Snarl",
+     "img": "https://cards.scryfall.io/normal/front/a/8/a8293bc2-4858-43bc-bb6d-f6bec8304341.jpg"
+    },
+    {
+     "name": "Island",
+     "q": 11
+    },
+    {
+     "name": "Izzet Boilerworks",
+     "img": "https://cards.scryfall.io/normal/front/b/f/bfac9395-7ca5-48dd-ab83-7c26ada12f61.jpg"
+    },
+    {
+     "name": "Lilypad Village",
+     "img": "https://cards.scryfall.io/normal/front/7/e/7e95a7cc-ed77-4ca4-80db-61c0fc68bf50.jpg"
+    },
+    {
+     "name": "Mountain",
+     "q": 8
+    },
+    {
+     "name": "Mystic Sanctuary",
+     "img": "https://cards.scryfall.io/normal/front/4/c/4cd86997-d7b9-4b5b-9488-11f5c679e4d3.jpg"
+    },
+    {
+     "name": "Reliquary Tower",
+     "img": "https://cards.scryfall.io/normal/front/1/3/13caa07e-3b72-4ee2-92c6-f119d02341f9.jpg"
+    },
+    {
+     "name": "Rockface Village",
+     "img": "https://cards.scryfall.io/normal/front/6/2/62799d24-39a6-4e66-8ac3-7cafa99e6e6d.jpg"
+    },
+    {
+     "name": "Shivan Reef",
+     "img": "https://cards.scryfall.io/normal/front/9/f/9fb3938c-9ecf-46cc-865a-0091455419f9.jpg"
+    },
+    {
+     "name": "Steam Vents",
+     "img": "https://cards.scryfall.io/normal/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg"
+    },
+    {
+     "name": "Stormcarved Coast",
+     "img": "https://cards.scryfall.io/normal/front/b/d/bd3ae4fa-4c97-410a-8c0a-bd203342595d.jpg"
+    },
+    {
+     "name": "Sulfur Falls",
+     "img": "https://cards.scryfall.io/normal/front/9/e/9ea843a3-3bed-4d34-ab23-967d8ff5b584.jpg"
+    },
+    {
+     "name": "Temple of Epiphany",
+     "img": "https://cards.scryfall.io/normal/front/c/c/cc63cd97-de9e-4d31-babb-aaad1277169e.jpg"
+    },
+    {
+     "name": "Training Center",
+     "img": "https://cards.scryfall.io/normal/front/4/d/4d7ade96-689e-46a8-9ee3-ac1852effca6.jpg"
+    }
+   ]
+  }
+ ],
+ "total": 100,
+ "sideboard": [
+  {
+   "name": "Rhystic Study",
+   "img": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg"
+  },
+  {
+   "name": "Storm-Kiln Artist",
+   "img": "https://cards.scryfall.io/normal/front/d/a/da7ae8e0-cb6b-4386-8a30-9527d1af9be5.jpg"
+  },
+  {
+   "name": "Veyran, Voice of Duality",
+   "img": "https://cards.scryfall.io/normal/front/1/c/1cb06c70-7ff2-4c88-9931-1bfe8a3226d9.jpg"
+  },
+  {
+   "name": "Archmage Emeritus",
+   "img": "https://cards.scryfall.io/normal/front/d/d/dd547601-d650-4a02-a3a4-890bcef03a7c.jpg"
+  },
+  {
+   "name": "Balmor, Battlemage Captain",
+   "img": "https://cards.scryfall.io/normal/front/0/b/0b45ab13-9bb6-48af-8b37-d97b25801ac8.jpg"
+  },
+  {
+   "name": "Guttersnipe",
+   "img": "https://cards.scryfall.io/normal/front/f/6/f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f.jpg"
+  },
+  {
+   "name": "Goblin Electromancer",
+   "img": "https://cards.scryfall.io/normal/front/b/d/bd9eca71-2430-4112-a23a-fba76ca2efb4.jpg"
+  },
+  {
+   "name": "Talrand, Sky Summoner",
+   "img": "https://cards.scryfall.io/normal/front/1/b/1be3ed47-072e-481a-b3d9-dc232ac4b24f.jpg"
+  },
+  {
+   "name": "Eon Frolicker",
+   "img": "https://cards.scryfall.io/normal/front/a/c/acaec4bf-69c8-43c1-960f-cb5b5bff660a.jpg"
+  },
+  {
+   "name": "Tolabow, Loch Rascal",
+   "img": "https://cards.scryfall.io/normal/front/f/4/f42c02c2-e3d8-4690-8a93-7c7a4c96bdd6.jpg"
+  },
+  {
+   "name": "Cyclonic Rift",
+   "img": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg"
+  },
+  {
+   "name": "Seething Song",
+   "img": "https://cards.scryfall.io/normal/front/f/4/f493ce26-005c-4ddc-80f0-47bea4fd013a.jpg"
+  },
+  {
+   "name": "Blasphemous Act",
+   "img": "https://cards.scryfall.io/normal/front/7/d/7d4b1d44-126e-4987-9a9f-f0f9627a09cb.jpg"
+  },
+  {
+   "name": "Jeska's Will",
+   "img": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg"
+  },
+  {
+   "name": "Mizzix's Mastery",
+   "img": "https://cards.scryfall.io/normal/front/4/f/4fa2d7f2-05b3-468f-9f2c-a61b46bad88e.jpg"
+  },
+  {
+   "name": "Thousand-Year Storm",
+   "img": "https://cards.scryfall.io/normal/front/7/6/76c48a67-1410-40f1-9b93-0172d85e4688.jpg"
+  }
+ ],
+ "tokens": [
+  {
+   "name": "Ape",
+   "what": "3/3 green Creature — Ape",
+   "copies": 2
+  },
+  {
+   "name": "Copy",
+   "what": "colourless Token",
+   "copies": 2
+  },
+  {
+   "name": "Elemental",
+   "what": "1/1 red Creature — Elemental",
+   "copies": 2
+  },
+  {
+   "name": "Fish",
+   "what": "1/1 blue Creature — Fish",
+   "copies": 2
+  },
+  {
+   "name": "Frog Lizard",
+   "what": "3/3 green Creature — Frog Lizard",
+   "copies": 2
+  },
+  {
+   "name": "Otter",
+   "what": "1/1 red and blue Creature — Otter: Prowess",
+   "copies": 2
+  },
+  {
+   "name": "Soldier",
+   "what": "1/1 colourless Artifact Creature — Soldier",
+   "copies": 2
+  },
+  {
+   "name": "Coruscation Mage",
+   "what": "1/1 red Creature — Otter Wizard: Whenever you cast a noncreature spell, this creature deals 1 damage to each opponent.",
+   "copies": 1
+  },
+  {
+   "name": "Thundertrap Trainer",
+   "what": "1/1 blue Creature — Otter Wizard: When this creature enters, look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+   "copies": 1
+  },
+  {
+   "name": "Treasure",
+   "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
+   "copies": 1
+  }
+ ]
+}

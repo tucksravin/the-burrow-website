@@ -178,3 +178,30 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
   .turn a { font-size: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { .lidlink { transition: none; } }
+
+/* a deck's full list */
+.slug { font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember); margin: 0 0 6px 0; }
+.list .commander { font-size: 21px; margin-bottom: 24px; }
+.list .commander .slug { display: block; }
+.groups { columns: 4 200px; column-gap: 32px; }
+.grp { break-inside: avoid; margin-bottom: 22px; }
+.grp ul { list-style: none; margin: 0; padding: 0; font-size: 17px; line-height: 1.4; }
+.grp li { padding: 1px 0; }
+.q { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.cn { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; text-decoration: underline dotted rgba(92, 63, 44, 0.45); text-underline-offset: 3px; }
+.cn:hover, .cn[aria-pressed="true"] { color: var(--ember); text-decoration-style: solid; }
+.preview { position: fixed; z-index: 10; height: auto; border-radius: 4.75% / 3.5%; box-shadow: 0 14px 34px rgba(21, 16, 10, 0.5); pointer-events: none; background: var(--bark); }
+.copyrow { display: flex; align-items: center; gap: 16px; margin: 12px 0 8px 0; }
+.copyrow .formnote { min-height: 0; }
+.astext { border-top: 0; max-width: 34em; }
+.astext textarea { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 14px; line-height: 1.4; }
+.list h3 { margin: 40px 0 8px 0; }
+.list .sub { margin-bottom: 12px; }
+.side { font-size: 17px; max-width: 46em; }
+.nb { white-space: nowrap; }
+.scroll { overflow-x: auto; }
+.list table { border-collapse: collapse; font-size: 17px; }
+.list th { text-align: left; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember); padding: 0 24px 6px 0; }
+.list td { padding: 5px 24px 5px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); vertical-align: top; }
+.picnote { font-size: 15px; font-style: italic; color: var(--ink-soft); margin-top: 28px; }
+@media (max-width: 860px) { .nb { white-space: normal; } }

@@ -1,11 +1,12 @@
 <script>
 	import OrbRow from './OrbRow.svelte';
+	import Stump from './Stump.svelte';
 </script>
 
 <footer>
 	<div class="wrap">
 		<OrbRow />
-		<p class="sign">The Burrow</p>
+		<p class="sign"><Stump /><span>The Burrow</span></p>
 		<p>
 			A fan project for a home table. Magic: The Gathering, its card names and its rules belong to Wizards of the
 			Coast, and this page is not affiliated with them. The lids of the birds, bats, cats, foxes,

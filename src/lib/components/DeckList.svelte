@@ -1,12 +1,29 @@
 <script>
 	// A deck's full list: the hundred cards by type, the sideboard, the tokens, and a button to copy the list.
-	// With pictures on, pointing at a card name (or tapping it) shows the card, from Scryfall.
+	// With pictures on, the list reads as names, and pointing at one (or tapping it) shows the card, from Scryfall;
+	// a switch turns the whole list into pictures. The choice is remembered in this browser.
+	import { onMount } from 'svelte';
+
 	let { deck, list, pictures = true } = $props();
 
 	let shown = $state(null); // { img, name, left, top, width }
 	let pinned = $state(null);
 	let copied = $state('');
 	let text = $state();
+	let view = $state('names'); // 'names' (the default) or 'cards'
+
+	onMount(() => {
+		try {
+			if (pictures && localStorage.getItem('deck-view') === 'cards') view = 'cards';
+		} catch {}
+	});
+	function setView(v) {
+		view = v;
+		hide();
+		try {
+			localStorage.setItem('deck-view', v);
+		} catch {}
+	}
 
 	const all = $derived([...list.commanders, ...list.groups.flatMap((g) => g.cards)]);
 	const asText = $derived(all.map((c) => `${c.q ?? 1} ${c.name}`).join('\n'));
@@ -63,7 +80,14 @@
 <svelte:document onclick={() => pinned && hide()} />
 
 {#snippet name(card)}
-	{#if pictures && card.img}
+	{#if view === 'cards' && card.img}
+		<span class="ci">
+			<img src={card.img} alt={card.name} width="488" height="680" loading="lazy" />
+			{#if card.q}<span class="count">× {card.q}</span>{/if}
+		</span>
+	{:else if view === 'cards'}
+		<span class="ci blank"><span>{card.name}</span>{#if card.q}<span class="count">× {card.q}</span>{/if}</span>
+	{:else if pictures && card.img}
 		<button
 			type="button"
 			class="cn"
@@ -80,7 +104,13 @@
 	{/if}
 {/snippet}
 
-<div class="list">
+<div class="list" class:cards={view === 'cards'}>
+	{#if pictures}
+		<p class="viewrow" role="group" aria-label="Show the list as">
+			<button type="button" class="vbtn" aria-pressed={view === 'names'} onclick={() => setView('names')}>Names</button>
+			<button type="button" class="vbtn" aria-pressed={view === 'cards'} onclick={() => setView('cards')}>Pictures</button>
+		</p>
+	{/if}
 	<p class="commander">
 		<span class="slug">{list.commanders.length > 1 ? 'Commanders' : 'Commander'}</span>
 		{#each list.commanders as card, i}{#if i}{' and '}{/if}{@render name(card)}{/each}
@@ -91,7 +121,7 @@
 				<p class="slug">{group.name} · {group.count}</p>
 				<ul>
 					{#each group.cards as card}
-						<li>{#if card.q}<span class="q">{card.q}</span>{' '}{/if}{@render name(card)}</li>
+						<li>{#if card.q && view === 'names'}<span class="q">{card.q}</span>{' '}{/if}{@render name(card)}</li>
 					{/each}
 				</ul>
 			</div>
@@ -115,7 +145,7 @@
 				: 'Printed with the deck and kept in its box, to swap in: stronger cards, and others that fit its animal.'}
 		</p>
 		<p class="side">
-			{#each list.sideboard as card, i}<span class="nb">{@render name(card)}{i < list.sideboard.length - 1 ? ',' : ''}</span>{' '}{/each}
+			{#each list.sideboard as card, i}<span class="nb">{@render name(card)}{view === 'names' && i < list.sideboard.length - 1 ? ',' : ''}</span>{' '}{/each}
 		</p>
 	{/if}
 

@@ -1,7 +1,6 @@
 <script>
 	import { decks, cutDecks, deck } from '#lib/data/decks.js';
 	import Deck from '#lib/components/Deck.svelte';
-	import Footer from '#lib/components/Footer.svelte';
 	import Lid from '#lib/components/Lid.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
 	import ThoughtsForm from '#lib/components/ThoughtsForm.svelte';
@@ -194,6 +193,7 @@
 				<p class="status dark">
 					One test box is drawn and ready to order. None has been cut, so every fit is still on paper.
 				</p>
+				<p class="listlink"><a class="btn dark" href="/box">See the plan of the box</a></p>
 			</div>
 		</div>
 	</section>
@@ -249,4 +249,3 @@
 	</section>
 </main>
 
-<Footer />

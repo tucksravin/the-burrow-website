@@ -1,6 +1,6 @@
 # The Burrow: the website
 
-A small site about the Burrow: eight storybook-critter Commander decks for friends who have never played Magic, the cards made for them, and their wooden boxes. A front page, and a page for each deck: the eight in the set and the four that were cut. It is there to show friends and ask what they think. Meant for `the-burrow.tuckerlemos.com`.
+A small site about the Burrow: eight storybook-critter Commander decks for friends who have never played Magic, the cards made for them, and their wooden boxes. A front page, a page for each deck (the eight in the set and the four that were cut), and the plan of the box. A bar across the top of every page carries the logo and the way round. It is there to show friends and ask what they think. Meant for `the-burrow.tuckerlemos.com`.
 
 A SvelteKit site, prerendered to plain files and served by Netlify (site `the-burrow-decks`). **A push to `main` deploys**, within about a minute.
 
@@ -18,11 +18,15 @@ Node 22.17 or newer (`.nvmrc` says 24).
 | Path | What it is |
 |---|---|
 | `src/routes/+page.svelte` | The front page: its sections and its words |
+| `src/routes/box/+page.svelte` | The plan of the deck box at `/box`: its sizes, three drawings and how it works |
+| `src/routes/+layout.svelte` | The bar across the top (`Nav`) and the footer, on every page |
 | `src/routes/decks/[key]/` | A page for each deck at `/decks/<key>`, twelve in all. Cut decks also say why they were cut |
 | `src/routes/+layout.js` | Turns on prerendering for every page |
-| `src/lib/components/` | `Deck` (one deck on the front page), `HowToCard` (a deck's help card, front and back), `DeckList` (a deck's full list, sideboard and tokens, with a copy button and card pictures on pointing or tapping), `Lid` (a box lid with its drawing), `Orb` and `OrbRow` (the five colours), `ThoughtsForm` (the form), `Footer` |
+| `src/lib/components/` | `Deck` (one deck on the front page), `HowToCard` (a deck's help card, front and back), `DeckList` (a deck's full list, sideboard and tokens, with a copy button and card pictures on pointing or tapping), `Lid` (a box lid with its drawing), `Orb` and `OrbRow` (the five colours), `ThoughtsForm` (the form), `Nav`, `Footer`, `Stump` (the logo) |
 | `src/lib/data/decks.js` | The decks: name, colours and one line each, and for the four cut decks why they went, joined to the how-to text and lid drawings |
 | `src/lib/data/howto.json`, `src/lib/data/lids/`, `src/lib/data/lists/` | Copied data; see below |
+| `src/lib/assets/stump.svg`, `static/favicon.svg`, `static/favicon-48.png`, `static/apple-touch-icon.png` | The logo, and the favicon made from it: the stump in pale gilt on the card back's night |
+| `tools/export_box.py` | Copies the box's drawings and sizes, and the logo, out of the `workspace` repo |
 | `tools/export_lists.py` | Copies each deck's full list out of the `workspace` repo into `src/lib/data/lists/` |
 | `src/app.css` | The whole look |
 | `static/img/` | The pictures of the cards that are ours |
@@ -46,11 +50,13 @@ The site builds on its own. These were copied from the operator's `workspace` re
 | The reasons and numbers in `CUT` in `src/lib/data/decks.js` | `decisions/2026-11-28-1730-commander-cut-to-ten.md` |
 | `src/lib/data/lids/<deck>.svg` | `the-bench/projects/commander-deck-carousel/art/brush-keisai/<deck>.svg`. The circus and the rats were cut before that set was drawn, so theirs are from `art/brush/`, the earlier brush set, which is not drawn over Keisai |
 | `src/lib/data/lists/<deck>.json` | Written by `python3 tools/export_lists.py /path/to/workspace`. For the eight: the sleeve and sideboard the print path builds (`pools()` in `tools/commander-print/fetch.py`) and the tokens in `tools/commander-print/tokens.json`. For the four cut decks: the full-theme list and sideboard in `tools/commander-sim/page/work/decks/final_page.json`; their tokens were never counted. Card types and picture addresses are from `decks/scry.json` and `hover/urls.json` beside it |
+| `src/lib/data/box/*.svg`, `facts.json` | Written by `python3 tools/export_box.py /path/to/workspace` from `the-bench/projects/commander-deck-carousel/doc-src/deckbox.py` (`fig_section`, `fig_front`, `fig_plan` and its sizes). The words on the box page are rewritten from that script's concept sheet, `deck-box-standard.pdf`; check them against it if the box changes |
+| `src/lib/assets/stump.svg` | `tools/commander-print/backs/stumps/S1.svg`, the stump the operator picked for the card back (same script) |
 | `static/img/*.jpg` | The print path's renders, cropped to the cut line (36 of 822 pixels off each edge) and sized to 520 wide for help cards: `back.jpg` from `render.py backs plain`, the six reference-card sides from `render.py reference`, each deck's help card from `render.py howto <deck>` |
 
 `decks.js` stops the build if a deck has no how-to text or no lid drawing, or if `howto.json` holds a deck the site does not show. To bring a cut deck back, move its row from `CUT` to `IN_THE_SET`.
 
-Every deck's page carries its full list. No Magic card art is stored in this repo: the only pictures here are of cards that are ours. With `CARD_PICTURES` on in `decks.js`, pointing at a card's name in a list, or tapping it, shows the card from Scryfall's image server (`cards.scryfall.io`); a few newer cards have no picture address and show as plain names. Turn `CARD_PICTURES` off and the lists are names only.
+Every deck's page carries its full list. No Magic card art is stored in this repo: the only pictures here are of cards that are ours. With `CARD_PICTURES` on in `decks.js`, a list opens as names, and pointing at a name, or tapping it, shows the card from Scryfall's image server (`cards.scryfall.io`). A Names / Pictures switch turns the whole list into pictures; the choice is kept in the browser (`deck-view` in local storage) and names is the default. A few newer cards have no picture address and show as plain names. Turn `CARD_PICTURES` off and the lists are names only, with no switch.
 
 ## The lid credits
 

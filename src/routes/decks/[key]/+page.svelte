@@ -1,7 +1,6 @@
 <script>
 	import { allDecks, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
 	import DeckList from '#lib/components/DeckList.svelte';
-	import Footer from '#lib/components/Footer.svelte';
 	import HowToCard from '#lib/components/HowToCard.svelte';
 	import Lid from '#lib/components/Lid.svelte';
 	import Orb from '#lib/components/Orb.svelte';
@@ -27,7 +26,6 @@
 
 <header class="hero deckhero">
 	<div class="wrap">
-		<p class="crumb"><a href="/">The Burrow</a> <span aria-hidden="true">/</span> <a href="/#decks">The decks</a></p>
 		<div class="hero-grid">
 			<div class="hero-text">
 				<p class="eyebrow">{deck.cut ? 'Cut from the set' : 'One of the eight'}</p>
@@ -125,7 +123,7 @@
 			{:else}
 				The hundred cards that go in the sleeves, as they will be printed.
 			{/if}
-			{#if CARD_PICTURES}Point at a name, or tap it, to see the card.{/if}
+			{#if CARD_PICTURES}Point at a name, or tap it, to see the card, or switch the whole list to pictures.{/if}
 		</p>
 		<DeckList {deck} list={data.list} pictures={CARD_PICTURES} />
 		{#if CARD_PICTURES}<p class="picnote">Card pictures are served by Scryfall and belong to Wizards of the Coast.</p>{/if}
@@ -147,4 +145,3 @@
 	{/if}
 </main>
 
-<Footer />

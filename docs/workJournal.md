@@ -2,6 +2,18 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, about 4:55pm PT: the logo, a favicon, a bar across the top, the box plan, names or pictures
+
+The operator asked for a favicon, the logo, some sort of nav, the box plan, and a switch between names and pictures that opens on names with the hover. On the branch `nav-logo-box`, not merged.
+
+- The logo is the S1 stump he picked for the card back. It is in the bar across the top and in the footer, and the favicon is the stump in pale gilt on the card back's night (SVG, a 48px PNG and an Apple touch icon).
+- A bar on every page, sticky: the logo and name, The decks, The cards, The box, Keeping it even, and Tell me what you think. On a phone the links sit under the name and slide sideways. The deck pages' breadcrumb went, since the bar does its job. The footer and bar now come from the layout.
+- `/box`: the plan of the deck box. Sizes, the three drawings from the bench's `deckbox.py` (cut through, front and lid, plan and slot) in the Burrow's colours, and how the parts work. The words are rewritten from the concept sheet for someone who has not seen it. `tools/export_box.py` copies the drawings; it imports the bench script and writes nothing there. The front page's boxes section links to it.
+- Lists: a Names / Pictures switch. Names is the default and keeps the hover; pictures shows every card as a grid; the choice is remembered in the browser.
+- Checked at 1280 and 390 wide on the front page, the box page and the frogs: no sideways scroll, no errors; the switch opens on names, shows 99 pictures and 2 name tiles for the frogs, and is remembered after a reload; the bar's links work from a deck page and a section's heading lands below the bar.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, about 4:25pm PT: full lists on the deck pages; the lid credits made true
 
 The operator asked for the full decklist back and for the footer to be true for the circus and rats lids. On the branch `decklists`, not merged.

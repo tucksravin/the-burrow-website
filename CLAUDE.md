@@ -2,8 +2,8 @@
 
 The Burrow's website: one SvelteKit page for `the-burrow.tuckerlemos.com`. `README.md` says what is where.
 
-- **A push to `main` deploys** (Netlify, once linked). Work on a branch and ask the operator before merging.
-- **Never run `netlify deploy`.** Linking the repo, the domain and form detection are the operator's to do in Netlify.
+- **A push to `main` deploys** (Netlify site `the-burrow-decks`, linked 28 November 2026). Work on a branch and ask the operator before merging.
+- **Never run `netlify deploy`.** Deploys come from pushes to `main`. Changing the site's settings in Netlify needs the operator's say.
 - **This repo is public.** No secrets, no names or addresses, nothing from the operator's other work.
 - **Only cards that are ours are pictured.** No Magic card art.
 - **The look is the Burrow's own** (`src/app.css`), not the Incidental Fox kit's.

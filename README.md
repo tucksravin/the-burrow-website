@@ -2,7 +2,7 @@
 
 One page about the Burrow: eight storybook-critter Commander decks for friends who have never played Magic, the cards made for them, and their wooden boxes. It is there to show friends and ask what they think. Meant for `the-burrow.tuckerlemos.com`.
 
-A SvelteKit site, prerendered to plain files and served by Netlify. **A push to `main` deploys** once the repo is linked there.
+A SvelteKit site, prerendered to plain files and served by Netlify (site `the-burrow-decks`). **A push to `main` deploys**, within about a minute.
 
 ```bash
 npm install
@@ -52,7 +52,9 @@ Only cards that are ours are pictured. No Magic card art is on the site. Each de
 
 "Tell me what you think" is a Netlify form named `burrow-thoughts`, with a honeypot field named `nest`. Netlify finds it in the prerendered `build/index.html` at deploy time, so form detection must be on for the site. Submissions arrive in the site's Forms page on Netlify.
 
-It has not been tested on Netlify yet. `npm run preview` answers the form's POST with a 200, so the page says "That reached me" locally when nothing was sent; only a submission that shows up in Netlify proves it.
+Tested on the live site on 28 November 2026: a submission sent from the page arrived in Netlify. That one came from an automated browser and Netlify filed it under spam, so look in the form's spam list as well as its inbox. No notification is set up; replies wait in Netlify until someone looks.
+
+`npm run preview` answers the form's POST with a 200, so the page says "That reached me" locally when nothing was sent. Only a submission that shows up in Netlify proves it.
 
 ## Not on the page, on purpose
 

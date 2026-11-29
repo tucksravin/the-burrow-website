@@ -2,6 +2,7 @@
 	// A Netlify form. The prerendered markup below is what Netlify’s form detection reads at deploy time.
 	// With script it sends in place and says so; without script it posts the plain way.
 	import { decks, cutDecks } from '#lib/data/decks.js';
+	import CommanderSearch from './CommanderSearch.svelte';
 	import Lid from './Lid.svelte';
 
 	let note = $state('');
@@ -66,6 +67,7 @@
 			{#each cutDecks as deck}<option>{deck.name}</option>{/each}
 		</select>
 	</label>
+	<CommanderSearch />
 	<label><span>What you think <small>needed</small></span> <textarea name="thoughts" rows="6" required></textarea></label>
 	<button class="btn" type="submit" disabled={sending}>{sending ? 'Sending…' : 'Send'}</button>
 	<p class="formnote" role="status">{note}</p>

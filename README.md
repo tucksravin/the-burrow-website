@@ -85,6 +85,8 @@ Tested on the live site on 28 November 2026: a submission sent from the page arr
 
 `npm run preview` answers the form's POST with a 200, so the page says "That reached me" locally when nothing was sent. Only a submission that shows up in Netlify proves it.
 
+It also asks for a commander to suggest (`CommanderSearch`, field `commander`). As a name is typed the box asks Scryfall's public search (`api.scryfall.com/cards/search`, `is:commander`) for cards that can lead a deck, at most once per pause in typing, and shows up to seven. That request goes from the reader's browser to Scryfall and carries only what they typed. If the search cannot be reached the box is a plain text field and still sends.
+
 ## Not on the page, on purpose
 
 - A name or an address. The page speaks as "I" and takes replies through the form.

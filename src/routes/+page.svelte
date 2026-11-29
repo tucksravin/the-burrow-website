@@ -307,6 +307,9 @@
 						<li>If you’ve never played: do the help cards make sense, or where did they lose you?</li>
 						<li>If you play: is anything on the rules cards wrong, or missing?</li>
 						<li>The look: the card back, the wood, the lid drawings.</li>
+						<li>
+							A ninth deck: is there a commander you would want to play? The form can search every one of them.
+						</li>
 					</ul>
 					<p class="aside">
 						What you write comes to me and nobody else. One line is plenty, and you can skip any question you like.

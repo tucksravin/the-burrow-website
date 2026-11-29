@@ -2,6 +2,19 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 5:36pm PT: suggest a commander
+
+The games page and the design review's larger ideas are merged and live (he chose to). He then asked for "a message for them to suggest a commander, card search is a thing yes?". On the branch `suggest-commander`, not merged.
+
+- The form has a new box, "Suggest a commander". Typing searches every card that can lead a Commander deck through Scryfall's public search, ordered by how much each is played, and lists up to seven with their type. Arrow keys and Enter, a click or a tap choose one; the chosen card shows small and opens large in the gallery. A name nobody finds can still be sent.
+- It waits 280ms after the last keystroke and cancels a search still in flight, so typing "hedge" made one request, not five. Scryfall asks for under ten a second.
+- The request goes from the reader's browser to Scryfall with only the typed text. Nothing of the reader's is sent beyond what any picture request already sends.
+- The field is `commander`. It is in the prerendered form, so Netlify picks it up at the next deploy.
+- The list of things to tell him gained a line: a ninth deck.
+- Checked at 1280 and 390 wide: a search, a choice by keyboard, a name with no match, no sideways scroll, no errors. Not checked: the search failing outright (the fallback text is written, not seen).
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 5:31pm PT: the games on the site, and four of the design review's larger ideas
 
 The design review is merged and live (he chose to). He then picked four of its larger ideas and added one of his own: "I want the data I'm generating in the sim to make it here also". On the branch `games-and-polish`, not merged.

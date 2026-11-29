@@ -106,7 +106,7 @@
   },
   {
    "name": "Instants",
-   "count": 14,
+   "count": 11,
    "cards": [
     {
      "name": "Boros Charm",
@@ -119,10 +119,6 @@
       "link": "https://scryfall.com/card/0cd92a83-cec3-4085-a929-3f204e3e0140"
      },
      "img": "https://cards.scryfall.io/normal/front/e/0/e0d8c9f6-cbbd-4694-b100-01cfb81036cc.jpg"
-    },
-    {
-     "name": "Crumb and Get It",
-     "img": "https://cards.scryfall.io/normal/front/3/c/3c7b3b25-d4b3-4451-9f5c-6eb369541175.jpg"
     },
     {
      "name": "Dawn's Truce",
@@ -161,10 +157,6 @@
      "img": "https://cards.scryfall.io/normal/front/5/c/5cfcf83f-089c-4e35-855e-b61b98bb1cd8.jpg"
     },
     {
-     "name": "Might of the Meek",
-     "img": "https://cards.scryfall.io/normal/front/5/0/509bf254-8a2b-4dfa-9ae5-386321b35e8b.jpg"
-    },
-    {
      "name": "Parting Gust",
      "img": "https://cards.scryfall.io/normal/front/1/0/1086e826-94b8-4398-8a38-d8eacca56a43.jpg"
     },
@@ -175,10 +167,6 @@
     {
      "name": "Repel Calamity",
      "img": "https://cards.scryfall.io/normal/front/d/0/d068192a-6270-4981-819d-4945fa4a2b83.jpg"
-    },
-    {
-     "name": "Sazacap's Brew",
-     "img": "https://cards.scryfall.io/normal/front/6/d/6d963080-b3ec-467d-82f7-39db6ecd6bbc.jpg"
     },
     {
      "name": "Swords to Plowshares",
@@ -192,7 +180,7 @@
   },
   {
    "name": "Sorceries",
-   "count": 5,
+   "count": 4,
    "cards": [
     {
      "name": "Blasphemous Act",
@@ -201,10 +189,6 @@
     {
      "name": "Dewdrop Cure",
      "img": "https://cards.scryfall.io/normal/front/6/6/666aefc2-44e0-4c27-88d5-7906f245a71f.jpg"
-    },
-    {
-     "name": "Playful Shove",
-     "img": "https://cards.scryfall.io/normal/front/0/7/07956edf-34c1-4218-9784-ddbca13e380c.jpg"
     },
     {
      "name": "Season of the Burrow",
@@ -218,7 +202,7 @@
   },
   {
    "name": "Artifacts",
-   "count": 15,
+   "count": 20,
    "cards": [
     {
      "name": "Arcane Signet",
@@ -289,6 +273,26 @@
      "img": "https://cards.scryfall.io/normal/front/7/0/70161846-6582-49f0-a466-083f1283e85d.jpg"
     },
     {
+     "name": "Sword of Body and Mind",
+     "img": "https://cards.scryfall.io/normal/front/1/f/1ffe5f80-a2ac-41b8-8fce-fd3485643557.jpg"
+    },
+    {
+     "name": "Sword of Feast and Famine",
+     "img": "https://cards.scryfall.io/normal/front/c/7/c7710eb5-c56a-437b-8847-2a829c404d47.jpg"
+    },
+    {
+     "name": "Sword of Fire and Ice",
+     "img": "https://cards.scryfall.io/normal/front/2/6/2626d4c9-fcef-4057-a154-7d987a4a4b84.jpg"
+    },
+    {
+     "name": "Sword of Light and Shadow",
+     "img": "https://cards.scryfall.io/normal/front/b/3/b378c8bf-85ed-4d28-aec9-4925d12bca4a.jpg"
+    },
+    {
+     "name": "Sword of War and Peace",
+     "img": "https://cards.scryfall.io/normal/front/4/6/46e6f50b-4b18-4aab-a7b0-869f25bc4c40.jpg"
+    },
+    {
      "name": "Sword of the Squeak",
      "img": "https://cards.scryfall.io/normal/front/a/3/a3f4d41d-69a5-412f-aa25-f1acc5cacab2.jpg"
     },
@@ -300,7 +304,7 @@
   },
   {
    "name": "Enchantments",
-   "count": 7,
+   "count": 6,
    "cards": [
     {
      "name": "All That Glitters",
@@ -317,10 +321,6 @@
     {
      "name": "Blacksmith's Talent",
      "img": "https://cards.scryfall.io/normal/front/4/b/4bb318fa-481d-40a7-978e-f01b49101ae0.jpg"
-    },
-    {
-     "name": "Feather of Flight",
-     "img": "https://cards.scryfall.io/normal/front/9/f/9fb41503-8632-4bf1-9bfe-6d9b9993c337.jpg"
     },
     {
      "name": "Forge Anew",
@@ -471,6 +471,26 @@
  ],
  "total": 100,
  "sideboard": [
+  {
+   "name": "Crumb and Get It",
+   "img": "https://cards.scryfall.io/normal/front/3/c/3c7b3b25-d4b3-4451-9f5c-6eb369541175.jpg"
+  },
+  {
+   "name": "Might of the Meek",
+   "img": "https://cards.scryfall.io/normal/front/5/0/509bf254-8a2b-4dfa-9ae5-386321b35e8b.jpg"
+  },
+  {
+   "name": "Sazacap's Brew",
+   "img": "https://cards.scryfall.io/normal/front/6/d/6d963080-b3ec-467d-82f7-39db6ecd6bbc.jpg"
+  },
+  {
+   "name": "Playful Shove",
+   "img": "https://cards.scryfall.io/normal/front/0/7/07956edf-34c1-4218-9784-ddbca13e380c.jpg"
+  },
+  {
+   "name": "Feather of Flight",
+   "img": "https://cards.scryfall.io/normal/front/9/f/9fb41503-8632-4bf1-9bfe-6d9b9993c337.jpg"
+  },
   {
    "name": "Rally the Ranks",
    "art": {
@@ -640,60 +660,46 @@
    "img": "https://cards.scryfall.io/normal/front/9/3/939c6e19-4b27-4023-bb9c-ae440f91e21c.jpg"
   },
   {
-   "name": "Sword of Feast and Famine",
-   "img": "https://cards.scryfall.io/normal/front/c/7/c7710eb5-c56a-437b-8847-2a829c404d47.jpg"
-  },
-  {
-   "name": "Sword of Fire and Ice",
-   "img": "https://cards.scryfall.io/normal/front/2/6/2626d4c9-fcef-4057-a154-7d987a4a4b84.jpg"
-  },
-  {
    "name": "Smothering Tithe",
    "img": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg"
-  },
-  {
-   "name": "Sword of Body and Mind",
-   "img": "https://cards.scryfall.io/normal/front/1/f/1ffe5f80-a2ac-41b8-8fce-fd3485643557.jpg"
-  },
-  {
-   "name": "Sword of Light and Shadow",
-   "img": "https://cards.scryfall.io/normal/front/b/3/b378c8bf-85ed-4d28-aec9-4925d12bca4a.jpg"
-  },
-  {
-   "name": "Sword of War and Peace",
-   "img": "https://cards.scryfall.io/normal/front/4/6/46e6f50b-4b18-4aab-a7b0-869f25bc4c40.jpg"
   }
  ],
  "tokens": [
   {
    "name": "Copy",
    "what": "colourless Token",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/b/db388be3-ff31-4415-bc4b-de62f7223b1f.jpg"
   },
   {
    "name": "Elephant",
    "what": "3/3 green Creature — Elephant",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/f/0/f0a8841d-1d2d-429f-a14d-bb2251dbf898.jpg"
   },
   {
    "name": "Fish",
    "what": "1/1 blue Creature — Fish",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/e/de0d6700-49f0-4233-97ba-cef7821c30ed.jpg"
   },
   {
    "name": "Mouse",
    "what": "1/1 white Creature — Mouse",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/8/d80435c8-9a41-47cb-be84-784a278adcae.jpg"
   },
   {
    "name": "Rabbit",
    "what": "1/1 white Creature — Rabbit",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/8/1/81de52ef-7515-4958-abea-fb8ebdcef93c.jpg"
   },
   {
    "name": "Sword",
    "what": "colourless Artifact — Equipment: Equipped creature gets +1/+1; Equip {2}",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/b/b/bb1e78e6-a9e7-48a4-9231-61fb331c5837.jpg"
   },
   {
    "name": "Wolf",
@@ -706,27 +712,32 @@
     "set": "WOE",
     "crop": "https://cards.scryfall.io/art_crop/front/2/5/2515d53d-7a50-4da3-980d-91d91fea2020.jpg",
     "link": "https://scryfall.com/card/2515d53d-7a50-4da3-980d-91d91fea2020"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/c/f/cf371056-43dd-41ab-8d05-b16a8bdc8d28.jpg"
   },
   {
    "name": "Cragflame",
    "what": "colourless legendary Artifact — Equipment: Equipped creature gets +1/+1 and has vigilance, trample, and haste.; Equip {2}",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/c/7/c76fa1c6-6000-47b2-9188-9c15b2c73f8f.jpg"
   },
   {
    "name": "Flowerfoot Swordmaster",
    "what": "1/1 white Creature — Mouse Soldier: Valiant — Whenever this creature becomes the target of a spell or ability you control for the first time each turn, Mice you control get +1/+0 until end of turn.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/3/1/31c977b7-12cb-4e6f-8260-a7399b60940f.jpg"
   },
   {
    "name": "Food",
    "what": "colourless Artifact — Food: {2}, {T}, Sacrifice this token: You gain 3 life.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/0/d/0dce2241-e58b-41d4-b57c-9794fc8ee004.jpg"
   },
   {
    "name": "Manifold Mouse",
    "what": "1/1 red Creature — Mouse Soldier: At the beginning of combat on your turn, target Mouse you control gains your choice of double strike or trample until end of turn.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/f/5/f5067c54-0f31-40e6-9ead-5d0183c9f00a.jpg"
   },
   {
    "name": "Map",
@@ -739,17 +750,20 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/7/8/7839ce48-0175-494a-ab89-9bdfb7a50cb1.jpg",
     "link": "https://scryfall.com/card/7839ce48-0175-494a-ab89-9bdfb7a50cb1"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/6/4/64839118-09d2-4645-9d3c-f80755ac781f.jpg"
   },
   {
    "name": "Steelburr Champion",
    "what": "1/1 white Creature — Mouse Soldier: Vigilance; Whenever an opponent casts a noncreature spell, put a +1/+1 counter on this creature.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/e/3/e3d40cb6-e227-40bc-9f6f-baa67e4edcec.jpg"
   },
   {
    "name": "Treasure",
    "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/c/b/cb7b5024-3a0b-4f14-977e-ba6c4c2567c9.jpg"
   }
  ]
 }

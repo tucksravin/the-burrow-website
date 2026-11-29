@@ -665,12 +665,14 @@
   {
    "name": "Bear",
    "what": "2/2 green Creature — Bear",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/3/1/31661af9-a40a-418c-82e3-b74aa14cc7c4.jpg"
   },
   {
    "name": "Beast",
    "what": "3/3 green Creature — Beast",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/9/d93d0098-2147-4e84-af15-91dec8b98d21.jpg"
   },
   {
    "name": "Food",
@@ -683,7 +685,8 @@
     "set": "J25",
     "crop": "https://cards.scryfall.io/art_crop/front/0/0/00841818-d46a-4865-a41c-daf627d10d1b.jpg",
     "link": "https://scryfall.com/card/00841818-d46a-4865-a41c-daf627d10d1b"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/d/0/d0e54f01-1301-481f-ace0-87966b5135f0.jpg"
   }
  ]
 }

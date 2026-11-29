@@ -1,5 +1,5 @@
 # Sent with every file. The page is one static site with a form: nothing may frame it, and it may only load
-# its own files, card pictures from Scryfall, and Scryfall's card search (the commander suggestion box).
+# its own files (the cards printed with other art among them), card pictures from Scryfall, and Scryfall's card search (the commander suggestion box).
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
@@ -15,6 +15,8 @@
 
 # Pictures keep their names when they change, so a week, then check again.
 /img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/cards/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 /og/*
   Cache-Control: public, max-age=604800

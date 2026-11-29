@@ -651,17 +651,20 @@
   {
    "name": "Ape",
    "what": "3/3 green Creature — Ape",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/0/7/07b28aff-eb3d-4e8c-8837-e32b482d10a0.jpg"
   },
   {
    "name": "Copy",
    "what": "colourless Token",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/b/db388be3-ff31-4415-bc4b-de62f7223b1f.jpg"
   },
   {
    "name": "Drake",
    "what": "2/2 blue Creature — Drake: Flying",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/f/1/f1966e5e-8414-4dc9-b212-7eb348848687.jpg"
   },
   {
    "name": "Elemental",
@@ -674,12 +677,14 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/8/9/8995ceaf-b7e0-423c-8f3e-25212d522502.jpg",
     "link": "https://scryfall.com/card/8995ceaf-b7e0-423c-8f3e-25212d522502"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/4/a/4ace3018-7d6e-4b77-9487-f280fd723d12.jpg"
   },
   {
    "name": "Fish",
    "what": "1/1 blue Creature — Fish",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/e/de0d6700-49f0-4233-97ba-cef7821c30ed.jpg"
   },
   {
    "name": "Frog Lizard",
@@ -692,12 +697,14 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/1/a/1ae41080-0d67-4719-adb2-49bf2a268b6c.jpg",
     "link": "https://scryfall.com/card/1ae41080-0d67-4719-adb2-49bf2a268b6c"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/4/2/42e98a20-325e-476f-8297-cbe8e09d85b2.jpg"
   },
   {
    "name": "Otter",
    "what": "1/1 red and blue Creature — Otter: Prowess",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/e/6/e6b2c465-c446-4dee-9101-763105dcf813.jpg"
   },
   {
    "name": "Soldier",
@@ -710,22 +717,26 @@
     "set": "WOE",
     "crop": "https://cards.scryfall.io/art_crop/front/b/c/bc9bdf96-3e3b-4dca-aae2-e81d4cbeafe8.jpg",
     "link": "https://scryfall.com/card/bc9bdf96-3e3b-4dca-aae2-e81d4cbeafe8"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/a/3/a35d32fd-8dd5-41eb-a75f-3c9bc45b23bb.jpg"
   },
   {
    "name": "Coruscation Mage",
    "what": "1/1 red Creature — Otter Wizard: Whenever you cast a noncreature spell, this creature deals 1 damage to each opponent.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/6/6/6674c208-4d8d-4833-bee2-bfc87c93049d.jpg"
   },
   {
    "name": "Ral, Crackling Wit Emblem",
    "what": "colourless Emblem: Instant and sorcery spells you cast have storm.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/2/c/2c4c9934-fe82-4560-b0bf-0ebc863ff0d1.jpg"
   },
   {
    "name": "Thundertrap Trainer",
    "what": "1/1 blue Creature — Otter Wizard: When this creature enters, look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/8/0/80bcbe35-7764-4c75-b954-cbba11372dec.jpg"
   },
   {
    "name": "Treasure",
@@ -735,7 +746,8 @@
     "kind": "fan card",
     "artist": "PsilosX",
     "link": "https://drive.google.com/file/d/1Z5knNsJ2BiKKnmRPmxNpp-K2vJT2ybrT/view"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/2/1/21210145-8edd-41f5-9a64-9f0b5be79864.jpg"
   }
  ]
 }

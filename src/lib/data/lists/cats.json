@@ -588,47 +588,56 @@
   {
    "name": "Beast",
    "what": "3/3 green Creature — Beast",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/9/d93d0098-2147-4e84-af15-91dec8b98d21.jpg"
   },
   {
    "name": "Cat",
    "what": "2/2 white Creature — Cat",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/7/d/7d400b41-813d-4a63-848f-5eb4db4bf3bb.jpg"
   },
   {
    "name": "Cat",
    "what": "1/1 white Creature — Cat",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/2/8/2885d54c-9fb2-4f01-8937-54f8ac1ce5bc.jpg"
   },
   {
    "name": "Cat",
    "what": "1/1 white Creature — Cat: Lifelink",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/9/0/902fba98-92b7-461b-ac6e-29cb2c4e307f.jpg"
   },
   {
    "name": "Cat Beast",
    "what": "2/2 white Creature — Cat Beast",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/3/2/322ef76e-e0f0-48d7-a6ad-5d4c1c9ccb2e.jpg"
   },
   {
    "name": "Cat Soldier",
    "what": "1/1 white Creature — Cat Soldier: Vigilance",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/c/0/c0589f10-b81e-4454-a4f0-c39e20ad7781.jpg"
   },
   {
    "name": "Cat Warrior",
    "what": "2/2 green Creature — Cat Warrior: Forestwalk",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/2/9/29c4e4f2-0040-4490-b357-660d729ad9cc.jpg"
   },
   {
    "name": "Elephant",
    "what": "3/3 green Creature — Elephant",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/f/0/f0a8841d-1d2d-429f-a14d-bb2251dbf898.jpg"
   },
   {
    "name": "Rat",
    "what": "1/1 black Creature — Rat: Deathtouch",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/c/1/c1788d4c-31b8-4f73-8275-5470316e7ad4.jpg"
   },
   {
    "name": "Soldier",
@@ -641,12 +650,14 @@
     "set": "THB",
     "crop": "https://cards.scryfall.io/art_crop/front/8/1/81b56863-a52a-4559-a662-f6d9145d5804.jpg",
     "link": "https://scryfall.com/card/81b56863-a52a-4559-a662-f6d9145d5804"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/2/3/23b4c4d7-5b53-417a-a61b-df56eec4a274.jpg"
   },
   {
    "name": "Adorned Pouncer",
    "what": "4/4 black Creature — Zombie Cat: Double strike",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/7/1/71dc8556-a658-40e1-8a93-6a62af208a28.jpg"
   },
   {
    "name": "Map",
@@ -659,17 +670,20 @@
     "set": "C15",
     "crop": "https://cards.scryfall.io/art_crop/front/f/2/f287995c-504d-4c95-883d-fe55013caf2e.jpg",
     "link": "https://scryfall.com/card/f287995c-504d-4c95-883d-fe55013caf2e"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/6/4/64839118-09d2-4645-9d3c-f80755ac781f.jpg"
   },
   {
    "name": "Sacred Cat",
    "what": "1/1 white Creature — Zombie Cat: Lifelink",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/5/6/56ea5f68-3818-43d3-9b7b-c344305a8423.jpg"
   },
   {
    "name": "Treasure",
    "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/c/b/cb7b5024-3a0b-4f14-977e-ba6c4c2567c9.jpg"
   }
  ]
 }

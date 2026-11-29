@@ -592,27 +592,32 @@
   {
    "name": "Beast",
    "what": "3/3 green Creature — Beast",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/9/d93d0098-2147-4e84-af15-91dec8b98d21.jpg"
   },
   {
    "name": "Bird",
    "what": "1/1 white Creature — Bird: Flying",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/7/2/72328455-560b-4ead-98bb-3c71b1e8baac.jpg"
   },
   {
    "name": "Copy",
    "what": "colourless Token",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/b/db388be3-ff31-4415-bc4b-de62f7223b1f.jpg"
   },
   {
    "name": "Fish",
    "what": "1/1 blue Creature — Fish",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/e/de0d6700-49f0-4233-97ba-cef7821c30ed.jpg"
   },
   {
    "name": "Fractal",
    "what": "0/0 green and blue Creature — Fractal",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/0/5/05386ae8-7b94-4820-9e2a-b9da41edd8f0.jpg"
   },
   {
    "name": "Frog Lizard",
@@ -625,17 +630,20 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/1/a/1ae41080-0d67-4719-adb2-49bf2a268b6c.jpg",
     "link": "https://scryfall.com/card/1ae41080-0d67-4719-adb2-49bf2a268b6c"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/4/2/42e98a20-325e-476f-8297-cbe8e09d85b2.jpg"
   },
   {
    "name": "Octopus",
    "what": "8/8 blue Creature — Octopus",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/9/f/9fc10475-5eaf-47ea-a45c-3948a632f365.jpg"
   },
   {
    "name": "Splash Lasher",
    "what": "1/1 blue Creature — Frog Wizard: When this creature enters, tap up to one target creature and put a stun counter on it.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/5/3/53065735-c427-458e-ade4-ec2d81c8d277.jpg"
   }
  ]
 }

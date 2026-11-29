@@ -19,9 +19,12 @@
 	const title = $derived(`${deck.name} · The Burrow`);
 	const description = $derived(`${deck.name}, led by ${deck.commander}. ${deck.line}`);
 	// how many of the deck's cards and tokens are printed with art no official printing has
-	const otherArt = $derived(
-		[...data.list.commanders, ...data.list.groups.flatMap((g) => g.cards), ...data.list.sideboard, ...(data.list.tokens ?? [])].filter((c) => c.art).length
+	const withArt = $derived(
+		[...data.list.commanders, ...data.list.groups.flatMap((g) => g.cards), ...data.list.sideboard, ...(data.list.tokens ?? [])].filter((c) => c.art)
 	);
+	const otherArt = $derived(withArt.length);
+	// and how many of those the list shows as printed, from this site's own files
+	const asPrinted = $derived(withArt.filter((c) => c.art.file).length);
 </script>
 
 <svelte:head>
@@ -183,10 +186,17 @@
 		<DeckList {deck} list={data.list} pictures={CARD_PICTURES} />
 		{#if CARD_PICTURES}
 			<p class="picnote">
-				Card pictures are served by Scryfall and belong to Wizards of the Coast. Each shows the printing whose art best suits the deck, which is not always the printing in the sleeve.
-				{#if otherArt}
-					{otherArt} of this deck’s cards and tokens print with other art; they are listed above, each with its artist. They are proxies for the table, not for sale.
+				{#if otherArt && asPrinted === otherArt}
+					{otherArt} of this deck’s cards and tokens print with other art. Those are shown as they print, and the table above names each one’s artist and source.
+					Every other picture is an official printing served by Scryfall, the one whose art best suits the deck, which is not always the printing in the sleeve.
+				{:else if asPrinted}
+					{otherArt} of this deck’s cards and tokens print with other art. {asPrinted} of them are shown as they print; the table above names each one’s artist and source.
+					Every other picture is an official printing served by Scryfall, the one whose art best suits the deck, which is not always the printing in the sleeve.
+				{:else}
+					Card pictures are served by Scryfall. Each shows the printing whose art best suits the deck, which is not always the printing in the sleeve.
+					{#if otherArt}{otherArt} of this deck’s cards and tokens print with other art; the table above names each one’s artist and source.{/if}
 				{/if}
+				Magic cards and their art belong to Wizards of the Coast{#if otherArt}, and the other pictures to the artists named. These are proxies for the table, not for sale{/if}.
 			</p>
 		{/if}
 	</section>

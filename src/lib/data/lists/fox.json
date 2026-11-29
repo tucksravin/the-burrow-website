@@ -660,17 +660,20 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/b/2/b2656160-d319-4530-a6e5-c418596c3f12.jpg",
     "link": "https://scryfall.com/card/b2656160-d319-4530-a6e5-c418596c3f12"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/b/b/bb6d0a6a-3007-47fc-a42c-3db311c9c41f.jpg"
   },
   {
    "name": "Map",
    "what": "colourless Artifact — Map: {1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/6/4/64839118-09d2-4645-9d3c-f80755ac781f.jpg"
   },
   {
    "name": "Treasure",
    "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/c/b/cb7b5024-3a0b-4f14-977e-ba6c4c2567c9.jpg"
   }
  ]
 }

@@ -258,7 +258,7 @@ footer .sign .stump { color: var(--gilt-pale); width: 64px; height: 64px; }
 .list.cards .grp li { padding: 0; }
 .list.cards .commander .ci { max-width: 220px; margin-top: 8px; }
 .list.cards .nb { white-space: normal; }
-@media (max-width: 500px) { .list.cards .grp ul, .list.cards .side { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; } }
+@media (max-width: 500px) { .list.cards .grp ul, .list.cards .side, .list.cards .tokens { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; } }
 
 /* the box plan */
 .dwgwrap { overflow-x: auto; background: var(--paper-lift); border: 1px solid rgba(92, 63, 44, 0.3); border-radius: 8px; padding: 16px; }
@@ -408,9 +408,30 @@ h3.slug { line-height: 1.55; }
 .vbtn:not([aria-pressed="true"]):hover { background: rgba(92, 63, 44, 0.1); }
 .tokens { list-style: none; margin: 0; padding: 0; max-width: 44em; font-size: 17px; }
 .tokens li { padding: 8px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); }
-.tokens .what, .swaps .what { display: block; color: var(--ink-soft); font-size: 16px; }
-.swaps { list-style: none; margin: 0 0 28px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 22px 16px; font-size: 17px; }
-.swaps img { display: block; width: 100%; height: auto; aspect-ratio: 626 / 457; object-fit: cover; border-radius: 6px; background: var(--bark); margin-bottom: 8px; }
+.tokens .what { display: block; color: var(--ink-soft); font-size: 16px; }
+.tokens b .cn { font-weight: inherit; }
+.list.cards .tokens { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; max-width: none; }
+.list.cards .tokens li { padding: 0; border-top: 0; }
+/* the swaps: one row for each card printed with other art */
+.swaps { border-collapse: collapse; width: 100%; max-width: 860px; min-width: 560px; font-size: 16px; line-height: 1.35; }
+.swaps th, .swaps td { text-align: left; vertical-align: middle; padding: 8px 14px 8px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); }
+.swaps thead th { border-top: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
+.swaps tbody th { font-weight: 600; }
+.swaps .was { width: 58px; padding-block: 6px; }
+.swaps .was img { width: 44px; height: auto; border-radius: 4.75% / 3.5%; background: var(--bark); }
+.swaps .held { display: block; font-size: 13px; font-weight: 400; font-style: italic; color: var(--ink-soft); }
+/* on a phone each swap is a small block: the official printing at the left, the card and its credit beside it */
+@media (max-width: 640px) {
+  .swaps { min-width: 0; display: block; }
+  .swaps thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .swaps tbody { display: block; }
+  .swaps tr { display: grid; grid-template-columns: 58px minmax(0, 1fr); padding: 10px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); }
+  .swaps tbody th, .swaps td { display: block; grid-column: 2; border-top: 0; padding: 0; }
+  .swaps td.was { grid-column: 1; grid-row: 1 / span 5; padding: 2px 0 0 0; }
+  .swaps td[data-label]::before { content: attr(data-label) ": "; color: var(--ink-soft); }
+  .swaps td.none { display: none; }
+}
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .preview > * { grid-area: 1 / 1; }
 .preview span { color: var(--on-night-soft); font-style: italic; font-size: 16px; padding: 16px; text-align: center; }
 .preview img { width: 100%; height: 100%; object-fit: cover; }

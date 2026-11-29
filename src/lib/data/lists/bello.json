@@ -719,47 +719,56 @@
   {
    "name": "Beast",
    "what": "3/3 green Creature — Beast",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/9/d93d0098-2147-4e84-af15-91dec8b98d21.jpg"
   },
   {
    "name": "Cat",
    "what": "2/2 green Creature — Cat",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/2/e/2e07758f-0d1c-47d9-ba5a-43bc2a7423cd.jpg"
   },
   {
    "name": "Copy",
    "what": "colourless Token",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/b/db388be3-ff31-4415-bc4b-de62f7223b1f.jpg"
   },
   {
    "name": "Everywhere",
    "what": "colourless Land: This land is a Plains, Island, Swamp, Mountain, and Forest.",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/6/b/6b76b7a4-f398-4bb4-833e-97ec0d4e581a.jpg"
   },
   {
    "name": "Hamster",
    "what": "1/1 red Creature — Hamster",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/7/1/711274ae-1a4e-491c-aa71-b2d29c890578.jpg"
   },
   {
    "name": "Food",
    "what": "colourless Artifact — Food: {2}, {T}, Sacrifice this token: You gain 3 life.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/0/d/0dce2241-e58b-41d4-b57c-9794fc8ee004.jpg"
   },
   {
    "name": "Prosperous Bandit",
    "what": "1/1 red Creature — Raccoon Rogue: First strike; Whenever this creature deals combat damage to a player, create that many tapped Treasure tokens.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/9/b/9b338247-1f5c-43b7-a66d-ddee01426917.jpg"
   },
   {
    "name": "Rust-Shield Rampager",
    "what": "1/1 green Creature — Raccoon Warrior: This creature can't be blocked by creatures with power 2 or less.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/e/2/e2dd6325-e3d8-4816-ac52-8838c12b4922.jpg"
   },
   {
    "name": "Treasure",
    "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/f/f/ff0357fb-d90c-49c7-b16a-8b52ac686c3b.jpg"
   }
  ]
 }

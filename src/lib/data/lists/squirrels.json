@@ -753,7 +753,8 @@
   {
    "name": "Copy",
    "what": "colourless Token",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/b/db388be3-ff31-4415-bc4b-de62f7223b1f.jpg"
   },
   {
    "name": "Human Soldier",
@@ -764,12 +765,14 @@
     "artist": "Marco Ortiz Walters",
     "from": "ArtStation",
     "link": "https://www.artstation.com/artwork/qADLAz"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/6/0/6007af81-4541-4b55-90ea-03d365362ae5.jpg"
   },
   {
    "name": "Insect",
    "what": "1/1 green Creature — Insect",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/7/d/7dab2339-52d8-4e66-87a8-181a87ab0fd3.jpg"
   },
   {
    "name": "Shapeshifter",
@@ -779,22 +782,26 @@
     "kind": "pasted",
     "artist": "Malcressa",
     "from": "a fan-made Shapeshifter token"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/c/4/c4846f1d-d9ff-454b-8408-2809012d28b3.jpg"
   },
   {
    "name": "Squirrel",
    "what": "1/1 green Creature — Squirrel",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/5/a/5a6ec62e-0e9b-4312-bfe8-cc85d76fd9e0.jpg"
   },
   {
    "name": "Wolf",
    "what": "2/2 black and green Creature — Wolf: When this creature dies, put a loyalty counter on each Garruk you control.",
-   "copies": 2
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/8/8/88452ed7-1065-41c3-94a6-dc41108c45c1.jpg"
   },
   {
    "name": "Bushy Bodyguard",
    "what": "1/1 green Creature — Squirrel Warrior: When this creature enters, you may forage. If you do, put two +1/+1 counters on it.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/c/2/c247d48f-d1e9-4b28-b372-bf4eea67cb8c.jpg"
   },
   {
    "name": "Clue",
@@ -807,22 +814,26 @@
     "set": "MH2",
     "crop": "https://cards.scryfall.io/art_crop/front/1/3/135db79f-6f07-486c-ae3a-d4244aaf6dc8.jpg",
     "link": "https://scryfall.com/card/135db79f-6f07-486c-ae3a-d4244aaf6dc8"
-   }
+   },
+   "img": "https://cards.scryfall.io/normal/front/7/6/764a906c-8b27-4ffa-bdc3-7825c6919d3e.jpg"
   },
   {
    "name": "Food",
    "what": "colourless Artifact — Food: {2}, {T}, Sacrifice this token: You gain 3 life.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/0/d/0dce2241-e58b-41d4-b57c-9794fc8ee004.jpg"
   },
   {
    "name": "Garruk, Cursed Huntsman Emblem",
    "what": "colourless Emblem: Creatures you control get +3/+3 and have trample.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/d/6/d6c65749-1774-4b36-891e-abf762c95cec.jpg"
   },
   {
    "name": "Treasure",
    "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
-   "copies": 1
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/f/f/ff0357fb-d90c-49c7-b16a-8b52ac686c3b.jpg"
   }
  ]
 }

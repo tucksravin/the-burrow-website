@@ -12,7 +12,10 @@ tools/pick_printings.py chose for the deck (src/lib/data/printings.json), as an 
 a card with no pick falls back to hover/urls.json beside scry.json. Nothing is fetched from the network.
 
 A card or token in src/lib/data/art.json (tools/export_art.py) is printed with art no official printing has. It keeps
-its official picture and carries the credit of the other art as `art`. Run export_art.py first.
+its official picture as `img` and carries the credit of the other art as `art`; when the credit has a `file`, that is
+the card as printed and the list shows it instead. Run export_art.py first.
+
+A token's picture is the printing the print path chose for it (`print` in tokens.json), from Scryfall.
 """
 import json, os, sys
 
@@ -40,6 +43,7 @@ _art = os.path.join(os.path.dirname(OUT), "art.json")
 ART = json.load(open(_art, encoding="utf-8")) if os.path.exists(_art) else {}
 DECK = None   # the deck being written, so card() can find its pick
 front = lambda n: n.split(" // ")[0]
+SCRY = "https://cards.scryfall.io/normal/front/%s/%s/%s.jpg"
 
 
 def ours(c, key):
@@ -54,7 +58,7 @@ def card(name, q=1):
     ours(c, name)
     pick = PICKS.get(DECK, {}).get(name)
     url = URLS.get(name) or URLS.get(front(name))
-    if pick: c["img"] = "https://cards.scryfall.io/normal/front/%s/%s/%s.jpg" % (pick["id"][0], pick["id"][1], pick["id"])
+    if pick: c["img"] = SCRY % (pick["id"][0], pick["id"][1], pick["id"])
     elif url: c["img"] = url.split("?")[0]
     return c
 
@@ -78,8 +82,13 @@ def deck(key):
         for q, n, _ in POOLS[key]["sleeve"]:
             if n not in commanders: cards[n] = cards.get(n, 0) + q
         side = [n for _, n, _ in POOLS[key]["side"]]
-        tokens = [{"name": t["name"], "what": t["what"], "copies": t["copies"]} for t in TOKENS[key] if t["copies"] and not t["marker"]]
-        for t in tokens: ours(t, t["name"] + " token")
+        tokens = []
+        for t in TOKENS[key]:
+            if not t["copies"] or t["marker"]: continue
+            tok = {"name": t["name"], "what": t["what"], "copies": t["copies"]}
+            ours(tok, t["name"] + " token")
+            if t.get("print"): tok["img"] = SCRY % (t["print"]["id"][0], t["print"]["id"][1], t["print"]["id"])
+            tokens.append(tok)
     else:
         cards = dict(PAGE[key]["thematic"]["cards"])
         side = [n for n, _ in PAGE[key]["sideboard"] if n not in cards]   # its record lists theme cards the hundred already holds

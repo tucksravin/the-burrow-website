@@ -19,8 +19,8 @@ Node 22.17 or newer (`.nvmrc` says 24).
 |---|---|
 | `src/routes/+page.svelte` | The front page: its sections and its words |
 | `src/routes/box/+page.svelte` | The plan of the deck box at `/box`: its sizes, three drawings, how it works, and the operator's idea for the holder (a real stump, treated, stained, probably epoxied, with a gap cut for each box) |
-| `src/routes/+layout.svelte` | The bar across the top (`Nav`) and the footer, on every page |
-| `src/routes/decks/[key]/` | A page for each deck at `/decks/<key>`, twelve in all. Cut decks also say why they were cut |
+| `src/routes/+layout.svelte` | The bar across the top (`Nav`) and the footer, on every page, and the fade between pages (a view transition where the browser has them, a plain fade-in where it does not, nothing for a reader who asks for reduced motion) |
+| `src/routes/decks/[key]/` | A page for each deck at `/decks/<name>`, twelve in all. The address is the deck's key in the data, except the raccoons: their key is `bello` (the print path's name, after the commander) and their address is `/decks/raccoons` (`SLUG` in `decks.js`; `static/_redirects` sends the old address on). Cut decks also say why they were cut |
 | `src/routes/+layout.js` | Turns on prerendering for every page |
 | `src/lib/components/` | `Deck` (one deck on the front page), `HowToCard` (a deck's help card, front and back), `DeckList` (a deck's full list, sideboard and tokens, with a copy button and card pictures on pointing or tapping), `Lid` (a box lid with its drawing), `Orb` and `OrbRow` (the five colours), `ThoughtsForm` (the form), `Nav`, `Footer`, `Stump` (the logo) |
 | `src/lib/data/decks.js` | The decks: name, colours and one line each, and for the four cut decks why they went, joined to the how-to text and lid drawings |

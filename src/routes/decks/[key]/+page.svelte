@@ -130,9 +130,9 @@
 	</section>
 
 	<nav class="wrap turn" aria-label="Other decks">
-		<a href="/decks/{before.key}"><span>Before</span>{before.name}</a>
+		<a href="/decks/{before.slug}"><span>Before</span>{before.name}</a>
 		<a href="/#decks"><span>All of them</span>The decks</a>
-		<a href="/decks/{after.key}"><span>Next</span>{after.name}</a>
+		<a href="/decks/{after.slug}"><span>Next</span>{after.name}</a>
 	</nav>
 
 	{#if !deck.cut}

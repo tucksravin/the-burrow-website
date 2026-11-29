@@ -2,6 +2,17 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 4:28pm PT: the raccoons, a fade between pages, a wider fold-out
+
+The operator: call Bello's deck "the raccoons" everywhere; moving between pages needs a transition, it is confusing to read; some column dropdowns are too thin on desktop. On the branch `raccoons-transitions`, not merged.
+
+- The deck is "The raccoons" in every place the site names it, and its page moved to `/decks/raccoons`, with a redirect from `/decks/bello`. Its key in the copied data stays `bello`. Its line is now "Raccoons whose furniture comes alive, but only on your turn." Its commander is still named as Bello, which is the card's name. Not changed, because it is a picture of the printed card: the help card still reads "Bello's furniture". That is the print path's to change.
+- Between pages the old page fades out and the new one fades in and rises 14px, about 0.4 s in all; the bar and footer stay still. Before, a click swapped the page in place with the same bar and a similar hero, so it was easy to miss that anything had changed. Links within a page are left alone.
+- "Too thin": I took this to be the front page's "How it plays" fold-outs, which opened inside a column about 250px wide. On a wide screen an open deck now takes the whole row, with its text and its help card side by side. First try put the grid on the `details` element itself, which browsers do not lay out as a grid; the content is now in a wrapper inside it.
+- Checked at 1280 wide: the raccoons' fold-out, no sideways scroll, the old name nowhere in the page's text; a click through to the deck page runs one view transition and lands at the top. At 390 wide an open deck stays in its column. `npm run check` and `npm run build` clean.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 4:24pm PT: the most thematic art for each card
 
 The operator: "can you find the most thematic art version for each card? there's a lot of avatar in your default options". On the branch `themed-art`, not merged.

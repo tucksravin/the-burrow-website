@@ -67,7 +67,7 @@
 				<h3>One animal, one idea</h3>
 				<p>
 					Every deck is as full of its own animal as it can be, and it does one thing a newcomer can hold in their
-					head. The frogs hop in and out. The cats pounce. The furniture wakes up.
+					head. The frogs hop in and out. The cats pounce. The raccoons' furniture wakes up.
 				</p>
 			</li>
 			<li>

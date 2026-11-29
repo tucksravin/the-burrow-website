@@ -14,7 +14,7 @@ export const COLOURS = { W: 'white', U: 'blue', B: 'black', R: 'red', G: 'green'
 const IN_THE_SET = [
 	['frogs', 'The frogs', 'GU', 'Frogs that hop out of the pond and back in, to do their trick again.'],
 	['cats', 'The cats', 'GW', 'An army of cats, and one of them always pounces harder.'],
-	['bello', "Bello's furniture", 'RG', 'The furniture comes alive, but only on your turn.'],
+	['bello', 'The raccoons', 'RG', 'Raccoons whose furniture comes alive, but only on your turn.'],
 	['mice', 'The mice', 'RW', 'Brave mice and a legendary sword.'],
 	['otters', 'The otters', 'UR', 'Otters, and every spell you cast that is not a creature makes them bigger.'],
 	['squirrels', 'The squirrels', 'BG', 'Every token you make brings a squirrel with it.'],
@@ -93,11 +93,16 @@ function mana(text) {
 	});
 }
 
+// A deck's address on the site, where it differs from its key in the copied data. The raccoons' deck is `bello`
+// in the print path, after its commander; the operator calls it the raccoons everywhere (28 November 2026).
+const SLUG = { bello: 'raccoons' };
+
 function build([key, name, colours, line, why], cut) {
 	const h = howto[key];
 	if (!h) throw new Error(`no how-to text for ${key}`);
 	return {
 		key,
+		slug: SLUG[key] ?? key,
 		name,
 		line,
 		cut,
@@ -121,5 +126,6 @@ export const allDecks = [...decks, ...cutDecks];
 
 if (allDecks.length !== Object.keys(howto).length) throw new Error("the site's decks must be the decks in howto.json");
 
-export const deck = (key) => allDecks.find((d) => d.key === key);
+/** A deck by its address on the site, or by its key in the data. */
+export const deck = (id) => allDecks.find((d) => d.slug === id) ?? allDecks.find((d) => d.key === id);
 export const colourNames = (d) => d.colours.map((c) => COLOURS[c]).join(' and ');

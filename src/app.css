@@ -666,3 +666,8 @@ div.plans-md { padding-block: 0; max-width: 40em; }
 .plans-md th { text-align: left; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ember); padding: 0 18px 8px 0; white-space: nowrap; }
 .plans-md td { padding: 8px 18px 8px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); vertical-align: top; min-width: 7em; }
 .plans-md ol > li::marker { font-family: var(--display); color: var(--ember); }
+
+/* --- a hero with no picture beside it (the games, the full plans) has no grid to pad it, so it pads itself */
+.boxhero > .wrap:not(.hero-grid) { padding-block: 56px 64px; }
+.boxhero > .wrap:not(.hero-grid) .lead { max-width: 30em; }
+@media (max-width: 860px) { .boxhero > .wrap:not(.hero-grid) { padding-block: 36px 44px; } }

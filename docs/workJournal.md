@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026: the games' hero had no space above or below
+
+The operator saw it. The heroes of the games and the full plans have no picture beside the text, so they lack the grid that pads the other heroes; the title sat against the bar and the last line against the page below. They now pad themselves: 56 and 64px, 36 and 44 on a phone.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 5:48pm PT: p-values and standard errors; the box's full plans
 
 The operator asked for p-values and "std" on the games, and whether the full plans for the boxes are on the site, to show and to build from. They were not: the box page had three drawings and a description. On the branch `stats-and-plans`, not merged.

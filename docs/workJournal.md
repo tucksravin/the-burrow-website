@@ -2,6 +2,19 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 4:51pm PT: taglines, your first game, the form's welcome, each deck's result
+
+The review fixes are merged and live (he chose to). From the review's list he picked three additions and added one of his own: "give each deck a tagline also". On the branch `first-game-results`, not merged.
+
+- **Taglines:** a few words under each deck's name on the front page and at the top of its page, for all twelve. They are my first drafts; none is his wording.
+- **Your first game**, on the front page after the idea: four at a table and 40 life, someone who knows the game sits in, nothing to bring, plan on an evening; and seven words explained (commander, legendary, mana, colours, token, sideboard, proxy). "Plan on an evening" is my estimate, not a measured length.
+- **The form:** a line saying it comes to him and nobody else and that one line is plenty, and a new question, "Would you bring back one that was cut?". The new field is `bring_back`; Netlify picks it up at the next deploy.
+- **Each deck's result** on its page: wins in a hundred for the all-animal list and the stronger list, which of them is in the sleeve, and 25 for an even table; "no result" for the frogs and otters. From `lift1/standings.json`: cats 28; raccoons 21 and 38; foxes 11 and 28; bears 19 and 25 (the stronger list prints); squirrels 21 and 25; mice 20 and 23. The front page said the foxes won "about one in eight"; at 11 in 100 it now says one in nine.
+- Not known: the frogs' and squirrels' sleeves changed a little after these games (the review's swaps), so the squirrels' 21 is for the list before two cards moved.
+- Checked at 1280 and 390 wide: front page and the raccoons' and frogs' pages, no sideways scroll, no errors. `npm run check` and `npm run build` clean.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 4:48pm PT: a review of the whole site, and its defects fixed
 
 The operator asked for a deep review and what else should be on the site. An opus reviewer read the live site as two of his friends (a newcomer on a phone, a regular player on a desktop); I checked the technical side. Fourteen findings; the defects and contradictions are fixed on the branch `review-fixes`, not merged. The additions wait on his pick (the workspace `decisions/` file ending `burrow-site-review.md`).

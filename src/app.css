@@ -335,3 +335,13 @@ nav.site .say { white-space: nowrap; flex: none; }
   nav.site .home { font-size: 20px; }
 }
 @media (max-width: 380px) { nav.site .say { font-size: 13px; padding: 3px 9px; } }
+
+/* a few words under a deck's name */
+.tagline { font-family: var(--display); font-style: italic; font-size: 19px; line-height: 1.25; color: var(--ember); margin: 4px 0 2px 0; font-variation-settings: "SOFT" 100, "WONK" 1; }
+.deckhero .tagline { font-size: clamp(22px, 2.6vw, 30px); color: var(--gilt-pale); margin: 14px 0 0 0; }
+.decks.cut .tagline { color: var(--ink-soft); }
+/* a deck's result */
+.numbers.results { margin: 0 0 24px 0; }
+.numbers.results li.prints { border-top-color: var(--ember); }
+.numbers.results li.prints b { color: var(--ember); }
+#first-game .facts { padding-left: 20px; }

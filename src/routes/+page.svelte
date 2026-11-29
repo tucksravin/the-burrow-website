@@ -18,6 +18,15 @@
 		['glossary-a', 'Glossary card, front: game words and the commander rules', 'Glossary: game words'],
 		['glossary-b', 'Glossary card, back: keywords', 'Glossary: keywords']
 	];
+	const words = [
+		['Commander', 'The way of playing Magic these decks are built for. Also the creature that leads your deck: it waits beside the table and you can always play it.'],
+		['Legendary', 'One of a kind: a named character, not just any frog.'],
+		['Mana', 'What you pay to play a card. It comes from your lands.'],
+		['Colours', 'Magic has five: white, blue, black, red and green. A deck uses only its commander’s colours.'],
+		['Token', 'A card that stands for something another card makes, like a squirrel or a piece of food.'],
+		['Sideboard', 'Spare cards kept beside the deck, to swap in between games.'],
+		['Proxy', 'A printed stand-in for a real card, for playing at home.']
+	];
 	const back = {
 		src: '/img/back.jpg',
 		alt: 'The Burrow card back: a dark frame with gilt corners, an oval of woodgrain with a tree stump burned faintly into it, and five coloured orbs in a ring',
@@ -94,6 +103,35 @@
 				</p>
 			</li>
 		</ul>
+	</section>
+
+	<OrbRow />
+
+	<section class="wrap" id="first-game">
+		<p class="eyebrow">If you have never played</p>
+		<h2>Your first game</h2>
+		<div class="split plan">
+			<div class="prose">
+				<ul class="facts">
+					<li><b>Four of you at a table</b>, one deck each. Everyone starts at 40 life, and the last one standing wins.</li>
+					<li>
+						<b>Someone who knows the game sits in.</b> The cards in the box cover the questions you can't ask aloud
+						without giving your plan away. Everything else, just ask.
+					</li>
+					<li><b>Nothing to bring.</b> Each box holds its deck, its spare cards and its tokens, with room for dice.</li>
+					<li><b>Plan on an evening.</b> A first game is slow, and that is fine.</li>
+				</ul>
+			</div>
+			<div class="prose">
+				<h3>Words you'll see</h3>
+				<dl class="terms">
+					{#each words as [word, means]}
+						<dt>{word}</dt>
+						<dd>{means}</dd>
+					{/each}
+				</dl>
+			</div>
+		</div>
 	</section>
 
 	<OrbRow />
@@ -227,8 +265,7 @@
 			</p>
 			<p>
 				The eight that are left are not even yet. Seven of them print as their all-animal list, as they were
-				measured; only the bears print a stronger one. In the computer's games those lists ran from about one win in
-				eight for the foxes to a little over one in four for the cats, and the frogs and otters have no result at
+				measured; only the bears print a stronger one. In the computer's games those lists ran from about one win in nine for the foxes to a little over one in four for the cats, and the frogs and otters have no result at
 				all. Where a deck's all-animal list was too gentle, a stronger list was measured too, and the cards to build
 				it ride in the deck's sideboard. So each deck can be played full of its animal, or a little sharper once its
 				owner knows the ropes.
@@ -257,6 +294,9 @@
 						<li>If you play: is anything on the rules cards wrong, or missing?</li>
 						<li>The look: the card back, the wood, the lid drawings.</li>
 					</ul>
+					<p class="aside">
+						What you write comes to me and nobody else. One line is plenty, and you can skip any question you like.
+					</p>
 				</div>
 				<ThoughtsForm />
 			</div>

@@ -1,7 +1,7 @@
 <script>
 	// A Netlify form. The prerendered markup below is what Netlify's form detection reads at deploy time.
 	// With script it sends in place and says so; without script it posts the plain way.
-	import { decks } from '#lib/data/decks.js';
+	import { decks, cutDecks } from '#lib/data/decks.js';
 
 	let note = $state('');
 	let sending = $state(false);
@@ -46,6 +46,13 @@
 		<select name="deck">
 			<option>Not sure yet</option>
 			{#each decks as deck}<option>{deck.name}</option>{/each}
+		</select>
+	</label>
+	<label>
+		Would you bring back one that was cut?
+		<select name="bring_back">
+			<option>No</option>
+			{#each cutDecks as deck}<option>{deck.name}</option>{/each}
 		</select>
 	</label>
 	<label>What you think <textarea name="thoughts" rows="6" required></textarea></label>

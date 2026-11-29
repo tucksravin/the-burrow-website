@@ -57,6 +57,8 @@ The site builds on its own. These were copied from the operator's `workspace` re
 | `static/img/full/*.jpg` | The same help cards and reference cards at the size of the cut card, 750 x 1050, for the gallery |
 | `static/img/*.jpg` | The print path's renders, cropped to the cut line (36 of 822 pixels off each edge) and sized to 520 wide for help cards: `back.jpg` from `render.py backs plain`, the six reference-card sides from `render.py reference`, each deck's help card from `render.py howto <deck>` |
 
+`decks.js` also holds each deck's tagline (`TAGLINE`, first drafts written for the site) and each of the eight's result against the computer (`RESULT`, from `tools/commander-sim/measure/lift1/standings.json` in the workspace repo, with which list is in the sleeve from `tools/commander-print/adopted.json`).
+
 `decks.js` stops the build if a deck has no how-to text or no lid drawing, or if `howto.json` holds a deck the site does not show. To bring a cut deck back, move its row from `CUT` to `IN_THE_SET`.
 
 Every deck's page carries its full list. No Magic card art is stored in this repo: the only pictures here are of cards that are ours. With `CARD_PICTURES` on in `decks.js`, a list opens as names, and pointing at a name, or tapping it, shows the card from Scryfall's image server (`cards.scryfall.io`). A Names / Pictures switch turns the whole list into pictures; the choice is kept in the browser (`deck-view` in local storage) and names is the default. Every card has a picture. Turn `CARD_PICTURES` off and the lists are names only, with no switch.

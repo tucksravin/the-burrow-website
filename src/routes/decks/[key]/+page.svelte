@@ -1,5 +1,5 @@
 <script>
-	import { allDecks, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
+	import { allDecks, CARD_PICTURES, colourNames, deck as find, EVEN } from '#lib/data/decks.js';
 	import DeckList from '#lib/components/DeckList.svelte';
 	import HowToCard from '#lib/components/HowToCard.svelte';
 	import Lid from '#lib/components/Lid.svelte';
@@ -30,6 +30,7 @@
 			<div class="hero-text">
 				<p class="eyebrow">{deck.cut ? 'Cut from the set' : 'One of the eight'}</p>
 				<h1>{deck.name}</h1>
+				<p class="tagline">{deck.tagline}</p>
 				<p class="who">led by {deck.commander}</p>
 				<p class="meta">
 					<span class="orbs" role="img" aria-label={colours}>
@@ -98,6 +99,45 @@
 	</section>
 
 	<OrbRow />
+
+	{#if !deck.cut}
+		<section class="wrap" id="result">
+			<p class="eyebrow">Keeping it even</p>
+			<h2>How it did against the computer</h2>
+			<div class="prose">
+				{#if deck.result}
+					{@const r = deck.result}
+					<ul class="numbers results">
+						<li class:prints={r.prints === 'themed'}>
+							<b>{r.themed} in 100</b><span>games won by the all-animal list{r.prints === 'themed' ? ', the one in the sleeve' : ''}</span>
+						</li>
+						{#if r.stronger}
+							<li class:prints={r.prints === 'stronger'}>
+								<b>{r.stronger} in 100</b><span
+									>by the stronger list{r.prints === 'stronger'
+										? ', the one in the sleeve'
+										: ', built from the sideboard'}</span
+								>
+							</li>
+						{/if}
+						<li><b>{EVEN} in 100</b><span>an even table of four</span></li>
+					</ul>
+					<p class="aside">
+						From 2,199 four-player games played by a computer, which blocks rarely and picks on whoever is weakest. Few
+						of those games were between these eight decks alone, so a few points either way mean nothing.
+						<a href="/#even">How the set was measured.</a>
+					</p>
+				{:else}
+					<p class="big">No result. The computer could not pilot this deck, so it has no numbers at all.</p>
+					<p class="aside">
+						It will be judged by real games with real people. <a href="/#even">How the rest of the set was measured.</a>
+					</p>
+				{/if}
+			</div>
+		</section>
+
+		<OrbRow />
+	{/if}
 
 	<section class="wrap" id="card">
 		<p class="eyebrow">Help in the box</p>

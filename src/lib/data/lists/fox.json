@@ -8,7 +8,7 @@
  "groups": [
   {
    "name": "Creatures",
-   "count": 29,
+   "count": 30,
    "cards": [
     {
      "name": "Blade-Blizzard Kitsune",
@@ -73,6 +73,10 @@
     {
      "name": "Kor Spiritdancer",
      "img": "https://cards.scryfall.io/normal/front/8/c/8ca4e4d4-84b0-4a38-ad48-4a963c977471.jpg"
+    },
+    {
+     "name": "Mesa Enchantress",
+     "img": "https://cards.scryfall.io/normal/front/c/4/c4f9e9fc-8b89-40ee-9b20-10e4a23e6333.jpg"
     },
     {
      "name": "Mothrider Patrol",
@@ -188,27 +192,19 @@
   },
   {
    "name": "Enchantments",
-   "count": 25,
+   "count": 24,
    "cards": [
     {
      "name": "All That Glitters",
      "img": "https://cards.scryfall.io/normal/front/d/9/d9713032-2956-4564-b5f5-2dd16245a4e6.jpg"
     },
     {
-     "name": "Angelic Gift",
-     "img": "https://cards.scryfall.io/normal/front/8/4/84d56684-644f-443b-937d-356d6c648644.jpg"
-    },
-    {
-     "name": "Benevolent Blessing",
-     "img": "https://cards.scryfall.io/normal/front/0/d/0d5c2401-da2c-46f9-b850-f37edcbb85cd.jpg"
-    },
-    {
-     "name": "Chains of Custody",
-     "img": "https://cards.scryfall.io/normal/front/3/4/3484b0bb-f305-404b-b4a9-430296061365.jpg"
-    },
-    {
      "name": "Darksteel Mutation",
      "img": "https://cards.scryfall.io/normal/front/6/e/6e776a1e-266d-4b30-83da-be4721a55ed2.jpg"
+    },
+    {
+     "name": "Daybreak Coronet",
+     "img": "https://cards.scryfall.io/normal/front/9/8/98bad09a-64f4-4067-9802-f408793d82f7.jpg"
     },
     {
      "name": "Ethereal Armor",
@@ -271,10 +267,6 @@
      "img": "https://cards.scryfall.io/normal/front/8/e/8e8a5cfe-1b3f-4414-b9a4-078bdb4072a7.jpg"
     },
     {
-     "name": "Shield of Duty and Reason",
-     "img": "https://cards.scryfall.io/normal/front/4/d/4ddf4ee0-75d6-48a5-955c-97faf73b899f.jpg"
-    },
-    {
      "name": "Spectra Ward",
      "img": "https://cards.scryfall.io/normal/front/6/9/69c1b7a2-a4ff-485c-9fe5-04c88e5e8886.jpg"
     },
@@ -283,12 +275,20 @@
      "img": "https://cards.scryfall.io/normal/front/f/c/fc046a97-4699-438d-8da4-022560a18564.jpg"
     },
     {
+     "name": "Spirit Mantle",
+     "img": "https://cards.scryfall.io/normal/front/8/a/8ac5a048-e8aa-48e8-b51b-b4e9a5b63ea6.jpg"
+    },
+    {
      "name": "Timely Ward",
      "img": "https://cards.scryfall.io/normal/front/d/d/dd0af67e-d31f-431f-b912-ce8382785ded.jpg"
     },
     {
      "name": "Twinblade Blessing",
      "img": "https://cards.scryfall.io/normal/front/e/c/ecf01cbe-9fcb-4f35-bc6b-2280620b06ff.jpg"
+    },
+    {
+     "name": "Unquestioned Authority",
+     "img": "https://cards.scryfall.io/normal/front/c/d/cd305056-c22f-4f2b-9082-26a377d6bb53.jpg"
     }
    ]
   },
@@ -331,32 +331,8 @@
  "total": 100,
  "sideboard": [
   {
-   "name": "Mesa Enchantress",
-   "img": "https://cards.scryfall.io/normal/front/c/4/c4f9e9fc-8b89-40ee-9b20-10e4a23e6333.jpg"
-  },
-  {
    "name": "Angelic Destiny",
    "img": "https://cards.scryfall.io/normal/front/5/8/58b6f2ab-0076-48b7-951c-b1ab6484d895.jpg"
-  },
-  {
-   "name": "Armored Ascension",
-   "img": "https://cards.scryfall.io/normal/front/f/6/f66dc28a-3d52-49cf-b1b3-0a1d335d0f5c.jpg"
-  },
-  {
-   "name": "Battle Mastery",
-   "img": "https://cards.scryfall.io/normal/front/7/9/79e234ce-6d61-4d62-a8cd-fa985a6aba60.jpg"
-  },
-  {
-   "name": "Daybreak Coronet",
-   "img": "https://cards.scryfall.io/normal/front/9/8/98bad09a-64f4-4067-9802-f408793d82f7.jpg"
-  },
-  {
-   "name": "Spirit Mantle",
-   "img": "https://cards.scryfall.io/normal/front/8/a/8ac5a048-e8aa-48e8-b51b-b4e9a5b63ea6.jpg"
-  },
-  {
-   "name": "Unquestioned Authority",
-   "img": "https://cards.scryfall.io/normal/front/c/d/cd305056-c22f-4f2b-9082-26a377d6bb53.jpg"
   },
   {
    "name": "Smothering Tithe",
@@ -391,10 +367,6 @@
    "img": "https://cards.scryfall.io/normal/front/4/e/4e117771-5a8b-4812-b487-32ba34b7f724.jpg"
   },
   {
-   "name": "Sigarda's Aid",
-   "img": "https://cards.scryfall.io/normal/front/5/3/531da950-dc96-4050-94a8-e01b73ddd965.jpg"
-  },
-  {
    "name": "Pearl Medallion",
    "img": "https://cards.scryfall.io/normal/front/1/2/1225264f-b298-4b56-b208-c5da87bd6867.jpg"
   },
@@ -409,6 +381,10 @@
   {
    "name": "Swiftfoot Boots",
    "img": "https://cards.scryfall.io/normal/front/e/e/ee23ba9f-3f5e-4fe4-95f8-3dd464db997b.jpg"
+  },
+  {
+   "name": "Light-Paws, Emperor's Voice",
+   "img": "https://cards.scryfall.io/normal/front/3/9/39555a72-a57b-45ee-9222-ce3b9e8de126.jpg"
   }
  ],
  "tokens": [

@@ -8,7 +8,7 @@
  "groups": [
   {
    "name": "Creatures",
-   "count": 34,
+   "count": 35,
    "cards": [
     {
      "name": "Bakersbane Duo",
@@ -17,6 +17,10 @@
     {
      "name": "Blood Artist",
      "img": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg"
+    },
+    {
+     "name": "Bloodroot Apothecary",
+     "img": "https://cards.scryfall.io/normal/front/d/3/d39e0024-9a91-49d6-bfbf-9dbf7d228687.jpg"
     },
     {
      "name": "Bonebind Orator",
@@ -79,10 +83,6 @@
      "img": "https://cards.scryfall.io/normal/front/b/c/bc5ee537-52e1-474a-9326-dfacc2a758ab.jpg"
     },
     {
-     "name": "Jaheira, Friend of the Forest",
-     "img": "https://cards.scryfall.io/normal/front/f/e/feb7ad1b-4466-48f7-b46d-cc83d4e22b51.jpg"
-    },
-    {
      "name": "Krosan Beast",
      "img": "https://cards.scryfall.io/normal/front/a/f/af822507-fd4c-454b-ab07-106c81c535bf.jpg"
     },
@@ -131,6 +131,10 @@
      "img": "https://cards.scryfall.io/normal/front/d/8/d8b94ebb-0b3a-4e68-8c0c-3a61ac32f3ef.jpg"
     },
     {
+     "name": "Tireless Provisioner",
+     "img": "https://cards.scryfall.io/normal/front/a/c/ac73d130-ceb6-41ea-af0d-314d5adba9e6.jpg"
+    },
+    {
      "name": "Toski, Bearer of Secrets",
      "img": "https://cards.scryfall.io/normal/front/0/b/0b261989-b34e-4bba-90f8-2adfda58c89b.jpg"
     },
@@ -160,7 +164,7 @@
   },
   {
    "name": "Instants",
-   "count": 8,
+   "count": 7,
    "cards": [
     {
      "name": "Deadly Dispute",
@@ -169,10 +173,6 @@
     {
      "name": "Heroic Intervention",
      "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
-    },
-    {
-     "name": "Plumb the Forbidden",
-     "img": "https://cards.scryfall.io/normal/front/e/a/eaea189c-9973-435e-975d-dc47a331b28a.jpg"
     },
     {
      "name": "Putrefy",
@@ -232,7 +232,7 @@
   },
   {
    "name": "Artifacts",
-   "count": 8,
+   "count": 7,
    "cards": [
     {
      "name": "Acorn Catapult",
@@ -255,10 +255,6 @@
      "img": "https://cards.scryfall.io/normal/front/6/a/6a41e111-659e-4521-890f-19d814054dfc.jpg"
     },
     {
-     "name": "Idol of Oblivion",
-     "img": "https://cards.scryfall.io/normal/front/6/b/6b87b385-0ad9-4aa7-8a7e-c42b9c002a99.jpg"
-    },
-    {
      "name": "Sol Ring",
      "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
     },
@@ -270,11 +266,15 @@
   },
   {
    "name": "Enchantments",
-   "count": 6,
+   "count": 7,
    "cards": [
     {
      "name": "Animal Friend",
      "img": "https://cards.scryfall.io/normal/front/f/6/f6a34ff7-4e2e-4773-a0c4-10526e7369eb.jpg"
+    },
+    {
+     "name": "Beastmaster Ascension",
+     "img": "https://cards.scryfall.io/normal/front/1/b/1bccf8a9-d135-431e-bcc0-15ab29f8f8cb.jpg"
     },
     {
      "name": "Druid's Call",
@@ -402,10 +402,6 @@
    "img": "https://cards.scryfall.io/normal/front/8/a/8a12b4f7-8f6b-4a3c-9114-825e1b2099a0.jpg"
   },
   {
-   "name": "Beastmaster Ascension",
-   "img": "https://cards.scryfall.io/normal/front/1/b/1bccf8a9-d135-431e-bcc0-15ab29f8f8cb.jpg"
-  },
-  {
    "name": "Craterhoof Behemoth",
    "img": "https://cards.scryfall.io/normal/front/e/8/e8f4435a-8604-45b5-a537-dfdfcb922e16.jpg"
   },
@@ -458,24 +454,12 @@
    "img": "https://cards.scryfall.io/normal/front/f/4/f4a9cb46-d4e0-46f2-973f-09275ba0d99c.jpg"
   },
   {
-   "name": "Bolas's Citadel",
-   "img": "https://cards.scryfall.io/normal/front/d/2/d2124603-d20e-40eb-97f0-a66323397ac2.jpg"
-  },
-  {
-   "name": "Bloodroot Apothecary",
-   "img": "https://cards.scryfall.io/normal/front/d/3/d39e0024-9a91-49d6-bfbf-9dbf7d228687.jpg"
-  },
-  {
    "name": "Tippy-Toe, Terrific Partner",
    "img": "https://cards.scryfall.io/normal/front/6/0/6082ab9f-290e-4230-84a0-46c7f8ed712d.jpg"
   },
   {
    "name": "Academy Manufactor",
    "img": "https://cards.scryfall.io/normal/front/2/f/2f5b4544-70d9-45ee-84a3-fa6253a53a82.jpg"
-  },
-  {
-   "name": "Tireless Provisioner",
-   "img": "https://cards.scryfall.io/normal/front/a/c/ac73d130-ceb6-41ea-af0d-314d5adba9e6.jpg"
   },
   {
    "name": "Shamanic Revelation",
@@ -496,17 +480,16 @@
   {
    "name": "Gaea's Cradle",
    "img": "https://cards.scryfall.io/normal/front/2/5/25b0b816-0583-44aa-9dc5-f3ff48993a51.jpg"
+  },
+  {
+   "name": "Thornvault Forager",
+   "img": "https://cards.scryfall.io/normal/front/8/c/8c2d6b02-a453-40f9-992a-5c5542987cfb.jpg"
   }
  ],
  "tokens": [
   {
    "name": "Copy",
    "what": "colourless Token",
-   "copies": 2
-  },
-  {
-   "name": "Eldrazi",
-   "what": "10/10 colourless Creature — Eldrazi",
    "copies": 2
   },
   {

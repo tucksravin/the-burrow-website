@@ -43,6 +43,10 @@
      "img": "https://cards.scryfall.io/normal/front/d/f/dfb85545-22d0-4265-94e2-8805d2ccf0f8.jpg"
     },
     {
+     "name": "Caller of the Claw",
+     "img": "https://cards.scryfall.io/normal/front/9/1/917c5e37-c15e-4260-b380-f1c73df2bf41.jpg"
+    },
+    {
      "name": "Copper Host Crusher",
      "img": "https://cards.scryfall.io/normal/front/a/f/af527344-9d88-4641-8f6d-0263a6797df3.jpg"
     },
@@ -73,10 +77,6 @@
     {
      "name": "Forest Bear",
      "img": "https://cards.scryfall.io/normal/front/f/a/fae9abc7-ecd3-4042-a5b0-5f2b24491fa6.jpg"
-    },
-    {
-     "name": "Friendly Teddy",
-     "img": "https://cards.scryfall.io/normal/front/8/2/82b142be-4586-487a-8dd8-a55eff776458.jpg"
     },
     {
      "name": "Gigantic Big Bear",
@@ -351,10 +351,6 @@
    "img": "https://cards.scryfall.io/normal/front/3/e/3e241642-5172-4437-b694-f6aa159d5cd9.jpg"
   },
   {
-   "name": "Krosan Grip",
-   "img": "https://cards.scryfall.io/normal/front/d/3/d3571dee-7b90-4c0c-abc7-59b515ffa129.jpg"
-  },
-  {
    "name": "Fade from History",
    "img": "https://cards.scryfall.io/normal/front/7/1/71f13f67-e852-4a6a-8f32-b16195e53ec3.jpg"
   },
@@ -377,14 +373,6 @@
   {
    "name": "Words of Wilding",
    "img": "https://cards.scryfall.io/normal/front/f/d/fdb9565f-5b09-4127-b169-3146079dab84.jpg"
-  },
-  {
-   "name": "Beorn, Reluctant Host // Till and Tend",
-   "img": "https://cards.scryfall.io/normal/front/8/0/804589b7-3ef9-473d-97cc-c61a2d41f70d.jpg"
-  },
-  {
-   "name": "Caller of the Claw",
-   "img": "https://cards.scryfall.io/normal/front/9/1/917c5e37-c15e-4260-b380-f1c73df2bf41.jpg"
   },
   {
    "name": "Masked Vandal",
@@ -425,6 +413,10 @@
   {
    "name": "Gaea's Cradle",
    "img": "https://cards.scryfall.io/normal/front/2/5/25b0b816-0583-44aa-9dc5-f3ff48993a51.jpg"
+  },
+  {
+   "name": "Studious First-Year",
+   "img": "https://cards.scryfall.io/normal/front/2/4/24f888dd-785c-4089-a89c-03f9080130ed.jpg"
   }
  ],
  "tokens": [

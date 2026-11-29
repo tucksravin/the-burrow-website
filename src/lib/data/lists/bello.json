@@ -8,7 +8,7 @@
  "groups": [
   {
    "name": "Creatures",
-   "count": 30,
+   "count": 29,
    "cards": [
     {
      "name": "Bakersbane Duo",
@@ -79,10 +79,6 @@
      "img": "https://cards.scryfall.io/normal/front/f/1/f185a734-a32a-4244-88e8-dabafbfd064f.jpg"
     },
     {
-     "name": "Overlord of the Boilerbilges",
-     "img": "https://cards.scryfall.io/normal/front/d/5/d58d3545-043a-457a-8324-facc3c2363ec.jpg"
-    },
-    {
      "name": "Overlord of the Hauntwoods",
      "img": "https://cards.scryfall.io/normal/front/0/5/05d08ff1-edcc-4c76-96e0-683b3da36ebb.jpg"
     },
@@ -134,7 +130,7 @@
   },
   {
    "name": "Instants",
-   "count": 4,
+   "count": 6,
    "cards": [
     {
      "name": "Abrade",
@@ -149,8 +145,16 @@
      "img": "https://cards.scryfall.io/normal/front/1/f/1fa97b3c-7780-4f53-9b74-20e7f8e41602.jpg"
     },
     {
+     "name": "Heroic Intervention",
+     "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
+    },
+    {
      "name": "Return to Nature",
      "img": "https://cards.scryfall.io/normal/front/c/3/c3d5088e-21d0-4255-a14c-ad950133a90e.jpg"
+    },
+    {
+     "name": "Tamiyo's Safekeeping",
+     "img": "https://cards.scryfall.io/normal/front/1/d/1d167110-e5dd-409f-8744-016c26a14f1d.jpg"
     }
    ]
   },
@@ -244,7 +248,7 @@
   },
   {
    "name": "Enchantments",
-   "count": 11,
+   "count": 10,
    "cards": [
     {
      "name": "Asceticism",
@@ -265,10 +269,6 @@
     {
      "name": "Glorious Sunrise",
      "img": "https://cards.scryfall.io/normal/front/a/2/a2caf73e-c3eb-4fa8-996a-d3d18b2ffaeb.jpg"
-    },
-    {
-     "name": "Gruul War Chant",
-     "img": "https://cards.scryfall.io/normal/front/2/0/2003fb65-26ee-481f-a38d-7d3fe55878f3.jpg"
     },
     {
      "name": "Path of Discovery",
@@ -404,10 +404,6 @@
    "img": "https://cards.scryfall.io/normal/front/0/b/0b12e4b7-2c45-4795-94d3-901f89b8f290.jpg"
   },
   {
-   "name": "Gratuitous Violence",
-   "img": "https://cards.scryfall.io/normal/front/b/a/bab5985d-636e-41e3-8138-3e108eef8221.jpg"
-  },
-  {
    "name": "Guardian Project",
    "img": "https://cards.scryfall.io/normal/front/2/c/2c523ef7-d6c4-4887-9a4e-0c2bc6f63676.jpg"
   },
@@ -436,14 +432,6 @@
    "img": "https://cards.scryfall.io/normal/front/c/2/c2fed990-78fd-4688-8cac-9f57774297f6.jpg"
   },
   {
-   "name": "Fanatic of Rhonas",
-   "img": "https://cards.scryfall.io/normal/front/1/f/1f9fb33a-3b39-4aff-93b8-aedafe0ea694.jpg"
-  },
-  {
-   "name": "Goblin Anarchomancer",
-   "img": "https://cards.scryfall.io/normal/front/6/3/633a3423-501d-4b22-95a6-743233be521e.jpg"
-  },
-  {
    "name": "Mana Reflection",
    "img": "https://cards.scryfall.io/normal/front/1/f/1fcf02eb-2aaa-4c22-a3b3-f57019664118.jpg"
   },
@@ -452,24 +440,12 @@
    "img": "https://cards.scryfall.io/normal/front/d/e/debe9258-209a-44cb-99e9-49affd02aa32.jpg"
   },
   {
-   "name": "Delighted Halfling",
-   "img": "https://cards.scryfall.io/normal/front/9/1/9158f904-bf34-4cc0-9a6c-34893da29f22.jpg"
-  },
-  {
-   "name": "Tamiyo's Safekeeping",
-   "img": "https://cards.scryfall.io/normal/front/1/d/1d167110-e5dd-409f-8744-016c26a14f1d.jpg"
-  },
-  {
    "name": "Deflecting Swat",
    "img": "https://cards.scryfall.io/normal/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.jpg"
   },
   {
    "name": "Roaming Throne",
    "img": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg"
-  },
-  {
-   "name": "Heroic Intervention",
-   "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
   }
  ],
  "tokens": [
@@ -497,11 +473,6 @@
    "name": "Hamster",
    "what": "1/1 red Creature — Hamster",
    "copies": 2
-  },
-  {
-   "name": "Fanatic of Rhonas",
-   "what": "4/4 black Creature — Zombie Snake Druid: {T}: Add {G}.; Ferocious — {T}: Add {G}{G}{G}{G}. Activate only if you control a creature with power 4 or greater.",
-   "copies": 1
   },
   {
    "name": "Food",

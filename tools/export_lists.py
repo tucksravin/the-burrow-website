@@ -10,6 +10,9 @@ they were cut (tools/commander-sim/page/work/decks/final_page.json); their token
 Card types come from decks/scry.json in tools/commander-sim/page/work/. Each picture is the printing that
 tools/pick_printings.py chose for the deck (src/lib/data/printings.json), as an address on Scryfall's image server;
 a card with no pick falls back to hover/urls.json beside scry.json. Nothing is fetched from the network.
+
+A card or token in src/lib/data/art.json (tools/export_art.py) is printed with art no official printing has. It shows
+that picture, from static/cards/, and carries its credit as `art`. Run export_art.py first.
 """
 import json, os, sys
 
@@ -33,13 +36,25 @@ TOKENS = json.load(open(os.path.join(PRINT, "tokens.json"), encoding="utf-8"))
 POOLS = fetch.pools()
 _picks = os.path.join(os.path.dirname(OUT), "printings.json")
 PICKS = json.load(open(_picks, encoding="utf-8")) if os.path.exists(_picks) else {}
+_art = os.path.join(os.path.dirname(OUT), "art.json")
+ART = json.load(open(_art, encoding="utf-8")) if os.path.exists(_art) else {}
 DECK = None   # the deck being written, so card() can find its pick
 front = lambda n: n.split(" // ")[0]
+
+
+def ours(c, key):
+    """The picture and credit of a card printed with other art, if this is one."""
+    a = ART.get(DECK, {}).get(key)
+    if a:
+        c["img"] = "/cards/" + a["file"]
+        c["art"] = {k: a[k] for k in ("kind", "artist", "from", "set") if k in a}
+    return bool(a)
 
 
 def card(name, q=1):
     c = {"name": name}
     if q > 1: c["q"] = q
+    if ours(c, name): return c
     pick = PICKS.get(DECK, {}).get(name)
     url = URLS.get(name) or URLS.get(front(name))
     if pick: c["img"] = "https://cards.scryfall.io/normal/front/%s/%s/%s.jpg" % (pick["id"][0], pick["id"][1], pick["id"])
@@ -67,6 +82,7 @@ def deck(key):
             if n not in commanders: cards[n] = cards.get(n, 0) + q
         side = [n for _, n, _ in POOLS[key]["side"]]
         tokens = [{"name": t["name"], "what": t["what"], "copies": t["copies"]} for t in TOKENS[key] if t["copies"] and not t["marker"]]
+        for t in tokens: ours(t, t["name"] + " token")
     else:
         cards = dict(PAGE[key]["thematic"]["cards"])
         side = [n for n, _ in PAGE[key]["sideboard"] if n not in cards]   # its record lists theme cards the hundred already holds
@@ -85,4 +101,5 @@ for key in fetch.DECKS + CUT:
     cards = d["commanders"] + [c for g in d["groups"] for c in g["cards"]] + d["sideboard"]
     print(f"{key}: {d['total']} cards, {len(d['sideboard'])} in the sideboard, "
           f"{'no token count' if d['tokens'] is None else str(sum(t['copies'] for t in d['tokens'])) + ' tokens'}, "
-          f"{sum(1 for c in cards if 'img' not in c)} without a picture")
+          f"{sum(1 for c in cards if 'img' not in c)} without a picture, "
+          f"{sum(1 for c in cards + (d['tokens'] or []) if 'art' in c)} of {len(ART.get(key, {}))} with other art")

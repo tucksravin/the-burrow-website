@@ -2,6 +2,7 @@
 	// A deck’s full list: the hundred cards by type, the sideboard, the tokens, and a button to copy the list.
 	// With pictures on, the list reads as names, and pointing at one (or tapping it) shows the card, from Scryfall;
 	// a switch turns the whole list into pictures. The choice is remembered in this browser.
+	// A card printed with art no official printing has (`art` on the card) shows that picture, from this site, with its credit.
 	import { onMount } from 'svelte';
 	import { openGallery } from '#lib/gallery.svelte.js';
 	import { curly } from '#lib/data/decks.js';
@@ -31,10 +32,18 @@
 	const all = $derived([...list.commanders, ...list.groups.flatMap((g) => g.cards)]);
 	// every pictured card in the order the list shows them, at Scryfall’s larger size, for the gallery
 	const pictured = $derived([...all, ...list.sideboard].filter((c) => c.img));
-	const large = $derived(pictured.map((c) => ({ src: c.img.replace('/normal/', '/large/'), alt: c.name, caption: c.name })));
+	const large = $derived(
+		pictured.map((c) => ({ src: c.img.replace('/normal/', '/large/'), alt: c.name, caption: c.art ? `${c.name}. ${credit(c.art)}` : c.name }))
+	);
 	const zoom = (card) => () => openGallery(large, pictured.indexOf(card));
 	const asText = $derived(all.map((c) => `${c.q ?? 1} ${c.name}`).join('\n'));
 	const tokenCount = $derived(list.tokens?.reduce((n, t) => n + t.copies, 0) ?? 0);
+
+	/** Whose picture it is, for a card printed with other art. */
+	function credit(art) {
+		if (art.kind === 'fan card') return `A fan-made card by ${art.artist}`;
+		return `Art by ${art.artist}, from ${art.from}${art.set ? ` (${art.set})` : ''}`;
+	}
 
 	function place(card, x, y) {
 		const vw = window.innerWidth;
@@ -98,26 +107,30 @@
 <svelte:window onscroll={() => pinned && hide()} onkeydown={(e) => e.key === 'Escape' && hide()} />
 <svelte:document onclick={() => pinned && hide()} />
 
+{#snippet hover(card)}
+	<button
+		type="button"
+		class="cn"
+		aria-pressed={pinned === card.name}
+		onmouseenter={over(card)}
+		onmousemove={over(card)}
+		onmouseleave={leave}
+		onfocus={focus(card)}
+		onblur={() => (pinned === card.name ? hide() : leave())}
+		onclick={tap(card)}>{pretty(card.name)}</button
+	>
+{/snippet}
+
 {#snippet name(card)}
 	{#if view === 'cards' && card.img}
-		<button type="button" class="ci" onclick={zoom(card)} aria-label="{card.name}, shown large">
+		<button type="button" class="ci" onclick={zoom(card)} aria-label="{card.name}, shown large" title={card.art ? credit(card.art) : undefined}>
 			<img src={card.img} alt={card.name} width="488" height="680" loading="lazy" />
 			{#if card.q}<span class="count">× {card.q}</span>{/if}
 		</button>
 	{:else if view === 'cards'}
 		<span class="ci blank"><span>{pretty(card.name)}</span>{#if card.q}<span class="count">× {card.q}</span>{/if}</span>
 	{:else if pictures && card.img}
-		<button
-			type="button"
-			class="cn"
-			aria-pressed={pinned === card.name}
-			onmouseenter={over(card)}
-			onmousemove={over(card)}
-			onmouseleave={leave}
-			onfocus={focus(card)}
-			onblur={() => (pinned === card.name ? hide() : leave())}
-			onclick={tap(card)}>{pretty(card.name)}</button
-		>
+		{@render hover(card)}
 	{:else}
 		{pretty(card.name)}
 	{/if}
@@ -173,7 +186,7 @@
 		{#if list.tokens.length}
 			<ul class="tokens">
 				{#each list.tokens as token}
-					<li><b>{pretty(token.name)}</b> <span class="q">× {token.copies}</span><span class="what">{curly(token.what.replaceAll('.; ', '. '))}</span></li>
+					<li><b>{#if pictures && token.img}{@render hover(token)}{:else}{pretty(token.name)}{/if}</b> <span class="q">× {token.copies}</span><span class="what">{curly(token.what.replaceAll('.; ', '. '))}</span></li>
 				{/each}
 			</ul>
 		{:else}

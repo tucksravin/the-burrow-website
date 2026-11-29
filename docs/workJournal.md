@@ -2,6 +2,18 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 11:55pm PT: the lists after the art pass, and a place for the new pictures
+
+From the brief `briefs/Burrow website new art.md` in the `workspace` repo, at the operator's word to the Commander decks session: "make sure the new art gets to the website". On the branch `new-art`, not merged.
+
+- The eight lists are exported again from the print path (`tools/export_lists.py`). Each sleeve and sideboard is the same, card for card, as `tools/commander-print/site-art/index.json` `lists`; none of the cards the art pass cut is still listed. The four cut decks' lists did not change.
+- New: `tools/export_art.py` copies the 234 cards and tokens that print with art no official printing has into `static/cards/` (as WebP, 16 MB) with their credits in `src/lib/data/art.json`, and `export_lists.py` then points those cards at their picture here in place of Scryfall's. `DeckList` gives the credit in the gallery ("Art by Julie Dillon, from Inquisitive Glimmer (DSK)", or "A fan-made card by ..."), a token with a picture becomes a name to point at, and the note under a list says how many of the deck's cards are shown this way.
+- **The pictures themselves are not on this branch.** `art.json` is empty, so every card still shows an official printing from Scryfall. This repo is public and its rule is that no Magic card art is stored here; pushing the pictures to any branch would publish them. Whether to show them is put to the operator (`decisions/2026-11-29-0752-burrow-site-new-art.md` in `workspace`).
+- Checked with the pictures in place, locally: `npm run check` and `npm run build` clean; the foxes' page at 1280 and 390 wide shows 33 cards and one token from `static/cards/`, the hover, the tap, the pictures grid and the gallery with its credit, no sideways scroll and no errors. Checked again without them: check and build clean.
+- Not done: the three cards added to sideboards have no pick in `printings.json` (`fetch_printings.py` and `pick_printings.py` were not run again); they show the printing the simulator's page had. The laptop has not yet rebuilt the print path's `printings.json` and `tokens.json`, so token copies here may shift once it does.
+
+Usage: rate limit `allowed_warning` (seven-day window); cost and tokens n/a.
+
 ## 28 November 2026, 7:39pm PT: the footer links to Incidental Fox Productions
 
 The operator asked for an Incidental Fox Productions link to his website. The footer's last line now reads "An Incidental Fox Productions project", linked to `https://www.tuckerlemos.com/`, in pale gilt like the rest of the foot. On the branch `fox-link`. `npm run check` and `npm run build` pass.

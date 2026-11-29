@@ -25,6 +25,9 @@ export function standing(row) {
 	return !d ? 'outside' : d.cut ? 'cut' : 'in';
 }
 
+/** True when the exact list in a deck's sleeve was played in some run. Sleeves change after a run; then no row is theirs. */
+export const sleeveMeasured = (key) => runs.some((run) => run.rows.some((r) => r.deck === key && inSleeve(r)));
+
 /** Every result a deck has, newest run first. */
 export const resultsFor = (key) =>
 	runs.map((run) => ({ run, rows: run.rows.filter((r) => r.deck === key) })).filter((x) => x.rows.length);

@@ -1219,11 +1219,6 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
-"Giggling Skitterspike": {
-"id": "fba20e7e-9581-4a9b-bdda-5c85d3450d4c",
-"set": "dsc",
-"set_name": "Duskmourn: House of Horror Commander"
-},
 "Gilded Lotus": {
 "id": "725cb5db-d4b6-453b-9a10-4ab7d98e1023",
 "set": "blc",
@@ -1458,11 +1453,6 @@
 "id": "20c0e608-0208-408a-b473-1e54caa96cea",
 "set": "cmr",
 "set_name": "Commander Legends"
-},
-"Skitterbeam Battalion": {
-"id": "38fc1715-4ddb-4404-83c6-0b8a61922578",
-"set": "bro",
-"set_name": "The Brothers' War"
 },
 "Sol Ring": {
 "id": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
@@ -2428,11 +2418,6 @@
 "set": "fdc",
 "set_name": "Foundations Commander"
 },
-"Lost Leonin": {
-"id": "8209fa5d-2c0e-4827-813b-fff123533f16",
-"set": "nph",
-"set_name": "New Phyrexia"
-},
 "Mirari's Wake": {
 "id": "ef4fa4e8-39e8-47a6-b975-ff5d46e59edd",
 "set": "cmm",
@@ -3302,30 +3287,15 @@
 "set": "ori",
 "set_name": "Magic Origins"
 },
-"Hotshot Mechanic": {
-"id": "5a70e8fa-b71d-441e-b049-dacb09a9a7af",
-"set": "neo",
-"set_name": "Kamigawa: Neon Dynasty"
-},
 "Hyena Umbra": {
 "id": "f6cc0f1f-191a-4141-965f-8d159bf54732",
 "set": "2x2",
 "set_name": "Double Masters 2022"
 },
-"Idolized": {
-"id": "9427cdbb-887c-492f-8bab-6002351d1e68",
-"set": "pip",
-"set_name": "Fallout"
-},
 "Karametra's Blessing": {
 "id": "88c8e4dc-5378-48d6-85b2-f5ea9ec7cf36",
 "set": "thb",
 "set_name": "Theros Beyond Death"
-},
-"Kitsune Ace": {
-"id": "ef1d446a-8607-45b8-a01f-dad17bab76e7",
-"set": "neo",
-"set_name": "Kamigawa: Neon Dynasty"
 },
 "Kitsune Blademaster": {
 "id": "fb9d108d-ee19-4b1d-9d4b-b4c4d9b8ad0d",
@@ -3411,11 +3381,6 @@
 "id": "e08d5618-4fe0-4ae5-af16-696467aae02d",
 "set": "bok",
 "set_name": "Betrayers of Kamigawa"
-},
-"Ossification": {
-"id": "0da03224-c1af-438f-96c2-b0e41e1070b7",
-"set": "one",
-"set_name": "Phyrexia: All Will Be One"
 },
 "Pariah": {
 "id": "51b2136c-392c-436d-9263-b3236adc4a10",
@@ -3612,11 +3577,6 @@
 "set": "iko",
 "set_name": "Ikoria: Lair of Behemoths"
 },
-"Vulpine Harvester": {
-"id": "42ebea93-14ba-4405-84a2-95e51a777ed5",
-"set": "moc",
-"set_name": "March of the Machine Commander"
-},
 "War Room": {
 "id": "b2593c45-585f-4eaf-bb08-e91a4fc2d425",
 "set": "fdc",
@@ -3626,16 +3586,6 @@
 "id": "4494dfa1-1343-417e-b0c5-2b096442dd0e",
 "set": "woe",
 "set_name": "Wilds of Eldraine"
-},
-"Winds of Rath": {
-"id": "a3a619f0-32df-403a-a046-786c42f69ef5",
-"set": "woc",
-"set_name": "Wilds of Eldraine Commander"
-},
-"With Great Power . . .": {
-"id": "f717c096-e161-426e-a8d7-c93b117e16b9",
-"set": "spm",
-"set_name": "Marvel's Spider-Man"
 }
 },
 "frogs": {
@@ -3913,11 +3863,6 @@
 "id": "3de308cc-14ac-407e-99e7-568572ecd0e7",
 "set": "ecc",
 "set_name": "Lorwyn Eclipsed Commander"
-},
-"Murkfiend Liege": {
-"id": "8d8250af-696f-4e28-86ba-29e316d01e56",
-"set": "eve",
-"set_name": "Eventide"
 },
 "Mystic Snake": {
 "id": "2d4bacd1-b602-4bcc-9aea-1229949a7d20",
@@ -4365,11 +4310,6 @@
 "id": "85df6b6a-2dcf-4828-a4a8-e07d52e1fddd",
 "set": "otj",
 "set_name": "Outlaws of Thunder Junction"
-},
-"Inventory Management": {
-"id": "3a392364-6045-4d1f-8ca9-61bbf5a277a3",
-"set": "pip",
-"set_name": "Fallout"
 },
 "Jeska's Will": {
 "id": "99e0c371-1024-4432-9fd9-3bc29c8d38e4",
@@ -5837,11 +5777,6 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
-"Nested Shambler": {
-"id": "202011d5-755e-497b-b4a7-f2b6e6a0b464",
-"set": "blc",
-"set_name": "Bloomburrow Commander"
-},
 "Nut Collector": {
 "id": "32980fc5-32ef-4f6d-8972-7a9e122c02e2",
 "set": "dmr",
@@ -5967,11 +5902,6 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
-"Squirrelanoids": {
-"id": "be08d2b0-375b-434f-9e6d-060809e0ed34",
-"set": "tmt",
-"set_name": "Teenage Mutant Ninja Turtles"
-},
 "Swamp": {
 "id": "4dbfdbdd-6322-4ea6-9680-d4e480d78437",
 "set": "blb",
@@ -6081,11 +6011,6 @@
 "id": "7ab2f083-b674-4f8d-897b-9dc84ff85658",
 "set": "blc",
 "set_name": "Bloomburrow Commander"
-},
-"Xenosquirrels": {
-"id": "cd13e204-3e5b-4491-b9b0-49d2ab728473",
-"set": "unf",
-"set_name": "Unfinity"
 },
 "Yavimaya, Cradle of Growth": {
 "id": "8a12b4f7-8f6b-4a3c-9114-825e1b2099a0",

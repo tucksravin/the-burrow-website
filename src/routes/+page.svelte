@@ -281,11 +281,12 @@
 				never found their feet, a circus and a nest of rats. <a href="#cut">Each of the four has its own page.</a>
 			</p>
 			<p>
-				The eight that are left are not even yet. Seven of them print as their all-animal list, as they were
-				measured; only the bears print a stronger one. In the computer’s games those lists ran from about one win in nine for the foxes to a little over one in four for the cats, and the frogs and otters have no result at
-				all. Where a deck’s all-animal list was too gentle, a stronger list was measured too, and the cards to build
-				it ride in the deck’s sideboard. So each deck can be played full of its animal, or a little sharper once its
-				owner knows the ropes.
+				The eight that are left are not even yet. In the computer’s games their all-animal lists ran from about one
+				win in nine for the foxes to a little over one in four for the cats, and the frogs and otters have no result
+				at all. Since those games the bears have taken their stronger list, and five other decks have had one to four
+				cards changed, some for strength and some because a card’s picture did not belong. So most sleeves are close
+				to a list that was measured, but are not one. The cards for a stronger list still ride in each deck’s
+				sideboard, so a deck can be played a little sharper once its owner knows the ropes.
 			</p>
 			</details>
 			<p class="listlink"><a class="btn dark" href="/data">Every game, with charts</a></p>

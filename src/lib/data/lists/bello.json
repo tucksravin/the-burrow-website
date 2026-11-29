@@ -8,7 +8,7 @@
  "groups": [
   {
    "name": "Creatures",
-   "count": 32,
+   "count": 30,
    "cards": [
     {
      "name": "Bakersbane Duo",
@@ -53,10 +53,6 @@
     {
      "name": "Fyndhorn Elves",
      "img": "https://cards.scryfall.io/normal/front/f/9/f9f617e9-4142-4c49-ad6e-aaaeee91d59c.jpg"
-    },
-    {
-     "name": "Giggling Skitterspike",
-     "img": "https://cards.scryfall.io/normal/front/f/b/fba20e7e-9581-4a9b-bdda-5c85d3450d4c.jpg"
     },
     {
      "name": "Junkblade Bruiser",
@@ -117,10 +113,6 @@
     {
      "name": "Scrapshooter",
      "img": "https://cards.scryfall.io/normal/front/c/4/c42ab407-e72d-4c48-9a9e-2055b5e71c69.jpg"
-    },
-    {
-     "name": "Skitterbeam Battalion",
-     "img": "https://cards.scryfall.io/normal/front/3/8/38fc1715-4ddb-4404-83c6-0b8a61922578.jpg"
     },
     {
      "name": "Teapot Slinger",
@@ -252,7 +244,7 @@
   },
   {
    "name": "Enchantments",
-   "count": 9,
+   "count": 11,
    "cards": [
     {
      "name": "Asceticism",
@@ -267,8 +259,16 @@
      "img": "https://cards.scryfall.io/normal/front/1/e/1ec084cc-997d-4079-b445-8f701ec3c277.jpg"
     },
     {
+     "name": "Garruk's Uprising",
+     "img": "https://cards.scryfall.io/normal/front/0/d/0d229647-ffe9-4428-b4d6-a318108fc550.jpg"
+    },
+    {
      "name": "Glorious Sunrise",
      "img": "https://cards.scryfall.io/normal/front/a/2/a2caf73e-c3eb-4fa8-996a-d3d18b2ffaeb.jpg"
+    },
+    {
+     "name": "Gruul War Chant",
+     "img": "https://cards.scryfall.io/normal/front/2/0/2003fb65-26ee-481f-a38d-7d3fe55878f3.jpg"
     },
     {
      "name": "Path of Discovery",
@@ -408,10 +408,6 @@
    "img": "https://cards.scryfall.io/normal/front/b/a/bab5985d-636e-41e3-8138-3e108eef8221.jpg"
   },
   {
-   "name": "Gruul War Chant",
-   "img": "https://cards.scryfall.io/normal/front/2/0/2003fb65-26ee-481f-a38d-7d3fe55878f3.jpg"
-  },
-  {
    "name": "Guardian Project",
    "img": "https://cards.scryfall.io/normal/front/2/c/2c523ef7-d6c4-4887-9a4e-0c2bc6f63676.jpg"
   },
@@ -470,10 +466,6 @@
   {
    "name": "Roaming Throne",
    "img": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg"
-  },
-  {
-   "name": "Garruk's Uprising",
-   "img": "https://cards.scryfall.io/normal/front/0/d/0d229647-ffe9-4428-b4d6-a318108fc550.jpg"
   },
   {
    "name": "Heroic Intervention",

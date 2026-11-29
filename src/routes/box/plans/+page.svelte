@@ -62,7 +62,7 @@
 			<div class="partgrid">
 				{#each parts.filter((p) => p.material === material) as part}
 					{@const w = +part.viewBox.split(' ')[2]}
-					<figure class="part" class:dark={part.folder === 'dark'} class:clear={part.folder === 'clear'}>
+					<figure class="part" class:dark={part.folder === 'dark'} class:walnut={part.folder === 'walnut'} class:clear={part.folder === 'clear'}>
 						<div class="pic">
 							<svg viewBox={part.viewBox} style="width: {(w / widest) * 100}%" role="img" aria-label="{part.name}, as cut">{@html part.body}</svg>
 						</div>

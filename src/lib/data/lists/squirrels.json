@@ -15,6 +15,10 @@
      "img": "https://cards.scryfall.io/normal/front/5/3/5309354f-1ff4-4fa9-9141-01ea2f7588ab.jpg"
     },
     {
+     "name": "Blood Artist",
+     "img": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg"
+    },
+    {
      "name": "Bonebind Orator",
      "img": "https://cards.scryfall.io/normal/front/f/a/faf226fa-ca09-4468-8804-87b2a7de2c66.jpg"
     },
@@ -85,10 +89,6 @@
     {
      "name": "Llanowar Elves",
      "img": "https://cards.scryfall.io/normal/front/5/3/5368ce20-0970-4630-8c46-439db2231a39.jpg"
-    },
-    {
-     "name": "Nested Shambler",
-     "img": "https://cards.scryfall.io/normal/front/2/0/202011d5-755e-497b-b4a7-f2b6e6a0b464.jpg"
     },
     {
      "name": "Nut Collector",
@@ -418,10 +418,6 @@
    "img": "https://cards.scryfall.io/normal/front/3/4/340efd40-6e1d-440e-b209-9b4993884e1d.jpg"
   },
   {
-   "name": "Blood Artist",
-   "img": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg"
-  },
-  {
    "name": "Bastion of Remembrance",
    "img": "https://cards.scryfall.io/normal/front/3/b/3be363dc-70f0-4de3-b7de-5e4db2264883.jpg"
   },
@@ -472,14 +468,6 @@
   {
    "name": "Tippy-Toe, Terrific Partner",
    "img": "https://cards.scryfall.io/normal/front/6/0/6082ab9f-290e-4230-84a0-46c7f8ed712d.jpg"
-  },
-  {
-   "name": "Xenosquirrels",
-   "img": "https://cards.scryfall.io/normal/front/c/d/cd13e204-3e5b-4491-b9b0-49d2ab728473.jpg"
-  },
-  {
-   "name": "Squirrelanoids",
-   "img": "https://cards.scryfall.io/normal/front/b/e/be08d2b0-375b-434f-9e6d-060809e0ed34.jpg"
   },
   {
    "name": "Academy Manufactor",

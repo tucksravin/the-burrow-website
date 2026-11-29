@@ -1,5 +1,6 @@
 <script>
-	import { change, runs, label, inSleeve, pct, pEven, points, pText, se, standing } from '#lib/data/sim.js';
+	import { change, runs, label, inSleeve, pct, pEven, points, pText, resultsFor, se, sleeveMeasured, standing } from '#lib/data/sim.js';
+	import { allDecks } from '#lib/data/decks.js';
 	import OrbRow from '#lib/components/OrbRow.svelte';
 	import WinChart from '#lib/components/WinChart.svelte';
 
@@ -12,6 +13,8 @@
 	};
 	const day = (d) => (d ? new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '');
 	// each list beside the list it was made from, in the same run
+	// decks of the eight whose sleeve is a list no run has played
+	const unmeasured = allDecks.filter((d) => !d.cut && resultsFor(d.key).length && !sleeveMeasured(d.key)).map((d) => d.name.toLowerCase());
 	const lifts = (run) =>
 		run.rows
 			.filter((r) => r.base && run.rows.some((b) => b.list === r.base))
@@ -51,6 +54,13 @@
 			<li><h3>The line is the honest part</h3><p>Each dot is what happened. The line through it is the range the true rate plausibly lies in. Where two lines overlap, the games cannot tell those lists apart.</p></li>
 			<li><h3>A list, not a deck</h3><p>Most decks were played in more than one version: all its animal, and a stronger list built from its sideboard. Each has its own row.</p></li>
 		</ul>
+		{#if unmeasured.length}
+			<p class="aside sleevenote">
+				Sleeves change after a run. A few cards have been swapped since these games in
+				{unmeasured.slice(0, -1).join(', ')}{unmeasured.length > 1 ? ' and ' : ''}{unmeasured.at(-1)}, so no row below
+				is exactly the list that prints for them; the nearest rows still show roughly where each stands.
+			</p>
+		{/if}
 		<div class="prose statnote">
 			<h3>The two numbers beside each rate</h3>
 			<p>

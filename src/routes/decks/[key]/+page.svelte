@@ -1,6 +1,6 @@
 <script>
 	import { allDecks, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
-	import { inSleeve, label, pct, pEven, points, pText, resultsFor, runs, se } from '#lib/data/sim.js';
+	import { inSleeve, label, pct, pEven, points, pText, resultsFor, runs, se, sleeveMeasured } from '#lib/data/sim.js';
 	import Rule from '#lib/components/Rule.svelte';
 	import DeckList from '#lib/components/DeckList.svelte';
 	import HowToCard from '#lib/components/HowToCard.svelte';
@@ -122,6 +122,12 @@
 							<li><b>25%</b><span>an even table of four</span></li>
 						</ul>
 					{/each}
+					{#if !deck.cut && !sleeveMeasured(deck.key)}
+						<p>
+							<b>The list in the sleeve is none of these.</b> A few of its cards were changed after these games, so
+							what prints is close to a list above but has not itself been played by the computer.
+						</p>
+					{/if}
 					<p class="aside">
 						Games played by a computer, which blocks rarely and picks on whoever is weakest. Each run had other lists in
 						it, so compare a deck with itself, not one run with another.

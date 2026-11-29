@@ -106,7 +106,7 @@
   },
   {
    "name": "Instants",
-   "count": 15,
+   "count": 14,
    "cards": [
     {
      "name": "Boros Charm",
@@ -127,10 +127,6 @@
     {
      "name": "Get Lost",
      "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
-    },
-    {
-     "name": "Inventory Management",
-     "img": "https://cards.scryfall.io/normal/front/3/a/3a392364-6045-4d1f-8ca9-61bbf5a277a3.jpg"
     },
     {
      "name": "Legion Leadership",
@@ -198,7 +194,7 @@
   },
   {
    "name": "Artifacts",
-   "count": 14,
+   "count": 15,
    "cards": [
     {
      "name": "Arcane Signet",
@@ -227,6 +223,10 @@
     {
      "name": "Colossus Hammer",
      "img": "https://cards.scryfall.io/normal/front/8/9/897a134e-7e61-4fe1-bbae-23ef1fe5c0cf.jpg"
+    },
+    {
+     "name": "Embercleave",
+     "img": "https://cards.scryfall.io/normal/front/a/a/aaae15dd-11b6-4421-99e9-365c7fe4a5d6.jpg"
     },
     {
      "name": "Hammer of Nazahn",
@@ -460,10 +460,6 @@
    "img": "https://cards.scryfall.io/normal/front/1/9/19992dbd-7a6a-43d3-b1db-01716b2eed27.jpg"
   },
   {
-   "name": "Embercleave",
-   "img": "https://cards.scryfall.io/normal/front/a/a/aaae15dd-11b6-4421-99e9-365c7fe4a5d6.jpg"
-  },
-  {
    "name": "Mithril Coat",
    "img": "https://cards.scryfall.io/normal/front/0/f/0fd1fc09-a09d-45e6-8a07-3a8a83b4e6ec.jpg"
   },
@@ -525,6 +521,11 @@
   {
    "name": "Sword",
    "what": "colourless Artifact — Equipment: Equipped creature gets +1/+1; Equip {2}",
+   "copies": 2
+  },
+  {
+   "name": "Wolf",
+   "what": "2/2 green Creature — Wolf",
    "copies": 2
   },
   {

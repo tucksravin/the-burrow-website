@@ -528,13 +528,13 @@
   }
  ],
  "sleeve": {
-  "frogs": "frogs-print",
+  "frogs": "frogs-art",
   "cats": "cats",
-  "bello": "bello",
-  "mice": "mice",
+  "bello": "bello-art",
+  "mice": "mice-art",
   "otters": "otters",
-  "squirrels": "squirrels-print",
-  "fox": "fox",
+  "squirrels": "squirrels-art",
+  "fox": "fox-art",
   "bears": "bears-up",
   "birds": "birds",
   "bats": "bats",

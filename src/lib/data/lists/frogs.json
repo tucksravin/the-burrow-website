@@ -95,10 +95,6 @@
      "img": "https://cards.scryfall.io/normal/front/e/5/e5246540-5a84-41d8-9e30-8e7a6c0e84e1.jpg"
     },
     {
-     "name": "Murkfiend Liege",
-     "img": "https://cards.scryfall.io/normal/front/8/d/8d8250af-696f-4e28-86ba-29e316d01e56.jpg"
-    },
-    {
      "name": "Octomancer",
      "img": "https://cards.scryfall.io/normal/front/f/2/f260197a-0297-4673-96de-dee915d79353.jpg"
     },
@@ -129,6 +125,10 @@
     {
      "name": "Reclamation Sage",
      "img": "https://cards.scryfall.io/normal/front/1/9/1918ea65-ab7f-4d40-97fd-a656c892a2a1.jpg"
+    },
+    {
+     "name": "Seedborn Muse",
+     "img": "https://cards.scryfall.io/normal/front/f/4/f4a9cb46-d4e0-46f2-973f-09275ba0d99c.jpg"
     },
     {
      "name": "Skyskipper Duo",
@@ -386,10 +386,6 @@
   {
    "name": "Rhystic Study",
    "img": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg"
-  },
-  {
-   "name": "Seedborn Muse",
-   "img": "https://cards.scryfall.io/normal/front/f/4/f4a9cb46-d4e0-46f2-973f-09275ba0d99c.jpg"
   },
   {
    "name": "Birds of Paradise",

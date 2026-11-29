@@ -8,7 +8,7 @@
  "groups": [
   {
    "name": "Creatures",
-   "count": 28,
+   "count": 29,
    "cards": [
     {
      "name": "Blade-Blizzard Kitsune",
@@ -47,10 +47,6 @@
      "img": "https://cards.scryfall.io/normal/front/d/6/d631e7da-bd71-424a-a349-9bce0fd16b1f.jpg"
     },
     {
-     "name": "Hotshot Mechanic",
-     "img": "https://cards.scryfall.io/normal/front/5/a/5a70e8fa-b71d-441e-b049-dacb09a9a7af.jpg"
-    },
-    {
      "name": "Kitsune Blademaster",
      "img": "https://cards.scryfall.io/normal/front/f/b/fb9d108d-ee19-4b1d-9d4b-b4c4d9b8ad0d.jpg"
     },
@@ -73,6 +69,10 @@
     {
      "name": "Kitsune Palliator",
      "img": "https://cards.scryfall.io/normal/front/e/b/eb981f8b-4f03-4fd2-a255-b10635958bfd.jpg"
+    },
+    {
+     "name": "Kor Spiritdancer",
+     "img": "https://cards.scryfall.io/normal/front/8/c/8ca4e4d4-84b0-4a38-ad48-4a963c977471.jpg"
     },
     {
      "name": "Mothrider Patrol",
@@ -117,6 +117,10 @@
     {
      "name": "Split-Tail Miko",
      "img": "https://cards.scryfall.io/normal/front/0/5/0528fe29-f3c1-4d10-9030-053c3de57b7b.jpg"
+    },
+    {
+     "name": "Sram, Senior Edificer",
+     "img": "https://cards.scryfall.io/normal/front/9/3/93887cc3-888e-479f-9cc2-a0b908e364a5.jpg"
     },
     {
      "name": "Werefox Bodyguard",
@@ -184,8 +188,12 @@
   },
   {
    "name": "Enchantments",
-   "count": 26,
+   "count": 25,
    "cards": [
+    {
+     "name": "All That Glitters",
+     "img": "https://cards.scryfall.io/normal/front/d/9/d9713032-2956-4564-b5f5-2dd16245a4e6.jpg"
+    },
     {
      "name": "Angelic Gift",
      "img": "https://cards.scryfall.io/normal/front/8/4/84d56684-644f-443b-937d-356d6c648644.jpg"
@@ -201,6 +209,10 @@
     {
      "name": "Darksteel Mutation",
      "img": "https://cards.scryfall.io/normal/front/6/e/6e776a1e-266d-4b30-83da-be4721a55ed2.jpg"
+    },
+    {
+     "name": "Ethereal Armor",
+     "img": "https://cards.scryfall.io/normal/front/1/9/19557197-521d-4900-a260-1a21e49113f5.jpg"
     },
     {
      "name": "Feather of Flight",
@@ -223,10 +235,6 @@
      "img": "https://cards.scryfall.io/normal/front/f/6/f6cc0f1f-191a-4141-965f-8d159bf54732.jpg"
     },
     {
-     "name": "Idolized",
-     "img": "https://cards.scryfall.io/normal/front/9/4/9427cdbb-887c-492f-8bab-6002351d1e68.jpg"
-    },
-    {
      "name": "Light of Promise",
      "img": "https://cards.scryfall.io/normal/front/d/5/d5f80411-0a95-4e0a-b7a8-af23ddf385cc.jpg"
     },
@@ -237,10 +245,6 @@
     {
      "name": "On Serra's Wings",
      "img": "https://cards.scryfall.io/normal/front/c/0/c0a57c65-5010-4472-b877-42daf2f15af2.jpg"
-    },
-    {
-     "name": "Ossification",
-     "img": "https://cards.scryfall.io/normal/front/0/d/0da03224-c1af-438f-96c2-b0e41e1070b7.jpg"
     },
     {
      "name": "Pariah",
@@ -285,10 +289,6 @@
     {
      "name": "Twinblade Blessing",
      "img": "https://cards.scryfall.io/normal/front/e/c/ecf01cbe-9fcb-4f35-bc6b-2280620b06ff.jpg"
-    },
-    {
-     "name": "With Great Power . . .",
-     "img": "https://cards.scryfall.io/normal/front/f/7/f717c096-e161-426e-a8d7-c93b117e16b9.jpg"
     }
    ]
   },
@@ -331,20 +331,8 @@
  "total": 100,
  "sideboard": [
   {
-   "name": "Kor Spiritdancer",
-   "img": "https://cards.scryfall.io/normal/front/8/c/8ca4e4d4-84b0-4a38-ad48-4a963c977471.jpg"
-  },
-  {
    "name": "Mesa Enchantress",
    "img": "https://cards.scryfall.io/normal/front/c/4/c4f9e9fc-8b89-40ee-9b20-10e4a23e6333.jpg"
-  },
-  {
-   "name": "Sram, Senior Edificer",
-   "img": "https://cards.scryfall.io/normal/front/9/3/93887cc3-888e-479f-9cc2-a0b908e364a5.jpg"
-  },
-  {
-   "name": "All That Glitters",
-   "img": "https://cards.scryfall.io/normal/front/d/9/d9713032-2956-4564-b5f5-2dd16245a4e6.jpg"
   },
   {
    "name": "Angelic Destiny",
@@ -361,10 +349,6 @@
   {
    "name": "Daybreak Coronet",
    "img": "https://cards.scryfall.io/normal/front/9/8/98bad09a-64f4-4067-9802-f408793d82f7.jpg"
-  },
-  {
-   "name": "Ethereal Armor",
-   "img": "https://cards.scryfall.io/normal/front/1/9/19557197-521d-4900-a260-1a21e49113f5.jpg"
   },
   {
    "name": "Spirit Mantle",
@@ -419,20 +403,8 @@
    "img": "https://cards.scryfall.io/normal/front/f/f/ff6fe6e4-f7b9-4d5b-9f38-f97a2df00e0c.jpg"
   },
   {
-   "name": "Vulpine Harvester",
-   "img": "https://cards.scryfall.io/normal/front/4/2/42ebea93-14ba-4405-84a2-95e51a777ed5.jpg"
-  },
-  {
    "name": "Vulpikeet",
    "img": "https://cards.scryfall.io/normal/front/0/7/07bce816-3d18-4ca1-b88f-7307ec7c345d.jpg"
-  },
-  {
-   "name": "Kitsune Ace",
-   "img": "https://cards.scryfall.io/normal/front/e/f/ef1d446a-8607-45b8-a01f-dad17bab76e7.jpg"
-  },
-  {
-   "name": "Winds of Rath",
-   "img": "https://cards.scryfall.io/normal/front/a/3/a3a619f0-32df-403a-a046-786c42f69ef5.jpg"
   },
   {
    "name": "Swiftfoot Boots",

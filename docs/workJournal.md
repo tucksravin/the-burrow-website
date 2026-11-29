@@ -2,6 +2,18 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 6:17pm PT: copies refreshed after the lists and the box changed
+
+The Commander decks session wrote that the printed lists had changed at the operator's word (cards with clashing art cut, five sleeves changed). Checked against the workspace, then re-ran every export. On the branch `recopy-lists`, not merged.
+
+- **Lists.** Six decks differ. Raccoons: Giggling Skitterspike and Skitterbeam Battalion out of the hundred, Garruk's Uprising and Gruul War Chant in. Foxes: four out (Hotshot Mechanic, Idolized, Ossification, With Great Power . . .), four in from the sideboard (All That Glitters, Ethereal Armor, Kor Spiritdancer, Sram, Senior Edificer), and three more gone from the sideboard. Frogs: Murkfiend Liege out, Seedborn Muse in. Mice: Inventory Management out, Embercleave in. Squirrels: Nested Shambler out, Blood Artist in, two crossover squirrels gone from the sideboard. Cats: Lost Leonin gone from the sideboard. Every hundred still counts to 100. Pictures re-picked; crossover-only pictures fall from 47 to 43.
+- **What the page said about balance was no longer true.** It said seven decks print their all-animal list as measured. Five sleeves have since changed by one to four cards. The front page now says most sleeves are close to a measured list but are not one. On the data page and on each affected deck's page a note says the sleeve's exact list has not been played; only the cats' and the bears' rows are still marked "in the sleeve".
+- **The box.** The order pack changed again: box 02's shell is now walnut, in its own folder, so 31 part files, and the shell sides are 115 mm tall for the hooks. The plans page shows the walnut parts on a darker ground. The instructions and concept sheet are fresh copies.
+- The how-to text and the simulation runs were unchanged.
+- Checked at 390 and 1280 wide: seven pages, no sideways scroll, no errors. `npm run check` and `npm run build` clean.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026: "The games" is "The data"
 
 The operator's word for it. The label in the bar, the page's title and heading, and its address, now `/data`; `/games` redirects. The route folder is `src/routes/data`. Links that said "Every game, with charts" still say so and lead there. Asked before merging; he chose to merge.

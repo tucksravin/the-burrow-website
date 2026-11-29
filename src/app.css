@@ -671,3 +671,6 @@ div.plans-md { padding-block: 0; max-width: 40em; }
 .boxhero > .wrap:not(.hero-grid) { padding-block: 56px 64px; }
 .boxhero > .wrap:not(.hero-grid) .lead { max-width: 30em; }
 @media (max-width: 860px) { .boxhero > .wrap:not(.hero-grid) { padding-block: 36px 44px; } }
+.part.walnut .pic { background: #8a6a4f; }
+.part.walnut .pic svg [stroke] { stroke: #f3e8cf; }
+.sleevenote { margin-top: 28px; max-width: 34em; }

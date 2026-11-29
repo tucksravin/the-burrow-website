@@ -8,8 +8,12 @@
 	const description = 'What a computer found when it played the Burrow’s decks against each other, a few thousand games at a time.';
 	const total = runs.reduce((n, r) => n + r.games, 0);
 	const NOTE = {
-		lift1: 'The first measuring run: every deck on its all-animal list, and the weak ones also on a stronger list, all in one league with the four decks that were later cut.',
-		lift2: 'The second run: the stronger lists that worked in the first, and new ones for the decks still behind. Sixteen lists share the wins here, several of them versions of one deck, so a rate reads lower than it would at a table of eight.'
+		lift1: 'The first measuring run: nine of the twelve decks on their all-animal lists (the computer could not play the frogs, the otters or the circus), the weak ones also on a stronger list, and my own faeries deck for comparison.',
+		lift2: 'The second run: the stronger lists that worked in the first, and new ones for the decks still behind. The birds, the bats and my faeries, none of them in the set, share the table and win more than their share, so the eight’s rates read lower here than they would among themselves. A third of these games also seated two versions of one deck.'
+	};
+	// what a closer read of a run found about one list, from the operator's records
+	const LIFT_NOTE = {
+		'lift2:mice-swords': 'A closer read found most of this came from beating the plain mice at the same table; against other decks the gain was 2 points, not shown.'
 	};
 	const day = (d) => (d ? new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '');
 	// each list beside the list it was made from, in the same run
@@ -39,7 +43,7 @@
 			table. This is everything it found, as it stands.
 		</p>
 		<p class="status">
-			The computer is a clumsy player. It blocks rarely, picks on whoever is weakest, and could not pilot the frogs or
+			The computer is a clumsy player. It blocks rarely, picks on whoever is weakest, and could not play the frogs or
 			the otters at all. Read the numbers as a guide; real games with real people are the test.
 		</p>
 	</div>
@@ -52,13 +56,14 @@
 		<ul class="three">
 			<li><h3>25% is even</h3><p>Four decks at a table, so an even deck wins one game in four. The rule down each chart marks it.</p></li>
 			<li><h3>The line is the honest part</h3><p>Each dot is what happened. The line through it is the range the true rate plausibly lies in. Where two lines overlap, the games cannot tell those lists apart.</p></li>
-			<li><h3>A list, not a deck</h3><p>Most decks were played in more than one version: all its animal, and a stronger list built from its sideboard. Each has its own row.</p></li>
+			<li><h3>A list, not a deck</h3><p>Most decks were played in more than one version: an all-animal list, and a stronger list built from its sideboard. Each has its own row. A list with a nickname, such as “full” or “swords”, is a later try at a stronger one.</p></li>
 		</ul>
 		{#if unmeasured.length}
 			<p class="aside sleevenote">
 				Sleeves change after a run. A few cards have been swapped since these games in
 				{unmeasured.slice(0, -1).join(', ')}{unmeasured.length > 1 ? ' and ' : ''}{unmeasured.at(-1)}, so no row below
-				is exactly the list that prints for them; the nearest rows still show roughly where each stands.
+				is exactly the list that prints for them. What prints is each deck’s all-animal list with one to four cards
+				changed, so the all-animal row is the nearest guide.
 			</p>
 		{/if}
 		<div class="prose statnote">
@@ -95,11 +100,11 @@
 					{#each lifts(run) as { r, b }}
 						{@const l = label(r)}
 						{@const c = change(r, b)}
-						{@const sign = (n) => (n > 0 ? `+${n}` : `${n}`)}
+						{@const sign = (n) => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0')}
 						<li>
 							<b>{l.name}</b> <span class="q">{l.variant}, against {label(b).variant === l.variant ? 'the same' : label(b).variant}</span>
 							<span class="what">
-								{pct(b.rate)} to {pct(r.rate)}: {sign(c.points)} points ± {points(c.se)} (standard error), good to {sign(c.lo)} to {sign(c.hi)}, {pText(c.p)}. {c.verdict}
+								{pct(b.rate)} to {pct(r.rate)}: {sign(c.points)} {Math.abs(c.points) === 1 ? 'point' : 'points'} ± {points(c.se)} (standard error), good to {sign(c.lo)} to {sign(c.hi)}, {pText(c.p)}. {c.verdict}{LIFT_NOTE[`${run.name}:${r.list}`] ? ' ' + LIFT_NOTE[`${run.name}:${r.list}`] : ''}
 							</span>
 						</li>
 					{/each}

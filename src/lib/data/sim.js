@@ -75,13 +75,14 @@ function twoTail(z) {
 }
 
 /** A p-value as people write it. */
-export const pText = (p) => (p < 0.001 ? 'p < 0.001' : `p = ${p < 0.01 ? p.toFixed(3) : p.toFixed(2)}`);
+export const pText = (p) => (p < 0.001 ? 'p < 0.001' : `p = ${p < 0.1 ? p.toFixed(3) : p.toFixed(2)}`);
 /** A fraction as points, to one decimal: 0.021 is "2.1". */
 export const points = (x) => (x * 100).toFixed(1);
 
 /**
  * One list beside the list it was made from, in the same run: the change in win rate in points, its standard error,
  * the range it is good to (95%), and the p-value of a two-proportion z-test that the two rates are the same.
+ * The verdict uses one bar, p below 0.05, in either direction.
  * The sim's own lift report reads the runs the same way.
  */
 export function change(row, base) {
@@ -92,5 +93,5 @@ export function change(row, base) {
 	const p = sp ? twoTail(d / sp) : 1;
 	const lo = Math.round((d - 1.96 * s) * 100);
 	const hi = Math.round((d + 1.96 * s) * 100);
-	return { points: Math.round(d * 100), se: s, p, lo, hi, verdict: lo > 0 ? 'It helped.' : hi < 0 ? 'It made things worse.' : 'Not shown either way.' };
+	return { points: Math.round(d * 100), se: s, p, lo, hi, verdict: p >= 0.05 ? 'Not shown either way.' : d > 0 ? 'It helped.' : 'It made things worse.' };
 }

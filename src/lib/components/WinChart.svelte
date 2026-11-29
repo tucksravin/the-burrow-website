@@ -26,7 +26,7 @@
 		<div
 			class="wrow {kind}"
 			role="group"
-			aria-label="{l.name}, {l.variant}: {pct(row.rate)}"
+			aria-label="{l.name}, {l.variant}{inSleeve(row) ? ', in the sleeve' : kind === 'cut' ? ', cut' : ''}: {pct(row.rate)}"
 			class:sleeve={inSleeve(row)}
 			tabindex="0"
 			onmouseenter={() => (tip = row.list)}

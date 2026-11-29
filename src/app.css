@@ -644,7 +644,7 @@ details.more > p:first-of-type { margin-top: 8px; }
 .part.clear .pic { background: #e9eee9; }
 .part .pic svg { display: block; max-height: 100%; height: auto; overflow: visible; }
 .part .pic svg [stroke] { stroke: #3a2416; stroke-width: 1.1px; vector-effect: non-scaling-stroke; }
-.part .pic svg [fill="#000000"] { fill: var(--ember); }
+.part .pic svg [fill]:not([fill="none"]) { fill: var(--ember); }
 .part figcaption { margin: 0; padding: 10px 12px 12px 12px; font-style: normal; display: grid; gap: 2px; border-top: 1px solid rgba(92, 63, 44, 0.3); }
 .part figcaption b { font-family: var(--display); font-weight: 400; font-size: 18px; line-height: 1.2; color: var(--ink); font-variation-settings: "SOFT" 100, "WONK" 1; }
 .part figcaption b::first-letter { text-transform: uppercase; }

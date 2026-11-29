@@ -13,7 +13,21 @@
 	const intro = order.slice(order.indexOf('\n') + 1, order.indexOf('## The files')).trim();
 	const files = order.slice(order.indexOf('## The files'), order.indexOf('### ')).replace('## The files', '').trim();
 	const rest = order.slice(order.indexOf('## Where and in what'));
-	const html = (md) => marked.parse(md.replaceAll("'", '’'), { gfm: true });
+	// The instructions are the bench's own text. Three things are changed for a reader here, and nothing else: the note
+	// to whoever maintains the file is dropped; "the operator" is the one speaking, so it becomes "I"; and sizes are
+	// written with a multiplication sign.
+	const forReaders = (md) =>
+		md
+			.replace(/ Made by `doc-src\/order\.py`; do not edit by hand\./, '')
+			.replace(/which the operator has said is fine \(([^)]*)\)/g, 'which I am happy with')
+			.replace(/the operator['’]s pick/g, 'my pick')
+			.replace(/(?<=\d(?: mm)?) x (?=\d)/g, ' × ');
+	const html = (md) => marked
+			.parse(forReaders(md), { gfm: true })
+			.replace(/(?<=[\p{L}\p{N}.,!?])&#39;/gu, '’')
+			.replace(/&#39;/g, '‘')
+			.replace(/(?<=[\p{L}\p{N}.,!?)])&quot;/gu, '”')
+			.replace(/&quot;/g, '“');
 	const sections = rest
 		.split(/\n(?=## )/)
 		.map((chunk) => ({ title: chunk.match(/^## (.*)/)[1], id: chunk.match(/^## (.*)/)[1].toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, ''), body: html(chunk.replace(/^## .*\n/, '')) }));
@@ -54,8 +68,7 @@
 		<h2>{parts.length} files, {total} pieces</h2>
 		<div class="prose plans-md">{@html html(intro)}{@html html(files)}</div>
 		<p class="sub">
-			Drawn here at one scale, so a small part looks small. Thin lines are cuts; solid shapes are engraved. Each part
-			has its file to cut from (SVG) and the same outline as DXF.
+			Drawn here at one scale, so a small part looks small. Thin lines are cuts; solid shapes are engraved.
 		</p>
 		{#each materials as material}
 			<h3 class="mat">{material}</h3>
@@ -68,10 +81,10 @@
 						</div>
 						<figcaption>
 							<b>{part.name}</b>
-							<span>{part.count} × · {part.size} mm{part.engraved ? ' · engraved' : ''}</span>
+							<span>× {part.count} · {part.size.replaceAll(' x ', ' × ')} mm{part.engraved ? ' · engraved' : ''}</span>
 							<span class="get">
 								<a href="/box/parts/{part.folder}/{part.stem}.svg" download>SVG</a>
-								<a href="/box/parts/{part.folder}/{part.stem}.dxf" download>DXF</a>
+								{#if part.dxf}<a href={part.dxf} download>DXF</a>{/if}
 							</span>
 						</figcaption>
 					</figure>
@@ -86,7 +99,8 @@
 		<p class="eyebrow">The instructions</p>
 		<h2>As written for the build</h2>
 		<p class="sub">
-			These are the working notes, copied whole. “I” is whoever drew the box; “you” is whoever is cutting it.
+			These are the working notes, copied whole. “I” is whoever drew the box; “you” is whoever is cutting it. The shopping list names where each thing was first
+			found; the magnets and paint have since been bought, some from other sellers.
 		</p>
 		<ul class="jump">
 			{#each sections as s}<li><a href="#{s.id}">{s.title}</a></li>{/each}

@@ -1,33 +1,33 @@
 # Test boxes 01 and 02: what to order, what to buy, how to put them together
 
-Two standard deck boxes, each 89.2 x 155.2 x 114.2 mm to the top of the lid, with four hooks standing 0.8 mm above that. They are the same but for two parts: box 01 has the Incidental Fox mark on its lid and box 02 a helmet face in the same brush, and each has its own number under its base. The files with `box-01` or `box-02` in the name are those parts; the build steps below are for one box, done twice. Made by `doc-src/order.py`; do not edit by hand.
+Two standard deck boxes, each 89.2 x 155.2 x 114.2 mm to the top of the lid, with four hooks standing 0.8 mm above that. They are the same shapes throughout. Box 01 is birch all through, with the Incidental Fox mark on its lid; box 02 has a walnut shell and a helmet face in the same brush on its lid; each has its own number under its base. Every file that belongs to one box only has `box01` or `box-01`, `box02` or `box-02` in its name; the build steps below are for one box, done twice. Made by `doc-src/order.py`; do not edit by hand.
 
 Nothing here has been cut. Every fit is from the drawings.
 
 ## The files
 
-Every part is one file, as SVG and as DXF, in millimetres at full size. Cut lines are blue hairlines; engraving is solid black fill. That is Ponoko's convention; its upload tool asks you to confirm what each colour means.
+Every part is one SVG file in `parts/`, in millimetres at full size. Cut lines are blue hairlines; engraving is solid grey fill. That is what Ponoko's help page recommends; its upload tool asks you to confirm what each colour means. The table's counts include the spares listed under the notes.
 
 
 ### Outside wood for box 01, in birch (the shell and outer base)
 
 | File | How many | Size, mm | Engraved |
 | --- | --- | --- | --- |
-| `parts/dark/01-outer-base-engraved` | 1 | 155.2 x 89.2 | yes |
-| `parts/dark/02-shell-side-left` | 1 | 155.2 x 115 |  |
-| `parts/dark/03-shell-side-right` | 1 | 155.2 x 115 |  |
-| `parts/dark/04-shell-front` | 1 | 89.2 x 111 |  |
-| `parts/dark/05-shell-back` | 1 | 89.2 x 111 |  |
+| `parts/dark/box01-birch-01-outer-base-engraved` | 1 | 155.2 x 89.2 | yes |
+| `parts/dark/box01-birch-02-shell-side-left` | 1 | 155.2 x 115 |  |
+| `parts/dark/box01-birch-03-shell-side-right` | 1 | 155.2 x 115 |  |
+| `parts/dark/box01-birch-04-shell-front` | 1 | 89.2 x 111 |  |
+| `parts/dark/box01-birch-05-shell-back` | 1 | 89.2 x 111 |  |
 
 ### Outside wood for box 02, in walnut (the shell and outer base)
 
 | File | How many | Size, mm | Engraved |
 | --- | --- | --- | --- |
-| `parts/walnut/01-outer-base-engraved` | 1 | 155.2 x 89.2 | yes |
-| `parts/walnut/02-shell-side-left` | 1 | 155.2 x 115 |  |
-| `parts/walnut/03-shell-side-right` | 1 | 155.2 x 115 |  |
-| `parts/walnut/04-shell-front` | 1 | 89.2 x 111 |  |
-| `parts/walnut/05-shell-back` | 1 | 89.2 x 111 |  |
+| `parts/walnut/box02-walnut-01-outer-base-engraved` | 1 | 155.2 x 89.2 | yes |
+| `parts/walnut/box02-walnut-02-shell-side-left` | 1 | 155.2 x 115 |  |
+| `parts/walnut/box02-walnut-03-shell-side-right` | 1 | 155.2 x 115 |  |
+| `parts/walnut/box02-walnut-04-shell-front` | 1 | 89.2 x 111 |  |
+| `parts/walnut/box02-walnut-05-shell-back` | 1 | 89.2 x 111 |  |
 
 ### Pale wood (liner, middle layer, bases, lid, dividers, slides)
 
@@ -37,11 +37,11 @@ Every part is one file, as SVG and as DXF, in millimetres at full size. Cut line
 | `parts/light/02-inner-base-engraved` | 2 | 135.4 x 69.4 | yes |
 | `parts/light/03-middle-side-left` | 2 | 148.4 x 98.2 |  |
 | `parts/light/04-middle-side-right` | 2 | 109.3 x 98.2 |  |
-| `parts/light/05-dice-gate` | 2 | 38.7 x 98.2 |  |
-| `parts/light/06-middle-front` | 2 | 76 x 98.2 |  |
+| `parts/light/05-dice-gate` | 3 | 38.7 x 98.2 |  |
+| `parts/light/06-middle-front` | 3 | 76 x 98.2 |  |
 | `parts/light/07-middle-back` | 2 | 76 x 98.2 |  |
-| `parts/light/08-liner-side-left` | 2 | 142 x 98.2 |  |
-| `parts/light/09-liner-side-right` | 2 | 142 x 98.2 |  |
+| `parts/light/08-liner-side-left` | 3 | 142 x 98.2 |  |
+| `parts/light/09-liner-side-right` | 3 | 142 x 98.2 |  |
 | `parts/light/10-liner-front` | 2 | 69.4 x 98.2 |  |
 | `parts/light/11-liner-back` | 2 | 69.4 x 98.2 |  |
 | `parts/light/12-lid-face-engraved-box-01` | 1 | 144.2 x 82.2 | yes |
@@ -49,16 +49,17 @@ Every part is one file, as SVG and as DXF, in millimetres at full size. Cut line
 | `parts/light/14-lid-middle` | 2 | 144.2 x 88.2 |  |
 | `parts/light/15-divider` | 2 | 75.4 x 94 |  |
 | `parts/light/16-dice-divider` | 2 | 72.4 x 97.7 |  |
-| `parts/light/17-card-follower` | 2 | 75.4 x 96.5 |  |
+| `parts/light/17-card-follower` | 4 | 75.4 x 96.5 |  |
 | `parts/light/18-dice-ramp-engraved` | 2 | 78.5 x 32 | yes |
-| `parts/light/19-pip-slide-solid` | 14 | 11.9 x 7.7 |  |
+| `parts/light/19-pip-slide-solid` | 18 | 11.9 x 7.7 |  |
 | `parts/light/20-lid-face-engraved-box-02` | 1 | 144.2 x 82.2 | yes |
 
 ### Clear acrylic (the pane)
 
 | File | How many | Size, mm | Engraved |
 | --- | --- | --- | --- |
-| `parts/clear/01-pane` | 2 | 67.4 x 93 |  |
+| `parts/clear/01-pane` | 3 | 67.4 x 93 |  |
+| `parts/clear/02-dice-gate-clear` | 2 | 38.7 x 98.2 |  |
 
 ## Where and in what
 
@@ -71,17 +72,19 @@ Drawn for **Ponoko** (ponoko.com), the one service I found that lists thin birch
 | Outside wood, box 02 | Walnut Hardwood, 3.20 mm | the folder `parts/walnut`: the same five shapes, with box 02's number under the base |
 | The pane | Clear Acrylic, 2.00 mm | in front of the commander |
 
-- Box 01 is birch all through. Box 02 has a walnut shell and outer base over the same pale inside. Ponoko's walnut page lists 3.20 mm but also gives a range of 2.9 to 3.5 mm, and its birch page 2.8 to 3.5, with no tolerance for either. The joints are drawn for 3.2 mm. If a sheet comes thick, the pale parts of that box are sanded to fit, which the operator has said is fine (28 November 2026).
-- Upload every SVG and set the quantity shown. The DXF files hold the cut lines only, with no engraving; they are for a laser whose software wants DXF, not for this order. Ponoko lays the parts out on the sheet itself.
-- Ponoko shows the price and the delivery date only at checkout. I have no quote. Its pages say there is no minimum order.
+- Box 01 is birch all through. Box 02 has a walnut shell and outer base over the same pale inside. Ponoko's walnut page lists 3.20 mm but also gives a range of 2.9 to 3.5 mm, and its birch page 2.8 to 3.5, with no tolerance for either. The joints are drawn for 3.2 mm. What matters is the pale sheet: at 3.3 mm it still fits, and above that the ends of the liners and floor and the tops of the lid's ears need sanding, which the operator has said is fine (28 November 2026). The walnut's thickness does not change the inside of the shell, which the finger joints set; thick walnut only stands a little proud outside.
+- Upload the SVG files in `parts/` and nothing else, and set the quantity shown for each. The folder `dxf-not-for-ponoko/` holds the same cut lines as DXF with no engraving, for a laser whose software wants DXF; do not upload it.
+- The files in `parts/dark` (names starting `box01-birch`) go in birch and those in `parts/walnut` (names starting `box02-walnut`) in walnut. Four of the five shapes are the same in both, so go by the name.
+- If the order form offers a finish or protective covering for the acrylic, take the papered or filmed one: step 9 peels it off. Ponoko lays the parts out on the sheet itself.
+- Ponoko shows the price and the delivery date only at checkout. I have no quote. Its pages say there is no minimum quantity and no setup fee, but also "from $50", so expect a floor on the order's value.
 - Ponoko's limits, as its pages gave them on 28 November 2026, and how the files meet them:
    - No part under 6 mm. The smallest here is the colour slide, about 12 x 8 mm, with one 3 mm hole.
-   - No feature under 1 mm in birch and acrylic, and 3 mm in walnut. The narrowest wood in the walnut files is a hook on a shell side, 3.6 mm deep and 3.3 at its tip as drawn; the cut takes about 0.2 mm off each figure.
+   - No feature under 1 mm in birch and acrylic, and 3 mm in walnut. The narrowest wood in the walnut files is 3.3 mm as drawn: the tip of each hook on the shell sides (3.6 mm deep behind the tip), and the wood between each magnet hole and the window or the base joint on the front and back. The cut takes about 0.2 mm off those.
    - 1 mm between cuts. The tightest gap is 1.4 mm as drawn, about 0.2 mm less once cut; a script measures it in every file.
    - Under 3000 points a file, no text left as type, no doubled lines, one part a file. All text is outlines.
-   - Engraved detail no finer than 1 mm. The small text is set bold and fattened so that all but the corners of the letters are 1 mm or wider. The d20's lines are 0.8 mm. The lid drawings are brush strokes that end in points, so their tips are finer than 1 mm and cannot be otherwise; Ponoko's help pages call this figure a recommended minimum, below which engraving is less crisp.
-   - Colours are assigned at upload: set the blue line to cut and the black fill to area engraving. Ponoko's pages suggest grey or black for that fill; either works once assigned.
-   - Ponoko's acrylic page lists 2.00 mm but also states a minimum thickness of 2.49 mm. Check that 2.00 mm can be picked before paying.
+   - Engraved detail no finer than 1 mm. The small text is set bold and fattened so that all but the corners of the letters are 1 mm or wider. The d20's lines are 1 mm. The lid drawings are brush strokes that end in points, so their tips are finer than 1 mm and cannot be otherwise; Ponoko's help pages call this figure a recommended minimum, below which engraving is less crisp.
+   - Colours are assigned at upload: set the blue line to cut and the grey fill to area engraving, which is the pairing Ponoko's help page recommends.
+   - Ponoko's acrylic page lists 2.00 mm but also states a minimum thickness of 2.49 mm. Check that 2.00 mm can be picked before paying. If it cannot, 2.5 mm still leaves room for the sleeved card in the pocket; 3 mm does not.
 
 ## Notes for the order
 
@@ -94,10 +97,14 @@ Drawn for **Ponoko** (ponoko.com), the one service I found that lists thin birch
 - The rods now stand in the top of the dice divider, not the back wall, and the dice divider is the full height of the box.
 - The middle bay has a card follower: a second, movable divider that takes up the slack behind a short stack of sideboard and token cards, in steps of 7 mm.
 - Six files are engraved; everything else is cut only. Engraving is charged by machine time, so each of these adds to the price; the lid drawings are the largest.
-   - Two lid faces: box 01's has the mark, 54.7 x 50 mm, and box 02's the helmet face, about 40 x 50 mm, in the same place and the same way up.
+   - Two lid faces: box 01's has the mark, 54.7 x 50 mm, and box 02's the helmet face, about 34 x 46 mm, in the same place and the same way up.
    - Two outer bases, one in each outside wood, each with two lines of text on the face that will be the bottom: the maker's name, and the box's number and date.
    - The inner base, the floor, has the bay names: deck, and side + tokens. That face goes up, with the names along the right-hand edge; they read from the box's right-hand side, like the mark on the lid.
    - The dice ramp has a d20, about 17 mm tall, on the face that goes up.
+- **Spares in the counts:** one extra each of the liner side left, the liner side right, the middle front, the dice gate and the pane, and four extra colour slides (14 for the boxes, 4 more). These are the parts that snap, scratch, get sanded too thin or get lost.
+- **Two things to try, also in the counts.** A design review suggested them as ways to make later boxes quicker to build; each costs one small part a box.
+   - A dice gate in the 2 mm clear acrylic (`dice gate clear`, one a box). It is thinner than its channel, so it needs no sanding or wax, and wood glue does not stick to it. It will rattle about a millimetre and the dice show through it. Try it in place of the wooden gate and keep whichever is better.
+   - A second card follower a box. Try one in the loose divider's place, in the middle pair of slots: its short ear sits in the top of the slot. If it stays put when cards are pulled and when the box is shaken with the lid off, later boxes can drop the loose divider and its long slots, and with them the thin finger of wood between two slots.
 - Each lid has one engraved face and one plain one. The other is the same outline, plain. The two go on the same way up as each other: laid one on the other as they were cut, their windows line up. With one turned over on the other they do not.
 - The mark lies along the lid, its top toward the box's left side, so it reads upright from the right-hand long side. That is the way the lid drawings lie. Say if you want it turned to read from the front.
 - The same files open in Inkscape, which is what the Central Library's Octavia Lab asks for, if you cut there instead.
@@ -130,7 +137,7 @@ Drawn for **Ponoko** (ponoko.com), the one service I found that lists thin birch
 This order is reasoned from the drawings, not tried. Dry-fit every step before glue.
 
 1. **Check the delivery.** Count the parts against the lists above. Measure the sheet with calipers.
-   - The pale parts that sit between two others are drawn 0.2 mm short at each end, and the innermost ones 0.3 mm. By the drawings, sheet of exactly 3.3 mm still goes together, with nothing to spare, and only if the cut takes its 0.1 mm off each edge.
+   - The pale parts that sit between two others are drawn 0.2 mm short at each end, and the innermost ones 0.3 mm. By the drawings, pale sheet of exactly 3.3 mm still goes together: the walls with about 0.2 mm to spare, the lid's ears under the hooks with 0.1 to 0.3 mm depending on how much the cut takes off.
    - If the sheet is anywhere near 3.3 mm, expect to sand the ends of the liner front, the liner back and the inner base first, then the middle front, the middle back, the long walls and the two short ends of the dice ramp. Try each in its place before glue.
 2. **Dry-fit the shell.** The five outside parts go together by their fingers with no glue: the outer base, two sides, front (with the window) and back. The outer base has two lines of text on one face: that face goes down, on the outside. One side has an opening near one corner: it goes on the right, as seen from the front, with the opening at the back and the bottom. Each side has two hooks standing on its top edge, each beside a notch: on both sides the hook goes toward the front of the box and the notch toward the back. The left side fits either way round by its fingers, so check it against the right one. While they are fitted, pencil OUT and FRONT on the outside face of each long side. The base's fingers fit both ways round, so mark its front now: the two magnet holes are 80 and 120 mm from the front.
 3. **Make the setting stick.** First find a magnet's north face with a phone's compass: held level beside the phone, the north face pushes the compass's north end away. Glue that magnet in the end of a stick with its north face showing, and mark the stick N. Pick up every magnet with this stick from now on, so they all go in the same way.
@@ -172,7 +179,7 @@ This order is reasoned from the drawings, not tried. Dry-fit every step before g
    - The dice divider is the divider with one ear and a slanted slot. Its ear is on the left and the low end of its slot on the right, seen from the front.
    - The dice ramp is the plate with a long ear on each long edge and a d20 engraved on one face; that face goes up. Dry, put one ear in the slot in the back pair and the other in the slot in the dice divider, so the divider and the back pair stand parallel, about 29 mm apart, with the ramp sloping between them. Centre the ramp between them. Hold the three together with two strips of masking tape across their tops. The tape is only for carrying them into the box and comes off once the glue has cured; nothing but wood, glue and magnets stays in the box.
    - Lower them into the box together, still dry: the back pair down against the back wall between the long walls, the dice divider's ear down the last slot in the liner side left, its tab into the last slot in the floor. The ramp should slope about 30 degrees down to the opening on the right, and the gate should still slide.
-   - Weight, if you want it. Lift the three out. The space under the ramp is closed for good once they are glued, so the ballast goes in now. Snap 1/4 oz steel stick-on wheel weights into single segments and stick them to the floor of the dice bay and to each other: stacked high on the left, where the underside of the ramp is about 42 mm up, and none on the right, where it is only 2 mm up. Keep them 2 mm clear of the walls and of where the dice divider and the back wall stand. I expect 20 to 28 segments to fit, 140 to 200 g. Lower the three in again, dry, and take out any segment the ramp or a wall touches: the ramp must sit as it did without them. Put a dab of epoxy over the stack, since foam tape creeps with the years.
+   - Weight, if you want it. Lift the three out. The space under the ramp is closed for good once they are glued, so the ballast goes in now. Snap 1/4 oz steel stick-on wheel weights into single segments and stick them to the floor of the dice bay and to each other: stacked high on the left, where the underside of the ramp is about 42 mm up, and none on the right, where it is only about 3 mm up. Keep them 2 mm clear of the walls and of where the dice divider and the back wall stand. I expect 20 to 28 segments to fit, 140 to 200 g. Lower the three in again, dry, and take out any segment the ramp or a wall touches: the ramp must sit as it did without them. Put a dab of epoxy over the stack, since foam tape creeps with the years.
    - Lift them out, take the tape off, and glue. On the back pair: the bottom edge, the back face of the middle back, the whole left end, and on the right end only the liner back's end, not the middle back's, which the gate slides against. On the ramp: its two ears. On the dice divider: its ear and its tab, and nothing on its right-hand edge, which is beside the dice opening. Tape them together again as before and lower them in. Keep glue off the gate and check it still slides. Rub wax on the ramp's top face when the glue has cured.
 12. **Rods.**
    - Dry first. Stand two rod magnets in each of the two notches in the top of the dice divider: north up in the left notch, south up in the right, seen from the front. A rod on the stick goes in north first, which is right for the right-hand notch. For the left, take each rod off the stick and put in first the end that was on the stick. Tape across both faces of each notch and over the top, one layer of thin tape pressed flat: the lid clears the rods by only a few tenths of a millimetre, so the rods cannot jump up or turn over. Seat the lid on both faces, windows toward the front each time: turn it over sideways, not end over end. Each time, lower it with its ears in the back of the four notches in the rim and slide it forward as far as it goes; the magnets are over the rods only there. It should pull forward and down each time. If it pushes away on one side, turn that pair of rods over. Mark the top of each rod.
@@ -188,7 +195,7 @@ Then try the things these boxes exist to test: does the stick move one slide at 
 
 A review of these files found them. None stops the build; each is something to watch on the real thing.
 
-- **The finger between two slots.** Each liner side has a strip about 3.5 x 50 mm between the slots at 66 and 73 mm. It may snap in handling before the wall is glued up.
+- **The finger between two slots.** Each liner side has a strip about 3.5 x 50 mm between two of its slots. It may snap in handling before the wall is glued up.
 - **The legs of the middle front.** About 3.8 mm wide after cutting, until the part is glued in.
 - **The dice gate and ramp.** Untried. The gate runs between the shell and the liner side, which are one sheet apart, so it only slides once it is sanded thinner; glue or swollen wood would stick it. It has no stop: it lifts right out, and it has to be held up while the dice run. The ramp is 30 degrees, which I expect to move dice on waxed wood but have not tried. In the doorway they cross 3.2 mm of liner, then the gate's empty channel, a gap 3.2 mm wide and about 8 mm deep, then 3.2 mm of shell; the last die or two may stop there and want a nudge. The bay is 29.2 mm front to back and the opening 28.4 mm wide and 34 tall. A die is still on the slope as it goes under the top of the opening, so the room that counts is 28.6 mm, measured square to the ramp. A 22 mm d20 is about 27.7 mm from point to point, so it has under 1 mm to spare in all, each way; a 20 mm one has more. The gate has to be lifted about 42 mm, by the finger hole near its top. The ramp is held by about 1 mm of ear in each slot.
 - **The liner side right.** Behind the middle side it is held only by its bottom edge, the back wall and the floor, and it has a post about 3.5 mm wide behind the opening.
@@ -196,6 +203,7 @@ A review of these files found them. None stops the build; each is something to w
 - **The catch.** Untried. Each hook is a finger of the shell about 3.5 mm long and 3.6 mm deep reaching over a notch, standing 0.8 mm above the lid. Upside down, the front hook on each side carries nearly all the weight of the deck, and a drop could snap one. The lid has about half a millimetre of rattle under the hooks on sheet of 3.2 mm, and over a millimetre if the sheet is 3.0. What stops it sliding back is the magnets and friction, not a positive stop: shaken hard with the back down, it may work loose. Shaken front down it only locks harder.
 - **The rods' seat.** The rods sit in notches open on both faces of the dice divider and are held by epoxy alone.
 - **The small text.** Under the base and on the floor it is now bold, with strokes about 1 mm wide, to meet Ponoko's figure. The openings inside letters such as e and a are under 1 mm and may fill in; the smallest is about 0.6 mm across.
-- **Sheet thickness.** The fit has nothing to spare above 3.3 mm, and that figure rests on the 0.2 mm kerf Ponoko quotes, not on a measured cut. Box 02's walnut may come anywhere from 2.9 to 3.5 mm by Ponoko's page. Thick walnut makes the inside of the shell smaller and lifts the ledge, so the pale walls, the bases and the tops of the lid's ears would need sanding; thin walnut leaves the finger joints proud and a little slack round the pale parts.
+- **Sheet thickness.** The pale sheet is what the fit depends on. Across the box and along it there is 0.6 mm to spare at 3.2 mm, 0.2 at 3.3 and none by 3.4; the gap between the lid's ears and the hooks is about 0.5 mm at 3.2, 0.2 at 3.3 and gone by 3.4. Ponoko's birch page allows up to 3.5 mm. If the pale sheet comes thick, sand the ends of the liners and the floor and the tops of the lid's ears.
+- **Walnut thickness, box 02.** Ponoko's page allows 2.9 to 3.5 mm. It does not change the inside of the shell. Thick walnut leaves the finger ends a few tenths below the faces beside them. Thin walnut leaves them proud, and the outer base can then sit anywhere in a 0.3 mm range: glue it pushed up against the tops of its notches, not flush with the bottom, or the lid's catch gains that much rattle. At 2.9 mm the 3 mm magnets in the right side, the back and the base stand 0.1 mm proud inside; ease the parts that sit against them rather than the magnets.
 - **Walnut is not plywood.** It is solid wood: it can cup, and a hook or a finger cut across the grain is weaker than in birch plywood. Ponoko's page says it cannot promise the sheet is flat.
 

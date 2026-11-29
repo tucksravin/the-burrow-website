@@ -117,7 +117,7 @@
 							{#each rows as row}
 								<li class:prints={inSleeve(row)}>
 									<b>{pct(row.rate)}</b>
-									<span>{label(row).variant}{inSleeve(row) ? ', the one in the sleeve' : ''}<br />± {points(se(row))}, good to {pct(row.lo)}–{pct(row.hi)}<br />{pText(pEven(row))} against even</span>
+									<span>{label(row).variant}{inSleeve(row) ? ', the one in the sleeve' : ''}<br />± {points(se(row))} points, likely {pct(row.lo)}–{pct(row.hi)}<br />{pText(pEven(row))} against even</span>
 								</li>
 							{/each}
 							<li><b>25%</b><span>an even table of four</span></li>
@@ -125,19 +125,19 @@
 					{/each}
 					{#if !deck.cut && !sleeveMeasured(deck.key)}
 						<p>
-							<b>The list in the sleeve is none of these.</b> A few of its cards were changed after these games, so
-							what prints is close to a list above but has not itself been played by the computer.
+							<b>The list in the sleeve is none of these.</b> What prints is the all-animal list with a few cards changed
+							since these games, so the all-animal figure is the nearest guide. The stronger list is a different build.
 						</p>
 					{/if}
 					<p class="aside">
 						Games played by a computer, which blocks rarely and picks on whoever is weakest. Each run had other lists in
 						it, so compare a deck with itself, not one run with another.
-						<a href="/data">All the data, with charts.</a>
+						<a href="/data#read">How to read these numbers</a>, and <a href="/data">all the data, with charts.</a>
 					</p>
 				{:else}
-					<p class="big">No result. The computer could not pilot this deck, so it has no numbers at all.</p>
+					<p class="big">No numbers yet. The computer could not play this deck in its first two runs.</p>
 					<p class="aside">
-						It will be judged by real games with real people. <a href="/data">How the rest of the set did.</a>
+						A league that includes it is being set up, and real games with real people are the real test. <a href="/data">How the rest of the set did.</a>
 					</p>
 				{/if}
 			</div>
@@ -170,7 +170,7 @@
 		<h2>{deck.cut ? 'The list it had' : 'The full list'}</h2>
 		<p class="sub">
 			{#if deck.cut}
-				The hundred cards as they stood when the deck was cut: its all-animal list.
+				The hundred cards as they stood when the deck was cut.
 			{:else}
 				The hundred cards that go in the sleeves, as they will be printed.
 			{/if}
@@ -181,7 +181,7 @@
 	</section>
 
 	<nav class="wrap turn" aria-label="Other decks">
-		<a href="/decks/{before.slug}"><span>Before</span>{before.name}</a>
+		<a href="/decks/{before.slug}"><span>Previous</span>{before.name}</a>
 		<a href="/#decks"><span>All of them</span>The decks</a>
 		<a href="/decks/{after.slug}"><span>Next</span>{after.name}</a>
 	</nav>

@@ -4,6 +4,7 @@
 	// a switch turns the whole list into pictures. The choice is remembered in this browser.
 	import { onMount } from 'svelte';
 	import { openGallery } from '#lib/gallery.svelte.js';
+	import { curly } from '#lib/data/decks.js';
 
 	let { deck, list, pictures = true } = $props();
 
@@ -47,7 +48,7 @@
 		shown = { img: card.img, name: card.name, left, top, width };
 	}
 	// card names as the reader sees them: a curly apostrophe. The copied list keeps the plain one.
-	const pretty = (name) => name.replaceAll("'", '’');
+	const pretty = (name) => curly(name);
 	const over = (card) => (event) => {
 		if (!pinned) place(card, event.clientX, event.clientY);
 	};
@@ -168,7 +169,7 @@
 		{#if list.tokens.length}
 			<ul class="tokens">
 				{#each list.tokens as token}
-					<li><b>{pretty(token.name)}</b> <span class="q">× {token.copies}</span><span class="what">{token.what}</span></li>
+					<li><b>{pretty(token.name)}</b> <span class="q">× {token.copies}</span><span class="what">{curly(token.what.replaceAll('.; ', '. '))}</span></li>
 				{/each}
 			</ul>
 		{:else}

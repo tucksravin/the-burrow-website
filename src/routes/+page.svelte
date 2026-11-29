@@ -1,5 +1,6 @@
 <script>
 	import { decks, cutDecks, deck } from '#lib/data/decks.js';
+	import { runs } from '#lib/data/sim.js';
 	import Deck from '#lib/components/Deck.svelte';
 	import Lid from '#lib/components/Lid.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
@@ -19,10 +20,12 @@
 		['glossary-a', 'Glossary card, front: game words and the commander rules', 'Glossary: game words'],
 		['glossary-b', 'Glossary card, back: keywords', 'Glossary: keywords']
 	];
+	// how many games the computer has played in all, to the nearest hundred below, so the sentence stays true as runs are added
+	const played = (Math.floor(runs.reduce((n, r) => n + r.games, 0) / 100) * 100).toLocaleString('en-GB');
 	const words = [
-		['Commander', 'The way of playing Magic these decks are built for. Also the creature that leads your deck: it waits beside the table and you can always play it.'],
+		['Commander', 'The way of playing Magic these decks are built for. Also the creature that leads your deck: it waits beside the table, in what the cards call the command zone, and you can always cast it, for 2 more mana each time it comes back.'],
 		['Legendary', 'One of a kind: a named character, not just any frog.'],
-		['Mana', 'What you pay to play a card. It comes from your lands.'],
+		['Mana', 'What you pay to play a card. It comes mostly from your lands.'],
 		['Colours', 'Magic has five: white, blue, black, red and green. A deck uses only its commander’s colours.'],
 		['Token', 'A card that stands for something another card makes, like a squirrel or a piece of food.'],
 		['Sideboard', 'Spare cards kept beside the deck, to swap in between games.'],
@@ -94,22 +97,22 @@
 				<h3>One animal, one idea</h3>
 				<p>
 					Every deck is as full of its own animal as it can be, and it does one thing a newcomer can hold in their
-					head. The frogs hop in and out. The cats pounce. The raccoons' furniture wakes up.
+					head. The frogs hop in and out. The cats pounce. The raccoons’ furniture wakes up.
 				</p>
 			</li>
 			<li>
 				<h3>Help in the box</h3>
 				<p>
-					Each deck comes with a card that says how to play it, and three small rules cards written for the questions
+					Each deck comes with a card that says how to play it, and three small reference cards written for the questions
 					you can’t ask aloud without giving your plan away.
 				</p>
 			</li>
 			<li>
-				<h3>Toward an even table</h3>
+				<h3>Towards an even table</h3>
 				<p>
-					Eight decks is two tables of four. A computer played about two thousand games between twelve. Four were
-					cut, two for winning too much and two that never found their feet, and each deck’s sideboard carries a
-					stronger list for the day it needs one.
+					Eight decks is two tables of four. A computer has played more than {played} games with nine of the twelve decks I began with. Four were cut: the
+					rats for losing, the circus for having no animal at its head, and the birds and bats, which both won far
+					more than their share, to make eight.
 				</p>
 			</li>
 		</ul>
@@ -122,7 +125,7 @@
 		<h2>Eight animals</h2>
 		<p class="sub">
 			The drawing on each is the one that goes on its box lid. The dots are the deck’s colours. Open one to see how it
-			plays and the help card that comes with it, or follow its name to its own page, where every card in the deck is
+			plays and the how-to card that comes with it, or follow its name to its own page, where every card in the deck is
 			listed.
 		</p>
 		<div class="decks">
@@ -154,7 +157,7 @@
 						<b>Someone who knows the game sits in.</b> The cards in the box cover the questions you can’t ask aloud
 						without giving your plan away. Everything else, just ask.
 					</li>
-					<li><b>Nothing to bring.</b> Each box holds its deck, its spare cards and its tokens, with room for dice.</li>
+					<li><b>Nothing to bring.</b> Each box holds its deck, its sideboard and its tokens. Bring dice, or a pen, to count life.</li>
 					<li><b>Plan on an evening.</b> A first game is slow, and that is fine.</li>
 				</ul>
 			</div>
@@ -222,7 +225,7 @@
 			<div class="biglid">
 				<Lid deck={deck('squirrels')} />
 				<p class="cap">
-					The squirrels' lid. Every drawing is made with one brush. Half of them follow animals from Kuwagata Keisai’s
+					The squirrels’ lid. Every drawing is made with one brush. Half of them follow animals from Kuwagata Keisai’s
 					drawing books of the 1790s; the squirrel is one of the others, drawn freehand.
 				</p>
 			</div>
@@ -241,7 +244,7 @@
 					</li>
 					<li>
 						<b>Three bays inside.</b> One for the deck, one for its sideboard and tokens, and a small one for dice, with
-						a sloped floor so they roll to your fingers.
+						a sloped floor and a little gate, so they roll out into your hand.
 					</li>
 					<li><b>No hinges.</b> The lid drops in, slides forward to lock, and magnets settle it.</li>
 					<li>
@@ -250,7 +253,8 @@
 					</li>
 				</ul>
 				<p class="status dark">
-					Two test boxes are drawn and ready to order. None has been cut, so every fit is still on paper.
+					Two test boxes are drawn and ready to order, and their magnets and paint are bought. None has been cut, so every
+					fit is still on paper.
 				</p>
 				<p class="listlink"><a class="btn dark" href="/box">See the plan of the box</a></p>
 			</div>
@@ -261,32 +265,32 @@
 
 	<section class="wrap" id="even">
 		<p class="eyebrow">Keeping it even</p>
-		<h2>What two thousand computer games showed</h2>
+		<h2>What the computer’s games showed</h2>
 		<div class="prose">
 			<p class="aside">
-				The computer is a clumsy player. It blocks rarely and picks on whoever is weakest, and it could not pilot the
+				The computer is a clumsy player. It blocks rarely and picks on whoever is weakest, and it could not play the
 				frogs or the otters at all. Few of its games were between these eight alone, so small gaps between decks
 				mean little. The numbers are a guide, and real games with real people will be the test.
 			</p>
 			<details class="more">
 				<summary><span class="when-shut">How the set was measured</span><span class="when-open">How the set was measured · close</span></summary>
 			<p>
-				The set started as twelve decks. An open-source Magic engine played 2,199 four-player games between them, each
-				weak deck playing both its most thematic list and a stronger one. At an even table a deck wins one game in
-				four.
+				The set started as twelve decks. An open-source Magic engine played 2,199 four-player games between nine of them and my own
+				faeries deck; it could not play the frogs, the otters or the circus. Each weak deck played both its all-animal
+				list and a stronger one. At an even table a deck wins one game in four.
 			</p>
 			<p>
 				Two decks, the birds and the bats, won far more than that. Almost nothing else in the set flies, so nobody
-				could block them, and no amount of tuning the others would fix it. They came out, along with two decks that
-				never found their feet, a circus and a nest of rats. <a href="#cut">Each of the four has its own page.</a>
+				could block them. They came out to bring the set to eight, along with the rats, which kept losing, and the
+				circus, the one deck with no animal at its head. <a href="#cut">Each of the four has its own page.</a>
 			</p>
 			<p>
 				The eight that are left are not even yet. In the computer’s games their all-animal lists ran from about one
 				win in nine for the foxes to a little over one in four for the cats, and the frogs and otters have no result
 				at all. Since those games the bears have taken their stronger list, and five other decks have had one to four
-				cards changed, some for strength and some because a card’s picture did not belong. So most sleeves are close
-				to a list that was measured, but are not one. The cards for a stronger list still ride in each deck’s
-				sideboard, so a deck can be played a little sharper once its owner knows the ropes.
+				cards changed, some for strength and some because a card’s picture did not belong. So most decks, as printed, are close
+				to a list that was measured, but are not one. For the mice, the squirrels and the bears, the cards for the stronger list that was measured ride in the
+				sideboard, so those decks can be played a little sharper once their owners know the ropes.
 			</p>
 			</details>
 			<p class="listlink"><a class="btn dark" href="/data">All the data, with charts</a></p>
@@ -305,8 +309,8 @@
 					</p>
 					<ul class="facts">
 						<li>Which animal would you pick up first, and why?</li>
-						<li>If you’ve never played: do the help cards make sense, or where did they lose you?</li>
-						<li>If you play: is anything on the rules cards wrong, or missing?</li>
+						<li>If you’ve never played: do the how-to cards make sense, or where did they lose you?</li>
+						<li>If you play: is anything on the reference cards wrong, or missing?</li>
 						<li>The look: the card back, the wood, the lid drawings.</li>
 						<li>
 							A ninth deck: is there a commander you would want to play? The form can search every one of them.

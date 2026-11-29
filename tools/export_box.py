@@ -48,11 +48,15 @@ def dress_lid(svg):
 for name in ("section", "front", "plan"):
     svg = getattr(B, "fig_" + name)()
     if name == "front": svg = dress_lid(svg)
+    # the page names each drawing itself, so the drawing's own label would be read out twice; sizes take a multiplication sign
+    svg = re.sub(r'(<svg[^>]*?) role="img" aria-label="[^"]*"', r'\1 aria-hidden="true"', svg, count=1)
+    svg = re.sub(r"(?<=\d) x (?=\d)", " × ", svg).replace("over all<", "overall<")
     open(os.path.join(OUT, name + ".svg"), "w", encoding="utf-8").write(svg)
 facts = dict(outside=[B.OUT_W, B.OUT_D, round(B.OUT_H if hasattr(B, "OUT_H") else B.BODY_H + 3 * B.T, 1)],
              inside=[B.IN_W, B.IN_D, B.IN_H], sheet=B.T, cards=B.CARDS,
              bays=dict(deck=B.DECK_BAY, middle=B.MID_BAY, dice=B.DICE_BAY),
-             slot=[B.SLOT_W, B.SLOT_D, B.SLOT_H], slot_magnet=[B.MAG_D, B.MAG_T])
+             slot=[B.SLOT_W, B.SLOT_D, B.SLOT_H], slot_magnet=[B.MAG_D, B.MAG_T],
+             middle_cards=int(B.MID_BAY / (B.C.single * B.P['loose'])))   # how many sleeved cards the middle bay takes, as deckbox.py works it out
 json.dump(facts, open(os.path.join(OUT, "facts.json"), "w"), indent=1)
 shutil.copy(os.path.join(WS, "tools", "commander-print", "backs", "stumps", "S1.svg"), os.path.join(HERE, "src", "lib", "assets", "stump.svg"))
 
@@ -62,6 +66,10 @@ PACK = os.path.join(BENCH, "order", "test-boxes")
 STATIC = os.path.join(HERE, "static", "box")
 shutil.rmtree(os.path.join(STATIC, "parts"), ignore_errors=True)
 shutil.copytree(os.path.join(PACK, "parts"), os.path.join(STATIC, "parts"))
+# the same outlines as DXF, where the pack carries them (its folder for them has moved once already)
+shutil.rmtree(os.path.join(STATIC, "dxf"), ignore_errors=True)
+DXF = next((os.path.join(PACK, d) for d in sorted(os.listdir(PACK)) if d.startswith("dxf") and os.path.isdir(os.path.join(PACK, d))), None)
+if DXF: shutil.copytree(DXF, os.path.join(STATIC, "dxf"))
 shutil.copy(os.path.join(BENCH, "order", "test-boxes.zip"), os.path.join(STATIC, "test-boxes.zip"))
 shutil.copy(os.path.join(BENCH, "deck-box-standard.pdf"), os.path.join(STATIC, "deck-box-standard.pdf"))
 order = open(os.path.join(PACK, "ORDER.md"), encoding="utf-8").read()
@@ -75,7 +83,9 @@ for line in order.splitlines():
         folder, stem, count, size, engraved = m.groups()
         svg = open(os.path.join(PACK, "parts", folder, stem + ".svg"), encoding="utf-8").read()
         parts.append(dict(folder=folder, stem=stem, material=material, count=count.strip(), size=size.strip(),
-                          engraved=engraved.strip() == "yes", name=re.sub(r"^\d+-", "", stem).replace("-", " "),
+                          dxf=("/box/dxf/%s/%s.dxf" % (folder, stem)) if os.path.exists(os.path.join(STATIC, "dxf", folder, stem + ".dxf"))
+                              else ("/box/parts/%s/%s.dxf" % (folder, stem)) if os.path.exists(os.path.join(STATIC, "parts", folder, stem + ".dxf")) else None,
+                          engraved=engraved.strip() == "yes", name=re.sub(r"^(?:box\d+-[a-z]+-)?\d+-", "", stem).replace("-", " "),
                           viewBox=re.search(r'viewBox="([^"]+)"', svg).group(1),
                           body=re.sub(r"^.*?<svg[^>]*>|</svg>\s*$", "", svg, flags=re.S).strip()))
 json.dump(parts, open(os.path.join(OUT, "parts.json"), "w", encoding="utf-8"), ensure_ascii=False)

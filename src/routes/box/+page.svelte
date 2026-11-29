@@ -35,7 +35,8 @@
 				inside, and the deck’s animal on the lid.
 			</p>
 			<p class="status">
-				Two test boxes are drawn and ready to order. None has been cut, so every size and fit here is still on paper.
+				Two test boxes are drawn and ready to order, the first in pale birch all through and the second with a walnut
+				shell. Their lids carry my mark and a helmet face; the animals come later. The magnets and paint are bought. None has been cut, so every size and fit here is still on paper.
 			</p>
 		</div>
 		<Lid deck={deck('squirrels')} />
@@ -50,12 +51,13 @@
 		<div class="prose">
 			<p>
 				Every wall is three sheets thick: a pale liner, a pale middle layer and a dark shell. The pale layers stop at
-				a ledge and the shell runs a little higher, so the lid drops inside the rim and lifts out by its edges.
+				a ledge and the shell runs a little higher, so the lid drops inside the rim, slides forward to lock, and slides
+				back to lift out.
 			</p>
 		</div>
 		<ul class="numbers">
 			<li><b>{w} × {d} × {h}&nbsp;mm</b><span>outside: about {inches(w)} × {inches(d)} × {inches(h)} in</span></li>
-			<li><b>{facts.cards} sleeved cards</b><span>the hundred, a sideboard and tokens</span></li>
+			<li><b>About {100 + facts.middle_cards} sleeved cards</b><span>the hundred, and about {facts.middle_cards} for a sideboard and tokens</span></li>
 			<li><b>{facts.sheet} mm sheet</b><span>an eighth of an inch, three layers a side</span></li>
 			<li><b>3 bays</b><span>the deck, sideboard and tokens, dice</span></li>
 		</ul>
@@ -112,7 +114,7 @@
 						lets a thumb push the card back up.
 					</li>
 					<li>
-						<b>The lid.</b> A flat slab of three pale layers, engraved on both faces. It drops in at the back and slides
+						<b>The lid.</b> A flat slab of three pale layers, engraved; the two test boxes have one engraved face and one plain. It drops in at the back and slides
 						forward a few millimetres to lock under four small hooks in the rim, so it stays on with the box any way
 						up. Magnets hidden inside it settle it in place, and turned over it seats with its other face up.
 					</li>
@@ -159,7 +161,7 @@
 				</p>
 				<ul class="facts">
 					<li><b>Treat it.</b> Dry the stump and treat the wood so it stays sound indoors.</li>
-					<li><b>Stain it.</b> Dark, to sit with the boxes' outer wood.</li>
+					<li><b>Stain it.</b> Dark, to sit with the boxes’ outer wood.</li>
 					<li><b>Probably epoxy.</b> A clear pour to seal it and fill its cracks.</li>
 					<li>
 						<b>Cut the gaps.</b> One for each box, each the slot in the drawing above: {slotW} × {slotD} mm across and

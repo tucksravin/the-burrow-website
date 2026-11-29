@@ -88,7 +88,7 @@
 </script>
 
 <div class="cmdr">
-	<label for="commander">Suggest a commander <small>any legendary creature you think deserves a deck</small></label>
+	<label for="commander">Suggest a commander <small>(any legendary creature you think deserves a deck)</small></label>
 	<div class="cmdr-box">
 		<input
 			id="commander"

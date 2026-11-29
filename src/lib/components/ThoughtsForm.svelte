@@ -25,7 +25,7 @@
 			form.reset();
 			note = 'Thank you. That reached me.';
 		} catch {
-			note = "That didn’t send. The form only works on the live site; if this is it, try again in a minute.";
+			note = 'That didn’t send. Please try again in a minute.';
 		} finally {
 			sending = false;
 		}
@@ -34,7 +34,7 @@
 
 <form class="studded" name="burrow-thoughts" method="POST" data-netlify="true" netlify-honeypot="nest" onsubmit={send}>
 	<input type="hidden" name="form-name" value="burrow-thoughts" />
-	<p class="hp"><label>Leave this empty <input name="nest" tabindex="-1" autocomplete="off" /></label></p>
+	<p class="hp" aria-hidden="true"><label>Leave this empty <input name="nest" tabindex="-1" autocomplete="off" /></label></p>
 	<label><span>Your name <small>needed</small></span> <input name="name" autocomplete="name" required /></label>
 	<label>
 		Have you played Magic?

@@ -31,8 +31,8 @@ const CUT = [
 		'WU',
 		'Almost every creature flies, and the flock attacks every turn.',
 		[
-			'The birds won 40% of the computer’s games, where an even table wins 25%.',
-			'The deck has 45 creatures that fly. The eight decks that stayed have 8 flyers and 15 creatures with reach between them, so almost nothing could block a bird. No amount of tuning the other decks would fix that.',
+			'The birds won 40% of the computer’s games in its first run and 35% in its second, where an even table wins 25%.',
+			'The deck has 45 creatures that fly. The eight decks that stayed have eight flyers and 15 creatures with reach between them, so almost nothing could block a bird.',
 			'It was the last deck out, to bring the set to eight: two tables of four.'
 		]
 	],
@@ -42,7 +42,8 @@ const CUT = [
 		'WB',
 		'Flying bats that drain the table a little with every attack.',
 		[
-			'The bats won 37% of the computer’s games, where an even table wins 25%.',
+			'The bats came out to bring the printing down to two orders.',
+			'They had also won 37% of the computer’s games in its first run and 31% in its second, where an even table wins 25%.',
 			'Like the birds, they fly: 38 flyers, in a set where almost nothing else leaves the ground or can block what does.'
 		]
 	],
@@ -53,7 +54,7 @@ const CUT = [
 		'Performers who are worth more leaving the stage than staying on it.',
 		[
 			'The circus was the least critter of the twelve: a troupe of devils, and the one deck with no animal leading it.',
-			'The computer could not pilot it, so there are no numbers to say how it would have done.',
+			'The computer could not play it, so there are no numbers to say how it would have done.',
 			'With it gone, no deck in the set is black and red.'
 		]
 	],
@@ -63,7 +64,7 @@ const CUT = [
 		'B',
 		'A swarm of rats, with one more arriving at every combat.',
 		[
-			'On its all-rat list the deck won 18% of the computer’s games, where an even table wins 25%. A stronger list was built for it and did worse: 14%.',
+			'On its all-animal list the deck won 18% of the computer’s first run, where an even table wins 25%. A stronger list was built for it and did worse: 14%.',
 			'It also plays most like the squirrels. Both fill the table with small tokens, and the squirrels do it better.'
 		]
 	]
@@ -113,7 +114,7 @@ const TAGLINE = {
 // The heading over each cut deck's reasons. Drafts written for the site, in the taglines' voice.
 const WHY_TITLE = {
 	birds: 'Nobody could reach them',
-	bats: 'Same sky, same trouble',
+	bats: 'One deck too many',
 	circus: 'Not an animal in the ring',
 	rats: 'Outnumbered by squirrels'
 };
@@ -122,7 +123,13 @@ const WHY_TITLE = {
 // in the print path, after its commander; the operator calls it the raccoons everywhere (28 November 2026).
 const SLUG = { bello: 'raccoons' };
 
-const curly = (text) => text.replaceAll("'", '’');
+/** Straight quotes in copied text, curled: an apostrophe or closing quote after a letter, digit or stop; an opening quote elsewhere. */
+export const curly = (text) =>
+	text
+		.replace(/(?<=[\p{L}\p{N}.,!?])'/gu, '’')
+		.replace(/'/g, '‘')
+		.replace(/(?<=[\p{L}\p{N}.,!?])"/gu, '”')
+		.replace(/"/g, '“');
 
 function build([key, name, colours, line, why], cut) {
 	const h = howto[key];

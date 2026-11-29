@@ -2,7 +2,7 @@
 
 Newest first. Times in PT.
 
-## 29 November 2026, 12:25am PT: the lists after the art pass, and the new art credited and served from its source
+## 29 November 2026, about 12:15am PT: the lists after the art pass, and the new art credited and served from its source
 
 From the brief `briefs/Burrow website new art.md` in the `workspace` repo, at the operator's word to the Commander decks session: "make sure the new art gets to the website". On the branch `new-art`, merged at his word.
 

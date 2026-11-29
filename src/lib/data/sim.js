@@ -1,5 +1,5 @@
 // The computer's games, as the site shows them. sim.json is written by tools/export_sim.py from the operator's
-// workspace repo; a new run appears here, on /games and on the deck pages without any change to this file.
+// workspace repo; a new run appears here, on /data and on the deck pages without any change to this file.
 import sim from './sim.json';
 import { allDecks } from './decks.js';
 

@@ -4,7 +4,7 @@ usage: python3 tools/export_sim.py /path/to/workspace
 
 Reads every finished run in tools/commander-sim/measure/<run>/ (one with a standings.json, which the sim's own
 standings.py writes) with its lifts.json, and tools/commander-print/adopted.json for which list is in each sleeve.
-Run it again whenever a run finishes; a new run needs no change here, it shows up on /games and on the deck pages
+Run it again whenever a run finishes; a new run needs no change here, it shows up on /data and on the deck pages
 by itself. The newest run is first.
 """
 import glob, json, os, re, subprocess, sys

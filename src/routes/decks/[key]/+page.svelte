@@ -125,12 +125,12 @@
 					<p class="aside">
 						Games played by a computer, which blocks rarely and picks on whoever is weakest. Each run had other lists in
 						it, so compare a deck with itself, not one run with another.
-						<a href="/games">Every game, with charts.</a>
+						<a href="/data">Every game, with charts.</a>
 					</p>
 				{:else}
 					<p class="big">No result. The computer could not pilot this deck, so it has no numbers at all.</p>
 					<p class="aside">
-						It will be judged by real games with real people. <a href="/games">How the rest of the set did.</a>
+						It will be judged by real games with real people. <a href="/data">How the rest of the set did.</a>
 					</p>
 				{/if}
 			</div>

@@ -288,7 +288,7 @@
 				owner knows the ropes.
 			</p>
 			</details>
-			<p class="listlink"><a class="btn dark" href="/games">Every game, with charts</a></p>
+			<p class="listlink"><a class="btn dark" href="/data">Every game, with charts</a></p>
 		</div>
 	</section>
 

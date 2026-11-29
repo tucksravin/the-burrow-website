@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026: "The games" is "The data"
+
+The operator's word for it. The label in the bar, the page's title and heading, and its address, now `/data`; `/games` redirects. The route folder is `src/routes/data`. Links that said "Every game, with charts" still say so and lead there. He dictated the label, so it was merged without a separate question.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026: the games' hero had no space above or below
 
 The operator saw it. The heroes of the games and the full plans have no picture beside the text, so they lack the grid that pads the other heroes; the title sat against the bar and the last line against the page below. They now pad themselves: 56 and 64px, 36 and 44 on a phone.

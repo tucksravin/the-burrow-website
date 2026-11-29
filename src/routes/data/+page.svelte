@@ -3,7 +3,7 @@
 	import OrbRow from '#lib/components/OrbRow.svelte';
 	import WinChart from '#lib/components/WinChart.svelte';
 
-	const title = 'The games · The Burrow';
+	const title = 'The data · The Burrow';
 	const description = 'What a computer found when it played the Burrow’s decks against each other, a few thousand games at a time.';
 	const total = runs.reduce((n, r) => n + r.games, 0);
 	const NOTE = {
@@ -30,7 +30,7 @@
 <header class="hero boxhero">
 	<div class="wrap">
 		<p class="eyebrow">Keeping it even</p>
-		<h1>The games</h1>
+		<h1>The data</h1>
 		<p class="lead">
 			A computer has played these decks against each other {total.toLocaleString('en-GB')} times so far, four at a
 			table. This is everything it found, as it stands.

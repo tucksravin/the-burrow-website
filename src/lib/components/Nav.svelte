@@ -6,7 +6,7 @@
 		['/#decks', 'The decks', (p) => p.startsWith('/decks')],
 		['/#cards', 'The cards', () => false],
 		['/box', 'The box', (p) => p.startsWith('/box')],
-		['/games', 'The games', (p) => p === '/games']
+		['/data', 'The data', (p) => p === '/data']
 	];
 </script>
 

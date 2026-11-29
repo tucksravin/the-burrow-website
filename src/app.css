@@ -1,8 +1,8 @@
-/* Fraunces with every axis (the headings use SOFT and WONK), Newsreader with its optical size. Self-hosted. */
-@import '@fontsource-variable/fraunces/full.css';
-@import '@fontsource-variable/fraunces/full-italic.css';
-@import '@fontsource-variable/newsreader/opsz.css';
-@import '@fontsource-variable/newsreader/opsz-italic.css';
+/* Fraunces and Newsreader, self-hosted and cut down by tools/make_fonts.py: Fraunces has SOFT 100 and WONK 1 built in. */
+@font-face { font-family: 'Fraunces Variable'; font-style: normal; font-display: swap; font-weight: 100 900; src: url('./lib/fonts/fraunces.woff2') format('woff2'); }
+@font-face { font-family: 'Fraunces Variable'; font-style: italic; font-display: swap; font-weight: 100 900; src: url('./lib/fonts/fraunces-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Newsreader Variable'; font-style: normal; font-display: swap; font-weight: 200 800; src: url('./lib/fonts/newsreader.woff2') format('woff2'); }
+@font-face { font-family: 'Newsreader Variable'; font-style: italic; font-display: swap; font-weight: 200 800; src: url('./lib/fonts/newsreader-italic.woff2') format('woff2'); }
 
 /* The Burrow's own look: the card back's night frame, gilt, pale planed wood, burnt ink and five orbs. */
 :root {

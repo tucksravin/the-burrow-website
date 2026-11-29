@@ -3,10 +3,12 @@
 	// and a rule at 25%, which is an even table of four. Sorted as the run sorted them, best first.
 	import { EVEN, inSleeve, label, pct, pEven, points, pText, se, standing } from '#lib/data/sim.js';
 
-	let { rows, max = 0.5 } = $props();
+	let { rows } = $props();
+	// the scale runs to 50%, or further (to the next ten) if a list's range ever reaches past it
+	const max = $derived(Math.ceil(Math.max(0.5, ...rows.map((r) => r.hi)) * 10) / 10);
 	let tip = $state(null);
-	const x = (v) => `${(Math.min(v, max) / max) * 100}%`;
-	const ticks = [0, 0.1, 0.2, 0.3, 0.4, 0.5].filter((t) => t <= max);
+	const x = $derived.by(() => (v) => `${(Math.min(v, max) / max) * 100}%`);
+	const ticks = $derived([0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1].filter((t) => t <= max + 1e-9));
 </script>
 
 <div class="winchart" role="group" aria-label="Win rate of each list, with the range it is good to">
@@ -22,20 +24,22 @@
 	{#each rows as row (row.list)}
 		{@const l = label(row)}
 		{@const kind = standing(row)}
-		<!-- svelte-ignore a11y_no_noninteractive_tabindex: each row holds a reading that shows on hover; the keyboard must be able to reach it too -->
+		<!-- Each row holds a reading that shows on hover. The keyboard reaches it through the deck's link; a row with no
+		     link (my own deck) takes the focus itself. -->
+		<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
 		<div
 			class="wrow {kind}"
 			role="group"
 			aria-label="{l.name}, {l.variant}{inSleeve(row) ? ', in the sleeve' : kind === 'cut' ? ', cut' : ''}: {pct(row.rate)}"
 			class:sleeve={inSleeve(row)}
-			tabindex="0"
+			tabindex={l.deck ? undefined : 0}
 			onmouseenter={() => (tip = row.list)}
 			onmouseleave={() => (tip = null)}
-			onfocus={() => (tip = row.list)}
-			onblur={() => (tip = null)}
+			onfocusin={() => (tip = row.list)}
+			onfocusout={() => (tip = null)}
 		>
 			<span class="who">
-				{#if l.deck}<a href="/decks/{l.deck.slug}" tabindex="-1">{l.name}</a>{:else}{l.name}{/if}
+				{#if l.deck}<a href="/decks/{l.deck.slug}">{l.name}</a>{:else}{l.name}{/if}
 				<small>{l.variant}{inSleeve(row) ? ' · in the sleeve' : kind === 'cut' ? ' · cut' : ''}</small>
 			</span>
 			<span class="track">
@@ -46,7 +50,7 @@
 			<span class="val">{pct(row.rate)}<small>± {points(se(row))}</small></span>
 			<span class="pval" class:far={pEven(row) < 0.05}>{pText(pEven(row))}</span>
 			{#if tip === row.list}
-				<span class="tip" role="status">
+				<span class="tip">
 					<b>{l.name}, {l.variant}</b>
 					{row.wins} wins in {row.games} games: {pct(row.rate)} ± {points(se(row))} (standard error), good to
 					{pct(row.lo)}–{pct(row.hi)}. Against an even 25%, {pText(pEven(row))}. First out in

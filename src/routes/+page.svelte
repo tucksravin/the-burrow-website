@@ -74,9 +74,9 @@
 			</p>
 		</div>
 		<div class="fan" aria-hidden="true">
-			<img class="f1" src="/img/rules-a.jpg" width="600" height="840" alt="" />
-			<img class="f2" src="/img/frogs-a.jpg" width="520" height="728" alt="" />
-			<img class="f3" src="/img/back.jpg" width="720" height="1008" alt="" />
+			<img class="f1" fetchpriority="low" src="/img/rules-a.webp" width="600" height="840" alt="" />
+			<img class="f2" fetchpriority="low" src="/img/frogs-a.webp" width="520" height="728" alt="" />
+			<img class="f3" fetchpriority="low" src="/img/back.webp" width="720" height="1008" alt="" />
 		</div>
 	</div>
 </header>
@@ -181,7 +181,7 @@
 		<div class="split">
 			<figure class="backfig">
 				<button type="button" class="zoom" onclick={() => openGallery(ours, 0)} aria-label="The card back, shown large">
-					<img src="/img/back.jpg" width="720" height="1008" loading="lazy" alt={back.alt} />
+					<img src="/img/back.webp" width="720" height="1008" loading="lazy" alt={back.alt} />
 				</button>
 				<figcaption>
 					The back of every card. From across the table it reads as a Magic card; up close it is wood, a stump and five
@@ -208,7 +208,7 @@
 			{#each reference as [file, alt, caption], i}
 				<figure>
 					<button type="button" class="zoom" onclick={() => openGallery(ours, i + 1)} aria-label="{caption}, shown large">
-						<img src="/img/{file}.jpg" width="600" height="840" loading="lazy" {alt} />
+						<img src="/img/{file}.webp" width="600" height="840" loading="lazy" {alt} />
 					</button>
 					<figcaption>{caption}</figcaption>
 				</figure>

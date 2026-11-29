@@ -1,6 +1,7 @@
 <script>
 	// A card shown large over the page. Arrow keys, the two side buttons or a swipe move through the set;
 	// Escape, the close button or a click outside the card closes it.
+	import { untrack } from 'svelte';
 	import { gallery, closeGallery } from '#lib/gallery.svelte.js';
 
 	let dialog = $state();
@@ -19,7 +20,8 @@
 			return;
 		}
 		const wanted = item;
-		if (!shown) shown = wanted;
+		// read without watching it: this effect sets `shown`, and must not run again because it did
+		if (!untrack(() => shown)) shown = wanted;
 		const img = new Image();
 		img.onload = img.onerror = () => {
 			if (gallery.items[gallery.index] === wanted) shown = wanted;

@@ -20,7 +20,10 @@ SLEEVE = {d: adopted.get(d, d).split("/")[-1] for d in DECKS}   # the list in th
 def when(path):
     """The day the run's standings were last written, from git."""
     out = subprocess.run(["git", "-C", WS, "log", "-1", "--format=%cs", "--", path], capture_output=True, text=True).stdout.strip()
-    return out or None
+    if out: return out
+    # not committed yet: the day the file was last written, so a fresh run still sorts as the newest
+    import datetime
+    return datetime.date.fromtimestamp(os.path.getmtime(os.path.join(WS, path))).isoformat()
 
 
 runs = []
@@ -31,7 +34,8 @@ for path in glob.glob(os.path.join(SIM, "*", "standings.json")):
     if os.path.exists(lp): lifts = json.load(open(lp)).get("lifts", {})
     rows = []
     for r in st["rows"]:
-        deck = r["deck"].split("-")[0]
+        # the longest deck key the list's name starts with (a key may hold a hyphen)
+        deck = max((k for k in DECKS if r["deck"] == k or r["deck"].startswith(k + "-")), key=len, default=None)
         lift = lifts.get(r["deck"], {})
         rows.append(dict(list=r["deck"], deck=deck if deck in DECKS else None, games=r["games"], wins=r["wins"],
                          rate=round(r["rate"], 4), lo=round(r["lo"], 4), hi=round(r["hi"], 4),
@@ -39,6 +43,7 @@ for path in glob.glob(os.path.join(SIM, "*", "standings.json")):
                          turns=round(r["turns"], 1), commander=round(r["commander"], 3),
                          base=lift.get("against") or lift.get("from"), why=lift.get("why")))
     runs.append(dict(name=name, games=st["games"], date=when(os.path.relpath(path, WS)), rows=rows))
-runs.sort(key=lambda r: (r["date"] or "", r["name"]), reverse=True)
+# newest first: by day, then by the number in the run's name (so lift10 comes after lift9)
+runs.sort(key=lambda r: (r["date"] or "", int((re.search(r"\d+", r["name"]) or [0])[0]), r["name"]), reverse=True)
 json.dump(dict(runs=runs, sleeve=SLEEVE), open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for r in runs: print(r["name"], r["date"], r["games"], "games,", len(r["rows"]), "lists")

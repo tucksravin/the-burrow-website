@@ -6,14 +6,16 @@ import { allDecks } from './decks.js';
 export const EVEN = 0.25;
 export const runs = sim.runs;
 
+// what the lists are called in the sim, by the first word after the deck's key
 const VARIANT = { '': 'all-animal list', up: 'stronger list' };
 
 /** What to call one list of one run: its deck, and which version of the deck it is. */
 export function label(row) {
 	if (row.list === 'alela') return { name: 'The faeries', variant: 'my own deck, for comparison' };
 	const d = allDecks.find((x) => x.key === row.deck);
-	const suffix = row.list.split('-').slice(1).join('-');
-	return { name: d?.name ?? row.list, variant: VARIANT[suffix] ?? `the “${suffix}” list`, deck: d };
+	// the deck's key may itself hold a hyphen, so the suffix is what follows the key, not what follows the first hyphen
+	const suffix = row.list.startsWith(row.deck) ? row.list.slice(row.deck.length + 1) : row.list.split('-').slice(1).join('-');
+	return { name: d?.name ?? row.list, variant: VARIANT[suffix] ?? VARIANT[suffix.split('-')[0]] ?? `the “${suffix}” list`, deck: d };
 }
 
 /** Is this the list that goes in the deck's sleeve? */

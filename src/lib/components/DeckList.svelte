@@ -11,6 +11,7 @@
 	let shown = $state(null); // { img, name, left, top, width }
 	let pinned = $state(null);
 	let copied = $state('');
+	let clearing;
 	let text = $state();
 	let view = $state('names'); // 'names' (the default) or 'cards'
 
@@ -81,7 +82,8 @@
 		try {
 			await navigator.clipboard.writeText(asText);
 			copied = 'Copied ✓';
-			setTimeout(() => (copied = ''), 2200);
+			clearTimeout(clearing);
+			clearing = setTimeout(() => (copied = ''), 2200);
 		} catch {
 			text.closest('details').open = true;
 			text.focus();

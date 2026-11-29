@@ -5,6 +5,7 @@
 	import Nav from '#lib/components/Nav.svelte';
 
 	import { afterNavigate, onNavigate } from '$app/navigation';
+	import { closeGallery } from '#lib/gallery.svelte.js';
 	import { page } from '$app/state';
 
 	let { children } = $props();
@@ -15,6 +16,8 @@
 	// The stylesheet scrolls smoothly for jumps within a page. Between pages that would animate the scroll reset
 	// under the fade (the new page arriving half-way down and sliding up), so it is switched off for the change.
 	onNavigate((navigation) => {
+		// a card on show belongs to the page being left (the Back button would otherwise leave it open over the next)
+		closeGallery();
 		if (navigation.from?.url.pathname === navigation.to?.url.pathname) return;
 		document.documentElement.style.scrollBehavior = 'auto';
 		if (!document.startViewTransition) return;

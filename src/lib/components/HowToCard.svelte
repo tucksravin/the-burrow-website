@@ -20,7 +20,7 @@
 <div class="pair">
 	{#each sides as [side, alt], i}
 		<a href="/img/full/{deck.key}-{side}.jpg" onclick={show(i)}>
-			<img src="/img/{deck.key}-{side}.jpg" width="520" height="728" loading="lazy" {alt} />
+			<img src="/img/{deck.key}-{side}.webp" width="520" height="728" loading="lazy" {alt} />
 		</a>
 	{/each}
 </div>

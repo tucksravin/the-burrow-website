@@ -11,7 +11,20 @@
 	let picked = $state(null);
 	let state = $state(''); // '', 'looking', 'none', 'down'
 	let timer;
+	let blurTimer;
 	let request;
+	let input;
+
+	// the form empties this box when it has sent; the card picked goes with it
+	$effect(() => {
+		if (!value) picked = null;
+	});
+	// leaving the page: stop the clocks and any question still out
+	$effect(() => () => {
+		clearTimeout(timer);
+		clearTimeout(blurTimer);
+		request?.abort();
+	});
 
 	const face = (card) => card.image_uris ?? card.card_faces?.[0]?.image_uris ?? null;
 
@@ -36,7 +49,7 @@
 		request = new AbortController();
 		const url = 'https://api.scryfall.com/cards/search?' + new URLSearchParams({ q: `is:commander game:paper ${q}`, order: 'edhrec', unique: 'cards' });
 		try {
-			const r = await fetch(url, { signal: request.signal, headers: { Accept: 'application/json' } });
+			const r = await fetch(url, { signal: AbortSignal.any([request.signal, AbortSignal.timeout(8000)]), headers: { Accept: 'application/json' } });
 			if (r.status === 404) {
 				found = [];
 				state = 'none';
@@ -51,8 +64,10 @@
 				found = [...data.filter(starts), ...data.filter((c) => !starts(c))].slice(0, 7);
 				state = '';
 			}
-			open = true;
+			// the answer may come after the reader has moved on to another box; the list stays shut then
+			open = input === document.activeElement;
 		} catch (e) {
+			// a newer question replaced this one; a question that ran out of time falls through to "not answering"
 			if (e.name === 'AbortError') return;
 			found = [];
 			open = false;
@@ -80,9 +95,11 @@
 		} else if (event.key === 'ArrowUp') {
 			event.preventDefault();
 			at = (at - 1 + found.length) % found.length;
-		} else if (event.key === 'Enter' && at >= 0) {
+		} else if (event.key === 'Enter') {
+			// Enter with the list open never sends the form: it takes the name marked, or just shuts the list
 			event.preventDefault();
-			choose(found[at]);
+			if (at >= 0) choose(found[at]);
+			else open = false;
 		}
 	}
 </script>
@@ -99,13 +116,14 @@
 			placeholder="Start typing a card’s name"
 			role="combobox"
 			aria-expanded={open}
-			aria-controls="commander-found"
+			aria-controls={open ? 'commander-found' : undefined}
 			aria-autocomplete="list"
 			aria-activedescendant={at >= 0 ? `commander-${at}` : undefined}
 			bind:value
+			bind:this={input}
 			oninput={typed}
 			onkeydown={key}
-			onblur={() => setTimeout(() => (open = false), 150)}
+			onblur={() => (blurTimer = setTimeout(() => (open = false), 150))}
 			onfocus={() => (open = found.length > 0)}
 		/>
 		{#if open}

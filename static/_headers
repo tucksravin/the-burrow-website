@@ -1,0 +1,20 @@
+# Sent with every file. The page is one static site with a form: nothing may frame it, and it may only load
+# its own files, card pictures from Scryfall, and Scryfall's card search (the commander suggestion box).
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: same-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000
+  X-Robots-Tag: noindex
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cards.scryfall.io; font-src 'self'; connect-src 'self' https://api.scryfall.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'
+
+# Built files carry a hash of their contents in their names, so they can be kept for good.
+/_app/immutable/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Pictures keep their names when they change, so a week, then check again.
+/img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/og/*
+  Cache-Control: public, max-age=604800

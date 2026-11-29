@@ -2,3 +2,5 @@
 /decks/bello   /decks/raccoons   301
 # The data was "The games" for an hour on 28 November 2026.
 /games   /data   301
+# One address only: the Netlify name sends on to the real one.
+https://the-burrow-decks.netlify.app/*   https://the-burrow.tuckerlemos.com/:splat   301!

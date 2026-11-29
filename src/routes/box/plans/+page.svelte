@@ -1,36 +1,15 @@
 <script>
 	// The full plans: the order pack the bench makes for the test boxes. Every part to cut, the files to cut from,
 	// and the working instructions as they stand, written for the one building it.
-	import { marked } from 'marked';
-	import order from '#lib/data/box/ORDER.md?raw';
 	import parts from '#lib/data/box/parts.json';
 	import Rule from '#lib/components/Rule.svelte';
+
+	let { data } = $props();
+	const { intro, files, sections } = $derived(data);
 
 	const title = 'The full plans · The Burrow';
 	const description = 'Every part of the Burrow’s deck box, the files to cut them from, what to buy and how it goes together.';
 
-	// The instructions open with a list of files, which this page shows as pictures; the rest is rendered as written.
-	const intro = order.slice(order.indexOf('\n') + 1, order.indexOf('## The files')).trim();
-	const files = order.slice(order.indexOf('## The files'), order.indexOf('### ')).replace('## The files', '').trim();
-	const rest = order.slice(order.indexOf('## Where and in what'));
-	// The instructions are the bench's own text. Three things are changed for a reader here, and nothing else: the note
-	// to whoever maintains the file is dropped; "the operator" is the one speaking, so it becomes "I"; and sizes are
-	// written with a multiplication sign.
-	const forReaders = (md) =>
-		md
-			.replace(/ Made by `doc-src\/order\.py`; do not edit by hand\./, '')
-			.replace(/which the operator has said is fine \(([^)]*)\)/g, 'which I am happy with')
-			.replace(/the operator['’]s pick/g, 'my pick')
-			.replace(/(?<=\d(?: mm)?) x (?=\d)/g, ' × ');
-	const html = (md) => marked
-			.parse(forReaders(md), { gfm: true })
-			.replace(/(?<=[\p{L}\p{N}.,!?])&#39;/gu, '’')
-			.replace(/&#39;/g, '‘')
-			.replace(/(?<=[\p{L}\p{N}.,!?)])&quot;/gu, '”')
-			.replace(/&quot;/g, '“');
-	const sections = rest
-		.split(/\n(?=## )/)
-		.map((chunk) => ({ title: chunk.match(/^## (.*)/)[1], id: chunk.match(/^## (.*)/)[1].toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, ''), body: html(chunk.replace(/^## .*\n/, '')) }));
 	const materials = [...new Set(parts.map((p) => p.material))];
 	const total = parts.reduce((n, p) => n + (parseInt(p.count) || 0), 0);
 	// one scale for every tile, so a small part looks small
@@ -66,7 +45,7 @@
 	<section class="wrap" id="parts">
 		<p class="eyebrow">The parts</p>
 		<h2>{parts.length} files, {total} pieces</h2>
-		<div class="prose plans-md">{@html html(intro)}{@html html(files)}</div>
+		<div class="prose plans-md">{@html intro}{@html files}</div>
 		<p class="sub">
 			Drawn here at one scale, so a small part looks small. Thin lines are cuts; solid shapes are engraved.
 		</p>

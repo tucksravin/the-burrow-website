@@ -11,7 +11,7 @@
 	// On a wide screen an open deck takes the whole row and the grid moves under the reader, so bring it back into view.
 	function toggled(event) {
 		if (event.currentTarget.open && window.matchMedia('(min-width: 861px)').matches) {
-			requestAnimationFrame(() => article.scrollIntoView({ block: 'start', behavior: 'smooth' }));
+			requestAnimationFrame(() => article.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
 		}
 	}
 	function close() {

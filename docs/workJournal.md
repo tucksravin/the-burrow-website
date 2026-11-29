@@ -2,6 +2,25 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 7:00pm PT: the small things, and a deep review
+
+The operator asked for every small thing left over and a deep review of the whole site. On the branch `polish-and-review`, not merged. Five reviewers read the site (copy, facts against the workspace, code, performance and security, functional testing); what they found is fixed here unless listed at the foot.
+
+- **Small things.** Buttons reworded for the data page. A preview picture for every page (`static/og.jpg`, `static/og/<deck>.jpg`, made by `tools/make_og.cjs`). Real grain on the lids. The card back's studs on the form and the drawings. A "set aside" tag on the cut decks. On a phone the bar's second row tucks away on the way down. Headings for the cut decks' pages.
+- **Copy and facts.** Corrections from the two reading reviews, each checked against the workspace: the game counts, which sleeves hold a list that has been played, the box's middle bay, where the magnets came from.
+- **Faster.** The fonts are cut to what the pages use: Fraunces with its soft, wonky setting built in and Latin only, 264 KB down to 131 KB for its two files (`tools/make_fonts.py`). The small pictures have WebP copies, 2.0 MB down to 1.3 MB (`tools/make_webp.py`). The plans page's Markdown is rendered when the site is built, so the browser is no longer sent the Markdown reader (its script fell from 186 KB to 102 KB). Built files are cached for a year, pictures for a week (`static/_headers`).
+- **Safer.** `static/_headers` also sends a content security policy (own files, Scryfall's pictures and search, nothing else), no framing, no sniffing, HTTPS only, and `noindex` as a header too. The Netlify name now redirects to the real address. Every page was driven with the policy applied: nothing blocked, the commander search still answers.
+- **Bugs.** The gallery stayed open over the next page after the Back button; it closes on navigation now. The suggested commander's card stayed after the form was sent. Enter in the commander box with the list open could send the form. A slow Scryfall left "Looking…" up for good; it gives up after eight seconds. The chart's scale stopped at 50% whatever the data; its rows were 32 tab stops with links the keyboard could not reach, and are now reached through their links. Opening a deck scrolled smoothly even when the reader asks for less motion. List names in the results assumed a deck's key has no hyphen; runs on one day sorted lift10 before lift9.
+- **The stylesheet.** The three dated sections of overrides are folded into the rules they change: 711 lines to 621, each property set once, four rules that selected nothing removed. Forty-five screenshots (ten pages and states at three widths, and the gallery, focus ring, chart tooltip and scrolled bar) are identical before and after.
+
+Left as they are, on purpose:
+- The lid drawings travel with every page (56 KB, about 20 KB compressed, fetched once and kept). Splitting them out saves little now that built files are cached for a year.
+- A wrong address with scripts off is a blank page: the 404 page is drawn by script.
+- Older browsers (Firefox before 121, Safari before 17.5) get a plainer page in places: no fade on the gallery, an open deck stays in its tile. Nothing breaks.
+- The export scripts write as they go, so one that fails half-way leaves some files new and some old. `git status` shows it; `git checkout .` undoes it.
+
+`npm run check` and `npm run build` pass.
+
 ## 28 November 2026, 6:17pm PT: copies refreshed after the lists and the box changed
 
 The Commander decks session wrote that the printed lists had changed at the operator's word (cards with clashing art cut, five sleeves changed). Checked against the workspace, then re-ran every export. On the branch `recopy-lists`, not merged.

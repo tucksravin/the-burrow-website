@@ -1,6 +1,6 @@
 # The Burrow: the website
 
-A small site about the Burrow: eight storybook-critter Commander decks for friends who have never played Magic, the cards made for them, and their wooden boxes. A front page, a page for each deck (the eight in the set and the four that were cut), and the plan of the box. A bar across the top of every page carries the logo and the way round. It is there to show friends and ask what they think. Meant for `the-burrow.tuckerlemos.com`.
+A small site about the Burrow: eight storybook-critter Commander decks for friends who have never played Magic, the cards made for them, and their wooden boxes. A front page, a page for each deck (the eight in the set and the four that were cut), the plan of the box with its full plans (`/box`, `/box/plans`), and the computer's games (`/data`). A bar across the top of every page carries the logo and the way round. It is there to show friends and ask what they think. Meant for `the-burrow.tuckerlemos.com`.
 
 A SvelteKit site, prerendered to plain files and served by Netlify (site `the-burrow-decks`). **A push to `main` deploys**, within about a minute.
 
@@ -42,9 +42,11 @@ SvelteKit 3 imports from `src/lib` as `#lib/...` (set in `package.json` under `i
 
 ## The look
 
-`src/app.css` ends with a marked section, "The design review of 28 November 2026", holding that review's changes as overrides of the rules above it. When next working on the styles, fold each override into the rule it changes.
+The Burrow's own, not the Incidental Fox kit's: Fraunces for headings and Newsreader for text, the card back's night frame, gilt, pale wood, burnt ink and five orbs. Both typefaces are self-hosted, so the page calls no font service. The files in `src/lib/fonts/` are cut down from the `@fontsource-variable` packages by `tools/make_fonts.py` (needs `fonttools` and `brotli`): only the characters an English page uses, and Fraunces with its soft, wonky setting built in, so no rule in `src/app.css` asks for it. Run it again if the pages start using a character outside its list. Each small picture in `static/img/` has a WebP beside it, made by `tools/make_webp.py` (needs Pillow); the pages show the WebP, so run it after copying new pictures in.
 
-The Burrow's own, not the Incidental Fox kit's: Fraunces for headings and Newsreader for text, the card back's night frame, gilt, pale wood, burnt ink and five orbs. Both typefaces are self-hosted through `@fontsource-variable`, so the page calls no font service.
+`src/app.css` sets each property once, in the rule it belongs to. Keep it that way: change the rule, do not add an override further down.
+
+`static/_headers` sets the caching and security headers Netlify sends, among them a content security policy that names the two outside hosts the pages use (Scryfall's pictures and its card search). A new outside host has to be added there or the browser will block it.
 
 ## Copied data, and where it came from
 
@@ -58,7 +60,7 @@ The site builds on its own. These were copied from the operator's `workspace` re
 | `src/lib/data/lids/<deck>.svg` | `the-bench/projects/commander-deck-carousel/art/brush-keisai/<deck>.svg`. The circus and the rats were cut before that set was drawn, so theirs are from `art/brush/`, the earlier brush set, which is not drawn over Keisai |
 | `src/lib/data/lists/<deck>.json` | Written by `python3 tools/export_lists.py /path/to/workspace`. For the eight: the sleeve and sideboard the print path builds (`pools()` in `tools/commander-print/fetch.py`) and the tokens in `tools/commander-print/tokens.json`. For the four cut decks: the full-theme list and sideboard in `tools/commander-sim/page/work/decks/final_page.json`; their tokens were never counted. Card types are from `decks/scry.json` beside it. Each picture is the printing in `src/lib/data/printings.json` |
 | `src/lib/data/box/ORDER.md`, `parts.json`, `static/box/` | Written by the same `tools/export_box.py`: the order pack in `the-bench/projects/commander-deck-carousel/order/test-boxes/` (its instructions, every part file, `test-boxes.zip`) and `deck-box-standard.pdf`. The instructions are shown as written; do not edit them here |
-| `src/lib/data/sim.json` | Written by `python3 tools/export_sim.py /path/to/workspace` from `tools/commander-sim/measure/<run>/standings.json` and `lifts.json`, with which list is in each sleeve from `tools/commander-print/adopted.json`. **Run it again whenever a run finishes**: a new run shows on `/data` and on each deck's page with no other change. A sentence introducing a run is in `NOTE` in the games page; a run without one still shows |
+| `src/lib/data/sim.json` | Written by `python3 tools/export_sim.py /path/to/workspace` from `tools/commander-sim/measure/<run>/standings.json` and `lifts.json`, with which list is in each sleeve from `tools/commander-print/adopted.json`. **Run it again whenever a run finishes**: a new run shows on `/data` and on each deck's page with no other change. A sentence introducing a run is in `NOTE` in the data page; a run without one still shows |
 | `src/lib/data/printings.json` | Written by `tools/pick_printings.py`: for each deck and card, the printing whose art suits the deck best. The deck's own world first, then Bloomburrow, then Eldraine and Lorwyn, then any printing from Magic's own worlds; a crossover printing (Avatar, Star Trek, Marvel and the rest) only when the card has no other. These are the site's pictures, not the printer's: the print path keeps its own picks in `tools/commander-print/printings.json` |
 | `src/lib/data/box/*.svg`, `facts.json` | Written by `python3 tools/export_box.py /path/to/workspace` from `the-bench/projects/commander-deck-carousel/doc-src/deckbox.py` (`fig_section`, `fig_front`, `fig_plan` and its sizes). The words on the box page are rewritten from that script's concept sheet, `deck-box-standard.pdf`; check them against it if the box changes |
 | `src/lib/assets/stump.svg` | `tools/commander-print/backs/stumps/S1.svg`, the stump the operator picked for the card back (same script) |
@@ -71,7 +73,7 @@ The site builds on its own. These were copied from the operator's `workspace` re
 
 Every deck's page carries its full list. No Magic card art is stored in this repo: the only pictures here are of cards that are ours. With `CARD_PICTURES` on in `decks.js`, a list opens as names, and pointing at a name, or tapping it, shows the card from Scryfall's image server (`cards.scryfall.io`). A Names / Pictures switch turns the whole list into pictures; the choice is kept in the browser (`deck-view` in local storage) and names is the default. Every card has a picture. Turn `CARD_PICTURES` off and the lists are names only, with no switch.
 
-## The numbers on the games page
+## The numbers on the data page
 
 `src/lib/data/sim.js` works out, from each list's wins and games: the standard error of its win rate, sqrt(p(1-p)/n); an exact two-sided binomial p-value against an even 25%; and for a stronger list beside the list it came from, the change with its standard error, a 95% range and a two-proportion z-test. The ranges on the chart are the sim's own Wilson intervals, copied. The page says what the numbers do not allow for: sixteen lists tested at once, and lists that share games.
 

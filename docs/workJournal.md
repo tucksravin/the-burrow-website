@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026: the mice's tagline
+
+The operator's words: "Tiny but fierce. With swords!" It replaces "Tiny, yet fierce." He dictated the line itself, so it was merged without a separate question.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 4:51pm PT: taglines, your first game, the form's welcome, each deck's result
 
 The review fixes are merged and live (he chose to). From the review's list he picked three additions and added one of his own: "give each deck a tagline also". On the branch `first-game-results`, not merged.

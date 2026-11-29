@@ -99,7 +99,7 @@ const TAGLINE = {
 	frogs: 'Plip plop, plip plop, plip plop.',
 	cats: 'Many paws, one pounce.',
 	bello: 'Trash attack!',
-	mice: 'Tiny, yet fierce.',
+	mice: 'Tiny but fierce. With swords!',
 	otters: 'Every spell makes a splash.',
 	squirrels: 'There’s never only one.',
 	fox: 'Dress for success.',

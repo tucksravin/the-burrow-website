@@ -18,7 +18,8 @@
       "from": "Flock Impostor",
       "set": "ECL",
       "crop": "https://cards.scryfall.io/art_crop/front/d/3/d32d0336-5140-41f9-bc67-f3d743b9231d.jpg",
-      "link": "https://scryfall.com/card/d32d0336-5140-41f9-bc67-f3d743b9231d"
+      "link": "https://scryfall.com/card/d32d0336-5140-41f9-bc67-f3d743b9231d",
+      "file": "/cards/bears/adaptive-automaton.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/e/3/e35e614c-51a9-4d5c-b7fa-1a0a87108785.jpg"
     },
@@ -46,7 +47,8 @@
       "from": "Golden Ratio",
       "set": "STX",
       "crop": "https://cards.scryfall.io/art_crop/front/6/2/626fbddb-3963-4dd2-8507-9777ed66bbbc.jpg",
-      "link": "https://scryfall.com/card/626fbddb-3963-4dd2-8507-9777ed66bbbc"
+      "link": "https://scryfall.com/card/626fbddb-3963-4dd2-8507-9777ed66bbbc",
+      "file": "/cards/bears/beast-whisperer.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/e/0/e08be63d-8e8e-4b7a-a5ad-f4df45ca6070.jpg"
     },
@@ -66,7 +68,8 @@
       "from": "Razorclaw Bear",
       "set": "P02",
       "crop": "https://cards.scryfall.io/art_crop/front/0/8/08c0cdbe-ca74-4edc-96ea-6db8eefe99d8.jpg",
-      "link": "https://scryfall.com/card/08c0cdbe-ca74-4edc-96ea-6db8eefe99d8"
+      "link": "https://scryfall.com/card/08c0cdbe-ca74-4edc-96ea-6db8eefe99d8",
+      "file": "/cards/bears/caller-of-the-claw.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/9/1/917c5e37-c15e-4260-b380-f1c73df2bf41.jpg"
     },
@@ -82,7 +85,8 @@
       "from": "Bear",
       "set": "TKHM",
       "crop": "https://cards.scryfall.io/art_crop/front/e/c/ec53abaa-b316-496d-9351-318a9dd9de4d.jpg",
-      "link": "https://scryfall.com/card/ec53abaa-b316-496d-9351-318a9dd9de4d"
+      "link": "https://scryfall.com/card/ec53abaa-b316-496d-9351-318a9dd9de4d",
+      "file": "/cards/bears/craterhoof-behemoth.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/e/8/e8f4435a-8604-45b5-a537-dfdfcb922e16.jpg"
     },
@@ -94,7 +98,8 @@
       "from": "Kudo, King Among Bears",
       "set": "MH3",
       "crop": "https://cards.scryfall.io/art_crop/front/5/8/585e4e02-4873-4a65-a9ad-30cf0d5b6f79.jpg",
-      "link": "https://scryfall.com/card/585e4e02-4873-4a65-a9ad-30cf0d5b6f79"
+      "link": "https://scryfall.com/card/585e4e02-4873-4a65-a9ad-30cf0d5b6f79",
+      "file": "/cards/bears/dragon-scarred-bear.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/6/8/689a6390-894a-4d31-87c2-f9cec3b187a7.jpg"
     },
@@ -114,7 +119,8 @@
       "from": "Tender Wildguide",
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/6/b/6b8bfa91-adb0-4596-8c16-d8bb64fdb26d.jpg",
-      "link": "https://scryfall.com/card/6b8bfa91-adb0-4596-8c16-d8bb64fdb26d"
+      "link": "https://scryfall.com/card/6b8bfa91-adb0-4596-8c16-d8bb64fdb26d",
+      "file": "/cards/bears/elvish-mystic.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/4/b/4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0.jpg"
     },
@@ -154,7 +160,8 @@
       "from": "Brightcap Badger // Fungus Frolic",
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/0/e/0e843102-b8cc-4bc8-872e-79924197f4cc.jpg",
-      "link": "https://scryfall.com/card/0e843102-b8cc-4bc8-872e-79924197f4cc"
+      "link": "https://scryfall.com/card/0e843102-b8cc-4bc8-872e-79924197f4cc",
+      "file": "/cards/bears/llanowar-elves.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/5/3/5368ce20-0970-4630-8c46-439db2231a39.jpg"
     },
@@ -170,7 +177,8 @@
       "from": "Game-Trail Changeling",
       "set": "MOR",
       "crop": "https://cards.scryfall.io/art_crop/front/7/b/7bc76a7f-516f-4d0b-b024-39d5c8096a9f.jpg",
-      "link": "https://scryfall.com/card/7bc76a7f-516f-4d0b-b024-39d5c8096a9f"
+      "link": "https://scryfall.com/card/7bc76a7f-516f-4d0b-b024-39d5c8096a9f",
+      "file": "/cards/bears/metallic-mimic.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/9/7/97021da6-7008-4271-a83b-459e5c9691fa.jpg"
     },
@@ -199,7 +207,8 @@
      "art": {
       "kind": "fan card",
       "artist": "Inzeen",
-      "link": "https://drive.google.com/file/d/1qXYP4swGOSfYxivmf3TrX91ODO0DRrxu/view"
+      "link": "https://drive.google.com/file/d/1qXYP4swGOSfYxivmf3TrX91ODO0DRrxu/view",
+      "file": "/cards/bears/rampaging-yao-guai.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/6/3/63ab3da0-96b5-4b8a-bcc1-69824945d043.jpg"
     },
@@ -223,7 +232,8 @@
       "from": "Spirit of the Aldergard",
       "set": "KHM",
       "crop": "https://cards.scryfall.io/art_crop/front/2/2/220df551-3820-4910-a206-14501ba02e69.jpg",
-      "link": "https://scryfall.com/card/220df551-3820-4910-a206-14501ba02e69"
+      "link": "https://scryfall.com/card/220df551-3820-4910-a206-14501ba02e69",
+      "file": "/cards/bears/spectral-bears.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/7/e/7e13875f-f745-4afd-a830-33df9576dce8.jpg"
     },
@@ -239,7 +249,8 @@
       "from": "Exuberant Wolfbear",
       "set": "IKO",
       "crop": "https://cards.scryfall.io/art_crop/front/8/c/8c8ff0da-fbe3-4c95-bc39-c975c55b6aea.jpg",
-      "link": "https://scryfall.com/card/8c8ff0da-fbe3-4c95-bc39-c975c55b6aea"
+      "link": "https://scryfall.com/card/8c8ff0da-fbe3-4c95-bc39-c975c55b6aea",
+      "file": "/cards/bears/surrak-and-goreclaw.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/2/2/22f0a911-5a48-4da4-bb02-950babaead2c.jpg"
     },
@@ -260,7 +271,8 @@
      "art": {
       "kind": "fan card",
       "artist": "Inzeen",
-      "link": "https://drive.google.com/file/d/17M4UOkCIyyM8XHs3ZmbaVcyb67JdAjrg/view"
+      "link": "https://drive.google.com/file/d/17M4UOkCIyyM8XHs3ZmbaVcyb67JdAjrg/view",
+      "file": "/cards/bears/vivien-s-grizzly.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/3/7/37f2571b-6756-462c-9e71-3121fa458160.jpg"
     },
@@ -272,7 +284,8 @@
       "from": "Doc Aurlock, Grizzled Genius",
       "set": "OTJ",
       "crop": "https://cards.scryfall.io/art_crop/front/6/f/6fc27b30-8c8e-434c-a72c-e1d409efc1ae.jpg",
-      "link": "https://scryfall.com/card/6fc27b30-8c8e-434c-a72c-e1d409efc1ae"
+      "link": "https://scryfall.com/card/6fc27b30-8c8e-434c-a72c-e1d409efc1ae",
+      "file": "/cards/bears/werebear.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/9/7/973310bb-ab32-46dc-8f59-8a5d3e1c58cc.jpg"
     },
@@ -294,7 +307,8 @@
       "from": "Rabid Bite",
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/5/3/53a73200-b798-4bfd-a431-8b94e17b70be.jpg",
-      "link": "https://scryfall.com/card/53a73200-b798-4bfd-a431-8b94e17b70be"
+      "link": "https://scryfall.com/card/53a73200-b798-4bfd-a431-8b94e17b70be",
+      "file": "/cards/bears/beast-within.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/6/0/601c59cf-f3df-4003-9ae9-613a1d4a620b.jpg"
     }
@@ -312,7 +326,8 @@
       "from": "Duskana, the Rage Mother",
       "set": "MKC",
       "crop": "https://cards.scryfall.io/art_crop/front/3/1/31fa9d47-43d6-44b5-ab86-fc94a83eac26.jpg",
-      "link": "https://scryfall.com/card/31fa9d47-43d6-44b5-ab86-fc94a83eac26"
+      "link": "https://scryfall.com/card/31fa9d47-43d6-44b5-ab86-fc94a83eac26",
+      "file": "/cards/bears/grizzly-fate.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/9/2/92d23432-6181-44c3-8d36-d7632a8a329f.jpg"
     },
@@ -350,7 +365,8 @@
       "from": "Dolmen Gate",
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/f/d/fdcbf10e-32f2-41c5-a7a2-5f24662892d2.jpg",
-      "link": "https://scryfall.com/card/fdcbf10e-32f2-41c5-a7a2-5f24662892d2"
+      "link": "https://scryfall.com/card/fdcbf10e-32f2-41c5-a7a2-5f24662892d2",
+      "file": "/cards/bears/rhonas-s-monument.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/5/e/5e00229b-80cb-4abc-929f-fc7c6fe1cd17.jpg"
     },
@@ -362,7 +378,8 @@
       "from": "Golden Egg",
       "set": "ELD",
       "crop": "https://cards.scryfall.io/art_crop/front/5/2/525142c3-f17c-4e02-a02d-fa385215aa12.jpg",
-      "link": "https://scryfall.com/card/525142c3-f17c-4e02-a02d-fa385215aa12"
+      "link": "https://scryfall.com/card/525142c3-f17c-4e02-a02d-fa385215aa12",
+      "file": "/cards/bears/sol-ring.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/1/6/16fbbd8d-bb18-4a8b-95a4-30ad6d548f72.jpg"
     },
@@ -378,7 +395,8 @@
       "from": "Horn of Ramos",
       "set": "MMQ",
       "crop": "https://cards.scryfall.io/art_crop/front/6/b/6b17f541-8e9d-43b0-b688-e3f2e7fa55c8.jpg",
-      "link": "https://scryfall.com/card/6b17f541-8e9d-43b0-b688-e3f2e7fa55c8"
+      "link": "https://scryfall.com/card/6b17f541-8e9d-43b0-b688-e3f2e7fa55c8",
+      "file": "/cards/bears/the-earth-crystal.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/d/5/d585e218-3dc8-4fbd-8ad2-795fbc9b2155.jpg"
     },
@@ -424,7 +442,8 @@
       "from": "Fabled Passage",
       "set": "ELD",
       "crop": "https://cards.scryfall.io/art_crop/front/b/8/b841bfa8-7c17-4df2-8466-780ab9a4a53a.jpg",
-      "link": "https://scryfall.com/card/b841bfa8-7c17-4df2-8466-780ab9a4a53a"
+      "link": "https://scryfall.com/card/b841bfa8-7c17-4df2-8466-780ab9a4a53a",
+      "file": "/cards/bears/tribute-to-the-world-tree.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/c/0/c0cdeaba-fc21-44e6-bf99-aa1ff379401b.jpg"
     },
@@ -446,7 +465,8 @@
       "from": "Evolving Wilds",
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/5/1/516d6669-929e-4884-ae92-9a98cb7f9376.jpg",
-      "link": "https://scryfall.com/card/516d6669-929e-4884-ae92-9a98cb7f9376"
+      "link": "https://scryfall.com/card/516d6669-929e-4884-ae92-9a98cb7f9376",
+      "file": "/cards/bears/argoth-sanctum-of-nature.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/b/2/b29c9e4f-7b98-4610-a681-ae6297e8fc72.jpg"
     },
@@ -479,7 +499,8 @@
       "from": "Vivid Grove",
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/6/6/6646babe-edd8-4367-ba8f-89af4f859dd8.jpg",
-      "link": "https://scryfall.com/card/6646babe-edd8-4367-ba8f-89af4f859dd8"
+      "link": "https://scryfall.com/card/6646babe-edd8-4367-ba8f-89af4f859dd8",
+      "file": "/cards/bears/path-of-ancestry.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/d/e/de0f23f6-3720-4d91-9484-7962e1c295c9.jpg"
     },
@@ -508,7 +529,8 @@
     "from": "Changeling Wayfinder",
     "set": "ECL",
     "crop": "https://cards.scryfall.io/art_crop/front/6/c/6c6061aa-a4da-4115-85b6-d0aa22f2386c.jpg",
-    "link": "https://scryfall.com/card/6c6061aa-a4da-4115-85b6-d0aa22f2386c"
+    "link": "https://scryfall.com/card/6c6061aa-a4da-4115-85b6-d0aa22f2386c",
+    "file": "/cards/bears/realmwalker.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/5/2/52733829-27b7-40ec-a897-cabab35b3729.jpg"
   },
@@ -520,7 +542,8 @@
     "from": "Wall of Wood",
     "set": "10E",
     "crop": "https://cards.scryfall.io/art_crop/front/1/8/1864e25e-f940-47e5-9439-ab721049c690.jpg",
-    "link": "https://scryfall.com/card/1864e25e-f940-47e5-9439-ab721049c690"
+    "link": "https://scryfall.com/card/1864e25e-f940-47e5-9439-ab721049c690",
+    "file": "/cards/bears/heroic-intervention.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
   },
@@ -532,7 +555,8 @@
     "from": "For the Common Good",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/6/0/60d1e35e-f5c8-422d-83d2-839ab7766f25.jpg",
-    "link": "https://scryfall.com/card/60d1e35e-f5c8-422d-83d2-839ab7766f25"
+    "link": "https://scryfall.com/card/60d1e35e-f5c8-422d-83d2-839ab7766f25",
+    "file": "/cards/bears/inspiring-call.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/3/e/3e241642-5172-4437-b694-f6aa159d5cd9.jpg"
   },
@@ -548,7 +572,8 @@
     "from": "Professor of Zoomancy",
     "set": "STX",
     "crop": "https://cards.scryfall.io/art_crop/front/8/3/8347f2e8-ef70-4879-860a-12f7cab25902.jpg",
-    "link": "https://scryfall.com/card/8347f2e8-ef70-4879-860a-12f7cab25902"
+    "link": "https://scryfall.com/card/8347f2e8-ef70-4879-860a-12f7cab25902",
+    "file": "/cards/bears/rishkar-s-expertise.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/6/a/6a580666-f698-401a-9db6-bf9aaf4222b2.jpg"
   },
@@ -560,7 +585,8 @@
     "from": "Arcane Encyclopedia",
     "set": "M19",
     "crop": "https://cards.scryfall.io/art_crop/front/0/c/0ce4702d-f65b-413e-99da-112f632a0a63.jpg",
-    "link": "https://scryfall.com/card/0ce4702d-f65b-413e-99da-112f632a0a63"
+    "link": "https://scryfall.com/card/0ce4702d-f65b-413e-99da-112f632a0a63",
+    "file": "/cards/bears/lifecrafter-s-bestiary.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/c/f/cfb90c0c-50e7-4602-a64b-eeba9ec32e17.jpg"
   },
@@ -584,7 +610,8 @@
     "from": "Graveshifter",
     "set": "ECL",
     "crop": "https://cards.scryfall.io/art_crop/front/d/a/dadb02b9-d3a0-4b51-bbc3-53b2316cd70d.jpg",
-    "link": "https://scryfall.com/card/dadb02b9-d3a0-4b51-bbc3-53b2316cd70d"
+    "link": "https://scryfall.com/card/dadb02b9-d3a0-4b51-bbc3-53b2316cd70d",
+    "file": "/cards/bears/masked-vandal.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/f/0/f0a9c72a-e450-41e3-80e5-06f2f1171245.jpg"
   },
@@ -600,7 +627,8 @@
     "from": "Galewind Moose",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/5/8/58706bd8-558a-43b9-9f1e-c1ff0044203b.jpg",
-    "link": "https://scryfall.com/card/58706bd8-558a-43b9-9f1e-c1ff0044203b"
+    "link": "https://scryfall.com/card/58706bd8-558a-43b9-9f1e-c1ff0044203b",
+    "file": "/cards/bears/seedborn-muse.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/f/4/f4a9cb46-d4e0-46f2-973f-09275ba0d99c.jpg"
   },
@@ -612,7 +640,8 @@
     "from": "Giant Growth",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/e/7/e70722d6-b4d5-45c2-9488-9a5eb0bdb9bd.jpg",
-    "link": "https://scryfall.com/card/e70722d6-b4d5-45c2-9488-9a5eb0bdb9bd"
+    "link": "https://scryfall.com/card/e70722d6-b4d5-45c2-9488-9a5eb0bdb9bd",
+    "file": "/cards/bears/return-of-the-wildspeaker.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/b/8/b88a4943-bd1b-4d10-9cd3-b2ab91b25c10.jpg"
   },
@@ -624,7 +653,8 @@
     "from": "Entrancing Lyre",
     "set": "THB",
     "crop": "https://cards.scryfall.io/art_crop/front/0/6/064abee6-7394-4b75-946f-4ad9840034ac.jpg",
-    "link": "https://scryfall.com/card/064abee6-7394-4b75-946f-4ad9840034ac"
+    "link": "https://scryfall.com/card/064abee6-7394-4b75-946f-4ad9840034ac",
+    "file": "/cards/bears/panharmonicon.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/9/d/9d7903ff-359b-49f5-8782-c9dd789c2da6.jpg"
   },
@@ -644,7 +674,8 @@
     "from": "Bark of Doran",
     "set": "ECL",
     "crop": "https://cards.scryfall.io/art_crop/front/9/8/98210276-1b85-4db5-8ab4-ecb08f5d2ee2.jpg",
-    "link": "https://scryfall.com/card/98210276-1b85-4db5-8ab4-ecb08f5d2ee2"
+    "link": "https://scryfall.com/card/98210276-1b85-4db5-8ab4-ecb08f5d2ee2",
+    "file": "/cards/bears/hardened-scales.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/9/9/99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55.jpg"
   },
@@ -684,7 +715,8 @@
     "from": "Hurska Sweet-Tooth",
     "set": "J25",
     "crop": "https://cards.scryfall.io/art_crop/front/0/0/00841818-d46a-4865-a41c-daf627d10d1b.jpg",
-    "link": "https://scryfall.com/card/00841818-d46a-4865-a41c-daf627d10d1b"
+    "link": "https://scryfall.com/card/00841818-d46a-4865-a41c-daf627d10d1b",
+    "file": "/cards/bears/food-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/d/0/d0e54f01-1301-481f-ace0-87966b5135f0.jpg"
   }

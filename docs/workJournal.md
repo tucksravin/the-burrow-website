@@ -2,6 +2,20 @@
 
 Newest first. Times in PT.
 
+## 29 November 2026, 1:15pm PT: the cards as they print, and the swaps as a table
+
+From the brief `briefs/Burrow website cards as printed.md` in the `workspace` repo, at the operator's word to the Commander decks session: "can we show the cards as they appeared and keep a table of the swaps on the bottom?" On the branch `cards-as-printed`, merged at his word.
+
+- **The cards as printed.** The 234 cards and tokens that print with other art are stored in `static/cards/<deck>/<slug>.webp` (488 x 680, 16.4 MB), made by `tools/export_art.py --pictures all` from the print path's renders. Each list shows them in place of the official printing: on pointing or tapping, in the grid, in the gallery. Every other card keeps its official printing from Scryfall.
+- **This repo is public, so he was asked first** (`decisions/2026-11-29-2103-burrow-site-cards-as-printed.md` in `workspace`), before any picture was pushed. 215 are Wizards' art in Wizards' frame; 19 are other people's own work (11 fan-made cards, 7 ArtStation pictures, one fan-made token), none of whom was asked. Offered the 215 with the 19 held back; he chose all 234. The rule in `CLAUDE.md` is rewritten to say what is stored and why, and replaces his ruling of this morning to store nothing.
+- **The table.** "Printed with other art" under each list is a table, one row a swap: a small official printing from Scryfall, the card, the artist, the card or source the art came from, the set, and the link. 233 of 234 have a link. On a phone each row is a small block.
+- **Tokens** are names to point at and show in the grid and the gallery. A token with no other art shows the printing the print path chose (`print` in `tokens.json`), from Scryfall; all 56 such addresses answered.
+- **The lists, checked again.** Seven decks match `site-art/index.json` `lists` card for card. The mice differ and the site is right: the sleeve became mice-swords after the index was written (five Swords into the hundred, five cards to the sideboard), and the list here comes from the print path. Tokens match `tokens.json`, 121 across the eight. No cut card is listed.
+- Checked: `npm run check` and `npm run build` clean. In Chromium at 1280 and 390 wide, the squirrels, the foxes and the rats (a cut deck, no table): 37 and 34 printed cards from the site's own files, 37 and 34 rows, the gallery caption reads "Blood Artist, as printed. Art by Taras Susak, from Starseer Mentor (BLB)", no sideways scroll, no errors, nothing blocked. The same run passed with only the 215 stored and with none.
+- Not done: the three cards added to sideboards still have no pick in `printings.json`. A printed card is one size, so the gallery shows it at 488 x 680, smaller than an official one.
+
+Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.
+
 ## 29 November 2026, about 12:15am PT: the lists after the art pass, and the new art credited and served from its source
 
 From the brief `briefs/Burrow website new art.md` in the `workspace` repo, at the operator's word to the Commander decks session: "make sure the new art gets to the website". On the branch `new-art`, merged at his word.

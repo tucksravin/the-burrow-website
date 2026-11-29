@@ -36,6 +36,7 @@ Node 22.17 or newer (`.nvmrc` says 24).
 | `tools/export_lists.py` | Copies each deck's full list out of the `workspace` repo into `src/lib/data/lists/` |
 | `src/app.css` | The whole look |
 | `static/img/` | The pictures of the cards that are ours |
+| `static/cards/` | The 234 cards and tokens printed with other art, as printed. Written by `tools/export_art.py --pictures all` |
 | `vite.config.js` | SvelteKit 3 is configured here; there is no `svelte.config.js` |
 | `netlify.toml` | Build `npm run build`, publish `build` |
 
@@ -73,21 +74,20 @@ The site builds on its own. These were copied from the operator's `workspace` re
 
 `decks.js` stops the build if a deck has no how-to text or no lid drawing, or if `howto.json` holds a deck the site does not show. To bring a cut deck back, move its row from `CUT` to `IN_THE_SET`.
 
-Every deck's page carries its full list. No Magic card art is stored in this repo: the only pictures here are of cards that are ours. With `CARD_PICTURES` on in `decks.js`, a list opens as names, and pointing at a name, or tapping it, shows the card from Scryfall's image server (`cards.scryfall.io`). A Names / Pictures switch turns the whole list into pictures; the choice is kept in the browser (`deck-view` in local storage) and names is the default. Every card and token has a picture. Turn `CARD_PICTURES` off and the lists are names only, with no switch.
+Every deck's page carries its full list. The only Magic card art stored in this repo is the cards the Burrow prints with other art, as printed (`static/cards/`, see below); the pictures in `static/img/` are of cards that are ours. With `CARD_PICTURES` on in `decks.js`, a list opens as names, and pointing at a name, or tapping it, shows the card: as printed from `static/cards/` where it prints with other art, or else its official printing from Scryfall's image server (`cards.scryfall.io`). A Names / Pictures switch turns the whole list into pictures; the choice is kept in the browser (`deck-view` in local storage) and names is the default. Every card and token has a picture. Turn `CARD_PICTURES` off and the lists are names only, with no switch.
 
 ## Cards printed with other art
 
 The art pass of 28 November 2026 (on record in the `workspace` repo's `decisions/`) left 234 cards and tokens across the eight decks printing with a picture no official printing has: 223 with another picture set into the real card frame, the artist named at the card's foot, and 11 whole cards made by fans.
 
-The operator's ruling (29 November 2026, `decisions/2026-11-29-0752-burrow-site-new-art.md` in `workspace`): **serve the pictures from where they came from; store none here.** So the finished cards as printed are not on the site: each such card keeps its official picture in the list (`img`) and carries the credit as `art`.
+The operator's ruling (29 November 2026, `decisions/2026-11-29-2103-burrow-site-cards-as-printed.md` in `workspace`): **show the cards as they print, all 234, and keep a table of the swaps at the bottom.** It replaces his ruling of that morning, to store nothing and serve the art from its source.
 
-`DeckList` ends each list with "Printed with other art", a table with one row for each swap: a small official printing (from Scryfall), the card, the art's artist, the card or source the art came from, its set, and a link (Scryfall for the 215 that use another Magic card's art; Google Drive, ArtStation or none for the 19 that are other people's own work: 11 fan-made cards, 7 ArtStation pictures, one fan-made token with no link on record). On a phone each row is a small block.
+- `python3 tools/export_art.py /path/to/workspace --pictures all` (needs Pillow) writes each card as printed to `static/cards/<deck>/<slug>.webp`, 488 x 680, from the print path's renders in `tools/commander-print/site-art/`, 16.4 MB in all, and gives its credit in `art.json` a `file`. It empties `static/cards/` first. Run `export_lists.py` after it.
+- A card whose credit has a `file` shows that picture wherever the list shows a card: on pointing or tapping, in the grid, in the gallery (captioned "as printed", with the artist and source). Its official picture stays in the data as `img`. Tokens are names to point at too, and show in the grid and the gallery; a token with no other art shows the printing the print path chose, from Scryfall.
+- `DeckList` ends each list with "Printed with other art", a table with one row for each swap: a small official printing (from Scryfall, to compare), the card, the art's artist, the card or source the art came from, its set, and a link. 215 use art from another Magic card and link to that card on Scryfall. 19 are other people's own work: 11 fan-made cards (Google Drive), 7 ArtStation pictures, and one fan-made token with no link on record. On a phone each row is a small block.
+- `--pictures wizards` stores only the 215 and the table marks the other 19 "not shown"; with no `--pictures` nothing is stored and every list shows official printings. `python3 tools/export_art.py --none`, then `export_lists.py`, takes the section away. Each of these empties `static/cards/`; the pictures stay in git history.
 
-The code can also show a card as printed. `tools/export_art.py --pictures all` (or `wizards`, which keeps back the 19) writes `static/cards/<deck>/<slug>.webp` and gives the credit a `file`; a card whose credit has a `file` shows that picture in the list, on pointing, in the grid and in the gallery, and the table marks any swap without one "not shown". Whether pictures are stored is the operator's call, since this repo is public.
-
-Tokens are names to point at too, and show in the grid and the gallery.
-
-In the gallery a card's caption also names the art it prints with. `python3 tools/export_art.py --none`, then `export_lists.py`, takes the section away.
+A printed card is one file at one size, so in the gallery it is 488 x 680 where an official printing is Scryfall's 672 x 936.
 
 ## The numbers on the data page
 

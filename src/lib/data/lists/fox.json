@@ -78,7 +78,8 @@
       "from": "Inquisitive Glimmer",
       "set": "DSK",
       "crop": "https://cards.scryfall.io/art_crop/front/f/1/f1f66e3e-9f1f-4601-aa30-30b66805a5a8.jpg",
-      "link": "https://scryfall.com/card/f1f66e3e-9f1f-4601-aa30-30b66805a5a8"
+      "link": "https://scryfall.com/card/f1f66e3e-9f1f-4601-aa30-30b66805a5a8",
+      "file": "/cards/fox/kor-spiritdancer.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/8/c/8ca4e4d4-84b0-4a38-ad48-4a963c977471.jpg"
     },
@@ -90,7 +91,8 @@
       "from": "Mr. Foxglove",
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/c/b/cba58beb-9524-46d4-ac63-119f19d9d44f.jpg",
-      "link": "https://scryfall.com/card/cba58beb-9524-46d4-ac63-119f19d9d44f"
+      "link": "https://scryfall.com/card/cba58beb-9524-46d4-ac63-119f19d9d44f",
+      "file": "/cards/fox/mesa-enchantress.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/c/4/c4f9e9fc-8b89-40ee-9b20-10e4a23e6333.jpg"
     },
@@ -146,7 +148,8 @@
       "from": "Pearl-Ear, Imperial Advisor",
       "set": "MH3",
       "crop": "https://cards.scryfall.io/art_crop/front/4/1/41dd6f74-a3bb-4d12-9dbe-1d0a4dde85cb.jpg",
-      "link": "https://scryfall.com/card/41dd6f74-a3bb-4d12-9dbe-1d0a4dde85cb"
+      "link": "https://scryfall.com/card/41dd6f74-a3bb-4d12-9dbe-1d0a4dde85cb",
+      "file": "/cards/fox/sram-senior-edificer.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/9/3/93887cc3-888e-479f-9cc2-a0b908e364a5.jpg"
     },
@@ -168,7 +171,8 @@
       "from": "Ancestral Katana",
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/d/9/d9b1ed43-ee6c-43a2-ba94-5bf71c63e070.jpg",
-      "link": "https://scryfall.com/card/d9b1ed43-ee6c-43a2-ba94-5bf71c63e070"
+      "link": "https://scryfall.com/card/d9b1ed43-ee6c-43a2-ba94-5bf71c63e070",
+      "file": "/cards/fox/blacksmith-s-skill.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/3/1/31506792-d0ab-4c13-9ab8-6fa433220dbf.jpg"
     },
@@ -180,7 +184,8 @@
       "from": "Sudden Strike",
       "set": "OM1",
       "crop": "https://cards.scryfall.io/art_crop/front/3/b/3b8ca716-d1ea-47c9-a919-7da112310133.jpg",
-      "link": "https://scryfall.com/card/3b8ca716-d1ea-47c9-a919-7da112310133"
+      "link": "https://scryfall.com/card/3b8ca716-d1ea-47c9-a919-7da112310133",
+      "file": "/cards/fox/get-lost.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
     },
@@ -196,7 +201,8 @@
       "from": "Kitsune Ace",
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/e/f/ef1d446a-8607-45b8-a01f-dad17bab76e7.jpg",
-      "link": "https://scryfall.com/card/ef1d446a-8607-45b8-a01f-dad17bab76e7"
+      "link": "https://scryfall.com/card/ef1d446a-8607-45b8-a01f-dad17bab76e7",
+      "file": "/cards/fox/loran-s-escape.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/3/7/3765610d-a0c1-4de9-a81b-ffa3eb06454b.jpg"
     },
@@ -208,7 +214,8 @@
       "from": "Go-Shintai of Ancient Wars",
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/5/b/5b915e8d-b972-4ae1-a1c3-74d6623963c8.jpg",
-      "link": "https://scryfall.com/card/5b915e8d-b972-4ae1-a1c3-74d6623963c8"
+      "link": "https://scryfall.com/card/5b915e8d-b972-4ae1-a1c3-74d6623963c8",
+      "file": "/cards/fox/rebuff-the-wicked.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/a/6/a6ea5111-5a5c-4c40-8686-8123c822843a.jpg"
     },
@@ -217,7 +224,8 @@
      "art": {
       "kind": "fan card",
       "artist": "WillieTanner",
-      "link": "https://drive.google.com/file/d/1WCsmK0Plx3FW4ViG7W8X6X6400XXiINt/view"
+      "link": "https://drive.google.com/file/d/1WCsmK0Plx3FW4ViG7W8X6X6400XXiINt/view",
+      "file": "/cards/fox/swords-to-plowshares.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/8/0/80f46b80-0728-49bf-9d54-801eaa10b9b2.jpg"
     }
@@ -235,7 +243,8 @@
       "from": "Jace, the Mind Sculptor",
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/9/7/97c67e86-5aa5-4136-a15c-c0c5704e2b94.jpg",
-      "link": "https://scryfall.com/card/97c67e86-5aa5-4136-a15c-c0c5704e2b94"
+      "link": "https://scryfall.com/card/97c67e86-5aa5-4136-a15c-c0c5704e2b94",
+      "file": "/cards/fox/retether.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/7/9/79bd15d3-255b-4aa5-8c71-04f7f9eacfd1.jpg"
     }
@@ -253,7 +262,8 @@
       "from": "Mox Amber",
       "set": "DOM",
       "crop": "https://cards.scryfall.io/art_crop/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg",
-      "link": "https://scryfall.com/card/66024e69-ad60-4c9a-a0ca-da138d33ad80"
+      "link": "https://scryfall.com/card/66024e69-ad60-4c9a-a0ca-da138d33ad80",
+      "file": "/cards/fox/arcane-signet.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/7/b/7bdf4615-7a08-40fe-9e04-cdbe10a62e06.jpg"
     },
@@ -291,7 +301,8 @@
       "from": "Zirda, the Dawnwaker",
       "set": "IKO",
       "crop": "https://cards.scryfall.io/art_crop/front/1/b/1bd8e61c-2ee8-4243-a848-7008810db8a0.jpg",
-      "link": "https://scryfall.com/card/1bd8e61c-2ee8-4243-a848-7008810db8a0"
+      "link": "https://scryfall.com/card/1bd8e61c-2ee8-4243-a848-7008810db8a0",
+      "file": "/cards/fox/ethereal-armor.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/1/9/19557197-521d-4900-a260-1a21e49113f5.jpg"
     },
@@ -307,7 +318,8 @@
       "from": "Nine-Tail White Fox",
       "set": "GS1",
       "crop": "https://cards.scryfall.io/art_crop/front/a/1/a120de1b-cfc2-4a21-9eb0-ddabb3d90896.jpg",
-      "link": "https://scryfall.com/card/a120de1b-cfc2-4a21-9eb0-ddabb3d90896"
+      "link": "https://scryfall.com/card/a120de1b-cfc2-4a21-9eb0-ddabb3d90896",
+      "file": "/cards/fox/flickerform.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/6/4/64266c41-b123-41e1-8006-07f2037bba72.jpg"
     },
@@ -319,7 +331,8 @@
       "from": "Kitsune Riftwalker",
       "set": "CHK",
       "crop": "https://cards.scryfall.io/art_crop/front/f/5/f545d9d0-52d8-4b90-a8bb-178f4ba3c4b7.jpg",
-      "link": "https://scryfall.com/card/f545d9d0-52d8-4b90-a8bb-178f4ba3c4b7"
+      "link": "https://scryfall.com/card/f545d9d0-52d8-4b90-a8bb-178f4ba3c4b7",
+      "file": "/cards/fox/flickering-ward.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/2/3/23fcd6a8-be83-4304-ae32-d3dfc855f596.jpg"
     },
@@ -339,7 +352,8 @@
       "from": "Regent's Authority",
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/7/9/79243e97-fe45-4988-b299-f59a7c53ad31.jpg",
-      "link": "https://scryfall.com/card/79243e97-fe45-4988-b299-f59a7c53ad31"
+      "link": "https://scryfall.com/card/79243e97-fe45-4988-b299-f59a7c53ad31",
+      "file": "/cards/fox/light-of-promise.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/d/5/d5f80411-0a95-4e0a-b7a8-af23ddf385cc.jpg"
     },
@@ -355,7 +369,8 @@
       "from": "Archon's Glory",
       "set": "WOE",
       "crop": "https://cards.scryfall.io/art_crop/front/e/7/e71768e7-4ef7-4fb2-838b-eb3a7f662d38.jpg",
-      "link": "https://scryfall.com/card/e71768e7-4ef7-4fb2-838b-eb3a7f662d38"
+      "link": "https://scryfall.com/card/e71768e7-4ef7-4fb2-838b-eb3a7f662d38",
+      "file": "/cards/fox/on-serra-s-wings.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/c/0/c0a57c65-5010-4472-b877-42daf2f15af2.jpg"
     },
@@ -367,7 +382,8 @@
       "from": "Loyal Warhound",
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/1/d/1d01ce54-3f64-465e-835a-27c55753926b.jpg",
-      "link": "https://scryfall.com/card/1d01ce54-3f64-465e-835a-27c55753926b"
+      "link": "https://scryfall.com/card/1d01ce54-3f64-465e-835a-27c55753926b",
+      "file": "/cards/fox/pariah.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/5/1/51b2136c-392c-436d-9263-b3236adc4a10.jpg"
     },
@@ -379,7 +395,8 @@
       "from": "Fox",
       "set": "TMH3",
       "crop": "https://cards.scryfall.io/art_crop/front/d/3/d31d906e-e5c2-48ad-b7b0-f740ea4447ff.jpg",
-      "link": "https://scryfall.com/card/d31d906e-e5c2-48ad-b7b0-f740ea4447ff"
+      "link": "https://scryfall.com/card/d31d906e-e5c2-48ad-b7b0-f740ea4447ff",
+      "file": "/cards/fox/reprobation.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/b/1/b1349c3d-39ad-40ba-897e-59e5b76de853.jpg"
     },
@@ -391,7 +408,8 @@
       "from": "Ledger Shredder",
       "set": "SPG",
       "crop": "https://cards.scryfall.io/art_crop/front/c/0/c0564116-24c1-4b5d-bb9e-a0828fe164b7.jpg",
-      "link": "https://scryfall.com/card/c0564116-24c1-4b5d-bb9e-a0828fe164b7"
+      "link": "https://scryfall.com/card/c0564116-24c1-4b5d-bb9e-a0828fe164b7",
+      "file": "/cards/fox/sage-s-reverie.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/2/a/2ad9d5f2-f41b-47f6-acdf-bd8974446a9a.jpg"
     },
@@ -403,7 +421,8 @@
       "from": "Gods' Eye, Gate to the Reikai",
       "set": "BOK",
       "crop": "https://cards.scryfall.io/art_crop/front/b/d/bdc33a21-d196-4c17-a296-87ff08e7ef69.jpg",
-      "link": "https://scryfall.com/card/bdc33a21-d196-4c17-a296-87ff08e7ef69"
+      "link": "https://scryfall.com/card/bdc33a21-d196-4c17-a296-87ff08e7ef69",
+      "file": "/cards/fox/sentinel-s-eyes.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/9/f/9f50278a-06fc-4b11-a1d2-d28cd213ff8f.jpg"
     },
@@ -419,7 +438,8 @@
       "from": "Mila, Crafty Companion // Lukka, Wayward Bonder",
       "set": "STX",
       "crop": "https://cards.scryfall.io/art_crop/front/3/4/34332dc9-d81c-4b16-bf59-2c75eaa05c21.jpg",
-      "link": "https://scryfall.com/card/34332dc9-d81c-4b16-bf59-2c75eaa05c21"
+      "link": "https://scryfall.com/card/34332dc9-d81c-4b16-bf59-2c75eaa05c21",
+      "file": "/cards/fox/sheltered-by-ghosts.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/8/e/8e8a5cfe-1b3f-4414-b9a4-078bdb4072a7.jpg"
     },
@@ -431,7 +451,8 @@
       "from": "Diamond Mare",
       "set": "FDN",
       "crop": "https://cards.scryfall.io/art_crop/front/3/c/3c39b0ce-db4c-472c-b68e-07e6ba3a4588.jpg",
-      "link": "https://scryfall.com/card/3c39b0ce-db4c-472c-b68e-07e6ba3a4588"
+      "link": "https://scryfall.com/card/3c39b0ce-db4c-472c-b68e-07e6ba3a4588",
+      "file": "/cards/fox/spectra-ward.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/6/9/69c1b7a2-a4ff-485c-9fe5-04c88e5e8886.jpg"
     },
@@ -443,7 +464,8 @@
       "from": "Mending Hands",
       "set": "BOK",
       "crop": "https://cards.scryfall.io/art_crop/front/5/b/5b6ba253-fb50-4240-8129-6b86895d1ff9.jpg",
-      "link": "https://scryfall.com/card/5b6ba253-fb50-4240-8129-6b86895d1ff9"
+      "link": "https://scryfall.com/card/5b6ba253-fb50-4240-8129-6b86895d1ff9",
+      "file": "/cards/fox/spirit-link.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/f/c/fc046a97-4699-438d-8da4-022560a18564.jpg"
     },
@@ -455,7 +477,8 @@
       "from": "Mila, Crafty Companion // Lukka, Wayward Bonder",
       "set": "STX",
       "crop": "https://cards.scryfall.io/art_crop/front/8/e/8e4e0f81-f92b-4a3a-bb29-adcc3de211b4.jpg",
-      "link": "https://scryfall.com/card/8e4e0f81-f92b-4a3a-bb29-adcc3de211b4"
+      "link": "https://scryfall.com/card/8e4e0f81-f92b-4a3a-bb29-adcc3de211b4",
+      "file": "/cards/fox/spirit-mantle.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/8/a/8ac5a048-e8aa-48e8-b51b-b4e9a5b63ea6.jpg"
     },
@@ -467,7 +490,8 @@
       "from": "Sanctum of Fruitful Harvest",
       "set": "M21",
       "crop": "https://cards.scryfall.io/art_crop/front/5/c/5ca28cfd-1a1b-4176-8b07-993d3d7b7ae4.jpg",
-      "link": "https://scryfall.com/card/5ca28cfd-1a1b-4176-8b07-993d3d7b7ae4"
+      "link": "https://scryfall.com/card/5ca28cfd-1a1b-4176-8b07-993d3d7b7ae4",
+      "file": "/cards/fox/timely-ward.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/d/d/dd0af67e-d31f-431f-b912-ce8382785ded.jpg"
     },
@@ -479,7 +503,8 @@
       "from": "Golden-Tail Trainer",
       "set": "MH3",
       "crop": "https://cards.scryfall.io/art_crop/front/2/7/27d42bd9-0307-42ec-a4cd-b39b69b607d0.jpg",
-      "link": "https://scryfall.com/card/27d42bd9-0307-42ec-a4cd-b39b69b607d0"
+      "link": "https://scryfall.com/card/27d42bd9-0307-42ec-a4cd-b39b69b607d0",
+      "file": "/cards/fox/twinblade-blessing.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/e/c/ecf01cbe-9fcb-4f35-bc6b-2280620b06ff.jpg"
     },
@@ -501,7 +526,8 @@
       "from": "Roadside Reliquary",
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/8/0/8002de90-93fb-48ea-a849-40fdad0aef5a.jpg",
-      "link": "https://scryfall.com/card/8002de90-93fb-48ea-a849-40fdad0aef5a"
+      "link": "https://scryfall.com/card/8002de90-93fb-48ea-a849-40fdad0aef5a",
+      "file": "/cards/fox/eiganjo-seat-of-the-empire.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/c/3/c375a022-5b57-496d-a802-e4ea8376e9e4.jpg"
     },
@@ -543,7 +569,8 @@
     "from": "Spontaneous Flight",
     "set": "IKO",
     "crop": "https://cards.scryfall.io/art_crop/front/3/d/3dc24dd4-d259-4687-8247-f56aa7abb5b9.jpg",
-    "link": "https://scryfall.com/card/3dc24dd4-d259-4687-8247-f56aa7abb5b9"
+    "link": "https://scryfall.com/card/3dc24dd4-d259-4687-8247-f56aa7abb5b9",
+    "file": "/cards/fox/angelic-destiny.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/5/8/58b6f2ab-0076-48b7-951c-b1ab6484d895.jpg"
   },
@@ -563,7 +590,8 @@
     "from": "Vulpine Goliath",
     "set": "THS",
     "crop": "https://cards.scryfall.io/art_crop/front/c/d/cdacb147-35ce-4751-961e-576b5f958048.jpg",
-    "link": "https://scryfall.com/card/cdacb147-35ce-4751-961e-576b5f958048"
+    "link": "https://scryfall.com/card/cdacb147-35ce-4751-961e-576b5f958048",
+    "file": "/cards/fox/eldrazi-conscription.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/3/3/33965c48-a7ce-4a04-8251-8eeb2d908c0b.jpg"
   },
@@ -575,7 +603,8 @@
     "from": "Jace, the Mind Sculptor",
     "set": "BLC",
     "crop": "https://cards.scryfall.io/art_crop/front/c/b/cbe639bb-5797-4bec-b55b-aed296337e92.jpg",
-    "link": "https://scryfall.com/card/cbe639bb-5797-4bec-b55b-aed296337e92"
+    "link": "https://scryfall.com/card/cbe639bb-5797-4bec-b55b-aed296337e92",
+    "file": "/cards/fox/umbra-mystic.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/7/9/79865b8e-10fe-4f1a-805a-98bb5c10167f.jpg"
   },
@@ -587,7 +616,8 @@
     "from": "Zirda, the Dawnwaker",
     "set": "MUL",
     "crop": "https://cards.scryfall.io/art_crop/front/5/f/5fe75365-7f6d-4faf-9f55-0ba83821836a.jpg",
-    "link": "https://scryfall.com/card/5fe75365-7f6d-4faf-9f55-0ba83821836a"
+    "link": "https://scryfall.com/card/5fe75365-7f6d-4faf-9f55-0ba83821836a",
+    "file": "/cards/fox/eidolon-of-countless-battles.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/0/6/069300b3-071c-445c-972d-8051f2d5c3d9.jpg"
   },
@@ -599,7 +629,8 @@
     "from": "Ward of Piety",
     "set": "BOK",
     "crop": "https://cards.scryfall.io/art_crop/front/7/3/73acef0c-34b1-4e04-8569-4f8d754585df.jpg",
-    "link": "https://scryfall.com/card/73acef0c-34b1-4e04-8569-4f8d754585df"
+    "link": "https://scryfall.com/card/73acef0c-34b1-4e04-8569-4f8d754585df",
+    "file": "/cards/fox/mother-of-runes.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/a/5/a5e19147-e459-43a6-8ef0-e37968a462e3.jpg"
   },
@@ -615,7 +646,8 @@
     "from": "Kitsune Diviner",
     "set": "CHK",
     "crop": "https://cards.scryfall.io/art_crop/front/c/5/c50fb007-d1fd-4b61-91c3-4863e40472ed.jpg",
-    "link": "https://scryfall.com/card/c50fb007-d1fd-4b61-91c3-4863e40472ed"
+    "link": "https://scryfall.com/card/c50fb007-d1fd-4b61-91c3-4863e40472ed",
+    "file": "/cards/fox/giver-of-runes.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/4/e/4e117771-5a8b-4812-b487-32ba34b7f724.jpg"
   },
@@ -631,7 +663,8 @@
     "from": "Memorial to Unity",
     "set": "DOM",
     "crop": "https://cards.scryfall.io/art_crop/front/9/9/994d903b-0d54-4af4-898f-213e716e9ed4.jpg",
-    "link": "https://scryfall.com/card/994d903b-0d54-4af4-898f-213e716e9ed4"
+    "link": "https://scryfall.com/card/994d903b-0d54-4af4-898f-213e716e9ed4",
+    "file": "/cards/fox/mantle-of-the-ancients.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/f/f/ff6fe6e4-f7b9-4d5b-9f38-f97a2df00e0c.jpg"
   },
@@ -659,7 +692,8 @@
     "from": "Salvation Swan",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/b/2/b2656160-d319-4530-a6e5-c418596c3f12.jpg",
-    "link": "https://scryfall.com/card/b2656160-d319-4530-a6e5-c418596c3f12"
+    "link": "https://scryfall.com/card/b2656160-d319-4530-a6e5-c418596c3f12",
+    "file": "/cards/fox/angel-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/b/b/bb6d0a6a-3007-47fc-a42c-3db311c9c41f.jpg"
   },

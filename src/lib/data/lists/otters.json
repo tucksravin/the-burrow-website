@@ -94,7 +94,8 @@
       "from": "Elusive Otter // Grove's Bounty",
       "set": "WOE",
       "crop": "https://cards.scryfall.io/art_crop/front/c/5/c5a61619-f951-42ff-8246-c51ee5dc18c8.jpg",
-      "link": "https://scryfall.com/card/c5a61619-f951-42ff-8246-c51ee5dc18c8"
+      "link": "https://scryfall.com/card/c5a61619-f951-42ff-8246-c51ee5dc18c8",
+      "file": "/cards/otters/third-path-iconoclast.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/a/d/ad56d60b-985e-470f-935b-036084957d2b.jpg"
     },
@@ -118,7 +119,8 @@
       "from": "Flamecache Gecko",
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/f/b/fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4.jpg",
-      "link": "https://scryfall.com/card/fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4"
+      "link": "https://scryfall.com/card/fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4",
+      "file": "/cards/otters/young-pyromancer.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/8/a/8afb19df-b96a-4736-81ab-3561e2767d2d.jpg"
     }
@@ -150,7 +152,8 @@
       "from": "Diviner's Lockbox",
       "set": "M20",
       "crop": "https://cards.scryfall.io/art_crop/front/d/a/da55c6a1-1f26-4254-ac62-fdbe94278de5.jpg",
-      "link": "https://scryfall.com/card/da55c6a1-1f26-4254-ac62-fdbe94278de5"
+      "link": "https://scryfall.com/card/da55c6a1-1f26-4254-ac62-fdbe94278de5",
+      "file": "/cards/otters/an-offer-you-can-t-refuse.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/b/9/b9ee82ee-4899-496e-80a6-e3403f6b364f.jpg"
     },
@@ -162,7 +165,8 @@
       "from": "Drawn from Dreams",
       "set": "M20",
       "crop": "https://cards.scryfall.io/art_crop/front/5/6/5677cd48-de9f-4827-94d7-8a2301945742.jpg",
-      "link": "https://scryfall.com/card/5677cd48-de9f-4827-94d7-8a2301945742"
+      "link": "https://scryfall.com/card/5677cd48-de9f-4827-94d7-8a2301945742",
+      "file": "/cards/otters/brainstorm.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/e/c/ec7d6864-7b6b-4f74-8474-9b9ec96b1d33.jpg"
     },
@@ -174,7 +178,8 @@
       "from": "High Tide",
       "set": "FEM",
       "crop": "https://cards.scryfall.io/art_crop/front/4/a/4af611e3-45d6-4aee-bf48-56598b14a242.jpg",
-      "link": "https://scryfall.com/card/4af611e3-45d6-4aee-bf48-56598b14a242"
+      "link": "https://scryfall.com/card/4af611e3-45d6-4aee-bf48-56598b14a242",
+      "file": "/cards/otters/consider.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/a/8/a8b4ab5e-aa83-448e-94b3-a4a643968804.jpg"
     },
@@ -190,7 +195,8 @@
       "from": "Mystic Skyfish",
       "set": "M21",
       "crop": "https://cards.scryfall.io/art_crop/front/0/0/0002ab72-834b-4c81-82b1-0d2760ea96b0.jpg",
-      "link": "https://scryfall.com/card/0002ab72-834b-4c81-82b1-0d2760ea96b0"
+      "link": "https://scryfall.com/card/0002ab72-834b-4c81-82b1-0d2760ea96b0",
+      "file": "/cards/otters/expedite.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/b/8/b86c0628-0b61-44f2-91cc-1c3c309631ce.jpg"
     },
@@ -206,7 +212,8 @@
       "from": "Living Lectern",
       "set": "WOE",
       "crop": "https://cards.scryfall.io/art_crop/front/1/6/169afcaf-7ebf-4590-9e51-2a1a5eb3ac76.jpg",
-      "link": "https://scryfall.com/card/169afcaf-7ebf-4590-9e51-2a1a5eb3ac76"
+      "link": "https://scryfall.com/card/169afcaf-7ebf-4590-9e51-2a1a5eb3ac76",
+      "file": "/cards/otters/frantic-search.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/a/3/a34c89af-ad2c-4d2e-87d9-76df6ca5d73f.jpg"
     },
@@ -226,7 +233,8 @@
       "from": "Chart a Course",
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/b/0/b005b866-b83c-4413-9db7-465f614a4029.jpg",
-      "link": "https://scryfall.com/card/b005b866-b83c-4413-9db7-465f614a4029"
+      "link": "https://scryfall.com/card/b005b866-b83c-4413-9db7-465f614a4029",
+      "file": "/cards/otters/opt.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/0/1/015e9da6-c704-4b00-b717-8c07ba2b2ff7.jpg"
     },
@@ -246,7 +254,8 @@
       "from": "Space-Time Anomaly",
       "set": "EOE",
       "crop": "https://cards.scryfall.io/art_crop/front/e/d/edb8dc2a-ddce-48fa-b57e-0e57c87c6671.jpg",
-      "link": "https://scryfall.com/card/edb8dc2a-ddce-48fa-b57e-0e57c87c6671"
+      "link": "https://scryfall.com/card/edb8dc2a-ddce-48fa-b57e-0e57c87c6671",
+      "file": "/cards/otters/reality-shift.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/4/5/459f0dd1-3a52-4642-8c3e-11de9467507a.jpg"
     },
@@ -266,7 +275,8 @@
       "from": "Aquitect's Will",
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/f/d/fd13d2c1-3db7-4fdc-9321-57c9d6e8c3ae.jpg",
-      "link": "https://scryfall.com/card/fd13d2c1-3db7-4fdc-9321-57c9d6e8c3ae"
+      "link": "https://scryfall.com/card/fd13d2c1-3db7-4fdc-9321-57c9d6e8c3ae",
+      "file": "/cards/otters/snap.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/f/2/f21a70d2-53ec-4fee-b7bc-b459309fe657.jpg"
     },
@@ -288,7 +298,8 @@
       "from": "Eddymurk Crab",
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/e/6/e6d45abe-4962-47d9-a54e-7e623ea8647c.jpg",
-      "link": "https://scryfall.com/card/e6d45abe-4962-47d9-a54e-7e623ea8647c"
+      "link": "https://scryfall.com/card/e6d45abe-4962-47d9-a54e-7e623ea8647c",
+      "file": "/cards/otters/crash-through.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/9/e/9eb16918-6363-4849-8d74-e26822a0ddf7.jpg"
     },
@@ -300,7 +311,8 @@
       "from": "Idle Thoughts",
       "set": "EVE",
       "crop": "https://cards.scryfall.io/art_crop/front/7/9/797f80be-019d-4e44-a48d-43c6e52d2ab5.jpg",
-      "link": "https://scryfall.com/card/797f80be-019d-4e44-a48d-43c6e52d2ab5"
+      "link": "https://scryfall.com/card/797f80be-019d-4e44-a48d-43c6e52d2ab5",
+      "file": "/cards/otters/expressive-iteration.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/d/b/db54cb6f-25e0-4d5f-876e-a6aa66042d63.jpg"
     },
@@ -312,7 +324,8 @@
       "from": "Fathom Trawl",
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/c/d/cd9c0bd7-f8a9-4d13-9a06-acc8bfb3d68b.jpg",
-      "link": "https://scryfall.com/card/cd9c0bd7-f8a9-4d13-9a06-acc8bfb3d68b"
+      "link": "https://scryfall.com/card/cd9c0bd7-f8a9-4d13-9a06-acc8bfb3d68b",
+      "file": "/cards/otters/faithless-looting.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/f/c/fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c.jpg"
     },
@@ -336,7 +349,8 @@
       "from": "March of Swirling Mist",
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/1/0/100171d8-7436-44c8-b4cb-0101ffa05c25.jpg",
-      "link": "https://scryfall.com/card/100171d8-7436-44c8-b4cb-0101ffa05c25"
+      "link": "https://scryfall.com/card/100171d8-7436-44c8-b4cb-0101ffa05c25",
+      "file": "/cards/otters/preordain.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/1/2/122f2cc2-5f4d-497c-96b5-ed5698f28b51.jpg"
     },
@@ -348,7 +362,8 @@
       "from": "Season of Weaving",
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/6/1/61da9522-3844-4753-8122-d11ae2780a4c.jpg",
-      "link": "https://scryfall.com/card/61da9522-3844-4753-8122-d11ae2780a4c"
+      "link": "https://scryfall.com/card/61da9522-3844-4753-8122-d11ae2780a4c",
+      "file": "/cards/otters/serum-visions.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/5/b/5b75eb6b-d76c-4b92-b042-13493f9ef164.jpg"
     },
@@ -360,7 +375,8 @@
       "from": "Shoreline Looter",
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/d/5/d5bf8cf0-419a-4dc9-9342-aad55c1af05a.jpg",
-      "link": "https://scryfall.com/card/d5bf8cf0-419a-4dc9-9342-aad55c1af05a"
+      "link": "https://scryfall.com/card/d5bf8cf0-419a-4dc9-9342-aad55c1af05a",
+      "file": "/cards/otters/sleight-of-hand.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/8/0/80dea5c0-ada3-488a-9f2b-f895b92c762f.jpg"
     },
@@ -372,7 +388,8 @@
       "from": "Chain Lightning",
       "set": "LEG",
       "crop": "https://cards.scryfall.io/art_crop/front/b/5/b5883762-ca0a-4932-8d2a-41a45796a5f8.jpg",
-      "link": "https://scryfall.com/card/b5883762-ca0a-4932-8d2a-41a45796a5f8"
+      "link": "https://scryfall.com/card/b5883762-ca0a-4932-8d2a-41a45796a5f8",
+      "file": "/cards/otters/vandalblast.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/e/7/e781b55f-6388-4ab8-be74-7c56eaba1c4d.jpg"
     }
@@ -395,7 +412,8 @@
      "art": {
       "kind": "fan card",
       "artist": "Zukus",
-      "link": "https://drive.google.com/file/d/1urkCDcR5Qy1-LSNKknFbOFf_jdaJSliH/view"
+      "link": "https://drive.google.com/file/d/1urkCDcR5Qy1-LSNKknFbOFf_jdaJSliH/view",
+      "file": "/cards/otters/resonating-lute.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/6/e/6ef168d6-28f2-4c24-9bfa-82c35663b729.jpg"
     },
@@ -419,7 +437,8 @@
       "from": "Colfenor's Urn",
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/4/1/419fea28-3813-4e65-8b90-6d335fdf0a0b.jpg",
-      "link": "https://scryfall.com/card/419fea28-3813-4e65-8b90-6d335fdf0a0b"
+      "link": "https://scryfall.com/card/419fea28-3813-4e65-8b90-6d335fdf0a0b",
+      "file": "/cards/otters/thought-vessel.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/b/7/b7a24bfc-bae0-4b21-9054-68723a1adeae.jpg"
     }
@@ -475,7 +494,8 @@
       "from": "Boil",
       "set": "7ED",
       "crop": "https://cards.scryfall.io/art_crop/front/5/2/52969d36-f392-4920-b998-589c8356b898.jpg",
-      "link": "https://scryfall.com/card/52969d36-f392-4920-b998-589c8356b898"
+      "link": "https://scryfall.com/card/52969d36-f392-4920-b998-589c8356b898",
+      "file": "/cards/otters/frostboil-snarl.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/3/d/3dbddf20-1b92-482e-bbd9-1597531913a8.jpg"
     },
@@ -492,7 +512,8 @@
       "from": "Swiftwater Cliffs",
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/8/9/89e43510-c444-4b2e-b2a0-528dcc09c899.jpg",
-      "link": "https://scryfall.com/card/89e43510-c444-4b2e-b2a0-528dcc09c899"
+      "link": "https://scryfall.com/card/89e43510-c444-4b2e-b2a0-528dcc09c899",
+      "file": "/cards/otters/izzet-boilerworks.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/a/f/af8535f9-463e-4963-94db-db0e22605275.jpg"
     },
@@ -541,7 +562,8 @@
       "from": "Castle Vantress",
       "set": "ELD",
       "crop": "https://cards.scryfall.io/art_crop/front/0/a/0a8b9d37-e89c-44ad-bd1b-51cb06ec3e0b.jpg",
-      "link": "https://scryfall.com/card/0a8b9d37-e89c-44ad-bd1b-51cb06ec3e0b"
+      "link": "https://scryfall.com/card/0a8b9d37-e89c-44ad-bd1b-51cb06ec3e0b",
+      "file": "/cards/otters/temple-of-epiphany.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/5/b/5baa269f-dbd1-4920-a53d-d29f6b214d1e.jpg"
     },
@@ -553,7 +575,8 @@
       "from": "Fountainport",
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/6/5/658cfcb7-81b7-48c6-9dd2-1663d06108cf.jpg",
-      "link": "https://scryfall.com/card/658cfcb7-81b7-48c6-9dd2-1663d06108cf"
+      "link": "https://scryfall.com/card/658cfcb7-81b7-48c6-9dd2-1663d06108cf",
+      "file": "/cards/otters/training-center.webp"
      },
      "img": "https://cards.scryfall.io/normal/front/7/8/78a39d22-5e3b-4ba0-b728-dbf16b61fc8f.jpg"
     }
@@ -574,7 +597,8 @@
     "from": "Tidecaller Mentor",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/f/a/fa10ffac-7cc2-41ef-b8a0-9431923c0542.jpg",
-    "link": "https://scryfall.com/card/fa10ffac-7cc2-41ef-b8a0-9431923c0542"
+    "link": "https://scryfall.com/card/fa10ffac-7cc2-41ef-b8a0-9431923c0542",
+    "file": "/cards/otters/archmage-emeritus.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/d/d/dd547601-d650-4a02-a3a4-890bcef03a7c.jpg"
   },
@@ -586,7 +610,8 @@
     "from": "Conduct Electricity",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/2/f/2f373dd6-2412-453c-85ba-10230dfe473a.jpg",
-    "link": "https://scryfall.com/card/2f373dd6-2412-453c-85ba-10230dfe473a"
+    "link": "https://scryfall.com/card/2f373dd6-2412-453c-85ba-10230dfe473a",
+    "file": "/cards/otters/goblin-electromancer.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/7/1/71808155-db49-4027-a2fc-76f53475ac05.jpg"
   },
@@ -598,7 +623,8 @@
     "from": "Jackdaw Savior",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/1/2/121af600-6143-450a-9f87-12ce4833f1ec.jpg",
-    "link": "https://scryfall.com/card/121af600-6143-450a-9f87-12ce4833f1ec"
+    "link": "https://scryfall.com/card/121af600-6143-450a-9f87-12ce4833f1ec",
+    "file": "/cards/otters/talrand-sky-summoner.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/1/b/1be3ed47-072e-481a-b3d9-dc232ac4b24f.jpg"
   },
@@ -610,7 +636,8 @@
     "from": "Calamitous Tide",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/1/7/178bc8b2-ffa0-4549-aead-aacb3db3cf19.jpg",
-    "link": "https://scryfall.com/card/178bc8b2-ffa0-4549-aead-aacb3db3cf19"
+    "link": "https://scryfall.com/card/178bc8b2-ffa0-4549-aead-aacb3db3cf19",
+    "file": "/cards/otters/cyclonic-rift.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg"
   },
@@ -630,7 +657,8 @@
     "from": "Folio of Fancies",
     "set": "ELD",
     "crop": "https://cards.scryfall.io/art_crop/front/6/a/6afc67d1-1018-4a15-ab5f-377fd11dcd3d.jpg",
-    "link": "https://scryfall.com/card/6afc67d1-1018-4a15-ab5f-377fd11dcd3d"
+    "link": "https://scryfall.com/card/6afc67d1-1018-4a15-ab5f-377fd11dcd3d",
+    "file": "/cards/otters/mizzix-s-mastery.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/4/f/4fa2d7f2-05b3-468f-9f2c-a61b46bad88e.jpg"
   },
@@ -642,7 +670,8 @@
     "from": "Aether Storm",
     "set": "HML",
     "crop": "https://cards.scryfall.io/art_crop/front/c/e/ce479e91-7b21-4312-a3c0-950d9f6dc029.jpg",
-    "link": "https://scryfall.com/card/ce479e91-7b21-4312-a3c0-950d9f6dc029"
+    "link": "https://scryfall.com/card/ce479e91-7b21-4312-a3c0-950d9f6dc029",
+    "file": "/cards/otters/thousand-year-storm.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/7/6/76c48a67-1410-40f1-9b93-0172d85e4688.jpg"
   }
@@ -676,7 +705,8 @@
     "from": "Sunspine Lynx",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/8/9/8995ceaf-b7e0-423c-8f3e-25212d522502.jpg",
-    "link": "https://scryfall.com/card/8995ceaf-b7e0-423c-8f3e-25212d522502"
+    "link": "https://scryfall.com/card/8995ceaf-b7e0-423c-8f3e-25212d522502",
+    "file": "/cards/otters/elemental-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/4/a/4ace3018-7d6e-4b77-9487-f280fd723d12.jpg"
   },
@@ -696,7 +726,8 @@
     "from": "Hired Claw",
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/1/a/1ae41080-0d67-4719-adb2-49bf2a268b6c.jpg",
-    "link": "https://scryfall.com/card/1ae41080-0d67-4719-adb2-49bf2a268b6c"
+    "link": "https://scryfall.com/card/1ae41080-0d67-4719-adb2-49bf2a268b6c",
+    "file": "/cards/otters/frog-lizard-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/4/2/42e98a20-325e-476f-8297-cbe8e09d85b2.jpg"
   },
@@ -716,7 +747,8 @@
     "from": "Elusive Otter",
     "set": "WOE",
     "crop": "https://cards.scryfall.io/art_crop/front/b/c/bc9bdf96-3e3b-4dca-aae2-e81d4cbeafe8.jpg",
-    "link": "https://scryfall.com/card/bc9bdf96-3e3b-4dca-aae2-e81d4cbeafe8"
+    "link": "https://scryfall.com/card/bc9bdf96-3e3b-4dca-aae2-e81d4cbeafe8",
+    "file": "/cards/otters/soldier-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/a/3/a35d32fd-8dd5-41eb-a75f-3c9bc45b23bb.jpg"
   },
@@ -745,7 +777,8 @@
    "art": {
     "kind": "fan card",
     "artist": "PsilosX",
-    "link": "https://drive.google.com/file/d/1Z5knNsJ2BiKKnmRPmxNpp-K2vJT2ybrT/view"
+    "link": "https://drive.google.com/file/d/1Z5knNsJ2BiKKnmRPmxNpp-K2vJT2ybrT/view",
+    "file": "/cards/otters/treasure-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/2/1/21210145-8edd-41f5-9a64-9f0b5be79864.jpg"
   }

@@ -1,6 +1,7 @@
 <script>
 	import '../app.css';
 	import Footer from '#lib/components/Footer.svelte';
+	import Gallery from '#lib/components/Gallery.svelte';
 	import Nav from '#lib/components/Nav.svelte';
 
 	import { onNavigate } from '$app/navigation';
@@ -29,3 +30,4 @@
 	<div class="page">{@render children()}</div>
 {/key}
 <Footer />
+<Gallery />

@@ -104,9 +104,9 @@
 		<h2>Its how-to card</h2>
 		<p class="sub">
 			{#if deck.cut}
-				The card that would have gone in the box, front and back. Tap one to read it full size.
+				The card that would have gone in the box, front and back. Tap one to read it large.
 			{:else}
-				The card that goes in the box with the deck, front and back. Tap one to read it full size.
+				The card that goes in the box with the deck, front and back. Tap one to read it large.
 			{/if}
 		</p>
 		<div class="cardpair"><HowToCard {deck} /></div>

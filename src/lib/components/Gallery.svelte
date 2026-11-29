@@ -1,0 +1,63 @@
+<script>
+	// A card shown large over the page. Arrow keys, the two side buttons or a swipe move through the set;
+	// Escape, the close button or a click outside the card closes it.
+	import { gallery, closeGallery } from '#lib/gallery.svelte.js';
+
+	let dialog = $state();
+	let startX = null;
+
+	const open = $derived(gallery.index >= 0);
+	const item = $derived(open ? gallery.items[gallery.index] : null);
+	const many = $derived(gallery.items.length > 1);
+
+	$effect(() => {
+		if (!dialog) return;
+		if (open && !dialog.open) dialog.showModal();
+		if (!open && dialog.open) dialog.close();
+	});
+
+	function step(by) {
+		const n = gallery.items.length;
+		gallery.index = (gallery.index + by + n) % n;
+	}
+	function key(event) {
+		if (!many) return;
+		if (event.key === 'ArrowRight') step(1);
+		if (event.key === 'ArrowLeft') step(-1);
+	}
+	function touchend(event) {
+		if (startX === null || !many) return;
+		const dx = event.changedTouches[0].clientX - startX;
+		if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
+		startX = null;
+	}
+</script>
+
+<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions: the dialog closes on Escape by itself; the click is for the dark around the card -->
+<dialog
+	bind:this={dialog}
+	class="gallery"
+	aria-label="A card, shown large"
+	onclose={closeGallery}
+	onkeydown={key}
+	onclick={(e) => e.target === dialog && closeGallery()}
+	ontouchstart={(e) => (startX = e.touches[0].clientX)}
+	ontouchend={touchend}
+>
+	{#if item}
+		<div class="stage">
+			{#key item.src}
+				<img src={item.src} alt={item.alt} />
+			{/key}
+		</div>
+		<p class="gcap">
+			{#if many}<span class="count">{gallery.index + 1} of {gallery.items.length}</span>{/if}
+			{item.caption ?? item.alt}
+		</p>
+		{#if many}
+			<button type="button" class="gbtn prev" aria-label="The one before" onclick={() => step(-1)}>‹</button>
+			<button type="button" class="gbtn next" aria-label="The next one" onclick={() => step(1)}>›</button>
+		{/if}
+		<button type="button" class="gbtn close" aria-label="Close" onclick={closeGallery}>×</button>
+	{/if}
+</dialog>

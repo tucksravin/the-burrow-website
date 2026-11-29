@@ -4,6 +4,7 @@
 	import Lid from '#lib/components/Lid.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
 	import ThoughtsForm from '#lib/components/ThoughtsForm.svelte';
+	import { openGallery } from '#lib/gallery.svelte.js';
 
 	const title = 'The Burrow';
 	const description =
@@ -17,6 +18,13 @@
 		['glossary-a', 'Glossary card, front: game words and the commander rules', 'Glossary: game words'],
 		['glossary-b', 'Glossary card, back: keywords', 'Glossary: keywords']
 	];
+	const back = {
+		src: '/img/back.jpg',
+		alt: 'The Burrow card back: a dark frame with gilt corners, an oval of woodgrain with a tree stump burned faintly into it, and five coloured orbs in a ring',
+		caption: 'The back of every card'
+	};
+	// The cards that are ours, as one set to step through: the back, then the six reference-card sides.
+	const ours = [back, ...reference.map(([file, alt, caption]) => ({ src: `/img/full/${file}.jpg`, alt, caption }))];
 </script>
 
 <svelte:head>
@@ -119,13 +127,9 @@
 		<h2>Four cards in every deck that aren't Magic cards</h2>
 		<div class="split">
 			<figure class="backfig">
-				<img
-					src="/img/back.jpg"
-					width="720"
-					height="1008"
-					loading="lazy"
-					alt="The Burrow card back: a dark frame with gilt corners, an oval of woodgrain with a tree stump burned faintly into it, and five coloured orbs in a ring"
-				/>
+				<button type="button" class="zoom" onclick={() => openGallery(ours, 0)} aria-label="The card back, shown large">
+					<img src="/img/back.jpg" width="720" height="1008" loading="lazy" alt={back.alt} />
+				</button>
 				<figcaption>
 					The back of every card. From across the table it reads as a Magic card; up close it is wood, a stump and five
 					orbs.
@@ -147,11 +151,12 @@
 				</p>
 			</div>
 		</div>
-		<!-- svelte-ignore a11y_no_noninteractive_tabindex: the strip scrolls sideways, so the keyboard must be able to reach it -->
-		<div class="strip" tabindex="0" role="group" aria-label="The three reference cards, front and back">
-			{#each reference as [file, alt, caption]}
+<div class="strip" role="group" aria-label="The three reference cards, front and back">
+			{#each reference as [file, alt, caption], i}
 				<figure>
-					<img src="/img/{file}.jpg" width="600" height="840" loading="lazy" {alt} />
+					<button type="button" class="zoom" onclick={() => openGallery(ours, i + 1)} aria-label="{caption}, shown large">
+						<img src="/img/{file}.jpg" width="600" height="840" loading="lazy" {alt} />
+					</button>
 					<figcaption>{caption}</figcaption>
 				</figure>
 			{/each}

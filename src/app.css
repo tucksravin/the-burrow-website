@@ -304,3 +304,22 @@ footer { view-transition-name: site-footer; }
 .fold-text .pairnote { font-size: 16px; }
 .fold-card { margin-top: 12px; }
 @media (min-width: 861px) { .deck:has(details[open]) .fold-card { margin-top: 0; } }
+
+/* a card opened large */
+.zoom, button.ci { display: block; width: 100%; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in; font: inherit; color: inherit; border-radius: 4.6% / 3.3%; }
+.pair a { cursor: zoom-in; }
+dialog.gallery { border: 0; padding: 0; margin: 0; background: transparent; color: #f6e9c9; width: 100vw; height: 100dvh; max-width: none; max-height: none; display: none; grid-template-rows: minmax(0, 1fr) auto; justify-items: center; align-items: center; overflow: hidden; }
+dialog.gallery[open] { display: grid; }
+dialog.gallery::backdrop { background: rgba(21, 16, 10, 0.92); }
+.gallery .stage { min-height: 0; height: 100%; width: 100%; display: grid; place-items: center; padding: 16px 64px 0 64px; pointer-events: none; }
+.gallery .stage img { max-width: min(100%, calc(100vw - 128px)); max-height: calc(100dvh - 84px); width: auto; height: auto; border-radius: 4.6% / 3.3%; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6); pointer-events: auto; animation: 180ms ease-out both gallery-in; }
+@keyframes gallery-in { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
+.gcap { margin: 0; padding: 12px 20px calc(16px + env(safe-area-inset-bottom, 0px)); font-size: 17px; text-align: center; max-width: 40em; }
+.gcap .count { display: inline-block; margin-right: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gilt-pale); }
+.gbtn { position: absolute; width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid var(--gilt); background: rgba(21, 16, 10, 0.7); color: var(--gilt-pale); font-size: 30px; line-height: 1; cursor: pointer; display: grid; place-items: center; padding: 0 0 4px 0; }
+.gbtn:hover { background: rgba(216, 192, 122, 0.18); }
+.gbtn.prev { left: 10px; top: 50%; transform: translateY(-50%); }
+.gbtn.next { right: 10px; top: 50%; transform: translateY(-50%); }
+.gbtn.close { right: 10px; top: calc(10px + env(safe-area-inset-top, 0px)); font-size: 26px; }
+@media (max-width: 600px) { .gallery .stage { padding: 64px 8px 0 8px; } .gallery .stage img { max-width: calc(100vw - 16px); max-height: calc(100dvh - 200px); } .gbtn.prev, .gbtn.next { top: auto; bottom: 64px; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .gallery .stage img { animation: none; } }

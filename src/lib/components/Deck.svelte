@@ -36,7 +36,7 @@
 					</div>
 					<div class="fold-card">
 						<HowToCard {deck} />
-						<p class="pairnote">Its how-to card, front and back. Tap one to read it full size.</p>
+						<p class="pairnote">Its how-to card, front and back. Tap one to read it large.</p>
 					</div>
 				</div>
 			</details>

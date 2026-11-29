@@ -3,6 +3,7 @@
 	// With pictures on, the list reads as names, and pointing at one (or tapping it) shows the card, from Scryfall;
 	// a switch turns the whole list into pictures. The choice is remembered in this browser.
 	import { onMount } from 'svelte';
+	import { openGallery } from '#lib/gallery.svelte.js';
 
 	let { deck, list, pictures = true } = $props();
 
@@ -26,6 +27,10 @@
 	}
 
 	const all = $derived([...list.commanders, ...list.groups.flatMap((g) => g.cards)]);
+	// every pictured card in the order the list shows them, at Scryfall's larger size, for the gallery
+	const pictured = $derived([...all, ...list.sideboard].filter((c) => c.img));
+	const large = $derived(pictured.map((c) => ({ src: c.img.replace('/normal/', '/large/'), alt: c.name, caption: c.name })));
+	const zoom = (card) => () => openGallery(large, pictured.indexOf(card));
 	const asText = $derived(all.map((c) => `${c.q ?? 1} ${c.name}`).join('\n'));
 	const tokenCount = $derived(list.tokens?.reduce((n, t) => n + t.copies, 0) ?? 0);
 
@@ -81,10 +86,10 @@
 
 {#snippet name(card)}
 	{#if view === 'cards' && card.img}
-		<span class="ci">
+		<button type="button" class="ci" onclick={zoom(card)} aria-label="{card.name}, shown large">
 			<img src={card.img} alt={card.name} width="488" height="680" loading="lazy" />
 			{#if card.q}<span class="count">× {card.q}</span>{/if}
-		</span>
+		</button>
 	{:else if view === 'cards'}
 		<span class="ci blank"><span>{card.name}</span>{#if card.q}<span class="count">× {card.q}</span>{/if}</span>
 	{:else if pictures && card.img}

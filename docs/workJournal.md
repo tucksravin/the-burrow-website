@@ -2,6 +2,17 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 4:30pm PT: a gallery when a card is clicked
+
+The operator, while the raccoons branch waited on him: "need a zoom / gallery mode when clicking on a card rather than just opening the jpg, breaks the flow". Added to the same branch, `raccoons-transitions`, not merged.
+
+- A click on one of our cards now opens it large over the page, and no longer in a new tab. Arrow keys, two side buttons or a swipe step through its set; Escape, the close button or a click on the dark closes it. The sets: a deck's help card, front and back; on the front page the card back and the six reference-card sides as one set of seven (the reference cards could not be opened at all before); and in a list's pictures view, every card in the list, at Scryfall's larger size.
+- The help and reference cards were 520 or 600 pixels wide, too small to read enlarged, so `static/img/full/` holds them at the cut card's own size, 750 x 1050 (3.5 MB for thirty). Without script the help card's link opens that picture.
+- It is a `dialog` shown as a modal, so focus stays inside it and Escape works without code. First try let the card run off the bottom of a desktop screen: a percentage max-height had nothing to measure against inside the grid. It is sized against the viewport now.
+- Checked at 1280 and 390 wide: opens from the strip, a help card and a list card; next, previous, Escape and a click outside all work; the card stays on screen; the address does not change; no errors. `npm run check` and `npm run build` clean.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 4:28pm PT: the raccoons, a fade between pages, a wider fold-out
 
 The operator: call Bello's deck "the raccoons" everywhere; moving between pages needs a transition, it is confusing to read; some column dropdowns are too thin on desktop. On the branch `raccoons-transitions`, not merged.

@@ -519,6 +519,21 @@
    "copies": 2
   },
   {
+   "name": "Human Soldier",
+   "what": "1/1 white Creature — Human Soldier",
+   "copies": 2
+  },
+  {
+   "name": "Insect",
+   "what": "1/1 green Creature — Insect",
+   "copies": 2
+  },
+  {
+   "name": "Shapeshifter",
+   "what": "3/2 colourless Creature — Shapeshifter: Changeling",
+   "copies": 2
+  },
+  {
    "name": "Squirrel",
    "what": "1/1 green Creature — Squirrel",
    "copies": 2
@@ -534,8 +549,18 @@
    "copies": 1
   },
   {
+   "name": "Clue",
+   "what": "colourless Artifact — Clue: {2}, Sacrifice this token: Draw a card.",
+   "copies": 1
+  },
+  {
    "name": "Food",
    "what": "colourless Artifact — Food: {2}, {T}, Sacrifice this token: You gain 3 life.",
+   "copies": 1
+  },
+  {
+   "name": "Garruk, Cursed Huntsman Emblem",
+   "what": "colourless Emblem: Creatures you control get +3/+3 and have trample.",
    "copies": 1
   },
   {

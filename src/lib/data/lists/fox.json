@@ -440,8 +440,18 @@
  ],
  "tokens": [
   {
+   "name": "Angel",
+   "what": "4/4 white Creature — Angel: Flying",
+   "copies": 2
+  },
+  {
    "name": "Map",
    "what": "colourless Artifact — Map: {1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery.",
+   "copies": 1
+  },
+  {
+   "name": "Treasure",
+   "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
    "copies": 1
   }
  ]

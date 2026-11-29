@@ -80,8 +80,8 @@
 			<li>
 				<h3>An even table</h3>
 				<p>
-					Eight decks is two tables of four. A computer played a few thousand games between them, and the weak ones
-					were brought up until nobody was left behind.
+					Eight decks is two tables of four. A computer played a few thousand games between them. The two runaway
+					decks were cut, and each deck's sideboard carries a stronger list for the day it needs one.
 				</p>
 			</li>
 		</ul>
@@ -219,13 +219,17 @@
 				never found their feet, a circus and a nest of rats. <a href="#cut">Each of the four has its own page.</a>
 			</p>
 			<p>
-				The eight that are left are close. Where a deck's all-animal list was too gentle, a stronger list was measured
-				too, and the cards to build it ride in the deck's sideboard. So each deck can be played full of its animal, or
-				a little sharper once its owner knows the ropes.
+				The eight that are left are not even yet. Seven of them print as their all-animal list, as they were
+				measured; only the bears print a stronger one. In the computer's games those lists ran from about one win in
+				eight for the foxes to a little over one in four for the cats, and the frogs and otters have no result at
+				all. Where a deck's all-animal list was too gentle, a stronger list was measured too, and the cards to build
+				it ride in the deck's sideboard. So each deck can be played full of its animal, or a little sharper once its
+				owner knows the ropes.
 			</p>
 			<p class="aside">
 				The computer is a clumsy player. It blocks rarely and picks on whoever is weakest, and it could not pilot the
-				frogs or the otters at all. The numbers are a guide, and real games with real people will be the test.
+				frogs or the otters at all. Few of its games were between these eight alone, so small gaps between decks
+				mean little. The numbers are a guide, and real games with real people will be the test.
 			</p>
 		</div>
 	</section>

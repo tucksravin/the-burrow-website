@@ -453,6 +453,11 @@
    "copies": 2
   },
   {
+   "name": "Bird",
+   "what": "1/1 white Creature — Bird: Flying",
+   "copies": 2
+  },
+  {
    "name": "Copy",
    "what": "colourless Token",
    "copies": 2

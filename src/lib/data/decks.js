@@ -16,7 +16,7 @@ const IN_THE_SET = [
 	['cats', 'The cats', 'GW', 'An army of cats, and one of them always pounces harder.'],
 	['bello', "Bello's furniture", 'RG', 'The furniture comes alive, but only on your turn.'],
 	['mice', 'The mice', 'RW', 'Brave mice and a legendary sword.'],
-	['otters', 'The otters', 'UR', 'Otters, and every spell you cast makes them bigger.'],
+	['otters', 'The otters', 'UR', 'Otters, and every spell you cast that is not a creature makes them bigger.'],
 	['squirrels', 'The squirrels', 'BG', 'Every token you make brings a squirrel with it.'],
 	['fox', 'The foxes', 'W', 'One fox wearing every enchantment in the deck.'],
 	['bears', 'The bears', 'G', "A forest's worth of bears. Each new one makes another bigger, or picks a fight."]

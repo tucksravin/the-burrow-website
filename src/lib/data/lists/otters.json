@@ -456,6 +456,11 @@
    "copies": 2
   },
   {
+   "name": "Drake",
+   "what": "2/2 blue Creature — Drake: Flying",
+   "copies": 2
+  },
+  {
    "name": "Elemental",
    "what": "1/1 red Creature — Elemental",
    "copies": 2
@@ -483,6 +488,11 @@
   {
    "name": "Coruscation Mage",
    "what": "1/1 red Creature — Otter Wizard: Whenever you cast a noncreature spell, this creature deals 1 damage to each opponent.",
+   "copies": 1
+  },
+  {
+   "name": "Ral, Crackling Wit Emblem",
+   "what": "colourless Emblem: Instant and sorcery spells you cast have storm.",
    "copies": 1
   },
   {

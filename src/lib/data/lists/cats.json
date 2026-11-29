@@ -535,6 +535,11 @@
    "name": "Sacred Cat",
    "what": "1/1 white Creature — Zombie Cat: Lifelink",
    "copies": 1
+  },
+  {
+   "name": "Treasure",
+   "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
+   "copies": 1
   }
  ]
 }

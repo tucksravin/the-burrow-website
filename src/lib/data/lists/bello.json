@@ -505,6 +505,11 @@
    "copies": 2
   },
   {
+   "name": "Fanatic of Rhonas",
+   "what": "4/4 black Creature — Zombie Snake Druid: {T}: Add {G}.; Ferocious — {T}: Add {G}{G}{G}{G}. Activate only if you control a creature with power 4 or greater.",
+   "copies": 1
+  },
+  {
    "name": "Food",
    "what": "colourless Artifact — Food: {2}, {T}, Sacrifice this token: You gain 3 life.",
    "copies": 1

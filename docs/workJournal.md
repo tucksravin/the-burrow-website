@@ -2,6 +2,21 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 4:15pm PT: made true to what prints, after the plan review
+
+A correction first: the times on the four entries below this one ("about 4:25pm" to "about 5:10pm") and on the deck pages entry ("about 4:00pm") were my guesses and ran ahead of the clock. This entry's time is read from the clock. The commit times in git are right for all of them.
+
+The Commander decks session passed on item 27 of its plan review (the workspace `decisions/` file ending `burrow-plan-review.md`): two lines of the front page were not true of what prints, and the otters' line overstated. Checked against the site and the review; all three were there. On the branch `true-to-print`, not merged.
+
+- "the weak ones were brought up until nobody was left behind" is gone. The idea card now says the two runaway decks were cut and each sideboard carries a stronger list.
+- "The eight that are left are close" is replaced: seven print their all-animal list as measured and only the bears a stronger one; those lists ran from 12% (the foxes) to 28% (the cats) against an even 25%, said as "about one in eight" and "a little over one in four"; the frogs and otters have no result. The aside adds that few games were between these eight alone (375 of 2,199 by the review), so small gaps mean little.
+- The otters: "every spell you cast that is not a creature makes them bigger".
+- The copies were stale too, since the same review corrected the cards. Copied again: `howto.json` (Bello's help card names two cards that are in his hundred; flash is said one way), all twelve help cards and the six reference-card sides re-rendered and cropped (reference rules corrected, the gilt band moved inside the safe area), and the lists re-exported (tokens for sideboard cards and two emblems are now printed: 121 token cards across the eight, up from 102).
+- The site states no order counts, so the new totals (582 and 574, 1,156) change nothing here.
+- Checked: `npm run check` and `npm run build` clean.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, about 5:10pm PT: the stump holder joins the box plan
 
 The operator's idea, in his words: the eventual holder is "a stump that I treat stain and probably epoxy, and then cut out box sized gaps". On the branch `stump-holder`, not merged.

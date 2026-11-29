@@ -110,12 +110,12 @@
   ],
   "look_for": [
    {
-    "card": "Akroma's Memorial",
-    "why": "Your creatures gain flying, trample, haste and more."
+    "card": "Esika's Chariot",
+    "why": "Makes two cats; on your turn it attacks with no crew."
    },
    {
-    "card": "Gratuitous Violence",
-    "why": "Your creatures deal double damage."
+    "card": "Rolling Hamsphere",
+    "why": "Each attack makes three hamsters and deals damage."
    },
    {
     "card": "Swiftfoot Boots",
@@ -186,7 +186,7 @@
    },
    {
     "word": "flash",
-    "means": "You may cast it any time, even on another player's turn."
+    "means": "Cast it any time you could cast an instant."
    },
    {
     "word": "scry",
@@ -327,7 +327,7 @@
    },
    {
     "word": "flash",
-    "means": "You may cast it any time, even on another player's turn."
+    "means": "Cast it any time you could cast an instant."
    },
    {
     "word": "hexproof",
@@ -377,7 +377,7 @@
    },
    {
     "word": "flash",
-    "means": "You may cast it any time, even on another player's turn."
+    "means": "Cast it any time you could cast an instant."
    },
    {
     "word": "gift",

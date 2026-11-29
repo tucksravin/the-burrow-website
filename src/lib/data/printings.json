@@ -4601,6 +4601,11 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
+"Sword of Body and Mind": {
+"id": "1ffe5f80-a2ac-41b8-8fce-fd3485643557",
+"set": "2xm",
+"set_name": "Double Masters"
+},
 "Sword of Feast and Famine": {
 "id": "c7710eb5-c56a-437b-8847-2a829c404d47",
 "set": "2xm",
@@ -4608,6 +4613,16 @@
 },
 "Sword of Fire and Ice": {
 "id": "2626d4c9-fcef-4057-a154-7d987a4a4b84",
+"set": "2xm",
+"set_name": "Double Masters"
+},
+"Sword of Light and Shadow": {
+"id": "b378c8bf-85ed-4d28-aec9-4925d12bca4a",
+"set": "2xm",
+"set_name": "Double Masters"
+},
+"Sword of War and Peace": {
+"id": "46e6f50b-4b18-4aab-a7b0-869f25bc4c40",
 "set": "2xm",
 "set_name": "Double Masters"
 },

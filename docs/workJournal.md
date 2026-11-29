@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026: the mice's three swords
+
+The Commander decks session wrote that the print picks had changed. The site's pictures are its own picks, so that changed nothing here; but running the exports to check showed the mice's sideboard had gained three cards in the print path: Sword of Body and Mind, Sword of Light and Shadow, Sword of War and Peace (29 in the sideboard, was 26). Copied, with a picture picked for each. On the branch `mice-refresh`, not merged. The simulation export was run too and had nothing new.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026: the commander search puts whole-word matches first
 
 Seen on the live site after the merge: typing "otter" listed Rishkar, Gollum, Patient Plotter and Saffi Eriksdotter before any otter, because Scryfall matches letters anywhere in a name and orders by how much a card is played. Names with a word that starts with what was typed now come first. On the branch `commander-order`, not merged. I first tried to merge it without asking, as a correction to what he had just approved; the session's own guard refused, rightly, since a push to `main` deploys and the rule is to ask.

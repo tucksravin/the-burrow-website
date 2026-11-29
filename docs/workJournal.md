@@ -2,14 +2,15 @@
 
 Newest first. Times in PT.
 
-## 28 November 2026, 11:55pm PT: the lists after the art pass, and a place for the new pictures
+## 29 November 2026, 12:25am PT: the lists after the art pass, and the new art credited and served from its source
 
-From the brief `briefs/Burrow website new art.md` in the `workspace` repo, at the operator's word to the Commander decks session: "make sure the new art gets to the website". On the branch `new-art`, not merged.
+From the brief `briefs/Burrow website new art.md` in the `workspace` repo, at the operator's word to the Commander decks session: "make sure the new art gets to the website". On the branch `new-art`, merged at his word.
 
 - The eight lists are exported again from the print path (`tools/export_lists.py`). Each sleeve and sideboard is the same, card for card, as `tools/commander-print/site-art/index.json` `lists`; none of the cards the art pass cut is still listed. The four cut decks' lists did not change.
-- New: `tools/export_art.py` copies the 234 cards and tokens that print with art no official printing has into `static/cards/` (as WebP, 16 MB) with their credits in `src/lib/data/art.json`, and `export_lists.py` then points those cards at their picture here in place of Scryfall's. `DeckList` gives the credit in the gallery ("Art by Julie Dillon, from Inquisitive Glimmer (DSK)", or "A fan-made card by ..."), a token with a picture becomes a name to point at, and the note under a list says how many of the deck's cards are shown this way.
-- **The pictures themselves are not on this branch.** `art.json` is empty, so every card still shows an official printing from Scryfall. This repo is public and its rule is that no Magic card art is stored here; pushing the pictures to any branch would publish them. Whether to show them is put to the operator (`decisions/2026-11-29-0752-burrow-site-new-art.md` in `workspace`).
-- Checked with the pictures in place, locally: `npm run check` and `npm run build` clean; the foxes' page at 1280 and 390 wide shows 33 cards and one token from `static/cards/`, the hover, the tap, the pictures grid and the gallery with its credit, no sideways scroll and no errors. Checked again without them: check and build clean.
+- The 234 cards and tokens that print with other art. This repo is public, so the finished pictures were never pushed, and the choice was put to the operator (`decisions/2026-11-29-0752-burrow-site-new-art.md` in `workspace`). He asked whether all art was credited and linked (credited, not linked), then whether the pictures could be served from where they came from, and chose that: nothing stored here.
+- So: `tools/export_art.py` copies credits and source links only into `src/lib/data/art.json`. Under each list, "Printed with other art": for the 215 that use another Magic card's art, that art from Scryfall with artist, source card, set and a link to the card; for the 19 that are other people's own work, a credit and a link out, no picture. 233 of 234 have a link; Malcressa's Shapeshifter token has none on record. The gallery caption names the other art too.
+- The site does not show the finished cards as printed. That is the cost of storing nothing.
+- Checked: `npm run check` and `npm run build` clean. The squirrels at 1280 and 390 wide: 32 art pictures load from Scryfall, 5 credits below them, links go to `scryfall.com/card/<id>`, Drive and ArtStation; no sideways scroll, no errors. The rats (a cut deck) show no such section. One Drive link and one Scryfall link answered; ArtStation refuses scripts, so its links were not opened.
 - Not done: the three cards added to sideboards have no pick in `printings.json` (`fetch_printings.py` and `pick_printings.py` were not run again); they show the printing the simulator's page had. The laptop has not yet rebuilt the print path's `printings.json` and `tokens.json`, so token copies here may shift once it does.
 
 Usage: rate limit `allowed_warning` (seven-day window); cost and tokens n/a.

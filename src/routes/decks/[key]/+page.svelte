@@ -18,7 +18,7 @@
 	const after = $derived(allDecks[(at + 1) % allDecks.length]);
 	const title = $derived(`${deck.name} · The Burrow`);
 	const description = $derived(`${deck.name}, led by ${deck.commander}. ${deck.line}`);
-	// how many of the deck's cards and tokens are printed with art no official printing has, and so are pictured from this site
+	// how many of the deck's cards and tokens are printed with art no official printing has
 	const otherArt = $derived(
 		[...data.list.commanders, ...data.list.groups.flatMap((g) => g.cards), ...data.list.sideboard, ...(data.list.tokens ?? [])].filter((c) => c.art).length
 	);
@@ -185,7 +185,7 @@
 			<p class="picnote">
 				Card pictures are served by Scryfall and belong to Wizards of the Coast. Each shows the printing whose art best suits the deck, which is not always the printing in the sleeve.
 				{#if otherArt}
-					{otherArt} of this deck’s cards and tokens are printed with a picture no official printing has: another artist’s work set into the card’s own frame, or a whole card a fan made. Those are shown here as they will be printed, each with its artist named on it. They are proxies for the table, not for sale.
+					{otherArt} of this deck’s cards and tokens print with other art; they are listed above, each with its artist. They are proxies for the table, not for sale.
 				{/if}
 			</p>
 		{/if}

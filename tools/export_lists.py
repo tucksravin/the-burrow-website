@@ -11,8 +11,8 @@ Card types come from decks/scry.json in tools/commander-sim/page/work/. Each pic
 tools/pick_printings.py chose for the deck (src/lib/data/printings.json), as an address on Scryfall's image server;
 a card with no pick falls back to hover/urls.json beside scry.json. Nothing is fetched from the network.
 
-A card or token in src/lib/data/art.json (tools/export_art.py) is printed with art no official printing has. It shows
-that picture, from static/cards/, and carries its credit as `art`. Run export_art.py first.
+A card or token in src/lib/data/art.json (tools/export_art.py) is printed with art no official printing has. It keeps
+its official picture and carries the credit of the other art as `art`. Run export_art.py first.
 """
 import json, os, sys
 
@@ -43,18 +43,15 @@ front = lambda n: n.split(" // ")[0]
 
 
 def ours(c, key):
-    """The picture and credit of a card printed with other art, if this is one."""
+    """The credit of the art a card is printed with, if it is not an official printing's."""
     a = ART.get(DECK, {}).get(key)
-    if a:
-        c["img"] = "/cards/" + a["file"]
-        c["art"] = {k: a[k] for k in ("kind", "artist", "from", "set") if k in a}
-    return bool(a)
+    if a: c["art"] = a
 
 
 def card(name, q=1):
     c = {"name": name}
     if q > 1: c["q"] = q
-    if ours(c, name): return c
+    ours(c, name)
     pick = PICKS.get(DECK, {}).get(name)
     url = URLS.get(name) or URLS.get(front(name))
     if pick: c["img"] = "https://cards.scryfall.io/normal/front/%s/%s/%s.jpg" % (pick["id"][0], pick["id"][1], pick["id"])

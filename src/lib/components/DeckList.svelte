@@ -2,7 +2,8 @@
 	// A deck’s full list: the hundred cards by type, the sideboard, the tokens, and a button to copy the list.
 	// With pictures on, the list reads as names, and pointing at one (or tapping it) shows the card, from Scryfall;
 	// a switch turns the whole list into pictures. The choice is remembered in this browser.
-	// A card printed with art no official printing has (`art` on the card) shows that picture, from this site, with its credit.
+	// A card printed with art no official printing has carries `art`: whose it is and where it came from. Those are
+	// gathered under the list, each with its credit and a link; art from another Magic card is shown, from Scryfall.
 	import { onMount } from 'svelte';
 	import { openGallery } from '#lib/gallery.svelte.js';
 	import { curly } from '#lib/data/decks.js';
@@ -33,7 +34,7 @@
 	// every pictured card in the order the list shows them, at Scryfall’s larger size, for the gallery
 	const pictured = $derived([...all, ...list.sideboard].filter((c) => c.img));
 	const large = $derived(
-		pictured.map((c) => ({ src: c.img.replace('/normal/', '/large/'), alt: c.name, caption: c.art ? `${c.name}. ${credit(c.art)}` : c.name }))
+		pictured.map((c) => ({ src: c.img.replace('/normal/', '/large/'), alt: c.name, caption: c.art ? `${c.name}. Printed with other art: ${credit(c.art).toLowerCase()}` : c.name }))
 	);
 	const zoom = (card) => () => openGallery(large, pictured.indexOf(card));
 	const asText = $derived(all.map((c) => `${c.q ?? 1} ${c.name}`).join('\n'));
@@ -44,6 +45,12 @@
 		if (art.kind === 'fan card') return `A fan-made card by ${art.artist}`;
 		return `Art by ${art.artist}, from ${art.from}${art.set ? ` (${art.set})` : ''}`;
 	}
+	// the cards and tokens printed with other art: those whose picture Scryfall serves, then those only credited
+	const swapped = $derived(
+		[...all, ...list.sideboard, ...(list.tokens ?? []).map((t) => ({ ...t, name: `${t.name} token` }))].filter((c) => c.art)
+	);
+	const shownArt = $derived(swapped.filter((c) => c.art.crop));
+	const creditedArt = $derived(swapped.filter((c) => !c.art.crop));
 
 	function place(card, x, y) {
 		const vw = window.innerWidth;
@@ -123,7 +130,7 @@
 
 {#snippet name(card)}
 	{#if view === 'cards' && card.img}
-		<button type="button" class="ci" onclick={zoom(card)} aria-label="{card.name}, shown large" title={card.art ? credit(card.art) : undefined}>
+		<button type="button" class="ci" onclick={zoom(card)} aria-label="{card.name}, shown large">
 			<img src={card.img} alt={card.name} width="488" height="680" loading="lazy" />
 			{#if card.q}<span class="count">× {card.q}</span>{/if}
 		</button>
@@ -186,11 +193,44 @@
 		{#if list.tokens.length}
 			<ul class="tokens">
 				{#each list.tokens as token}
-					<li><b>{#if pictures && token.img}{@render hover(token)}{:else}{pretty(token.name)}{/if}</b> <span class="q">× {token.copies}</span><span class="what">{curly(token.what.replaceAll('.; ', '. '))}</span></li>
+					<li><b>{pretty(token.name)}</b> <span class="q">× {token.copies}</span><span class="what">{curly(token.what.replaceAll('.; ', '. '))}</span></li>
 				{/each}
 			</ul>
 		{:else}
 			<p class="sub">This deck needs no token cards.</p>
+		{/if}
+	{/if}
+
+	{#if swapped.length}
+		<h3>Printed with other art · {swapped.length}</h3>
+		<p class="sub">
+			These print with a picture no official printing has: another artist’s work set into the card’s own frame, or a whole
+			card a fan made, the artist named at its foot. Each picture stays where it lives; it is shown from there, or linked.
+		</p>
+		{#if pictures && shownArt.length}
+			<ul class="swaps">
+				{#each shownArt as card}
+					<li>
+						<a href={card.art.link} rel="noopener">
+							<img src={card.art.crop} alt="The art {card.name} is printed with" width="626" height="457" loading="lazy" />
+						</a>
+						<b>{pretty(card.name)}</b>
+						<span class="what">{credit(card.art)}</span>
+					</li>
+				{/each}
+			</ul>
+		{/if}
+		{#if (pictures ? creditedArt : swapped).length}
+			<ul class="tokens">
+				{#each pictures ? creditedArt : swapped as card}
+					<li>
+						<b>{pretty(card.name)}</b>
+						<span class="what">
+							{credit(card.art)}{#if card.art.link}{' · '}<a href={card.art.link} rel="noopener">see it</a>{/if}
+						</span>
+					</li>
+				{/each}
+			</ul>
 		{/if}
 	{/if}
 </div>

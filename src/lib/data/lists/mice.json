@@ -110,6 +110,14 @@
    "cards": [
     {
      "name": "Boros Charm",
+     "art": {
+      "kind": "pasted",
+      "artist": "Jakob Eirich",
+      "from": "Blooming Blast",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/c/0cd92a83-cec3-4085-a929-3f204e3e0140.jpg",
+      "link": "https://scryfall.com/card/0cd92a83-cec3-4085-a929-3f204e3e0140"
+     },
      "img": "https://cards.scryfall.io/normal/front/e/0/e0d8c9f6-cbbd-4694-b100-01cfb81036cc.jpg"
     },
     {
@@ -126,10 +134,26 @@
     },
     {
      "name": "Get Lost",
+     "art": {
+      "kind": "pasted",
+      "artist": "Alexander Mokhov",
+      "from": "Martial Impetus",
+      "set": "BLC",
+      "crop": "https://cards.scryfall.io/art_crop/front/5/b/5b114cfe-3cec-43b8-b20f-01a1436aa25a.jpg",
+      "link": "https://scryfall.com/card/5b114cfe-3cec-43b8-b20f-01a1436aa25a"
+     },
      "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
     },
     {
      "name": "Legion Leadership",
+     "art": {
+      "kind": "pasted",
+      "artist": "Bram Sels",
+      "from": "Echoing Assault",
+      "set": "BLC",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/2/3213bfee-c0a0-49a2-9080-cdaa09b414c5.jpg",
+      "link": "https://scryfall.com/card/3213bfee-c0a0-49a2-9080-cdaa09b414c5"
+     },
      "img": "https://cards.scryfall.io/normal/front/7/6/7676abd9-0a3d-4721-b17b-778d2e3c2e25.jpg"
     },
     {
@@ -222,10 +246,26 @@
     },
     {
      "name": "Colossus Hammer",
+     "art": {
+      "kind": "pasted",
+      "artist": "Iain McCaig",
+      "from": "Warren Warleader",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/4/8/48062f31-167a-4f16-9453-7c41f026ca96.jpg",
+      "link": "https://scryfall.com/card/48062f31-167a-4f16-9453-7c41f026ca96"
+     },
      "img": "https://cards.scryfall.io/normal/front/8/9/897a134e-7e61-4fe1-bbae-23ef1fe5c0cf.jpg"
     },
     {
      "name": "Embercleave",
+     "art": {
+      "kind": "pasted",
+      "artist": "Yeong-Hao Han",
+      "from": "Season of the Bold",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/9/e9d88763-35bd-472a-810e-02c795d0c873.jpg",
+      "link": "https://scryfall.com/card/e9d88763-35bd-472a-810e-02c795d0c873"
+     },
      "img": "https://cards.scryfall.io/normal/front/a/a/aaae15dd-11b6-4421-99e9-365c7fe4a5d6.jpg"
     },
     {
@@ -264,6 +304,14 @@
    "cards": [
     {
      "name": "All That Glitters",
+     "art": {
+      "kind": "pasted",
+      "artist": "Samuel Perin",
+      "from": "Bounty: Squeakers the Sly // Wanted!",
+      "set": "TOTC",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/5/25a24ce6-ad4d-46f7-9705-42318d1f41ff.jpg",
+      "link": "https://scryfall.com/card/25a24ce6-ad4d-46f7-9705-42318d1f41ff"
+     },
      "img": "https://cards.scryfall.io/normal/front/d/9/d9713032-2956-4564-b5f5-2dd16245a4e6.jpg"
     },
     {
@@ -280,6 +328,14 @@
     },
     {
      "name": "Sigarda's Aid",
+     "art": {
+      "kind": "pasted",
+      "artist": "Eelis Kyttanen",
+      "from": "Pileated Provisioner",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/e/ae442cd6-c4df-4aad-9b1d-ccd936c5ec96.jpg",
+      "link": "https://scryfall.com/card/ae442cd6-c4df-4aad-9b1d-ccd936c5ec96"
+     },
      "img": "https://cards.scryfall.io/normal/front/5/3/531da950-dc96-4050-94a8-e01b73ddd965.jpg"
     },
     {
@@ -302,6 +358,12 @@
     },
     {
      "name": "Boros Garrison",
+     "art": {
+      "kind": "pasted",
+      "artist": "Zeoros Kiza",
+      "from": "ArtStation",
+      "link": "https://www.artstation.com/artwork/eJdqaZ"
+     },
      "img": "https://cards.scryfall.io/normal/front/7/6/76ec3366-98f3-4903-8f7b-cfcdd60e3be1.jpg"
     },
     {
@@ -352,18 +414,48 @@
     },
     {
      "name": "Sacred Foundry",
+     "art": {
+      "kind": "pasted",
+      "artist": "Dan Murayama Scott",
+      "from": "Secluded Courtyard",
+      "set": "SPG",
+      "crop": "https://cards.scryfall.io/art_crop/front/9/c/9ca14d07-2299-4a11-8c59-cb5edb257d72.jpg",
+      "link": "https://scryfall.com/card/9ca14d07-2299-4a11-8c59-cb5edb257d72"
+     },
      "img": "https://cards.scryfall.io/normal/front/8/b/8b4e2642-3c87-4708-b9b4-2e7f7359ac7d.jpg"
     },
     {
      "name": "Slayers' Stronghold",
+     "art": {
+      "kind": "pasted",
+      "artist": "Lena Le",
+      "from": "ArtStation",
+      "link": "https://www.artstation.com/artwork/ZlxGGX"
+     },
      "img": "https://cards.scryfall.io/normal/front/3/b/3b2c82ea-6793-407c-ac9f-5fc14d4d09ea.jpg"
     },
     {
      "name": "Spectator Seating",
+     "art": {
+      "kind": "pasted",
+      "artist": "Volkan Baǵa",
+      "from": "Seaside Citadel",
+      "set": "BLC",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/3/a3286386-15da-42a7-aca9-fefb9df9f217.jpg",
+      "link": "https://scryfall.com/card/a3286386-15da-42a7-aca9-fefb9df9f217"
+     },
      "img": "https://cards.scryfall.io/normal/front/d/c/dcf3140f-d5c8-45ff-8be4-622b1a129b3d.jpg"
     },
     {
      "name": "Sundown Pass",
+     "art": {
+      "kind": "pasted",
+      "artist": "Anna Pavleeva",
+      "from": "Season of Loss",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/a/2a428d58-b376-489e-8224-17a41ef6e81b.jpg",
+      "link": "https://scryfall.com/card/2a428d58-b376-489e-8224-17a41ef6e81b"
+     },
      "img": "https://cards.scryfall.io/normal/front/b/3/b34000e9-ff20-4fb4-9d0b-03a172a92457.jpg"
     },
     {
@@ -381,6 +473,14 @@
  "sideboard": [
   {
    "name": "Rally the Ranks",
+   "art": {
+    "kind": "pasted",
+    "artist": "Ben Wootten",
+    "from": "Tempt with Bunnies",
+    "set": "BLC",
+    "crop": "https://cards.scryfall.io/art_crop/front/9/0/90cc0369-dc9b-4e75-8e3c-ec0783fa13a9.jpg",
+    "link": "https://scryfall.com/card/90cc0369-dc9b-4e75-8e3c-ec0783fa13a9"
+   },
    "img": "https://cards.scryfall.io/normal/front/0/3/03595195-3be2-4d18-b5c0-43b2dcc1c0f5.jpg"
   },
   {
@@ -389,10 +489,26 @@
   },
   {
    "name": "Flowering of the White Tree",
+   "art": {
+    "kind": "pasted",
+    "artist": "Donato Giancola",
+    "from": "Forest",
+    "set": "BLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/d/bddc66f7-4e94-4857-ba7d-6b0083d0bfa0.jpg",
+    "link": "https://scryfall.com/card/bddc66f7-4e94-4857-ba7d-6b0083d0bfa0"
+   },
    "img": "https://cards.scryfall.io/normal/front/2/2/2203b2cd-48e5-471a-85fe-dc81012e5d61.jpg"
   },
   {
    "name": "Always Watching",
+   "art": {
+    "kind": "pasted",
+    "artist": "Jesper Ejsing",
+    "from": "Kastral, the Windcrested",
+    "set": "BLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg",
+    "link": "https://scryfall.com/card/ebf68793-22a2-4a59-9d37-6791584edca1"
+   },
    "img": "https://cards.scryfall.io/normal/front/1/c/1c9a58d6-e1d8-4f9a-816f-d5ba7c84ca3e.jpg"
   },
   {
@@ -409,10 +525,26 @@
   },
   {
    "name": "Herald's Horn",
+   "art": {
+    "kind": "pasted",
+    "artist": "Irina Nordsol",
+    "from": "Season of Gathering",
+    "set": "BLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/6/e/6e99fa55-2594-434b-9396-95b8f661bd0d.jpg",
+    "link": "https://scryfall.com/card/6e99fa55-2594-434b-9396-95b8f661bd0d"
+   },
    "img": "https://cards.scryfall.io/normal/front/d/5/d5ba6786-c812-4744-bb2e-f180010b18b7.jpg"
   },
   {
    "name": "Adaptive Automaton",
+   "art": {
+    "kind": "pasted",
+    "artist": "David Palumbo",
+    "from": "Clockwork Servant",
+    "set": "ELD",
+    "crop": "https://cards.scryfall.io/art_crop/front/c/3/c3af5942-d171-401a-9444-3b59c579e4db.jpg",
+    "link": "https://scryfall.com/card/c3af5942-d171-401a-9444-3b59c579e4db"
+   },
    "img": "https://cards.scryfall.io/normal/front/e/3/e35e614c-51a9-4d5c-b7fa-1a0a87108785.jpg"
   },
   {
@@ -421,10 +553,26 @@
   },
   {
    "name": "Akiri, Fearless Voyager",
+   "art": {
+    "kind": "pasted",
+    "artist": "Steven Belledin",
+    "from": "Arthur, Marigold Knight",
+    "set": "BLC",
+    "crop": "https://cards.scryfall.io/art_crop/front/9/b/9b3603aa-58a2-41d4-a58f-2b3306876e35.jpg",
+    "link": "https://scryfall.com/card/9b3603aa-58a2-41d4-a58f-2b3306876e35"
+   },
    "img": "https://cards.scryfall.io/normal/front/f/a/fa135775-abcd-4a21-abb7-3aeb5a39df28.jpg"
   },
   {
    "name": "Puresteel Paladin",
+   "art": {
+    "kind": "pasted",
+    "artist": "Leonardo Santanna",
+    "from": "Elspeth, Sun's Champion",
+    "set": "BLC",
+    "crop": "https://cards.scryfall.io/art_crop/front/6/f/6f816d97-10f0-4d92-aa21-254754530554.jpg",
+    "link": "https://scryfall.com/card/6f816d97-10f0-4d92-aa21-254754530554"
+   },
    "img": "https://cards.scryfall.io/normal/front/d/8/d8f8a324-006d-4cb8-9816-620a603b4229.jpg"
   },
   {
@@ -437,10 +585,26 @@
   },
   {
    "name": "Flawless Maneuver",
+   "art": {
+    "kind": "pasted",
+    "artist": "Dmitry Burmak",
+    "from": "Burrowguard Mentor",
+    "set": "BLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/7/87138ace-3594-499e-bad5-ec76148613ea.jpg",
+    "link": "https://scryfall.com/card/87138ace-3594-499e-bad5-ec76148613ea"
+   },
    "img": "https://cards.scryfall.io/normal/front/3/f/3ffe82a4-584e-4ebd-9551-a745bed01e26.jpg"
   },
   {
    "name": "Teferi's Protection",
+   "art": {
+    "kind": "pasted",
+    "artist": "Edgar Sánchez Hidalgo",
+    "from": "Perch Protection",
+    "set": "BLC",
+    "crop": "https://cards.scryfall.io/art_crop/front/1/f/1f81d6ea-9a76-43b9-b030-d40c5cfbeefe.jpg",
+    "link": "https://scryfall.com/card/1f81d6ea-9a76-43b9-b030-d40c5cfbeefe"
+   },
    "img": "https://cards.scryfall.io/normal/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg"
   },
   {
@@ -449,10 +613,26 @@
   },
   {
    "name": "Commander's Plate",
+   "art": {
+    "kind": "pasted",
+    "artist": "Nino Vecia",
+    "from": "Bespoke Battlegarb",
+    "set": "WOE",
+    "crop": "https://cards.scryfall.io/art_crop/front/a/2/a28ecd59-9166-473c-bafc-cb3c54c21388.jpg",
+    "link": "https://scryfall.com/card/a28ecd59-9166-473c-bafc-cb3c54c21388"
+   },
    "img": "https://cards.scryfall.io/normal/front/1/9/19992dbd-7a6a-43d3-b1db-01716b2eed27.jpg"
   },
   {
    "name": "Mithril Coat",
+   "art": {
+    "kind": "pasted",
+    "artist": "Olena Richards",
+    "from": "Celestial Armor",
+    "set": "FDN",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/0/809ee8ad-1573-49e5-9e84-b7cdd29efcae.jpg",
+    "link": "https://scryfall.com/card/809ee8ad-1573-49e5-9e84-b7cdd29efcae"
+   },
    "img": "https://cards.scryfall.io/normal/front/0/f/0fd1fc09-a09d-45e6-8a07-3a8a83b4e6ec.jpg"
   },
   {
@@ -518,7 +698,15 @@
   {
    "name": "Wolf",
    "what": "2/2 green Creature — Wolf",
-   "copies": 2
+   "copies": 2,
+   "art": {
+    "kind": "pasted",
+    "artist": "Ilse Gort",
+    "from": "Territorial Witchstalker",
+    "set": "WOE",
+    "crop": "https://cards.scryfall.io/art_crop/front/2/5/2515d53d-7a50-4da3-980d-91d91fea2020.jpg",
+    "link": "https://scryfall.com/card/2515d53d-7a50-4da3-980d-91d91fea2020"
+   }
   },
   {
    "name": "Cragflame",
@@ -543,7 +731,15 @@
   {
    "name": "Map",
    "what": "colourless Artifact — Map: {1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery.",
-   "copies": 1
+   "copies": 1,
+   "art": {
+    "kind": "pasted",
+    "artist": "Fiona Hsieh",
+    "from": "Heirloom Epic",
+    "set": "BLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/7/8/7839ce48-0175-494a-ab89-9bdfb7a50cb1.jpg",
+    "link": "https://scryfall.com/card/7839ce48-0175-494a-ab89-9bdfb7a50cb1"
+   }
   },
   {
    "name": "Steelburr Champion",

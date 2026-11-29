@@ -36,6 +36,14 @@
     },
     {
      "name": "Avacyn's Pilgrim",
+     "art": {
+      "kind": "pasted",
+      "artist": "Mathias Kollros",
+      "from": "Oreskos Sun Guide",
+      "set": "BNG",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/6/064435e7-20ea-4ba4-b039-a945afeeb5c6.jpg",
+      "link": "https://scryfall.com/card/064435e7-20ea-4ba4-b039-a945afeeb5c6"
+     },
      "img": "https://cards.scryfall.io/normal/front/4/1/418bf817-433a-4d9a-bea7-827014184269.jpg"
     },
     {
@@ -52,6 +60,14 @@
     },
     {
      "name": "Elvish Mystic",
+     "art": {
+      "kind": "pasted",
+      "artist": "Zoltan Boros & Gabor Szikszai",
+      "from": "Nacatl Outlander",
+      "set": "CON",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/2/12b5b694-46c8-4cb0-ab6b-4bc67c04cc7f.jpg",
+      "link": "https://scryfall.com/card/12b5b694-46c8-4cb0-ab6b-4bc67c04cc7f"
+     },
      "img": "https://cards.scryfall.io/normal/front/4/b/4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0.jpg"
     },
     {
@@ -60,10 +76,26 @@
     },
     {
      "name": "Fleecemane Lion",
+     "art": {
+      "kind": "pasted",
+      "artist": "Winona Nelson",
+      "from": "Savannah Lions",
+      "set": "A25",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/9/a9757246-e782-4d7a-8273-d9efe284edaf.jpg",
+      "link": "https://scryfall.com/card/a9757246-e782-4d7a-8273-d9efe284edaf"
+     },
      "img": "https://cards.scryfall.io/normal/front/e/f/ef4e1c37-d520-4025-bd56-15ec452f6842.jpg"
     },
     {
      "name": "Fyndhorn Elves",
+     "art": {
+      "kind": "pasted",
+      "artist": "Anna Pavleeva",
+      "from": "Hazel of the Rootbloom",
+      "set": "BLC",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg",
+      "link": "https://scryfall.com/card/1269ca79-907e-4932-9e77-a9a5d2929060"
+     },
      "img": "https://cards.scryfall.io/normal/front/f/9/f9f617e9-4142-4c49-ad6e-aaaeee91d59c.jpg"
     },
     {
@@ -128,6 +160,14 @@
     },
     {
      "name": "Llanowar Elves",
+     "art": {
+      "kind": "pasted",
+      "artist": "Ekaterina Burmak",
+      "from": "Greenhouse Propagator",
+      "set": "FRA",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/5/a56e0f91-b128-4693-a949-53cb403f4fbf.jpg",
+      "link": "https://scryfall.com/card/a56e0f91-b128-4693-a949-53cb403f4fbf"
+     },
      "img": "https://cards.scryfall.io/normal/front/5/3/5368ce20-0970-4630-8c46-439db2231a39.jpg"
     },
     {
@@ -148,6 +188,14 @@
     },
     {
      "name": "Pridemalkin",
+     "art": {
+      "kind": "pasted",
+      "artist": "Leonardo Santanna",
+      "from": "Prideful Parent",
+      "set": "FDN",
+      "crop": "https://cards.scryfall.io/art_crop/front/b/7/b742117a-8a72-43b9-b05d-274829d138a2.jpg",
+      "link": "https://scryfall.com/card/b742117a-8a72-43b9-b05d-274829d138a2"
+     },
      "img": "https://cards.scryfall.io/normal/front/9/1/91a3ef02-a5d6-4282-ae00-2f58d956c94f.jpg"
     },
     {
@@ -216,6 +264,14 @@
    "cards": [
     {
      "name": "Beast Within",
+     "art": {
+      "kind": "pasted",
+      "artist": "Randy Vargas",
+      "from": "Sabertooth Mauler",
+      "set": "M21",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/e/fe39e38e-76e5-4883-b530-d3e30e88ccad.jpg",
+      "link": "https://scryfall.com/card/fe39e38e-76e5-4883-b530-d3e30e88ccad"
+     },
      "img": "https://cards.scryfall.io/normal/front/6/0/601c59cf-f3df-4003-9ae9-613a1d4a620b.jpg"
     },
     {
@@ -228,10 +284,26 @@
     },
     {
      "name": "Heroic Intervention",
+     "art": {
+      "kind": "pasted",
+      "artist": "Edgar Sánchez Hidalgo",
+      "from": "Season of the Burrow",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/b/a/ba10fbc2-193a-4516-a8dd-8b5f8b33a9de.jpg",
+      "link": "https://scryfall.com/card/ba10fbc2-193a-4516-a8dd-8b5f8b33a9de"
+     },
      "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
     },
     {
      "name": "Return of the Wildspeaker",
+     "art": {
+      "kind": "pasted",
+      "artist": "Dmitry Burmak",
+      "from": "Giant Growth",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/7/e70722d6-b4d5-45c2-9488-9a5eb0bdb9bd.jpg",
+      "link": "https://scryfall.com/card/e70722d6-b4d5-45c2-9488-9a5eb0bdb9bd"
+     },
      "img": "https://cards.scryfall.io/normal/front/2/f/2fa1dac5-51ba-403e-b48b-d2c0d23a8146.jpg"
     },
     {
@@ -284,10 +356,26 @@
     },
     {
      "name": "Tribute to the World Tree",
+     "art": {
+      "kind": "pasted",
+      "artist": "Johan Grenier",
+      "from": "Colossification",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/c/2/c2cad902-ffd2-4bab-b114-b4b6df2ac6b3.jpg",
+      "link": "https://scryfall.com/card/c2cad902-ffd2-4bab-b114-b4b6df2ac6b3"
+     },
      "img": "https://cards.scryfall.io/normal/front/c/0/c0cdeaba-fc21-44e6-bf99-aa1ff379401b.jpg"
     },
     {
      "name": "Utopia Sprawl",
+     "art": {
+      "kind": "pasted",
+      "artist": "Ryan Pancoast",
+      "from": "Gift of Paradise",
+      "set": "AKH",
+      "crop": "https://cards.scryfall.io/art_crop/front/c/4/c4a2b15f-c289-4270-830c-50577325b97a.jpg",
+      "link": "https://scryfall.com/card/c4a2b15f-c289-4270-830c-50577325b97a"
+     },
      "img": "https://cards.scryfall.io/normal/front/6/1/612c2a10-b978-4000-894b-12d5f14afc97.jpg"
     }
    ]
@@ -310,6 +398,14 @@
     },
     {
      "name": "Brushland",
+     "art": {
+      "kind": "pasted",
+      "artist": "Sam Burley",
+      "from": "Blossoming Sands",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/c/ecfa2cc9-e427-4104-bad7-b0294e392b1f.jpg",
+      "link": "https://scryfall.com/card/ecfa2cc9-e427-4104-bad7-b0294e392b1f"
+     },
      "img": "https://cards.scryfall.io/normal/front/0/f/0f04a729-2e7e-459b-83ca-7d57b6b13ac3.jpg"
     },
     {
@@ -335,6 +431,14 @@
     },
     {
      "name": "Gavony Township",
+     "art": {
+      "kind": "pasted",
+      "artist": "Alayna Danner",
+      "from": "Edgewall Inn",
+      "set": "WOE",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/c/ec435e54-628a-43bd-8804-cbc37e375bce.jpg",
+      "link": "https://scryfall.com/card/ec435e54-628a-43bd-8804-cbc37e375bce"
+     },
      "img": "https://cards.scryfall.io/normal/front/c/e/ce46c4e2-a515-41d7-8d70-d20cf4925996.jpg"
     },
     {
@@ -364,6 +468,14 @@
     },
     {
      "name": "Selesnya Sanctuary",
+     "art": {
+      "kind": "pasted",
+      "artist": "Rob Alexander",
+      "from": "Vivid Meadow",
+      "set": "LRW",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/5/a535790b-d416-4807-bca0-acf6b192101c.jpg",
+      "link": "https://scryfall.com/card/a535790b-d416-4807-bca0-acf6b192101c"
+     },
      "img": "https://cards.scryfall.io/normal/front/f/d/fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7.jpg"
     },
     {
@@ -385,6 +497,14 @@
  "sideboard": [
   {
    "name": "Teferi's Protection",
+   "art": {
+    "kind": "pasted",
+    "artist": "Jason Chan",
+    "from": "Spirit of the Hearth",
+    "set": "EVE",
+    "crop": "https://cards.scryfall.io/art_crop/front/6/6/667cf0b6-1dd9-420a-abf8-f6a698aafea7.jpg",
+    "link": "https://scryfall.com/card/667cf0b6-1dd9-420a-abf8-f6a698aafea7"
+   },
    "img": "https://cards.scryfall.io/normal/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg"
   },
   {
@@ -513,7 +633,15 @@
   {
    "name": "Soldier",
    "what": "1/1 white Creature — Soldier",
-   "copies": 2
+   "copies": 2,
+   "art": {
+    "kind": "pasted",
+    "artist": "Wisnu Tan",
+    "from": "Hero of the Pride",
+    "set": "THB",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/1/81b56863-a52a-4559-a662-f6d9145d5804.jpg",
+    "link": "https://scryfall.com/card/81b56863-a52a-4559-a662-f6d9145d5804"
+   }
   },
   {
    "name": "Adorned Pouncer",
@@ -523,7 +651,15 @@
   {
    "name": "Map",
    "what": "colourless Artifact — Map: {1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery.",
-   "copies": 1
+   "copies": 1,
+   "art": {
+    "kind": "pasted",
+    "artist": "Winona Nelson",
+    "from": "Oreskos Explorer",
+    "set": "C15",
+    "crop": "https://cards.scryfall.io/art_crop/front/f/2/f287995c-504d-4c95-883d-fe55013caf2e.jpg",
+    "link": "https://scryfall.com/card/f287995c-504d-4c95-883d-fe55013caf2e"
+   }
   },
   {
    "name": "Sacred Cat",

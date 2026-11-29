@@ -32,7 +32,7 @@ Node 22.17 or newer (`.nvmrc` says 24).
 | `tools/export_sim.py` | Copies every finished simulation run out of the `workspace` repo into `src/lib/data/sim.json` |
 | `tools/export_box.py` | Copies the box's drawings and sizes, and the logo, out of the `workspace` repo |
 | `tools/fetch_printings.py`, `tools/pick_printings.py` | Fetch every printing of every listed card from Scryfall into a cache you name, then pick the one whose art best suits each deck into `src/lib/data/printings.json`. Run both, then `export_lists.py` |
-| `tools/export_art.py` | Copies the pictures of cards printed with art no official printing has, and their credits, out of the `workspace` repo into `static/cards/` and `src/lib/data/art.json`. `--none` takes them off again. Run it before `export_lists.py` |
+| `tools/export_art.py` | Copies the credits and source links of the cards printed with art no official printing has out of the `workspace` repo into `src/lib/data/art.json`. No picture is copied. `--none` empties it. Run it before `export_lists.py` |
 | `tools/export_lists.py` | Copies each deck's full list out of the `workspace` repo into `src/lib/data/lists/` |
 | `src/app.css` | The whole look |
 | `static/img/` | The pictures of the cards that are ours |
@@ -60,7 +60,7 @@ The site builds on its own. These were copied from the operator's `workspace` re
 | The reasons and numbers in `CUT` in `src/lib/data/decks.js` | `decisions/2026-11-28-1730-commander-cut-to-ten.md` |
 | `src/lib/data/lids/<deck>.svg` | `the-bench/projects/commander-deck-carousel/art/brush-keisai/<deck>.svg`. The circus and the rats were cut before that set was drawn, so theirs are from `art/brush/`, the earlier brush set, which is not drawn over Keisai |
 | `src/lib/data/lists/<deck>.json` | Written by `python3 tools/export_lists.py /path/to/workspace`. For the eight: the sleeve and sideboard the print path builds (`pools()` in `tools/commander-print/fetch.py`) and the tokens in `tools/commander-print/tokens.json`. For the four cut decks: the full-theme list and sideboard in `tools/commander-sim/page/work/decks/final_page.json`; their tokens were never counted. Card types are from `decks/scry.json` beside it. Each picture is the printing in `src/lib/data/printings.json` |
-| `src/lib/data/art.json`, `static/cards/<deck>/*.webp` | Written by `python3 tools/export_art.py /path/to/workspace` from `tools/commander-print/site-art/` (`index.json` and one 488 x 680 picture a card): the cards and tokens the Burrow prints with art no official printing has, after the art pass of 28 November 2026. See "Cards printed with other art" below |
+| `src/lib/data/art.json` | Written by `python3 tools/export_art.py /path/to/workspace` from `tools/commander-print/site-art/index.json` (which cards), `art_swaps.json` (where each pasted picture came from), `custom.json` (the fan-made cards) and `art_round*.json` (ArtStation pages). See "Cards printed with other art" below |
 | `src/lib/data/box/ORDER.md`, `parts.json`, `static/box/` | Written by the same `tools/export_box.py`: the order pack in `the-bench/projects/commander-deck-carousel/order/test-boxes/` (its instructions, every part file, `test-boxes.zip`) and `deck-box-standard.pdf`. The instructions are shown as written; do not edit them here |
 | `src/lib/data/sim.json` | Written by `python3 tools/export_sim.py /path/to/workspace` from `tools/commander-sim/measure/<run>/standings.json` and `lifts.json`, with which list is in each sleeve from `tools/commander-print/adopted.json`. **Run it again whenever a run finishes**: a new run shows on `/data` and on each deck's page with no other change. A sentence introducing a run is in `NOTE` in the data page; a run without one still shows |
 | `src/lib/data/printings.json` | Written by `tools/pick_printings.py`: for each deck and card, the printing whose art suits the deck best. The deck's own world first, then Bloomburrow, then Eldraine and Lorwyn, then any printing from Magic's own worlds; a crossover printing (Avatar, Star Trek, Marvel and the rest) only when the card has no other. These are the site's pictures, not the printer's: the print path keeps its own picks in `tools/commander-print/printings.json` |
@@ -77,9 +77,14 @@ Every deck's page carries its full list. No Magic card art is stored in this rep
 
 ## Cards printed with other art
 
-The art pass of 28 November 2026 (on record in the `workspace` repo's `decisions/`) left 234 cards and tokens across the eight decks printing with a picture no official printing has: 223 with another picture set into the real card frame, the artist named at the card's foot, and 11 whole cards made by fans. `tools/export_art.py` copies those pictures and credits here, and `export_lists.py` then gives each such card its picture from `static/cards/` in place of Scryfall's, with the credit as `art` on the card. `DeckList` shows the credit under the card in the gallery, makes a token with a picture a name to point at, and the deck page's note under the list says how many of the deck's cards are shown this way.
+The art pass of 28 November 2026 (on record in the `workspace` repo's `decisions/`) left 234 cards and tokens across the eight decks printing with a picture no official printing has: 223 with another picture set into the real card frame, the artist named at the card's foot, and 11 whole cards made by fans.
 
-**`art.json` is empty and `static/cards/` does not exist** until the operator says these pictures may be shown on a public repo and site. Until then every card shows an official printing from Scryfall. `python3 tools/export_art.py --none`, then `export_lists.py`, puts it back to that.
+The operator's ruling (29 November 2026, `decisions/2026-11-29-0752-burrow-site-new-art.md` in `workspace`): **serve the pictures from where they came from; store none here.** So the finished cards as printed are not on the site. Each such card keeps its official picture in the list and carries the credit as `art`; `DeckList` gathers them under the list as "Printed with other art":
+
+- 215 use art from another Magic card. That art is shown from Scryfall's image server (its art crop), with the artist, the source card and set, and a link to the source card on Scryfall.
+- 19 are other people's own work (11 fan-made cards on Google Drive, 7 ArtStation pictures, one fan-made token). They are not shown: each is credited and linked to its page. One, Malcressa's Shapeshifter token, has no link on record.
+
+In the gallery a card's caption also names the art it prints with. `python3 tools/export_art.py --none`, then `export_lists.py`, takes the section away.
 
 ## The numbers on the data page
 

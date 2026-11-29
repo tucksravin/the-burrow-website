@@ -43,7 +43,12 @@
 			} else if (!r.ok) {
 				throw new Error(String(r.status));
 			} else {
-				found = (await r.json()).data.slice(0, 7);
+				// Scryfall matches the letters anywhere in a name ("otter" finds "Plotter"), most played first. Names with a
+				// word that starts with what was typed go to the top; the order is otherwise Scryfall's.
+				const words = q.toLowerCase().split(/\s+/);
+				const starts = (card) => words.every((w) => card.name.toLowerCase().split(/[\s,'’-]+/).some((part) => part.startsWith(w)));
+				const data = (await r.json()).data;
+				found = [...data.filter(starts), ...data.filter((c) => !starts(c))].slice(0, 7);
 				state = '';
 			}
 			open = true;

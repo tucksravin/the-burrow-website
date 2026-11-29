@@ -19,7 +19,7 @@
 			{#each links as [href, label, here]}
 				<li><a {href} aria-current={here(page.url.pathname) ? 'page' : undefined}>{label}</a></li>
 			{/each}
-			<li><a class="say" href="/#thoughts">Tell me what you think</a></li>
 		</ul>
+		<a class="say" href="/#thoughts">Tell me what you think</a>
 	</div>
 </nav>

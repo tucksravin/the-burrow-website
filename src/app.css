@@ -323,3 +323,15 @@ dialog.gallery::backdrop { background: rgba(21, 16, 10, 0.92); }
 .gbtn.close { right: 10px; top: calc(10px + env(safe-area-inset-top, 0px)); font-size: 26px; }
 @media (max-width: 600px) { .gallery .stage { padding: 64px 8px 0 8px; } .gallery .stage img { max-width: calc(100vw - 16px); max-height: calc(100dvh - 200px); } .gbtn.prev, .gbtn.next { top: auto; bottom: 64px; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .gallery .stage img { animation: none; } }
+
+/* the bar: the way to the form is always in view; on a phone it sits beside the name and the other links slide under it */
+nav.site .wrap { flex-wrap: nowrap; }
+nav.site ul { margin-left: auto; }
+nav.site .say { white-space: nowrap; flex: none; }
+@media (max-width: 860px) {
+  nav.site .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; padding-top: 8px; }
+  nav.site ul { grid-column: 1 / -1; grid-row: 2; margin-left: 0; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; }
+  nav.site .say { font-size: 14px; }
+  nav.site .home { font-size: 20px; }
+}
+@media (max-width: 380px) { nav.site .say { font-size: 13px; padding: 3px 9px; } }

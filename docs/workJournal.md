@@ -2,6 +2,19 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 4:48pm PT: a review of the whole site, and its defects fixed
+
+The operator asked for a deep review and what else should be on the site. An opus reviewer read the live site as two of his friends (a newcomer on a phone, a regular player on a desktop); I checked the technical side. Fourteen findings; the defects and contradictions are fixed on the branch `review-fixes`, not merged. The additions wait on his pick (the workspace `decisions/` file ending `burrow-site-review.md`).
+
+- **The phone bar hid the way to the form.** The links ran 530px in a 350px row and "Tell me what you think" was off the screen with nothing to show the row slid. Mine, from the nav work. The form link now sits beside the name on a phone and is always in view; the other links slide under it and fade at the right edge to show there is more.
+- **The rats' and circus's sideboards repeated their hundreds** (16 of 18 and 8 of 18). Mine: for cut decks the export took the record's sideboard whole, and that record lists theme cards the all-animal hundred already holds. The export now leaves those out: 2 and 10 cards.
+- **The form's "Have you played Magic?" opened on "Never"**, so a player who skipped it would be counted as a newcomer. It opens on "Choose one".
+- **Wording that disagreed with itself:** "An even table" beside "not even yet" (now "Toward an even table"); "a few thousand games" beside 2,199 (now "about two thousand"); "the two runaway decks were cut" beside "Four that were cut" (now says four, and why).
+- Also seen, not fixed: a wrong address gets Netlify's plain 404; the link preview image is the card back in portrait; the fonts weigh about 1 MB in all, though a page loads only the Latin files.
+- Checked: the form link is on screen at 1280, 390 and 360 wide with no sideways scroll; `npm run check` and `npm run build` clean.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 4:34pm PT: copies refreshed after the print path changed
 
 The Commander decks session wrote that it had renamed the deck on its cards and changed two lists. Checked in the workspace repo (commit `c25d425` and `fetch.pools()`), then copied again. On the branch `refresh-copies`, not merged.

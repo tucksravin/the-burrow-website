@@ -35,6 +35,7 @@
 	<label>
 		Have you played Magic?
 		<select name="played">
+			<option value="">Choose one</option>
 			<option>Never</option>
 			<option>A little</option>
 			<option>Plenty</option>

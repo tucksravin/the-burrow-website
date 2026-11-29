@@ -69,7 +69,7 @@ def deck(key):
         tokens = [{"name": t["name"], "what": t["what"], "copies": t["copies"]} for t in TOKENS[key] if t["copies"] and not t["marker"]]
     else:
         cards = dict(PAGE[key]["thematic"]["cards"])
-        side = [n for n, _ in PAGE[key]["sideboard"]]
+        side = [n for n, _ in PAGE[key]["sideboard"] if n not in cards]   # its record lists theme cards the hundred already holds
         tokens = None
     total = len(commanders) + sum(cards.values())
     assert total == 100, (key, total)

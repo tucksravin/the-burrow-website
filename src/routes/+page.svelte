@@ -86,10 +86,11 @@
 				</p>
 			</li>
 			<li>
-				<h3>An even table</h3>
+				<h3>Toward an even table</h3>
 				<p>
-					Eight decks is two tables of four. A computer played a few thousand games between them. The two runaway
-					decks were cut, and each deck's sideboard carries a stronger list for the day it needs one.
+					Eight decks is two tables of four. A computer played about two thousand games between twelve. Four were
+					cut, two for winning too much and two that never found their feet, and each deck's sideboard carries a
+					stronger list for the day it needs one.
 				</p>
 			</li>
 		</ul>
@@ -111,7 +112,8 @@
 		<div class="cutnote" id="cut">
 			<h3>Four that were cut</h3>
 			<p>
-				The set started as twelve. These four came out to keep the table even, and they might come back some day. Each
+				The set started as twelve. These four came out to bring the table closer to even, and they might come back
+				some day. Each
 				has a page that says why it went and how it played.
 			</p>
 		</div>
@@ -211,7 +213,7 @@
 
 	<section class="wrap" id="even">
 		<p class="eyebrow">Keeping it even</p>
-		<h2>What a few thousand computer games showed</h2>
+		<h2>What two thousand computer games showed</h2>
 		<div class="prose">
 			<p>
 				The set started as twelve decks. An open-source Magic engine played 2,199 four-player games between them, each

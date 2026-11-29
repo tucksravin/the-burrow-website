@@ -56,6 +56,15 @@
 			<p class="actions">
 				<a class="btn" href="#thoughts">Tell me what you think</a><a class="btn quiet" href="#decks">Meet the decks</a>
 			</p>
+			<ul class="parade" aria-label="The eight decks">
+				{#each decks as d (d.key)}
+					<li>
+						<a href="/decks/{d.slug}" aria-label={d.name} title={d.name}>
+							<svg viewBox={d.lid.viewBox} fill="currentColor" aria-hidden="true">{@html d.lid.paths}</svg>
+						</a>
+					</li>
+				{/each}
+			</ul>
 			<p class="status">
 				In the making, November 2026. Nothing is printed or cut yet, so everything here can still change.
 			</p>
@@ -91,14 +100,14 @@
 				<h3>Help in the box</h3>
 				<p>
 					Each deck comes with a card that says how to play it, and three small rules cards written for the questions
-					you can't ask aloud without giving your plan away.
+					you can’t ask aloud without giving your plan away.
 				</p>
 			</li>
 			<li>
 				<h3>Toward an even table</h3>
 				<p>
 					Eight decks is two tables of four. A computer played about two thousand games between twelve. Four were
-					cut, two for winning too much and two that never found their feet, and each deck's sideboard carries a
+					cut, two for winning too much and two that never found their feet, and each deck’s sideboard carries a
 					stronger list for the day it needs one.
 				</p>
 			</li>
@@ -115,7 +124,7 @@
 				<ul class="facts">
 					<li><b>Four of you at a table</b>, one deck each. Everyone starts at 40 life, and the last one standing wins.</li>
 					<li>
-						<b>Someone who knows the game sits in.</b> The cards in the box cover the questions you can't ask aloud
+						<b>Someone who knows the game sits in.</b> The cards in the box cover the questions you can’t ask aloud
 						without giving your plan away. Everything else, just ask.
 					</li>
 					<li><b>Nothing to bring.</b> Each box holds its deck, its spare cards and its tokens, with room for dice.</li>
@@ -123,7 +132,7 @@
 				</ul>
 			</div>
 			<div class="prose">
-				<h3>Words you'll see</h3>
+				<h3>Words you’ll see</h3>
 				<dl class="terms">
 					{#each words as [word, means]}
 						<dt>{word}</dt>
@@ -140,7 +149,7 @@
 		<p class="eyebrow">The decks</p>
 		<h2>Eight animals</h2>
 		<p class="sub">
-			The drawing on each is the one that goes on its box lid. The dots are the deck's colours. Open one to see how it
+			The drawing on each is the one that goes on its box lid. The dots are the deck’s colours. Open one to see how it
 			plays and the help card that comes with it, or follow its name to its own page, where every card in the deck is
 			listed.
 		</p>
@@ -164,7 +173,7 @@
 
 	<section class="wrap" id="cards">
 		<p class="eyebrow">The cards that are ours</p>
-		<h2>Four cards in every deck that aren't Magic cards</h2>
+		<h2>Four cards in every deck that aren’t Magic cards</h2>
 		<div class="split">
 			<figure class="backfig">
 				<button type="button" class="zoom" onclick={() => openGallery(ours, 0)} aria-label="The card back, shown large">
@@ -186,7 +195,7 @@
 				</p>
 				<p>
 					<b>Three reference cards</b>, the same in every deck. They assume a friend who knows the game is sitting next
-					to you, so they skip what you can simply ask. They answer what you can't ask without showing your hand:
+					to you, so they skip what you can simply ask. They answer what you can’t ask without showing your hand:
 					<i>can I cast this now? If I block with this, what happens? Will this get rid of that?</i>
 				</p>
 			</div>
@@ -212,7 +221,7 @@
 			<div class="biglid">
 				<Lid deck={deck('squirrels')} />
 				<p class="cap">
-					The squirrels' lid. Every drawing is made with one brush. Half of them follow animals from Kuwagata Keisai's
+					The squirrels' lid. Every drawing is made with one brush. Half of them follow animals from Kuwagata Keisai’s
 					drawing books of the 1790s; the squirrel is one of the others, drawn freehand.
 				</p>
 			</div>
@@ -222,7 +231,7 @@
 				</p>
 				<ul class="facts">
 					<li>
-						<b>The commander shows.</b> A window in the front holds the deck's leader, so you can tell the boxes apart
+						<b>The commander shows.</b> A window in the front holds the deck’s leader, so you can tell the boxes apart
 						on a shelf.
 					</li>
 					<li>
@@ -265,9 +274,9 @@
 			</p>
 			<p>
 				The eight that are left are not even yet. Seven of them print as their all-animal list, as they were
-				measured; only the bears print a stronger one. In the computer's games those lists ran from about one win in nine for the foxes to a little over one in four for the cats, and the frogs and otters have no result at
-				all. Where a deck's all-animal list was too gentle, a stronger list was measured too, and the cards to build
-				it ride in the deck's sideboard. So each deck can be played full of its animal, or a little sharper once its
+				measured; only the bears print a stronger one. In the computer’s games those lists ran from about one win in nine for the foxes to a little over one in four for the cats, and the frogs and otters have no result at
+				all. Where a deck’s all-animal list was too gentle, a stronger list was measured too, and the cards to build
+				it ride in the deck’s sideboard. So each deck can be played full of its animal, or a little sharper once its
 				owner knows the ropes.
 			</p>
 			<p class="aside">
@@ -285,12 +294,12 @@
 			<div class="split">
 				<div class="prose">
 					<p>
-						I'm about to send all this to a printer, so now is when an opinion is most useful. Anything at all, and
+						I’m about to send all this to a printer, so now is when an opinion is most useful. Anything at all, and
 						especially:
 					</p>
 					<ul class="facts">
 						<li>Which animal would you pick up first, and why?</li>
-						<li>If you've never played: do the help cards make sense, or where did they lose you?</li>
+						<li>If you’ve never played: do the help cards make sense, or where did they lose you?</li>
 						<li>If you play: is anything on the rules cards wrong, or missing?</li>
 						<li>The look: the card back, the wood, the lid drawings.</li>
 					</ul>

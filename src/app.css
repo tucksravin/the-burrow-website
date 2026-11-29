@@ -350,3 +350,175 @@ nav.site .say { white-space: nowrap; flex: none; }
 .deck-text, .deckhero .hero-text { container-type: inline-size; }
 .tagline { white-space: nowrap; font-size: clamp(12px, 7.3cqi, 19px); }
 .deckhero .tagline { font-size: clamp(14px, 7.3cqi, 30px); }
+
+/* =====================================================================================================
+   The design review of 28 November 2026. Five reviewers read the live site; these are the changes.
+   ===================================================================================================== */
+
+/* --- colour: the creams and on-night tones that were written out by hand, as tokens */
+:root { --on-night: #eadfc4; --on-night-soft: #cbb98f; --paper-hi: #f6e9c9; --paper-lift: #f8f0dc; --rule: rgba(92, 63, 44, 0.45); --oR: #d6502f; }
+
+/* --- focus: gilt was too faint on paper (2.3:1). Walnut on pale grounds, pale gilt on dark ones. */
+:focus-visible { outline: 3px solid var(--walnut); }
+.hero :focus-visible, nav.site :focus-visible, footer :focus-visible, dialog :focus-visible { outline-color: var(--gilt-pale); }
+input, select, textarea { border-color: rgba(92, 63, 44, 0.75); background: var(--paper-lift); }
+:user-invalid { border-color: var(--ember); }
+label small { font-weight: 400; font-style: italic; font-size: 14px; color: var(--ink-soft); margin-left: 6px; }
+.btn:disabled { opacity: 0.55; cursor: progress; transform: none; }
+
+/* --- type: a shorter measure, no stranded last words, one set of label spacing, the display face set one way */
+.prose, .sub, .cutnote { max-width: 30em; }
+.side { max-width: 38em; }
+.picnote, footer p { max-width: 34em; }
+p, li, dd, figcaption { text-wrap: pretty; }
+.colours, .gcap .count { letter-spacing: 0.16em; }
+.turn a, .numbers b { font-variation-settings: "SOFT" 100, "WONK" 1; }
+h1 { font-size: clamp(64px, 17vw, 128px); }
+.deckhero h1, .boxhero h1, .lost h1 { font-size: clamp(48px, 8vw, 96px); }
+.pairnote { font-size: 15px; }
+.who { font-style: normal; font-size: 16px; }
+.deckhero .who { font-size: 17px; }
+.tagline { font-weight: 350; }
+.big, .lead { font-size: clamp(20px, 2.2vw, 24px); }
+
+/* --- the bar: hover is not "you are here"; bigger targets; a short label on a narrow phone */
+nav.site li a:hover { border-bottom-color: transparent; }
+nav.site li a[aria-current="page"] { border-bottom-color: var(--gilt); }
+@media (hover: none) { nav.site li a:hover:not([aria-current="page"]) { color: inherit; } }
+nav.site li a { padding: 10px 0; }
+nav.site .say .short { display: none; }
+html { scroll-padding-top: 56px; }
+@media (max-width: 860px) {
+  nav.site ul { gap: 14px; -webkit-mask-image: none; mask-image: none; padding-right: 0; }
+  nav.site li a { padding: 6px 0 8px 0; }
+  nav.site .home { overflow: hidden; }
+  html { scroll-padding-top: 84px; }
+}
+@media (max-width: 380px) {
+  nav.site .say .long { display: none; }
+  nav.site .say .short { display: inline; }
+  nav.site ul { -webkit-mask-image: linear-gradient(to right, #000 86%, transparent); mask-image: linear-gradient(to right, #000 86%, transparent); padding-right: 20px; }
+}
+
+/* --- the first screen: the eight animals, in the gilt of the card back */
+.parade { list-style: none; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); align-items: center; gap: 10px 14px; margin: 0 0 26px 0; padding: 0; max-width: 560px; }
+.parade a { display: block; color: var(--gilt-pale); opacity: 0.9; transition: transform 0.18s ease, opacity 0.18s ease, color 0.18s ease; border-radius: 6px; padding: 4px 0; }
+.parade a:hover { transform: translateY(-3px) rotate(-2deg); opacity: 1; color: var(--paper-hi); }
+.parade svg { display: block; width: 100%; height: 38px; }
+@media (max-width: 860px) { .parade { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 18px; max-width: 340px; } .parade svg { height: 40px; } }
+.lost .parade { margin-inline: auto; }
+@media (min-width: 861px) and (max-width: 1100px) { .fan img { width: 50%; } .hero-grid { padding-block: 56px 60px; } }
+
+/* --- the lids: the drawing fills more of the wood */
+.lid { padding: 6% 9%; }
+
+/* --- deck tiles: every "How it plays" on one line across a row; an open deck does not leave holes */
+.decks { grid-auto-flow: dense; }
+.deck { display: flex; flex-direction: column; }
+.deck-text { flex: 1; display: flex; flex-direction: column; }
+.deck-text > details, .deck-text > .cutlink { margin-top: auto; }
+details { border-top-color: var(--rule); }
+summary { color: var(--walnut); }
+summary::marker { color: var(--gilt); }
+summary .when-open, details[open] > summary .when-shut { display: none; }
+details[open] > summary .when-open { display: inline; }
+.linklike { font: inherit; color: var(--ember); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+.deck h3 a { display: inline-block; padding-block: 4px; }
+@media (min-width: 861px) {
+  .deck:has(details[open]) { display: grid; scroll-margin-top: 76px; }
+  .deck:has(details[open]) .deck-text { display: block; }
+  .deck:has(details[open]) .fold { grid-template-columns: 1fr; }
+}
+@media (min-width: 1100px) {
+  .deck:has(details[open]) .fold { grid-template-columns: minmax(18em, 1fr) minmax(0, 320px); }
+}
+@media (min-width: 861px) and (max-width: 1099px) { .deck:has(details[open]) .fold-card { margin-top: 16px; max-width: 360px; } }
+/* the four that were cut, on a phone: a small lid beside the name, tagline and link, so four fit in little more than a screen */
+@media (max-width: 600px) {
+  .decks.cut { gap: 22px; }
+  .decks.cut .deck { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; align-items: center; }
+  .decks.cut .deck-text { padding: 0; display: block; }
+  .decks.cut .who, .decks.cut .line, .decks.cut .meta { display: none; }
+  .decks.cut h3 { font-size: 21px; }
+  .decks.cut .lid { border-width: 6px; }
+  .decks.cut .cutlink { margin-top: 4px; }
+}
+
+/* --- a deck's page: its hero glows in its own colours; the lid is not a wall of wood on a tablet */
+.deckhero { background: radial-gradient(120% 95% at 80% 42%, color-mix(in srgb, var(--deck-a) 26%, #3a2613) 0%, color-mix(in srgb, var(--deck-b) 13%, var(--bark)) 40%, var(--night) 80%); }
+.deckhero.cut { background: radial-gradient(120% 95% at 80% 42%, #37302a 0%, #231d18 40%, var(--night) 80%); }
+.deckhero.cut .lid { filter: saturate(0.55); opacity: 0.85; rotate: -2deg; }
+.deckhero.cut .tagline { color: var(--on-night-soft); }
+@media (max-width: 860px) { .deckhero .lid, .boxhero .lid { max-width: 420px; } }
+.cardsplit { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); align-items: center; }
+.cardsplit .cardpair { max-width: 620px; justify-self: end; width: 100%; }
+@media (max-width: 400px) {
+  .turn { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .turn a:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* --- the list: the long group may run on to the next column; counts sit after the name; tokens as a list */
+.grp:has(li:nth-child(13)) { break-inside: auto; }
+.grp .slug { break-after: avoid; font-family: var(--text); }
+h3.slug { line-height: 1.55; }
+.grp li { padding: 0; break-inside: avoid; }
+.cn { padding-block: 5px; text-decoration: underline dotted rgba(92, 63, 44, 0.7); }
+.grp li .q { font-size: 15px; }
+.vbtn { padding: 10px 18px; }
+.vbtn:not([aria-pressed="true"]):hover { background: rgba(92, 63, 44, 0.1); }
+.tokens { list-style: none; margin: 0; padding: 0; max-width: 44em; font-size: 17px; }
+.tokens li { padding: 8px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); }
+.tokens .what { display: block; color: var(--ink-soft); font-size: 16px; }
+.preview { display: grid; aspect-ratio: 488 / 680; place-items: center; overflow: hidden; }
+.preview > * { grid-area: 1 / 1; }
+.preview span { color: var(--on-night-soft); font-style: italic; font-size: 16px; padding: 16px; text-align: center; }
+.preview img { width: 100%; height: 100%; object-fit: cover; }
+
+/* --- the cards that scroll sideways: they run to the screen's edge, and fade where there is more */
+.strip { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); padding-right: 56px; padding-top: 12px; }
+@media (max-width: 860px) { .strip { margin-inline: calc(-1 * var(--gutter-l)) calc(-1 * var(--gutter-r)); padding-inline: var(--gutter-l) 56px; } }
+
+/* --- the gallery: it fades in, the page behind does not scroll, the arrows sit either side of the caption */
+html:has(dialog.gallery[open]) { overflow: hidden; }
+dialog.gallery { opacity: 0; transition: opacity 0.18s ease, display 0.18s allow-discrete, overlay 0.18s allow-discrete; }
+dialog.gallery[open] { opacity: 1; }
+@starting-style { dialog.gallery[open] { opacity: 0; } }
+dialog.gallery::backdrop { opacity: 0; transition: opacity 0.18s ease, display 0.18s allow-discrete, overlay 0.18s allow-discrete; }
+dialog.gallery[open]::backdrop { opacity: 1; }
+@starting-style { dialog.gallery[open]::backdrop { opacity: 0; } }
+.gallery .stage img { animation: none; transition: opacity 0.15s ease; }
+.gallery .stage img.waiting { opacity: 0.55; }
+.gfoot { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; padding: 8px 12px calc(12px + env(safe-area-inset-bottom, 0px)); }
+.gfoot .gcap { padding: 0; flex: 0 1 34em; }
+.gfoot .gbtn { position: static; transform: none; flex: none; }
+.gallery .stage { padding: 16px 16px 0 16px; }
+.gallery .stage img { max-width: calc(100vw - 32px); max-height: calc(100dvh - 104px); }
+@media (max-width: 600px) { .gallery .stage { padding: 64px 8px 0 8px; } .gallery .stage img { max-width: calc(100vw - 16px); max-height: calc(100dvh - 190px); } .gcap { font-size: 15px; } }
+@media (prefers-reduced-motion: reduce) { dialog.gallery, dialog.gallery::backdrop, .parade a { transition: none; } }
+
+/* --- the box: drawings at a readable size, numbers that do not strand their unit */
+.dwg { min-width: 700px; max-width: 820px; margin-inline: auto; }
+.dwg text { font-size: 5.4px; }
+.numbers b { text-wrap: balance; }
+@media (max-width: 500px) { .numbers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.dwgwrap { background: var(--paper-lift); }
+
+/* --- the form: the deck you pick shows its face */
+.picked { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px; align-items: center; animation: 0.25s ease-out both page-in; }
+.picked .lid { border-width: 5px; }
+.picked p { margin: 0; font-size: 16px; }
+.picked i { color: var(--ember); }
+@media (prefers-reduced-motion: reduce) { .picked { animation: none; } }
+
+/* --- the foot: the stump larger; the drawings' credit is a fact worth reading, the rest is small print */
+footer .sign .stump { width: 64px; height: 64px; }
+footer .credit { font-size: 16px; color: var(--on-night); margin-bottom: 14px; }
+footer .fine { font-size: 14px; }
+
+/* --- a wrong address */
+.lost { min-height: 78vh; display: grid; align-items: center; text-align: center; padding-block: 56px; }
+.lost .loststump { color: var(--gilt-pale); width: 150px; margin: 0 auto 8px auto; }
+.lost .loststump .stump { width: 100%; height: auto; }
+.lost .lead { margin-inline: auto; }
+.lost .parade, .lost .actions { justify-content: center; }
+.list .grp h3.slug { margin: 0 0 6px 0; font-size: 13px; font-weight: 600; }

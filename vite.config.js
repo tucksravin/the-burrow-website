@@ -5,5 +5,6 @@ import { defineConfig } from 'vite';
 // SvelteKit 3 takes its configuration here; there is no svelte.config.js.
 // adapter-static writes every prerendered page to build/, which is what Netlify publishes.
 export default defineConfig({
-	plugins: [sveltekit({ adapter: adapter() })]
+	// 404.html is the page Netlify serves for an address that does not exist; it shows src/routes/+error.svelte.
+	plugins: [sveltekit({ adapter: adapter({ fallback: '404.html' }) })]
 });

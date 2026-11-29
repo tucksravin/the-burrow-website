@@ -20,6 +20,6 @@
 				<li><a {href} aria-current={here(page.url.pathname) ? 'page' : undefined}>{label}</a></li>
 			{/each}
 		</ul>
-		<a class="say" href="/#thoughts">Tell me what you think</a>
+		<a class="say" href="/#thoughts"><span class="long">Tell me what you think</span><span class="short">Your thoughts</span></a>
 	</div>
 </nav>

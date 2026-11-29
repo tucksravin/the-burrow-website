@@ -31,7 +31,7 @@
 			<h1>The box</h1>
 			<p class="lead">
 				One wooden box for one deck, laser-cut the way board game inserts are: dark wood outside, two pale layers
-				inside, and the deck's animal on the lid.
+				inside, and the deck’s animal on the lid.
 			</p>
 			<p class="status">
 				One test box is drawn and ready to order. None has been cut, so every size and fit here is still on paper.
@@ -52,7 +52,7 @@
 			</p>
 		</div>
 		<ul class="numbers">
-			<li><b>{w} × {d} × {h} mm</b><span>outside: about {inches(w)} × {inches(d)} × {inches(h)} in</span></li>
+			<li><b>{w} × {d} × {h}&nbsp;mm</b><span>outside: about {inches(w)} × {inches(d)} × {inches(h)} in</span></li>
 			<li><b>{facts.cards} sleeved cards</b><span>the hundred, a sideboard and tokens</span></li>
 			<li><b>{facts.sheet} mm sheet</b><span>an eighth of an inch, three layers a side</span></li>
 			<li><b>3 bays</b><span>the deck, sideboard and tokens, dice</span></li>
@@ -67,7 +67,8 @@
 		<p class="sub">Sizes are in millimetres. On a phone, slide a drawing sideways to see all of it.</p>
 
 		<figure>
-			<div class="dwgwrap">{@html section}</div>
+			<!-- svelte-ignore a11y_no_noninteractive_tabindex: the drawing scrolls sideways on a phone, so the keyboard must be able to reach it -->
+			<div class="dwgwrap" tabindex="0" role="region" aria-label="The box cut through, front to back">{@html section}</div>
 			<figcaption>
 				<b>Cut through, front to back.</b> The front is at the left. Dark is the outer shell and base; pale is the
 				two inner layers, the base plates, the three layers of the lid and the two dividers. Grey is the magnets, and
@@ -76,7 +77,8 @@
 		</figure>
 
 		<figure>
-			<div class="dwgwrap">{@html front}</div>
+			<!-- svelte-ignore a11y_no_noninteractive_tabindex: the drawing scrolls sideways on a phone, so the keyboard must be able to reach it -->
+			<div class="dwgwrap" tabindex="0" role="region" aria-label="The front of the box, and the lid from above">{@html front}</div>
 			<figcaption>
 				<b>The front, and the lid from above.</b> The commander shows through a window in the front. The five small
 				holes in the lid are the colour windows. The dashed circles are the magnets hidden inside the lid.
@@ -84,11 +86,12 @@
 		</figure>
 
 		<figure>
-			<div class="dwgwrap">{@html plan}</div>
+			<!-- svelte-ignore a11y_no_noninteractive_tabindex: the drawing scrolls sideways on a phone, so the keyboard must be able to reach it -->
+			<div class="dwgwrap" tabindex="0" role="region" aria-label="The box from above, and the slot it stands in">{@html plan}</div>
 			<figcaption>
-				<b>From above with the lid off, and the slot it stands in.</b> Left, the three layers, the commander's pocket
+				<b>From above with the lid off, and the slot it stands in.</b> Left, the three layers, the commander’s pocket
 				at the front and the slots the dividers drop into. Right, the slot: any shelf, case or carousel made later
-				only has to offer this, with two magnets in its floor to meet the two in the box's base.
+				only has to offer this, with two magnets in its floor to meet the two in the box’s base.
 			</figcaption>
 		</figure>
 	</section>
@@ -102,7 +105,7 @@
 			<div class="prose">
 				<ul class="facts">
 					<li>
-						<b>The commander's window.</b> A pocket in the front wall, open at the top. A clear pane sits against the
+						<b>The commander’s window.</b> A pocket in the front wall, open at the top. A clear pane sits against the
 						outer wood and the sleeved commander slides down behind it. The lid closes the pocket, and a notch behind
 						lets a thumb push the card back up.
 					</li>
@@ -120,7 +123,7 @@
 			<div class="prose">
 				<ul class="facts">
 					<li>
-						<b>The bays.</b> The deck's bay is {facts.bays.deck} mm front to back, enough for a hundred sleeved cards.
+						<b>The bays.</b> The deck’s bay is {facts.bays.deck} mm front to back, enough for a hundred sleeved cards.
 						Behind it is a {facts.bays.middle} mm bay for the sideboard and tokens, and a {facts.bays.dice} mm bay for
 						dice. One divider is loose; the other is glued.
 					</li>
@@ -143,7 +146,7 @@
 		<p class="eyebrow">Where the boxes will live</p>
 		<h2>One day, a stump</h2>
 		<div class="split holder">
-			<div class="bigstump"><Stump label="The Burrow's stump" /></div>
+			<div class="bigstump"><Stump label="The Burrow’s stump" /></div>
 			<div class="prose">
 				<p class="big">
 					The holder I have in mind for the eight boxes is a real tree stump, with a gap cut into it for each box.
@@ -155,7 +158,7 @@
 					<li>
 						<b>Cut the gaps.</b> One for each box, each the slot in the drawing above: {slotW} × {slotD} mm across and
 						at least {slotH} mm deep, with two {magnetD} × {magnetT} mm magnets in its floor to meet the two in the
-						box's base.
+						box’s base.
 					</li>
 				</ul>
 				<p class="status dark">

@@ -19,11 +19,11 @@ const IN_THE_SET = [
 	['otters', 'The otters', 'UR', 'Otters, and every spell you cast that is not a creature makes them bigger.'],
 	['squirrels', 'The squirrels', 'BG', 'Every token you make brings a squirrel with it.'],
 	['fox', 'The foxes', 'W', 'One fox wearing every enchantment in the deck.'],
-	['bears', 'The bears', 'G', "A forest's worth of bears. Each new one makes another bigger, or picks a fight."]
+	['bears', 'The bears', 'G', "A forest’s worth of bears. Each new one makes another bigger, or picks a fight."]
 ];
 
-// The four that were cut on 28 November 2026, and why. The numbers are from the computer's 2,199 games,
-// where an even table wins 25%. They are on record in the operator's workspace repo; check there before changing one.
+// The four that were cut on 28 November 2026, and why. The numbers are from the computer’s 2,199 games,
+// where an even table wins 25%. They are on record in the operator’s workspace repo; check there before changing one.
 const CUT = [
 	[
 		'birds',
@@ -128,6 +128,8 @@ const RESULT = {
 // in the print path, after its commander; the operator calls it the raccoons everywhere (28 November 2026).
 const SLUG = { bello: 'raccoons' };
 
+const curly = (text) => text.replaceAll("'", '’');
+
 function build([key, name, colours, line, why], cut) {
 	const h = howto[key];
 	if (!h) throw new Error(`no how-to text for ${key}`);
@@ -141,12 +143,12 @@ function build([key, name, colours, line, why], cut) {
 		cut,
 		why: why ?? [],
 		colours: [...colours],
-		commander: h.commander,
-		plan: mana(h.plan),
-		eachTurn: h.each_turn.map(mana),
-		lookFor: h.look_for.map(({ card, why }) => ({ card, why: mana(why) })),
-		remember: h.remember.map(mana),
-		words: h.words.map(({ word, means }) => ({ word, means: mana(means) })),
+		commander: curly(h.commander),
+		plan: curly(mana(h.plan)),
+		eachTurn: h.each_turn.map((t) => curly(mana(t))),
+		lookFor: h.look_for.map(({ card, why }) => ({ card: curly(card), why: curly(mana(why)) })),
+		remember: h.remember.map((t) => curly(mana(t))),
+		words: h.words.map(({ word, means }) => ({ word, means: curly(mana(means)) })),
 		lid: lid(key)
 	};
 }

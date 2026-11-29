@@ -10,6 +10,25 @@
 	const item = $derived(open ? gallery.items[gallery.index] : null);
 	const many = $derived(gallery.items.length > 1);
 
+	// The picture on show. It changes only once the next one has loaded, so the stage is never an empty box;
+	// the pictures either side are fetched ahead.
+	let shown = $state(null);
+	$effect(() => {
+		if (!item) {
+			shown = null;
+			return;
+		}
+		const wanted = item;
+		if (!shown) shown = wanted;
+		const img = new Image();
+		img.onload = img.onerror = () => {
+			if (gallery.items[gallery.index] === wanted) shown = wanted;
+		};
+		img.src = wanted.src;
+		const n = gallery.items.length;
+		for (const by of [1, -1]) new Image().src = gallery.items[(gallery.index + by + n) % n].src;
+	});
+
 	$effect(() => {
 		if (!dialog) return;
 		if (open && !dialog.open) dialog.showModal();
@@ -44,20 +63,18 @@
 	ontouchstart={(e) => (startX = e.touches[0].clientX)}
 	ontouchend={touchend}
 >
-	{#if item}
-		<div class="stage">
-			{#key item.src}
-				<img src={item.src} alt={item.alt} />
-			{/key}
-		</div>
-		<p class="gcap">
-			{#if many}<span class="count">{gallery.index + 1} of {gallery.items.length}</span>{/if}
-			{item.caption ?? item.alt}
-		</p>
-		{#if many}
-			<button type="button" class="gbtn prev" aria-label="The one before" onclick={() => step(-1)}>‹</button>
-			<button type="button" class="gbtn next" aria-label="The next one" onclick={() => step(1)}>›</button>
-		{/if}
+	{#if item && shown}
 		<button type="button" class="gbtn close" aria-label="Close" onclick={closeGallery}>×</button>
+		<div class="stage">
+			<img src={shown.src} alt={shown.alt} class:waiting={shown !== item} />
+		</div>
+		<div class="gfoot">
+			{#if many}<button type="button" class="gbtn prev" aria-label="The one before" onclick={() => step(-1)}>‹</button>{/if}
+			<p class="gcap">
+				{#if many}<span class="count">{gallery.index + 1} of {gallery.items.length}</span>{/if}
+				{item.caption ?? item.alt}
+			</p>
+			{#if many}<button type="button" class="gbtn next" aria-label="The next one" onclick={() => step(1)}>›</button>{/if}
+		</div>
 	{/if}
 </dialog>

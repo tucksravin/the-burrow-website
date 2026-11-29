@@ -1,10 +1,13 @@
 <script>
-	// A Netlify form. The prerendered markup below is what Netlify's form detection reads at deploy time.
+	// A Netlify form. The prerendered markup below is what Netlify’s form detection reads at deploy time.
 	// With script it sends in place and says so; without script it posts the plain way.
 	import { decks, cutDecks } from '#lib/data/decks.js';
+	import Lid from './Lid.svelte';
 
 	let note = $state('');
 	let sending = $state(false);
+	let pick = $state('Not sure yet');
+	const picked = $derived(decks.find((d) => d.name === pick));
 
 	async function send(event) {
 		event.preventDefault();
@@ -21,7 +24,7 @@
 			form.reset();
 			note = 'Thank you. That reached me.';
 		} catch {
-			note = "That didn't send. The form only works on the live site; if this is it, try again in a minute.";
+			note = "That didn’t send. The form only works on the live site; if this is it, try again in a minute.";
 		} finally {
 			sending = false;
 		}
@@ -31,7 +34,7 @@
 <form name="burrow-thoughts" method="POST" data-netlify="true" netlify-honeypot="nest" onsubmit={send}>
 	<input type="hidden" name="form-name" value="burrow-thoughts" />
 	<p class="hp"><label>Leave this empty <input name="nest" tabindex="-1" autocomplete="off" /></label></p>
-	<label>Your name <input name="name" autocomplete="name" required /></label>
+	<label><span>Your name <small>needed</small></span> <input name="name" autocomplete="name" required /></label>
 	<label>
 		Have you played Magic?
 		<select name="played">
@@ -43,11 +46,19 @@
 	</label>
 	<label>
 		Which deck would you pick up first?
-		<select name="deck">
+		<select name="deck" bind:value={pick}>
 			<option>Not sure yet</option>
 			{#each decks as deck}<option>{deck.name}</option>{/each}
 		</select>
 	</label>
+	{#if picked}
+		{#key picked.key}
+			<div class="picked">
+				<Lid deck={picked} />
+				<p><b>{picked.name}.</b> <i>{picked.tagline}</i></p>
+			</div>
+		{/key}
+	{/if}
 	<label>
 		Would you bring back one that was cut?
 		<select name="bring_back">
@@ -55,7 +66,7 @@
 			{#each cutDecks as deck}<option>{deck.name}</option>{/each}
 		</select>
 	</label>
-	<label>What you think <textarea name="thoughts" rows="6" required></textarea></label>
-	<button class="btn" type="submit" disabled={sending}>Send</button>
+	<label><span>What you think <small>needed</small></span> <textarea name="thoughts" rows="6" required></textarea></label>
+	<button class="btn" type="submit" disabled={sending}>{sending ? 'Sending…' : 'Send'}</button>
 	<p class="formnote" role="status">{note}</p>
 </form>

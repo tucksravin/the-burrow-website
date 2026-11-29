@@ -1,5 +1,5 @@
 <script>
-	// A deck's full list: the hundred cards by type, the sideboard, the tokens, and a button to copy the list.
+	// A deck’s full list: the hundred cards by type, the sideboard, the tokens, and a button to copy the list.
 	// With pictures on, the list reads as names, and pointing at one (or tapping it) shows the card, from Scryfall;
 	// a switch turns the whole list into pictures. The choice is remembered in this browser.
 	import { onMount } from 'svelte';
@@ -27,7 +27,7 @@
 	}
 
 	const all = $derived([...list.commanders, ...list.groups.flatMap((g) => g.cards)]);
-	// every pictured card in the order the list shows them, at Scryfall's larger size, for the gallery
+	// every pictured card in the order the list shows them, at Scryfall’s larger size, for the gallery
 	const pictured = $derived([...all, ...list.sideboard].filter((c) => c.img));
 	const large = $derived(pictured.map((c) => ({ src: c.img.replace('/normal/', '/large/'), alt: c.name, caption: c.name })));
 	const zoom = (card) => () => openGallery(large, pictured.indexOf(card));
@@ -43,8 +43,11 @@
 		if (left + width > vw - 8) left = x - 20 - width;
 		if (left < 8) left = Math.max(8, (vw - width) / 2);
 		const top = Math.max(8, Math.min(y - height / 2, vh - 8 - height));
+		clearTimeout(hiding);
 		shown = { img: card.img, name: card.name, left, top, width };
 	}
+	// card names as the reader sees them: a curly apostrophe. The copied list keeps the plain one.
+	const pretty = (name) => name.replaceAll("'", '’');
 	const over = (card) => (event) => {
 		if (!pinned) place(card, event.clientX, event.clientY);
 	};
@@ -53,8 +56,13 @@
 		const r = event.currentTarget.getBoundingClientRect();
 		place(card, r.right, r.top + r.height / 2);
 	};
+	// Leaving a name hides the picture a moment later, so crossing the gap to the next name does not blink it off.
+	let hiding;
 	const leave = () => {
-		if (!pinned) shown = null;
+		clearTimeout(hiding);
+		hiding = setTimeout(() => {
+			if (!pinned) shown = null;
+		}, 90);
 	};
 	const tap = (card) => (event) => {
 		event.stopPropagation();
@@ -71,7 +79,8 @@
 	async function copy() {
 		try {
 			await navigator.clipboard.writeText(asText);
-			copied = 'Copied';
+			copied = 'Copied ✓';
+			setTimeout(() => (copied = ''), 2200);
 		} catch {
 			text.closest('details').open = true;
 			text.focus();
@@ -91,7 +100,7 @@
 			{#if card.q}<span class="count">× {card.q}</span>{/if}
 		</button>
 	{:else if view === 'cards'}
-		<span class="ci blank"><span>{card.name}</span>{#if card.q}<span class="count">× {card.q}</span>{/if}</span>
+		<span class="ci blank"><span>{pretty(card.name)}</span>{#if card.q}<span class="count">× {card.q}</span>{/if}</span>
 	{:else if pictures && card.img}
 		<button
 			type="button"
@@ -101,11 +110,11 @@
 			onmousemove={over(card)}
 			onmouseleave={leave}
 			onfocus={focus(card)}
-			onblur={leave}
-			onclick={tap(card)}>{card.name}</button
+			onblur={() => (pinned === card.name ? hide() : leave())}
+			onclick={tap(card)}>{pretty(card.name)}</button
 		>
 	{:else}
-		{card.name}
+		{pretty(card.name)}
 	{/if}
 {/snippet}
 
@@ -123,10 +132,10 @@
 	<div class="groups">
 		{#each list.groups as group}
 			<div class="grp">
-				<p class="slug">{group.name} · {group.count}</p>
+				<h3 class="slug">{group.name} · {group.count}</h3>
 				<ul>
 					{#each group.cards as card}
-						<li>{#if card.q && view === 'names'}<span class="q">{card.q}</span>{' '}{/if}{@render name(card)}</li>
+						<li>{@render name(card)}{#if card.q && view === 'names'}{' '}<span class="q">× {card.q}</span>{/if}</li>
 					{/each}
 				</ul>
 			</div>
@@ -134,8 +143,8 @@
 	</div>
 
 	<p class="copyrow">
-		<button type="button" class="btn dark" onclick={copy}>Copy the list</button>
-		<span class="formnote" role="status">{copied}</span>
+		<button type="button" class="btn dark" onclick={copy}>{copied.startsWith('Copied') ? copied : 'Copy the list'}</button>
+		<span class="formnote" role="status">{copied.startsWith('Copied') ? '' : copied}</span>
 	</p>
 	<details class="astext">
 		<summary>The list as plain text</summary>
@@ -157,16 +166,11 @@
 	{#if list.tokens}
 		<h3>Tokens · {tokenCount}</h3>
 		{#if list.tokens.length}
-			<div class="scroll">
-				<table>
-					<thead><tr><th scope="col">Token</th><th scope="col">What it is</th><th scope="col">Copies</th></tr></thead>
-					<tbody>
-						{#each list.tokens as token}
-							<tr><td>{token.name}</td><td>{token.what}</td><td>{token.copies}</td></tr>
-						{/each}
-					</tbody>
-				</table>
-			</div>
+			<ul class="tokens">
+				{#each list.tokens as token}
+					<li><b>{pretty(token.name)}</b> <span class="q">× {token.copies}</span><span class="what">{token.what}</span></li>
+				{/each}
+			</ul>
 		{:else}
 			<p class="sub">This deck needs no token cards.</p>
 		{/if}
@@ -174,12 +178,8 @@
 </div>
 
 {#if shown}
-	<img
-		class="preview"
-		src={shown.img}
-		alt={shown.name}
-		width="488"
-		height="680"
-		style="left: {shown.left}px; top: {shown.top}px; width: {shown.width}px"
-	/>
+	<div class="preview" style="left: {shown.left}px; top: {shown.top}px; width: {shown.width}px">
+		<span>{pretty(shown.name)}</span>
+		{#key shown.img}<img src={shown.img} alt={shown.name} width="488" height="680" />{/key}
+	</div>
 {/if}

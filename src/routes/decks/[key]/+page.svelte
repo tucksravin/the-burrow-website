@@ -24,7 +24,7 @@
 	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/img/{deck.key}-a.jpg" />
 </svelte:head>
 
-<header class="hero deckhero">
+<header class="hero deckhero" class:cut={deck.cut} style="--deck-a: var(--o{deck.colours[0]}); --deck-b: var(--o{deck.colours.at(-1)})">
 	<div class="wrap">
 		<div class="hero-grid">
 			<div class="hero-text">
@@ -140,6 +140,8 @@
 	{/if}
 
 	<section class="wrap" id="card">
+		<div class="split cardsplit">
+			<div>
 		<p class="eyebrow">Help in the box</p>
 		<h2>Its how-to card</h2>
 		<p class="sub">
@@ -149,7 +151,9 @@
 				The card that goes in the box with the deck, front and back. Tap one to read it large.
 			{/if}
 		</p>
-		<div class="cardpair"><HowToCard {deck} /></div>
+			</div>
+			<div class="cardpair"><HowToCard {deck} /></div>
+		</div>
 	</section>
 
 	<OrbRow />

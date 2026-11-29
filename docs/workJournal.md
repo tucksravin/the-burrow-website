@@ -2,6 +2,29 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 5:24pm PT: taglines on one line, and a deep design review
+
+The operator asked for every tagline on one line, and for a deep design review with no limit on effort. Both on the branch `design-review`, not merged.
+
+**Taglines.** Each is sized from the width of its own column (a container query, `7.3cqi`, capped at 19px on the tiles and 30px on a deck page), so the longest just fits. Measured at nine widths from 320 to 1600: one line everywhere. The cut decks on a phone were the hard case; they became a small lid beside the text so the column is wide enough.
+
+**The review.** Five opus reviewers read the live site, one lens each: typography, layout across six widths, colour and accessibility (about 166 measured contrast pairings), interaction and motion, and art direction. About seventy findings. What was done:
+
+- *Broken, and mine.* Changing page fought the smooth scroll: the new page arrived part-way down and slid up, and the bar drew mid-screen. Smooth scrolling is now off while the page changes and on for jumps within a page. Between 861 and 1100px an open deck's text was squeezed to about 80px, one word a line; the two-column fold-out now starts at 1100px. Opening a deck left holes in the grid; the grid now fills them, only one deck opens at a time, the open one is brought into view, and it has a Close at its foot. At 320px the form link covered the site's name; it reads "Your thoughts" there.
+- *Gallery.* It fades in; the page behind no longer scrolls; the arrows sit either side of the caption and no longer cover it on a phone; the picture on show stays until the next has loaded, and the two either side are fetched ahead; focus starts on Close.
+- *Lists.* Moving down the names no longer blinks the picture off; the placeholder carries the card's name; the long group runs on to the next column, so four columns are used; counts follow the name ("Island × 9"); tokens are a list, not a three-column table that ran 1,500px tall on a phone; "Copied" shows in the button and clears; a pinned picture goes when focus moves on; group labels are headings.
+- *Accessibility.* All text already passed AA. The focus ring did not on paper (2.3:1): it is walnut on pale grounds and pale gilt on dark. Field borders and the dotted underline on card names are darker. One tab stop a deck tile, not two. Links that read the same twelve times carry the deck's name for a screen reader. The box drawings can be reached and scrolled by keyboard. Larger touch targets in the bar, the switch and the lists.
+- *Type.* Text lines ran 82 to 91 characters on a wide screen; the measure is now 30em. Curly apostrophes throughout. No stranded last words. The title is larger on a phone. "Led by" is roman and smaller so it stops competing with the tagline. The box drawings' labels were 5.6 to 8.5px on a phone and are now 12px.
+- *Art direction.* The first screen had no animal on it; the eight lid drawings now stand in a row under the buttons, in the card back's gilt, each a way in to its deck. Each deck page's hero glows in the deck's own colours; a cut deck's is grey, its lid faded and tilted. The drawings fill more of each lid. A wrong address gets "Nobody's home in this burrow" with the stump and the eight animals, not Netlify's page. In the form, the deck you pick shows its lid and tagline. The footer's stump is larger and the Keisai credit has its own line.
+
+**Not done, his to choose** (in the workspace `decisions/` file ending `burrow-design-review.md`): moving "Your first game" below the decks; the divider as the card back's ring of orbs; brush-stroke rules in place of flat gilt lines; folding "Keeping it even" away; headings in the taglines' voice; real woodgrain; the card back's studs; a "set aside" tag on cut decks; the squirrel on the box's lid drawing; hiding the bar's second row on scroll; a deeper trim of the type sizes.
+
+**Judgement calls of mine in what was done:** the red orb is a little deeper (`#d6502f`) to sit further from green for colour-blind readers; "How it plays" toggles are walnut, no longer ember, so ember is left for links, labels and taglines; the styles' new section is overrides appended to the file, not yet folded in.
+
+Checked: every page at 320, 390, 768, 900, 1024 and 1280 wide, no sideways scroll and no tagline off its line; the fold-outs, gallery, form, list and page changes exercised; `npm run check` and `npm run build` clean. Not checked: a real phone, Safari, a screen reader.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026: the mice's tagline
 
 The operator's words: "Tiny but fierce. With swords!" It replaces "Tiny, yet fierce." He dictated the line itself, so it was merged without a separate question.

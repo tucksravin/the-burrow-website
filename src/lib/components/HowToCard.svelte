@@ -1,5 +1,5 @@
 <script>
-	// A deck's how-to card, front and back. A click opens it large in the gallery; without script the link
+	// A deck’s how-to card, front and back. A click opens it large in the gallery; without script the link
 	// opens the full-size picture instead.
 	import { openGallery } from '#lib/gallery.svelte.js';
 

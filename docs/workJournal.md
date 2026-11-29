@@ -12,6 +12,7 @@ From the brief `briefs/Burrow website cards as printed.md` in the `workspace` re
 - **Tokens** are names to point at and show in the grid and the gallery. A token with no other art shows the printing the print path chose (`print` in `tokens.json`), from Scryfall; all 56 such addresses answered.
 - **The lists, checked again.** Seven decks match `site-art/index.json` `lists` card for card. The mice differ and the site is right: the sleeve became mice-swords after the index was written (five Swords into the hundred, five cards to the sideboard), and the list here comes from the print path. Tokens match `tokens.json`, 121 across the eight. No cut card is listed.
 - Checked: `npm run check` and `npm run build` clean. In Chromium at 1280 and 390 wide, the squirrels, the foxes and the rats (a cut deck, no table): 37 and 34 printed cards from the site's own files, 37 and 34 rows, the gallery caption reads "Blood Artist, as printed. Art by Taras Susak, from Starseer Mentor (BLB)", no sideways scroll, no errors, nothing blocked. The same run passed with only the 215 stored and with none.
+- Live: `main` is at `121af97`; Netlify had it up within a minute. The same browser run against the live site passed, with its content security policy applied.
 - Not done: the three cards added to sideboards still have no pick in `printings.json`. A printed card is one size, so the gallery shows it at 488 x 680, smaller than an official one.
 
 Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.

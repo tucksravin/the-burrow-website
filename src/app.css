@@ -1,4 +1,5 @@
-/* Fraunces and Newsreader, self-hosted and cut down by tools/make_fonts.py: Fraunces has SOFT 100 and WONK 1 built in. */
+/* Fraunces and Newsreader, self-hosted and cut down by tools/make_fonts.py. Fraunces is always drawn soft and wonky
+   (SOFT 100, WONK 1); that is built into the file, so no rule here asks for it. */
 @font-face { font-family: 'Fraunces Variable'; font-style: normal; font-display: swap; font-weight: 100 900; src: url('./lib/fonts/fraunces.woff2') format('woff2'); }
 @font-face { font-family: 'Fraunces Variable'; font-style: italic; font-display: swap; font-weight: 100 900; src: url('./lib/fonts/fraunces-italic.woff2') format('woff2'); }
 @font-face { font-family: 'Newsreader Variable'; font-style: normal; font-display: swap; font-weight: 200 800; src: url('./lib/fonts/newsreader.woff2') format('woff2'); }
@@ -10,7 +11,8 @@
   --night: #15100a; --bark: #2a1a0e; --walnut: #5c3f2c; --walnut-deep: #47301f;
   --wood: #e6d3ac; --paper: #f3e8cf; --paper-2: #eadbb9;
   --ink: #2a1206; --ink-soft: #6a4a2c; --ember: #9a3412; --gilt: #b8963e; --gilt-pale: #d8c07a;
-  --oW: #f4e7b8; --oU: #5cc4d6; --oB: #6b625a; --oR: #e8603c; --oG: #9cc23e;
+  --oW: #f4e7b8; --oU: #5cc4d6; --oB: #6b625a; --oR: #d6502f; --oG: #9cc23e;
+  --on-night: #eadfc4; --on-night-soft: #cbb98f; --paper-hi: #f6e9c9; --paper-lift: #f8f0dc; --rule: rgba(92, 63, 44, 0.45);
   --display: "Fraunces Variable", "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --text: "Newsreader Variable", "Newsreader", "Iowan Old Style", Georgia, serif;
   --gutter-l: max(20px, env(safe-area-inset-left, 0px)); --gutter-r: max(20px, env(safe-area-inset-right, 0px));
@@ -22,10 +24,12 @@ img { max-width: 100%; height: auto; display: block; }
 .wrap { max-width: 1080px; margin: 0 auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
 section.wrap { padding-block: 72px; }
 a { color: var(--ember); }
-:focus-visible { outline: 3px solid var(--gilt); outline-offset: 3px; border-radius: 4px; }
+/* gilt is too faint a focus ring on paper (2.3:1): walnut on pale grounds, pale gilt on dark ones */
+:focus-visible { outline: 3px solid var(--walnut); outline-offset: 3px; border-radius: 4px; }
+.hero :focus-visible, nav.site :focus-visible, footer :focus-visible, dialog :focus-visible { outline-color: var(--gilt-pale); }
 
-h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap: balance; font-variation-settings: "SOFT" 100, "WONK" 1; }
-h1 { font-size: clamp(56px, 11vw, 128px); line-height: 0.92; letter-spacing: -0.02em; font-weight: 300; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(64px, 17vw, 128px); line-height: 0.92; letter-spacing: -0.02em; font-weight: 300; }
 h2 { font-size: clamp(32px, 4.6vw, 50px); line-height: 1.05; letter-spacing: -0.01em; margin-bottom: 20px; max-width: 18em; }
 h3 { font-size: 25px; line-height: 1.15; }
 p { margin: 0 0 14px 0; }
@@ -38,15 +42,13 @@ p { margin: 0 0 14px 0; }
 /* five orbs: the five colours of Magic, as on the card back */
 .orb { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--bark); box-shadow: inset 2px 2px 3px rgba(255, 255, 255, 0.55), inset -2px -2px 3px rgba(0, 0, 0, 0.22); }
 .oW { background: var(--oW); } .oU { background: var(--oU); } .oB { background: var(--oB); } .oR { background: var(--oR); } .oG { background: var(--oG); }
-.orbrow { display: flex; justify-content: center; gap: 14px; padding: 4px 0; }
-.orbrow .orb { width: 11px; height: 11px; }
 
 /* hero: the burrow at night */
-.hero { background: radial-gradient(120% 90% at 78% 40%, #3a2613 0%, var(--bark) 38%, var(--night) 78%); color: var(--paper); overflow: hidden; padding-top: env(safe-area-inset-top, 0px); }
+.hero { background: radial-gradient(120% 90% at 78% 40%, #3a2613 0%, var(--bark) 38%, var(--night) 78%); color: var(--paper); overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 40px; align-items: center; padding-block: 72px 80px; }
 .hero .eyebrow { color: var(--gilt-pale); }
 .hero h1 { color: #f6e9c9; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35); }
-.lead { font-size: clamp(20px, 2.3vw, 25px); line-height: 1.4; max-width: 24em; margin: 24px 0 28px 0; color: #eadfc4; }
+.lead { font-size: clamp(20px, 2.2vw, 24px); line-height: 1.4; max-width: 24em; margin: 24px 0 28px 0; color: #eadfc4; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
 .btn { display: inline-block; font-family: var(--text); font-size: 18px; font-weight: 600; text-decoration: none; cursor: pointer; padding: 12px 22px; border-radius: 999px; border: 1.5px solid var(--gilt); background: var(--gilt); color: var(--night); transition: transform 0.15s ease, background 0.15s ease; }
 .btn:hover { background: var(--gilt-pale); transform: translateY(-1px); }
@@ -62,31 +64,31 @@ p { margin: 0 0 14px 0; }
 
 /* the idea */
 .three { list-style: none; padding: 0; margin: 40px 0 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
-.three li { border-top: 2px solid var(--gilt); padding-top: 16px; min-width: 0; }
+.three li { min-width: 0; }
 .three h3 { margin-bottom: 8px; }
 .three p { margin: 0; font-size: 18px; }
 
-/* a lid: pale planed wood in a walnut frame, the animal burned in */
-.lid { aspect-ratio: 148 / 86; background: repeating-linear-gradient(94deg, rgba(120, 78, 36, 0.07) 0 2px, rgba(255, 255, 255, 0) 2px 11px), repeating-linear-gradient(88deg, rgba(120, 78, 36, 0.05) 0 1px, rgba(255, 255, 255, 0) 1px 27px), var(--wood);
-  border: 9px solid var(--walnut); border-radius: 5px; box-shadow: inset 0 0 0 1px var(--walnut-deep), 0 1px 0 rgba(255, 255, 255, 0.4), 0 10px 22px rgba(42, 18, 6, 0.18); display: grid; place-items: center; padding: 9% 13%; color: #3a2416; }
+/* a lid: pale planed wood in a walnut frame, the animal burned in. The grain is turbulence stretched along the board. */
+.lid { aspect-ratio: 148 / 86; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='340'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.42' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.42  0 0 0 0 0.27  0 0 0 0 0.12  0.9 0 0 0 -0.34'/%3E%3C/filter%3E%3Crect width='600' height='340' filter='url(%23g)'/%3E%3C/svg%3E") center / cover, var(--wood);
+  border: 9px solid var(--walnut); border-radius: 5px; box-shadow: inset 0 0 0 1px var(--walnut-deep), 0 1px 0 rgba(255, 255, 255, 0.4), 0 10px 22px rgba(42, 18, 6, 0.18); display: grid; place-items: center; padding: 6% 9%; color: #3a2416; }
 .lid svg { width: 100%; height: 100%; }
 
 .decks { display: grid; grid-template-columns: repeat(auto-fill, minmax(228px, 1fr)); gap: 40px 24px; }
 .deck { min-width: 0; }
 .deck-text { padding: 16px 2px 0 2px; }
-.who { font-style: italic; color: var(--ink-soft); margin: 2px 0 8px 0; font-size: 17px; }
+.who { color: var(--ink-soft); margin: 2px 0 8px 0; font-size: 16px; }
 .meta { display: flex; align-items: center; gap: 8px; margin: 0 0 10px 0; }
 .orbs { display: inline-flex; gap: 5px; }
-.colours { font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
+.colours { font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
 .line { margin: 0 0 10px 0; }
-details { border-top: 1px solid rgba(92, 63, 44, 0.3); }
-summary { cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--ember); list-style-position: inside; }
+details { border-top: 1px solid var(--rule); }
+summary { cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--walnut); list-style-position: inside; }
 details[open] { padding-bottom: 8px; }
 details ol { margin: 0 0 16px 0; padding-left: 22px; }
 details li { margin-bottom: 4px; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .pair a { display: block; }
-.pairnote { font-size: 14px; font-style: italic; color: var(--ink-soft); margin: 8px 0 0 0; }
+.pairnote { font-size: 15px; font-style: italic; color: var(--ink-soft); margin: 8px 0 0 0; }
 .pair img, .strip img, .backfig img { border-radius: 4.6% / 3.3%; box-shadow: 0 8px 18px rgba(42, 18, 6, 0.25); }
 
 /* the cards and the boxes */
@@ -95,7 +97,8 @@ details li { margin-bottom: 4px; }
 figure { margin: 0; }
 figcaption, .cap { font-size: 15px; font-style: italic; color: var(--ink-soft); margin-top: 12px; line-height: 1.4; }
 .backfig { max-width: 300px; justify-self: center; }
-.strip { display: flex; gap: 20px; overflow-x: auto; padding: 36px 4px 18px 4px; margin-top: 28px; scroll-snap-type: x proximity; }
+/* the cards that scroll sideways run to the screen's edge on a phone, and fade where there is more */
+.strip { display: flex; gap: 20px; overflow-x: auto; padding: 12px 56px 18px 4px; margin-top: 28px; scroll-snap-type: x proximity; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); }
 .strip figure { flex: 0 0 min(250px, 68vw); scroll-snap-align: start; }
 .strip figcaption { font-style: normal; }
 .facts { padding-left: 20px; margin: 0 0 18px 0; }
@@ -107,7 +110,7 @@ figcaption, .cap { font-size: 15px; font-style: italic; color: var(--ink-soft); 
 .thoughts .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
 form { display: grid; gap: 16px; background: var(--paper); border: 1px solid rgba(92, 63, 44, 0.35); border-radius: 10px; padding: 24px; min-width: 0; }
 label { display: grid; gap: 6px; font-size: 16px; font-weight: 600; }
-input, select, textarea { font: inherit; font-weight: 400; font-size: 18px; color: var(--ink); background: #fbf5e4; border: 1.5px solid rgba(92, 63, 44, 0.5); border-radius: 6px; padding: 10px 12px; width: 100%; min-width: 0; }
+input, select, textarea { font: inherit; font-weight: 400; font-size: 18px; color: var(--ink); background: var(--paper-lift); border: 1.5px solid rgba(92, 63, 44, 0.75); border-radius: 6px; padding: 10px 12px; width: 100%; min-width: 0; }
 textarea { resize: vertical; }
 form .btn { justify-self: start; }
 .hp { position: absolute; left: -9999px; }
@@ -115,7 +118,7 @@ form .btn { justify-self: start; }
 
 footer { background: var(--night); color: #cbb98f; padding: 48px 0 calc(48px + env(safe-area-inset-bottom, 0px)); font-size: 15px; text-align: center; }
 footer p { max-width: 44em; margin: 0 auto; }
-footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; margin: 16px auto 10px auto; font-variation-settings: "SOFT" 100, "WONK" 1; }
+footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; margin: 16px auto 10px auto; }
 
 @media (max-width: 860px) {
   body { font-size: 18px; }
@@ -129,28 +132,28 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
 
 /* links from the front page to each deck's own page */
-.deck h3 a { color: inherit; text-decoration: none; }
+.deck h3 a { color: inherit; text-decoration: none; display: inline-block; padding-block: 4px; }
 .deck h3 a:hover { color: var(--ember); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
-.lidlink { display: block; border-radius: 5px; transition: transform 0.15s ease; }
+.lidlink { display: block; position: relative; border-radius: 5px; transition: transform 0.15s ease; }
 .lidlink:hover { transform: translateY(-2px); }
 .btn.dark { background: var(--walnut); border-color: var(--walnut); color: var(--paper); }
 .btn.dark:hover { background: var(--walnut-deep); }
 
 /* the four that were cut */
-.cutnote { max-width: 36em; color: var(--ink-soft); margin: 56px 0 28px 0; border-top: 2px solid var(--gilt); padding-top: 16px; }
+.cutnote { max-width: 36em; color: var(--ink-soft); margin: 56px 0 28px 0; }
 .cutnote h3 { color: var(--ink); margin-bottom: 8px; }
 .decks.cut .lid { filter: saturate(0.55); opacity: 0.82; }
 
 /* a deck's own page */
-.crumb { font-size: 15px; margin: 0; padding-top: 22px; color: #cbb98f; }
+.crumb { font-size: 15px; margin: 0 0 18px 0; padding-top: 22px; color: var(--on-night-soft); }
 .crumb a { color: var(--gilt-pale); }
-.deckhero .hero-grid { padding-block: 40px 64px; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
-.deckhero h1 { font-size: clamp(48px, 8vw, 96px); }
-.deckhero .who { color: #cbb98f; font-size: 21px; margin: 12px 0 14px 0; }
+.deckhero .hero-grid { padding-block: 48px 64px; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
+.deckhero h1, .boxhero h1, .lost h1 { font-size: clamp(48px, 8vw, 96px); }
+.deckhero .who { color: #cbb98f; font-size: 17px; margin: 12px 0 14px 0; }
 .deckhero .colours { color: #cbb98f; }
 .deckhero .orb { border-color: #0b0805; }
 .deckhero .lead { margin: 18px 0 20px 0; }
-.big { font-size: clamp(21px, 2.2vw, 24px); line-height: 1.45; }
+.big { font-size: clamp(20px, 2.2vw, 24px); line-height: 1.45; }
 .split.plan { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
 .plan h3 { margin: 28px 0 10px 0; }
 .plan .prose > h3:first-child { margin-top: 0; }
@@ -163,7 +166,7 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
 .cardpair .pair { gap: 20px; }
 .listlink { margin: 32px 0 0 0; }
 .turn { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding-block: 8px 64px; }
-.turn a { display: block; text-decoration: none; font-family: var(--display); font-size: 22px; line-height: 1.2; color: var(--ink); border-top: 2px solid var(--gilt); padding-top: 12px; }
+.turn a { display: block; text-decoration: none; font-family: var(--display); font-size: 22px; line-height: 1.2; color: var(--ink); }
 .turn a:hover { color: var(--ember); }
 .turn a span { display: block; font-family: var(--text); font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember); margin-bottom: 4px; }
 .turn a:nth-child(2) { text-align: center; }
@@ -174,7 +177,7 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
 
 @media (max-width: 860px) {
   .deckhero .hero-grid, .split.plan { grid-template-columns: 1fr; }
-  .deckhero .hero-grid { padding-block: 28px 44px; }
+  .deckhero .hero-grid { padding-block: 48px 44px; }
   .turn a { font-size: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { .lidlink { transition: none; } }
@@ -186,11 +189,11 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
 .groups { columns: 4 200px; column-gap: 32px; }
 .grp { break-inside: avoid; margin-bottom: 22px; }
 .grp ul { list-style: none; margin: 0; padding: 0; font-size: 17px; line-height: 1.4; }
-.grp li { padding: 1px 0; }
+.grp li { padding: 0; break-inside: avoid; }
 .q { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
-.cn { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; text-decoration: underline dotted rgba(92, 63, 44, 0.45); text-underline-offset: 3px; }
+.cn { font: inherit; color: inherit; background: none; border: 0; padding: 5px 0; margin: 0; text-align: left; cursor: pointer; text-decoration: underline dotted rgba(92, 63, 44, 0.7); text-underline-offset: 3px; }
 .cn:hover, .cn[aria-pressed="true"] { color: var(--ember); text-decoration-style: solid; }
-.preview { position: fixed; z-index: 10; height: auto; border-radius: 4.75% / 3.5%; box-shadow: 0 14px 34px rgba(21, 16, 10, 0.5); pointer-events: none; background: var(--bark); }
+.preview { position: fixed; display: grid; aspect-ratio: 488 / 680; place-items: center; overflow: hidden; z-index: 10; height: auto; border-radius: 4.75% / 3.5%; box-shadow: 0 14px 34px rgba(21, 16, 10, 0.5); pointer-events: none; background: var(--bark); }
 .copyrow { display: flex; align-items: center; gap: 16px; margin: 12px 0 8px 0; }
 .copyrow .formnote { min-height: 0; }
 .astext { border-top: 0; max-width: 34em; }
@@ -200,9 +203,6 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
 .side { font-size: 17px; max-width: 46em; }
 .nb { white-space: nowrap; }
 .scroll { overflow-x: auto; }
-.list table { border-collapse: collapse; font-size: 17px; }
-.list th { text-align: left; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ember); padding: 0 24px 6px 0; }
-.list td { padding: 5px 24px 5px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); vertical-align: top; }
 .picnote { font-size: 15px; font-style: italic; color: var(--ink-soft); margin-top: 28px; }
 @media (max-width: 860px) { .nb { white-space: normal; } }
 
@@ -211,29 +211,40 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
 nav.site { background: var(--night); color: #eadfc4; border-bottom: 1px solid rgba(184, 150, 62, 0.35); position: sticky; top: 0; z-index: 5; padding-top: env(safe-area-inset-top, 0px); }
 nav.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; min-height: 56px; }
 nav.site a { color: inherit; text-decoration: none; }
-nav.site .home { display: flex; align-items: center; gap: 8px; font-family: var(--display); font-size: 22px; color: #f6e9c9; font-variation-settings: "SOFT" 100, "WONK" 1; white-space: nowrap; }
+nav.site .home { display: flex; align-items: center; gap: 8px; font-family: var(--display); font-size: 22px; color: #f6e9c9; white-space: nowrap; }
 nav.site .home .stump { color: var(--gilt-pale); width: 34px; height: 34px; }
-nav.site ul { list-style: none; display: flex; align-items: center; gap: 4px 22px; margin: 0; padding: 0; font-size: 16px; }
-nav.site li a { display: block; padding: 6px 0; white-space: nowrap; border-bottom: 2px solid transparent; }
-nav.site li a:hover, nav.site li a[aria-current="page"] { color: var(--gilt-pale); border-bottom-color: var(--gilt); }
-nav.site .say { border: 1.5px solid var(--gilt); border-radius: 999px; padding: 5px 14px; color: var(--gilt-pale); }
+nav.site ul { list-style: none; display: flex; align-items: center; gap: 4px 22px; margin: 0 0 0 auto; padding: 0; font-size: 16px; }
+nav.site li a { display: block; padding: 10px 0; white-space: nowrap; border-bottom: 2px solid transparent; }
+nav.site li a:hover, nav.site li a[aria-current="page"] { color: var(--gilt-pale); }
+/* hover is not "you are here": only the page you are on is underlined */
+nav.site li a[aria-current="page"] { border-bottom-color: var(--gilt); }
+@media (hover: none) { nav.site li a:hover:not([aria-current="page"]) { color: inherit; } }
+nav.site .say { border: 1.5px solid var(--gilt); border-radius: 999px; padding: 5px 14px; color: var(--gilt-pale); white-space: nowrap; flex: none; }
+nav.site .say .short { display: none; }
 nav.site .say:hover { background: rgba(216, 192, 122, 0.12); }
-html { scroll-padding-top: 72px; }
-.hero { padding-top: 0; }
+html { scroll-padding-top: 56px; }
 footer .sign { display: flex; align-items: center; justify-content: center; gap: 10px; }
-footer .sign .stump { color: var(--gilt-pale); width: 44px; height: 44px; }
-.deckhero .hero-grid { padding-top: 48px; }
+footer .sign .stump { color: var(--gilt-pale); width: 64px; height: 64px; }
+/* on a phone the way to the form sits beside the name, and the other links slide under the two */
 @media (max-width: 860px) {
-  nav.site .wrap { flex-direction: column; align-items: stretch; gap: 0; padding-top: 8px; }
-  nav.site ul { overflow-x: auto; gap: 18px; padding-bottom: 6px; scrollbar-width: none; font-size: 15px; }
+  nav.site .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; padding-top: 8px; }
+  nav.site ul { grid-column: 1 / -1; grid-row: 2; margin-left: 0; overflow-x: auto; gap: 14px; padding-bottom: 6px; scrollbar-width: none; font-size: 15px; }
   nav.site ul::-webkit-scrollbar { display: none; }
-  nav.site .say { padding: 3px 12px; }
-  html { scroll-padding-top: 104px; }
+  nav.site .say { padding: 3px 12px; font-size: 14px; }
+  nav.site .home { font-size: 20px; overflow: hidden; }
+  nav.site li a { padding: 6px 0 8px 0; }
+  html { scroll-padding-top: 84px; }
+}
+@media (max-width: 380px) {
+  nav.site .say { font-size: 13px; padding: 3px 9px; }
+  nav.site .say .long { display: none; }
+  nav.site .say .short { display: inline; }
+  nav.site ul { -webkit-mask-image: linear-gradient(to right, #000 86%, transparent); mask-image: linear-gradient(to right, #000 86%, transparent); padding-right: 20px; }
 }
 
 /* names or pictures */
 .viewrow { display: inline-flex; margin: 0 0 22px 0; border: 1.5px solid var(--walnut); border-radius: 999px; overflow: hidden; }
-.vbtn { font: inherit; font-size: 16px; font-weight: 600; padding: 6px 18px; border: 0; background: transparent; color: var(--walnut); cursor: pointer; }
+.vbtn { font: inherit; font-size: 16px; font-weight: 600; padding: 10px 18px; border: 0; background: transparent; color: var(--walnut); cursor: pointer; }
 .vbtn[aria-pressed="true"] { background: var(--walnut); color: var(--paper); }
 .ci { position: relative; display: block; }
 .ci img { width: 100%; height: auto; border-radius: 4.75% / 3.5%; background: var(--bark); box-shadow: 0 4px 10px rgba(42, 18, 6, 0.25); }
@@ -249,9 +260,8 @@ footer .sign .stump { color: var(--gilt-pale); width: 44px; height: 44px; }
 @media (max-width: 500px) { .list.cards .grp ul, .list.cards .side { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; } }
 
 /* the box plan */
-.dwgwrap { overflow-x: auto; background: #f8f0dc; border: 1px solid rgba(92, 63, 44, 0.3); border-radius: 8px; padding: 16px; }
-.dwg { display: block; width: 100%; min-width: 560px; height: auto; font-family: var(--text); }
-.dwg .ol { stroke: var(--ink); stroke-width: 1; fill: none; vector-effect: non-scaling-stroke; }
+.dwgwrap { overflow-x: auto; background: var(--paper-lift); border: 1px solid rgba(92, 63, 44, 0.3); border-radius: 8px; padding: 16px; }
+.dwg { display: block; width: 100%; min-width: 700px; max-width: 820px; margin-inline: auto; height: auto; font-family: var(--text); }
 .dwg .plate { stroke: var(--ink); stroke-width: 1.4; fill: #f8f0dc; vector-effect: non-scaling-stroke; }
 .dwg .part { stroke: var(--ink); stroke-width: 1; fill: var(--paper-2); vector-effect: non-scaling-stroke; }
 .dwg .cut { stroke: var(--ink); stroke-width: 1.2; fill: var(--walnut); vector-effect: non-scaling-stroke; }
@@ -267,11 +277,9 @@ footer .sign .stump { color: var(--gilt-pale); width: 44px; height: 44px; }
 .plans figure { margin: 0 0 44px 0; }
 .plans figcaption { max-width: 44em; }
 .numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 20px; margin: 28px 0 0 0; padding: 0; list-style: none; }
-.numbers li { border-top: 2px solid var(--gilt); padding-top: 10px; }
 .numbers b { display: block; font-family: var(--display); font-weight: 400; font-size: 26px; line-height: 1.15; }
 .numbers span { font-size: 15px; color: var(--ink-soft); }
 .boxhero .hero-grid { padding-block: 48px 64px; }
-.boxhero h1 { font-size: clamp(48px, 8vw, 96px); }
 
 /* the stump the boxes will live in */
 .split.holder { grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); align-items: center; }
@@ -297,7 +305,7 @@ footer { view-transition-name: site-footer; }
 @media (min-width: 861px) {
   .deck:has(details[open]) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 0 36px; align-items: start; background: #f8f0dc; border: 1px solid rgba(92, 63, 44, 0.3); border-radius: 10px; padding: 24px; }
   .deck:has(details[open]) .deck-text { padding-top: 0; }
-  .deck:has(details[open]) .fold { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: 0 40px; align-items: start; }
+  .deck:has(details[open]) .fold { display: grid; grid-template-columns: 1fr; gap: 0 40px; align-items: start; }
   .deck:has(details[open]) .fold-text { max-width: 34em; }
 }
 
@@ -311,96 +319,36 @@ footer { view-transition-name: site-footer; }
 dialog.gallery { border: 0; padding: 0; margin: 0; background: transparent; color: #f6e9c9; width: 100vw; height: 100dvh; max-width: none; max-height: none; display: none; grid-template-rows: minmax(0, 1fr) auto; justify-items: center; align-items: center; overflow: hidden; }
 dialog.gallery[open] { display: grid; }
 dialog.gallery::backdrop { background: rgba(21, 16, 10, 0.92); }
-.gallery .stage { min-height: 0; height: 100%; width: 100%; display: grid; place-items: center; padding: 16px 64px 0 64px; pointer-events: none; }
-.gallery .stage img { max-width: min(100%, calc(100vw - 128px)); max-height: calc(100dvh - 84px); width: auto; height: auto; border-radius: 4.6% / 3.3%; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6); pointer-events: auto; animation: 180ms ease-out both gallery-in; }
-@keyframes gallery-in { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
+.gallery .stage { min-height: 0; height: 100%; width: 100%; display: grid; place-items: center; padding: 16px 16px 0 16px; pointer-events: none; }
+.gallery .stage img { max-width: calc(100vw - 32px); max-height: calc(100dvh - 104px); width: auto; height: auto; border-radius: 4.6% / 3.3%; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6); pointer-events: auto; transition: opacity 0.15s ease; }
 .gcap { margin: 0; padding: 12px 20px calc(16px + env(safe-area-inset-bottom, 0px)); font-size: 17px; text-align: center; max-width: 40em; }
-.gcap .count { display: inline-block; margin-right: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gilt-pale); }
+.gcap .count { display: inline-block; margin-right: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gilt-pale); }
 .gbtn { position: absolute; width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid var(--gilt); background: rgba(21, 16, 10, 0.7); color: var(--gilt-pale); font-size: 30px; line-height: 1; cursor: pointer; display: grid; place-items: center; padding: 0 0 4px 0; }
 .gbtn:hover { background: rgba(216, 192, 122, 0.18); }
-.gbtn.prev { left: 10px; top: 50%; transform: translateY(-50%); }
-.gbtn.next { right: 10px; top: 50%; transform: translateY(-50%); }
 .gbtn.close { right: 10px; top: calc(10px + env(safe-area-inset-top, 0px)); font-size: 26px; }
-@media (max-width: 600px) { .gallery .stage { padding: 64px 8px 0 8px; } .gallery .stage img { max-width: calc(100vw - 16px); max-height: calc(100dvh - 200px); } .gbtn.prev, .gbtn.next { top: auto; bottom: 64px; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .gallery .stage img { animation: none; } }
+@media (max-width: 600px) { .gallery .stage { padding: 64px 8px 0 8px; } .gallery .stage img { max-width: calc(100vw - 16px); max-height: calc(100dvh - 190px); } .gcap { font-size: 15px; } }
 
-/* the bar: the way to the form is always in view; on a phone it sits beside the name and the other links slide under it */
-nav.site .wrap { flex-wrap: nowrap; }
-nav.site ul { margin-left: auto; }
-nav.site .say { white-space: nowrap; flex: none; }
-@media (max-width: 860px) {
-  nav.site .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; padding-top: 8px; }
-  nav.site ul { grid-column: 1 / -1; grid-row: 2; margin-left: 0; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; }
-  nav.site .say { font-size: 14px; }
-  nav.site .home { font-size: 20px; }
-}
-@media (max-width: 380px) { nav.site .say { font-size: 13px; padding: 3px 9px; } }
-
-/* a few words under a deck's name */
-.tagline { font-family: var(--display); font-style: italic; font-size: 19px; line-height: 1.25; color: var(--ember); margin: 4px 0 2px 0; font-variation-settings: "SOFT" 100, "WONK" 1; }
-.deckhero .tagline { font-size: clamp(22px, 2.6vw, 30px); color: var(--gilt-pale); margin: 14px 0 0 0; }
+/* a few words under a deck's name. They stay on one line: the size comes from the width of the column, so the longest just fits. */
+.deck-text, .deckhero .hero-text { container-type: inline-size; }
+.tagline { font-family: var(--display); font-style: italic; font-size: clamp(12px, 7.3cqi, 19px); font-weight: 350; white-space: nowrap; line-height: 1.25; color: var(--ember); margin: 4px 0 2px 0; }
+.deckhero .tagline { font-size: clamp(14px, 7.3cqi, 30px); color: var(--gilt-pale); margin: 14px 0 0 0; }
 .decks.cut .tagline { color: var(--ink-soft); }
 /* a deck's result */
-.numbers.results { margin: 0 0 24px 0; }
-.numbers.results li.prints { border-top-color: var(--ember); }
+.numbers.results { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 10px 0 24px 0; }
 .numbers.results li.prints b { color: var(--ember); }
 #first-game .facts { padding-left: 20px; }
 
-/* a tagline stays on one line: it is sized from the width of its column, so the longest one just fits */
-.deck-text, .deckhero .hero-text { container-type: inline-size; }
-.tagline { white-space: nowrap; font-size: clamp(12px, 7.3cqi, 19px); }
-.deckhero .tagline { font-size: clamp(14px, 7.3cqi, 30px); }
-
-/* =====================================================================================================
-   The design review of 28 November 2026. Five reviewers read the live site; these are the changes.
-   ===================================================================================================== */
-
-/* --- colour: the creams and on-night tones that were written out by hand, as tokens */
-:root { --on-night: #eadfc4; --on-night-soft: #cbb98f; --paper-hi: #f6e9c9; --paper-lift: #f8f0dc; --rule: rgba(92, 63, 44, 0.45); --oR: #d6502f; }
-
-/* --- focus: gilt was too faint on paper (2.3:1). Walnut on pale grounds, pale gilt on dark ones. */
-:focus-visible { outline: 3px solid var(--walnut); }
-.hero :focus-visible, nav.site :focus-visible, footer :focus-visible, dialog :focus-visible { outline-color: var(--gilt-pale); }
-input, select, textarea { border-color: rgba(92, 63, 44, 0.75); background: var(--paper-lift); }
 :user-invalid { border-color: var(--ember); }
 label small { font-weight: 400; font-style: italic; font-size: 14px; color: var(--ink-soft); margin-left: 6px; }
 .btn:disabled { opacity: 0.55; cursor: progress; transform: none; }
 
-/* --- type: a shorter measure, no stranded last words, one set of label spacing, the display face set one way */
+/* type: a shorter measure, no stranded last words, one set of label spacing, the display face set one way */
 .prose, .sub, .cutnote { max-width: 30em; }
 .side { max-width: 38em; }
 .picnote, footer p { max-width: 34em; }
 p, li, dd, figcaption { text-wrap: pretty; }
-.colours, .gcap .count { letter-spacing: 0.16em; }
-.turn a, .numbers b { font-variation-settings: "SOFT" 100, "WONK" 1; }
-h1 { font-size: clamp(64px, 17vw, 128px); }
-.deckhero h1, .boxhero h1, .lost h1 { font-size: clamp(48px, 8vw, 96px); }
-.pairnote { font-size: 15px; }
-.who { font-style: normal; font-size: 16px; }
-.deckhero .who { font-size: 17px; }
-.tagline { font-weight: 350; }
-.big, .lead { font-size: clamp(20px, 2.2vw, 24px); }
 
-/* --- the bar: hover is not "you are here"; bigger targets; a short label on a narrow phone */
-nav.site li a:hover { border-bottom-color: transparent; }
-nav.site li a[aria-current="page"] { border-bottom-color: var(--gilt); }
-@media (hover: none) { nav.site li a:hover:not([aria-current="page"]) { color: inherit; } }
-nav.site li a { padding: 10px 0; }
-nav.site .say .short { display: none; }
-html { scroll-padding-top: 56px; }
-@media (max-width: 860px) {
-  nav.site ul { gap: 14px; -webkit-mask-image: none; mask-image: none; padding-right: 0; }
-  nav.site li a { padding: 6px 0 8px 0; }
-  nav.site .home { overflow: hidden; }
-  html { scroll-padding-top: 84px; }
-}
-@media (max-width: 380px) {
-  nav.site .say .long { display: none; }
-  nav.site .say .short { display: inline; }
-  nav.site ul { -webkit-mask-image: linear-gradient(to right, #000 86%, transparent); mask-image: linear-gradient(to right, #000 86%, transparent); padding-right: 20px; }
-}
-
-/* --- the first screen: the eight animals, in the gilt of the card back */
+/* the first screen: the eight animals, in the gilt of the card back */
 .parade { list-style: none; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); align-items: center; gap: 10px 14px; margin: 0 0 26px 0; padding: 0; max-width: 560px; }
 .parade a { display: block; color: var(--gilt-pale); opacity: 0.9; transition: transform 0.18s ease, opacity 0.18s ease, color 0.18s ease; border-radius: 6px; padding: 4px 0; }
 .parade a:hover { transform: translateY(-3px) rotate(-2deg); opacity: 1; color: var(--paper-hi); }
@@ -409,25 +357,18 @@ html { scroll-padding-top: 56px; }
 .lost .parade { margin-inline: auto; }
 @media (min-width: 861px) and (max-width: 1100px) { .fan img { width: 50%; } .hero-grid { padding-block: 56px 60px; } }
 
-/* --- the lids: the drawing fills more of the wood */
-.lid { padding: 6% 9%; }
-
-/* --- deck tiles: every "How it plays" on one line across a row; an open deck does not leave holes */
+/* deck tiles: every "How it plays" on one line across a row; an open deck does not leave holes */
 .decks { grid-auto-flow: dense; }
 .deck { display: flex; flex-direction: column; }
 .deck-text { flex: 1; display: flex; flex-direction: column; }
 .deck-text > details, .deck-text > .cutlink { margin-top: auto; }
-details { border-top-color: var(--rule); }
-summary { color: var(--walnut); }
 summary::marker { color: var(--gilt); }
 summary .when-open, details[open] > summary .when-shut { display: none; }
 details[open] > summary .when-open { display: inline; }
 .linklike { font: inherit; color: var(--ember); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
-.deck h3 a { display: inline-block; padding-block: 4px; }
 @media (min-width: 861px) {
   .deck:has(details[open]) { display: grid; scroll-margin-top: 76px; }
   .deck:has(details[open]) .deck-text { display: block; }
-  .deck:has(details[open]) .fold { grid-template-columns: 1fr; }
 }
 @media (min-width: 1100px) {
   .deck:has(details[open]) .fold { grid-template-columns: minmax(18em, 1fr) minmax(0, 320px); }
@@ -444,7 +385,7 @@ details[open] > summary .when-open { display: inline; }
   .decks.cut .cutlink { margin-top: 4px; }
 }
 
-/* --- a deck's page: its hero glows in its own colours; the lid is not a wall of wood on a tablet */
+/* a deck's page: its hero glows in its own colours; the lid is not a wall of wood on a tablet */
 .deckhero { background: radial-gradient(120% 95% at 80% 42%, color-mix(in srgb, var(--deck-a) 26%, #3a2613) 0%, color-mix(in srgb, var(--deck-b) 13%, var(--bark)) 40%, var(--night) 80%); }
 .deckhero.cut { background: radial-gradient(120% 95% at 80% 42%, #37302a 0%, #231d18 40%, var(--night) 80%); }
 .deckhero.cut .lid { filter: saturate(0.55); opacity: 0.85; rotate: -2deg; }
@@ -457,28 +398,23 @@ details[open] > summary .when-open { display: inline; }
   .turn a:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
 }
 
-/* --- the list: the long group may run on to the next column; counts sit after the name; tokens as a list */
+/* the list: the long group may run on to the next column; counts sit after the name; tokens as a list */
 .grp:has(li:nth-child(13)) { break-inside: auto; }
 .grp .slug { break-after: avoid; font-family: var(--text); }
 h3.slug { line-height: 1.55; }
-.grp li { padding: 0; break-inside: avoid; }
-.cn { padding-block: 5px; text-decoration: underline dotted rgba(92, 63, 44, 0.7); }
+.list .grp h3.slug { margin: 0 0 6px 0; font-size: 13px; font-weight: 600; }
 .grp li .q { font-size: 15px; }
-.vbtn { padding: 10px 18px; }
 .vbtn:not([aria-pressed="true"]):hover { background: rgba(92, 63, 44, 0.1); }
 .tokens { list-style: none; margin: 0; padding: 0; max-width: 44em; font-size: 17px; }
 .tokens li { padding: 8px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); }
 .tokens .what { display: block; color: var(--ink-soft); font-size: 16px; }
-.preview { display: grid; aspect-ratio: 488 / 680; place-items: center; overflow: hidden; }
 .preview > * { grid-area: 1 / 1; }
 .preview span { color: var(--on-night-soft); font-style: italic; font-size: 16px; padding: 16px; text-align: center; }
 .preview img { width: 100%; height: 100%; object-fit: cover; }
 
-/* --- the cards that scroll sideways: they run to the screen's edge, and fade where there is more */
-.strip { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); padding-right: 56px; padding-top: 12px; }
 @media (max-width: 860px) { .strip { margin-inline: calc(-1 * var(--gutter-l)) calc(-1 * var(--gutter-r)); padding-inline: var(--gutter-l) 56px; } }
 
-/* --- the gallery: it fades in, the page behind does not scroll, the arrows sit either side of the caption */
+/* the gallery: it fades in, the page behind does not scroll, the arrows sit either side of the caption */
 html:has(dialog.gallery[open]) { overflow: hidden; }
 dialog.gallery { opacity: 0; transition: opacity 0.18s ease, display 0.18s allow-discrete, overlay 0.18s allow-discrete; }
 dialog.gallery[open] { opacity: 1; }
@@ -486,69 +422,57 @@ dialog.gallery[open] { opacity: 1; }
 dialog.gallery::backdrop { opacity: 0; transition: opacity 0.18s ease, display 0.18s allow-discrete, overlay 0.18s allow-discrete; }
 dialog.gallery[open]::backdrop { opacity: 1; }
 @starting-style { dialog.gallery[open]::backdrop { opacity: 0; } }
-.gallery .stage img { animation: none; transition: opacity 0.15s ease; }
 .gallery .stage img.waiting { opacity: 0.55; }
 .gfoot { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; padding: 8px 12px calc(12px + env(safe-area-inset-bottom, 0px)); }
 .gfoot .gcap { padding: 0; flex: 0 1 34em; }
-.gfoot .gbtn { position: static; transform: none; flex: none; }
-.gallery .stage { padding: 16px 16px 0 16px; }
-.gallery .stage img { max-width: calc(100vw - 32px); max-height: calc(100dvh - 104px); }
-@media (max-width: 600px) { .gallery .stage { padding: 64px 8px 0 8px; } .gallery .stage img { max-width: calc(100vw - 16px); max-height: calc(100dvh - 190px); } .gcap { font-size: 15px; } }
+.gfoot .gbtn { position: static; flex: none; }
 @media (prefers-reduced-motion: reduce) { dialog.gallery, dialog.gallery::backdrop, .parade a { transition: none; } }
 
-/* --- the box: drawings at a readable size, numbers that do not strand their unit */
-.dwg { min-width: 700px; max-width: 820px; margin-inline: auto; }
+/* the box: drawings at a readable size, numbers that do not strand their unit */
 .dwg text { font-size: 5.4px; }
 .numbers b { text-wrap: balance; }
 @media (max-width: 500px) { .numbers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.dwgwrap { background: var(--paper-lift); }
 
-/* --- the form: the deck you pick shows its face */
+/* the form: the deck you pick shows its face */
 .picked { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px; align-items: center; animation: 0.25s ease-out both page-in; }
 .picked .lid { border-width: 5px; }
 .picked p { margin: 0; font-size: 16px; }
 .picked i { color: var(--ember); }
 @media (prefers-reduced-motion: reduce) { .picked { animation: none; } }
 
-/* --- the foot: the stump larger; the drawings' credit is a fact worth reading, the rest is small print */
-footer .sign .stump { width: 64px; height: 64px; }
+/* the foot: the stump larger; the drawings' credit is a fact worth reading, the rest is small print */
 footer .credit { font-size: 16px; color: var(--on-night); margin-bottom: 14px; }
 footer .fine { font-size: 14px; }
 
-/* --- a wrong address */
+/* a wrong address */
 .lost { min-height: 78vh; display: grid; align-items: center; text-align: center; padding-block: 56px; }
 .lost .loststump { color: var(--gilt-pale); width: 150px; margin: 0 auto 8px auto; }
 .lost .loststump .stump { width: 100%; height: auto; }
 .lost .lead { margin-inline: auto; }
 .lost .parade, .lost .actions { justify-content: center; }
-.list .grp h3.slug { margin: 0 0 6px 0; font-size: 13px; font-weight: 600; }
 
-/* =====================================================================================================
-   After the design review: the ring of orbs, brush rules, the games.
-   ===================================================================================================== */
-
-/* --- the divider is the card back's ring of five orbs; with a deck's colours lit, the others dim to bark */
+/* the divider is the card back's ring of five orbs; with a deck's colours lit, the others dim to bark */
 .orbring { position: relative; width: 46px; height: 46px; margin: 2px auto; }
 .orbring span { position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; margin: -5.5px; transform: rotate(calc(var(--i) * 72deg)) translateY(-17px) rotate(calc(var(--i) * -72deg)); }
 .orbring .orb { display: block; width: 11px; height: 11px; }
 .orbring .dim .orb { background: var(--walnut); opacity: 0.35; box-shadow: none; }
 footer .orbring { margin-bottom: 6px; }
 
-/* --- the lesser breaks, and the rules over columns, are one brush stroke: it lands with a swell and lifts to a point */
+/* the lesser breaks, and the rules over columns, are one brush stroke: it lands with a swell and lifts to a point */
 .brushrule { color: var(--gilt); width: min(220px, 50%); margin: 0 auto; }
 .brushrule svg { display: block; width: 100%; height: 7px; }
 :root { --brush: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 8' preserveAspectRatio='none'%3E%3Cpath d='M2 4.6 C 8 1.2, 30 0.6, 70 2.2 C 130 3.4, 190 3.4, 238 4 C 190 5.2, 130 6.2, 70 6.6 C 30 7, 8 7.4, 2 4.6 Z' fill='%23b8963e'/%3E%3C/svg%3E"); }
 .three li, .cutnote, .numbers li, .turn a { border-top: 0; background: var(--brush) top left / 100% 6px no-repeat; padding-top: 18px; }
 .numbers.results li.prints { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 8' preserveAspectRatio='none'%3E%3Cpath d='M2 4.6 C 8 1.2, 30 0.6, 70 2.2 C 130 3.4, 190 3.4, 238 4 C 190 5.2, 130 6.2, 70 6.6 C 30 7, 8 7.4, 2 4.6 Z' fill='%239a3412'/%3E%3C/svg%3E"); }
 
-/* --- a fold of more reading */
+/* a fold of more reading */
 details.more { margin: 18px 0; }
 details.more > summary { font-size: 18px; }
 details.more > p:first-of-type { margin-top: 8px; }
 
-/* --- the games: one row a list */
+/* the games: one row a list */
 .winchart { margin: 28px 0 36px 0; max-width: 860px; }
-.wrow { position: relative; display: grid; grid-template-columns: minmax(150px, 230px) minmax(0, 1fr) 48px; gap: 0 16px; align-items: center; padding: 7px 0; border-top: 1px solid rgba(92, 63, 44, 0.18); }
+.wrow { position: relative; display: grid; grid-template-columns: minmax(150px, 230px) minmax(0, 1fr) 62px 84px; gap: 0 16px; align-items: center; padding: 7px 0; border-top: 1px solid rgba(92, 63, 44, 0.18); }
 .wrow.axis { border-top: 0; padding: 0 0 4px 0; }
 .wrow:focus-visible { outline-offset: 1px; }
 .wrow .who { font-size: 17px; line-height: 1.25; min-width: 0; }
@@ -587,9 +511,8 @@ details.more > p:first-of-type { margin-top: 8px; }
 .simtable th:first-child { text-align: left; font-weight: 600; }
 .simtable th small { display: block; font-weight: 400; color: var(--ink-soft); font-size: 13.5px; }
 .runhead { font-size: 19px; margin: 18px 0 0 0; }
-.numbers.results { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-top: 10px; }
 @media (max-width: 600px) {
-  .wrow { grid-template-columns: minmax(0, 118px) minmax(0, 1fr) 40px; gap: 0 10px; }
+  .wrow { grid-template-columns: minmax(0, 104px) minmax(0, 1fr) 44px 62px; gap: 0 8px; }
   .wrow .who { font-size: 15.5px; }
   .wrow small { font-size: 12.5px; }
   .tick { font-size: 11px; }
@@ -598,11 +521,11 @@ details.more > p:first-of-type { margin-top: 8px; }
   .tip { left: 0; right: 0; max-width: none; }
 }
 
-/* --- the box's lid drawing: the squirrel engraved, the windows in their colours */
+/* the box's lid drawing: the squirrel engraved, the windows in their colours */
 .dwg .engraved { color: #3a2416; fill: currentColor; opacity: 0.8; overflow: visible; }
 .dwg .pip.oW { fill: var(--oW); } .dwg .pip.oU { fill: var(--oU); } .dwg .pip.oB { fill: var(--oB); } .dwg .pip.oR { fill: var(--oR); } .dwg .pip.oG { fill: var(--oG); }
 
-/* --- suggest a commander: a search box that finds the card as you type */
+/* suggest a commander: a search box that finds the card as you type */
 .cmdr { display: grid; gap: 6px; }
 .cmdr > label { display: block; }
 .cmdr-box { position: relative; }
@@ -618,8 +541,7 @@ details.more > p:first-of-type { margin-top: 8px; }
 .cmdr-picked img { border-radius: 4.75% / 3.5%; box-shadow: 0 4px 10px rgba(42, 18, 6, 0.25); }
 ::placeholder { color: var(--ink-soft); opacity: 0.8; font-style: italic; }
 
-/* --- the games: standard error beside each rate, and p against an even table */
-.wrow { grid-template-columns: minmax(150px, 230px) minmax(0, 1fr) 62px 84px; }
+/* the games: standard error beside each rate, and p against an even table */
 .wrow .val small { display: block; font-size: 12.5px; color: var(--ink-soft); }
 .wrow .pval { font-size: 14px; font-variant-numeric: tabular-nums; color: var(--ink-soft); text-align: right; white-space: nowrap; }
 .wrow .pval.far { color: var(--ink); font-weight: 600; }
@@ -627,14 +549,11 @@ details.more > p:first-of-type { margin-top: 8px; }
 .statnote { margin-top: 36px; }
 .statnote h3 { margin-bottom: 10px; }
 @media (max-width: 600px) {
-  .wrow { grid-template-columns: minmax(0, 104px) minmax(0, 1fr) 44px 62px; gap: 0 8px; }
   .wrow .pval { font-size: 12px; }
   .wrow .colhead { font-size: 10.5px; }
 }
 
-/* --- the full plans */
-.crumb { font-size: 15px; margin: 0 0 18px 0; color: var(--on-night-soft); }
-.crumb a { color: var(--gilt-pale); }
+/* the full plans */
 .planlink { margin: 0 0 22px 0; }
 .mat { margin: 34px 0 14px 0; }
 .partgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
@@ -646,7 +565,7 @@ details.more > p:first-of-type { margin-top: 8px; }
 .part .pic svg [stroke] { stroke: #3a2416; stroke-width: 1.1px; vector-effect: non-scaling-stroke; }
 .part .pic svg [fill]:not([fill="none"]) { fill: var(--ember); }
 .part figcaption { margin: 0; padding: 10px 12px 12px 12px; font-style: normal; display: grid; gap: 2px; border-top: 1px solid rgba(92, 63, 44, 0.3); }
-.part figcaption b { font-family: var(--display); font-weight: 400; font-size: 18px; line-height: 1.2; color: var(--ink); font-variation-settings: "SOFT" 100, "WONK" 1; }
+.part figcaption b { font-family: var(--display); font-weight: 400; font-size: 18px; line-height: 1.2; color: var(--ink); }
 .part figcaption b::first-letter { text-transform: uppercase; }
 .part figcaption span { font-size: 14px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .part .get { display: flex; gap: 14px; margin-top: 4px; }
@@ -667,7 +586,7 @@ div.plans-md { padding-block: 0; max-width: 40em; }
 .plans-md td { padding: 8px 18px 8px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); vertical-align: top; min-width: 7em; }
 .plans-md ol > li::marker { font-family: var(--display); color: var(--ember); }
 
-/* --- a hero with no picture beside it (the games, the full plans) has no grid to pad it, so it pads itself */
+/* a hero with no picture beside it (the games, the full plans) has no grid to pad it, so it pads itself */
 .boxhero > .wrap:not(.hero-grid) { padding-block: 56px 64px; }
 .boxhero > .wrap:not(.hero-grid) .lead { max-width: 30em; }
 @media (max-width: 860px) { .boxhero > .wrap:not(.hero-grid) { padding-block: 36px 44px; } }
@@ -675,20 +594,12 @@ div.plans-md { padding-block: 0; max-width: 40em; }
 .part.walnut .pic svg [stroke] { stroke: #f3e8cf; }
 .sleevenote { margin-top: 28px; max-width: 34em; }
 
-/* =====================================================================================================
-   The small things of 28 November 2026.
-   ===================================================================================================== */
-
-/* --- real grain on the lids: turbulence stretched along the board, in place of the ruled stripes */
-.lid { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='340'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.42' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.42  0 0 0 0 0.27  0 0 0 0 0.12  0.9 0 0 0 -0.34'/%3E%3C/filter%3E%3Crect width='600' height='340' filter='url(%23g)'/%3E%3C/svg%3E") center / cover, var(--wood); }
-
-/* --- the card back's four studs, at the corners of the form and the drawing panels */
+/* the card back's four studs, at the corners of the form and the drawing panels */
 .studded { position: relative; --stud: radial-gradient(circle closest-side at 50% 50%, #e9995c 0 22%, #b5542a 55%, #6b2c12 92%, transparent 100%); background-image: var(--stud), var(--stud), var(--stud), var(--stud); background-size: 10px 10px; background-repeat: no-repeat; background-position: 8px 8px, calc(100% - 8px) 8px, 8px calc(100% - 8px), calc(100% - 8px) calc(100% - 8px); }
 form.studded { background-color: var(--paper); }
 .dwgwrap.studded { background-color: var(--paper-lift); }
 
-/* --- a cut deck is set aside, and says so on a paper tag hung from its lid */
-.lidlink { position: relative; }
+/* a cut deck is set aside, and says so on a paper tag hung from its lid */
 .tag, .deckhero.cut[data-set-aside]::after { font-family: var(--text); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); background: var(--paper-hi); padding: 4px 10px 4px 16px; border-radius: 2px 6px 6px 2px; box-shadow: 0 2px 5px rgba(21, 16, 10, 0.3); rotate: 6deg; }
 .tag { position: absolute; right: -6px; top: 10px; }
 .tag::before, .deckhero.cut[data-set-aside]::after { background-image: radial-gradient(circle at 8px 50%, var(--walnut) 0 2px, transparent 2.5px); background-color: var(--paper-hi); }
@@ -698,7 +609,7 @@ form.studded { background-color: var(--paper); }
 .deckhero.cut[data-set-aside]::after { content: attr(data-set-aside); position: absolute; right: max(20px, calc(50% - 540px + 20px)); top: 30px; }
 @media (max-width: 600px) { .decks.cut .tag { font-size: 10px; right: -4px; top: 4px; padding: 3px 7px 3px 13px; } }
 
-/* --- on a phone the bar's second row tucks away on the way down the page. The bar keeps its height in the page
+/* on a phone the bar's second row tucks away on the way down the page. The bar keeps its height in the page
    (changing it would move the page under the reader's thumb); its lower part is clipped from view instead. */
 @media (max-width: 860px) {
   nav.site { clip-path: inset(0); transition: clip-path 0.2s ease; }

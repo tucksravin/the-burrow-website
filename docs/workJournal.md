@@ -2,6 +2,21 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 5:31pm PT: the games on the site, and four of the design review's larger ideas
+
+The design review is merged and live (he chose to). He then picked four of its larger ideas and added one of his own: "I want the data I'm generating in the sim to make it here also". On the branch `games-and-polish`, not merged.
+
+- **The games** (`/games`, and "The games" in the bar where "Keeping it even" was). Every finished run in the workspace's `tools/commander-sim/measure/` is copied by `tools/export_sim.py`; today that is `lift2` (2,145 games) and `lift1` (2,199). For each: one row a list, a dot at its win rate and a line across the range it is good to, a dashed rule at 25%; which list is in the sleeve, which decks were cut; a reading on hover or focus; whether each stronger list helped, with the range of the change; and every number as a table. Each deck's page now shows its own rows from every run, replacing the figures I had typed in by hand. A new run needs only the export run again. The paused `eight1` league will appear when it has a `standings.json`.
+- The change for a stronger list is given with a 95% range on the difference, the way the sim's own lift report reads it, and checked against that report: squirrels +10 (+5 to +15), mice with swords +6 (+1 to +11), the same as his. I left out the runs' own notes on each list; they are written for him, with list names a friend would not know.
+- First try marked the birds, bats and rats as "in the sleeve", since every deck had a sleeve list by default. Only the eight can be now.
+- **Decks before the first game.** On a phone the decks start 2,273px down, where they were 3,452.
+- **The ring and the brush.** The divider is the card back's ring of five orbs; on a deck's page only its colours are lit. It appears two or three times a page; the other breaks, and the rules over columns and figures, are one gilt brush stroke. A brush stroke down the side of the italic asides looked like a wedge and was taken back out.
+- **Keeping it even is folded.** The line about the clumsy computer shows; the rest opens under "How the set was measured"; a button leads to the games.
+- **The squirrel on the lid** in the box page's drawing, with the five windows in their colours. The bench's drawing had changed since it was copied (the lid is 144.2 wide, was 148.2), so all three drawings are fresh copies.
+- Checked: front page, games, three deck pages and the box at 320, 390, 768, 1024 and 1280 wide, no sideways scroll, no errors; `npm run check` and `npm run build` clean.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 5:24pm PT: taglines on one line, and a deep design review
 
 The operator asked for every tagline on one line, and for a deep design review with no limit on effort. Both on the branch `design-review`, not merged.

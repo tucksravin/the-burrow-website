@@ -522,3 +522,82 @@ footer .fine { font-size: 14px; }
 .lost .lead { margin-inline: auto; }
 .lost .parade, .lost .actions { justify-content: center; }
 .list .grp h3.slug { margin: 0 0 6px 0; font-size: 13px; font-weight: 600; }
+
+/* =====================================================================================================
+   After the design review: the ring of orbs, brush rules, the games.
+   ===================================================================================================== */
+
+/* --- the divider is the card back's ring of five orbs; with a deck's colours lit, the others dim to bark */
+.orbring { position: relative; width: 46px; height: 46px; margin: 2px auto; }
+.orbring span { position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; margin: -5.5px; transform: rotate(calc(var(--i) * 72deg)) translateY(-17px) rotate(calc(var(--i) * -72deg)); }
+.orbring .orb { display: block; width: 11px; height: 11px; }
+.orbring .dim .orb { background: var(--walnut); opacity: 0.35; box-shadow: none; }
+footer .orbring { margin-bottom: 6px; }
+
+/* --- the lesser breaks, and the rules over columns, are one brush stroke: it lands with a swell and lifts to a point */
+.brushrule { color: var(--gilt); width: min(220px, 50%); margin: 0 auto; }
+.brushrule svg { display: block; width: 100%; height: 7px; }
+:root { --brush: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 8' preserveAspectRatio='none'%3E%3Cpath d='M2 4.6 C 8 1.2, 30 0.6, 70 2.2 C 130 3.4, 190 3.4, 238 4 C 190 5.2, 130 6.2, 70 6.6 C 30 7, 8 7.4, 2 4.6 Z' fill='%23b8963e'/%3E%3C/svg%3E"); }
+.three li, .cutnote, .numbers li, .turn a { border-top: 0; background: var(--brush) top left / 100% 6px no-repeat; padding-top: 18px; }
+.numbers.results li.prints { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 8' preserveAspectRatio='none'%3E%3Cpath d='M2 4.6 C 8 1.2, 30 0.6, 70 2.2 C 130 3.4, 190 3.4, 238 4 C 190 5.2, 130 6.2, 70 6.6 C 30 7, 8 7.4, 2 4.6 Z' fill='%239a3412'/%3E%3C/svg%3E"); }
+
+/* --- a fold of more reading */
+details.more { margin: 18px 0; }
+details.more > summary { font-size: 18px; }
+details.more > p:first-of-type { margin-top: 8px; }
+
+/* --- the games: one row a list */
+.winchart { margin: 28px 0 36px 0; max-width: 860px; }
+.wrow { position: relative; display: grid; grid-template-columns: minmax(150px, 230px) minmax(0, 1fr) 48px; gap: 0 16px; align-items: center; padding: 7px 0; border-top: 1px solid rgba(92, 63, 44, 0.18); }
+.wrow.axis { border-top: 0; padding: 0 0 4px 0; }
+.wrow:focus-visible { outline-offset: 1px; }
+.wrow .who { font-size: 17px; line-height: 1.25; min-width: 0; }
+.wrow .who a { color: inherit; text-decoration: none; }
+.wrow .who a:hover { color: var(--ember); text-decoration: underline; }
+.wrow small { display: block; font-size: 13.5px; color: var(--ink-soft); }
+.wrow .val { font-size: 17px; font-variant-numeric: tabular-nums; text-align: right; }
+.wrow .track { position: relative; height: 22px; }
+.wrow.axis .track { height: 18px; }
+.wrow i { position: absolute; font-style: normal; }
+.tick { top: 0; transform: translateX(-50%); font-size: 12.5px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.tick.even { color: var(--ember); font-weight: 600; top: -15px; }
+.evenline { top: -8px; bottom: -8px; width: 0; border-left: 1.5px dashed rgba(154, 52, 18, 0.55); }
+.wrow .range { top: 50%; height: 2px; margin-top: -1px; background: var(--walnut); border-radius: 1px; }
+.wrow .dot { top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 2px var(--paper); }
+.wrow.sleeve .dot { background: var(--ember); width: 14px; height: 14px; margin: -7px 0 0 -7px; }
+.wrow.sleeve .who { font-weight: 600; }
+.wrow.cut .dot, .wrow.outside .dot { background: var(--paper); box-shadow: 0 0 0 2px var(--walnut) inset, 0 0 0 2px var(--paper); }
+.wrow.cut .range, .wrow.outside .range { background: rgba(92, 63, 44, 0.45); }
+.wrow.cut .who, .wrow.outside .who { color: var(--ink-soft); }
+.wrow:hover { background: rgba(92, 63, 44, 0.05); }
+.tip { position: absolute; z-index: 3; left: min(246px, 30%); top: calc(100% - 2px); max-width: 30em; background: var(--night); color: var(--on-night); font-size: 15px; line-height: 1.4; padding: 10px 14px; border-radius: 8px; box-shadow: 0 10px 24px rgba(21, 16, 10, 0.35); pointer-events: none; }
+.tip b { display: block; color: var(--paper-hi); }
+.winchart .key { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 14px 0 0 0; font-size: 14.5px; color: var(--ink-soft); }
+.winchart .key span { display: inline-flex; align-items: center; gap: 8px; }
+.winchart .key i { position: static; display: inline-block; flex: none; }
+.winchart .key .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--ink); }
+.winchart .key .k-sleeve { background: var(--ember); }
+.winchart .key .k-out { background: var(--paper); box-shadow: 0 0 0 2px var(--walnut) inset; }
+.winchart .key .k-range { width: 26px; height: 2px; background: var(--walnut); }
+.run h3 { margin: 8px 0 10px 0; }
+.liftlist { margin-bottom: 26px; }
+.simtable { border-collapse: collapse; font-size: 15.5px; font-variant-numeric: tabular-nums; }
+.simtable th, .simtable td { text-align: right; padding: 6px 14px 6px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); white-space: nowrap; }
+.simtable thead th { border-top: 0; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ember); font-weight: 600; white-space: normal; vertical-align: bottom; }
+.simtable th:first-child { text-align: left; font-weight: 600; }
+.simtable th small { display: block; font-weight: 400; color: var(--ink-soft); font-size: 13.5px; }
+.runhead { font-size: 19px; margin: 18px 0 0 0; }
+.numbers.results { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-top: 10px; }
+@media (max-width: 600px) {
+  .wrow { grid-template-columns: minmax(0, 118px) minmax(0, 1fr) 40px; gap: 0 10px; }
+  .wrow .who { font-size: 15.5px; }
+  .wrow small { font-size: 12.5px; }
+  .tick { font-size: 11px; }
+  .tick:nth-child(2n) { display: none; }
+  .tick.even { display: block; }
+  .tip { left: 0; right: 0; max-width: none; }
+}
+
+/* --- the box's lid drawing: the squirrel engraved, the windows in their colours */
+.dwg .engraved { color: #3a2416; fill: currentColor; opacity: 0.8; overflow: visible; }
+.dwg .pip.oW { fill: var(--oW); } .dwg .pip.oU { fill: var(--oU); } .dwg .pip.oB { fill: var(--oB); } .dwg .pip.oR { fill: var(--oR); } .dwg .pip.oG { fill: var(--oG); }

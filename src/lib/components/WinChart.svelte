@@ -1,0 +1,61 @@
+<script>
+	// Win rates of one run, one row a list: a dot at the rate, a line across the range the truth plausibly lies in,
+	// and a rule at 25%, which is an even table of four. Sorted as the run sorted them, best first.
+	import { EVEN, inSleeve, label, pct, standing } from '#lib/data/sim.js';
+
+	let { rows, max = 0.5 } = $props();
+	let tip = $state(null);
+	const x = (v) => `${(Math.min(v, max) / max) * 100}%`;
+	const ticks = [0, 0.1, 0.2, 0.3, 0.4, 0.5].filter((t) => t <= max);
+</script>
+
+<div class="winchart" role="group" aria-label="Win rate of each list, with the range it is good to">
+	<div class="wrow axis" aria-hidden="true">
+		<span></span>
+		<span class="track">
+			{#each ticks as t}<i class="tick" style="left: {x(t)}">{pct(t)}</i>{/each}
+			<i class="tick even" style="left: {x(EVEN)}">even</i>
+		</span>
+		<span></span>
+	</div>
+	{#each rows as row (row.list)}
+		{@const l = label(row)}
+		{@const kind = standing(row)}
+		<!-- svelte-ignore a11y_no_noninteractive_tabindex: each row holds a reading that shows on hover; the keyboard must be able to reach it too -->
+		<div
+			class="wrow {kind}"
+			role="group"
+			aria-label="{l.name}, {l.variant}: {pct(row.rate)}"
+			class:sleeve={inSleeve(row)}
+			tabindex="0"
+			onmouseenter={() => (tip = row.list)}
+			onmouseleave={() => (tip = null)}
+			onfocus={() => (tip = row.list)}
+			onblur={() => (tip = null)}
+		>
+			<span class="who">
+				{#if l.deck}<a href="/decks/{l.deck.slug}" tabindex="-1">{l.name}</a>{:else}{l.name}{/if}
+				<small>{l.variant}{inSleeve(row) ? ' · in the sleeve' : kind === 'cut' ? ' · cut' : ''}</small>
+			</span>
+			<span class="track">
+				<i class="evenline" style="left: {x(EVEN)}"></i>
+				<i class="range" style="left: {x(row.lo)}; width: calc({x(row.hi)} - {x(row.lo)})"></i>
+				<i class="dot" style="left: {x(row.rate)}"></i>
+			</span>
+			<span class="val">{pct(row.rate)}</span>
+			{#if tip === row.list}
+				<span class="tip" role="status">
+					<b>{l.name}, {l.variant}</b>
+					{row.wins} wins in {row.games} games: {pct(row.rate)}, good to {pct(row.lo)}–{pct(row.hi)}. First out in
+					{pct(row.first_out)} of games; average finish {row.place.toFixed(2)} of 4; commander cast in {pct(row.commander)}.
+				</span>
+			{/if}
+		</div>
+	{/each}
+	<p class="key" aria-hidden="true">
+		<span><i class="dot k-sleeve"></i> the list in the sleeve</span>
+		<span><i class="dot k-in"></i> another list of one of the eight</span>
+		<span><i class="dot k-out"></i> cut, or not in the set</span>
+		<span><i class="range k-range"></i> the range it is good to</span>
+	</p>
+</div>

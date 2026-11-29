@@ -3,6 +3,7 @@
 	import Deck from '#lib/components/Deck.svelte';
 	import Lid from '#lib/components/Lid.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
+	import Rule from '#lib/components/Rule.svelte';
 	import ThoughtsForm from '#lib/components/ThoughtsForm.svelte';
 	import { openGallery } from '#lib/gallery.svelte.js';
 
@@ -116,6 +117,32 @@
 
 	<OrbRow />
 
+	<section class="wrap" id="decks">
+		<p class="eyebrow">The decks</p>
+		<h2>Eight animals</h2>
+		<p class="sub">
+			The drawing on each is the one that goes on its box lid. The dots are the deck’s colours. Open one to see how it
+			plays and the help card that comes with it, or follow its name to its own page, where every card in the deck is
+			listed.
+		</p>
+		<div class="decks">
+			{#each decks as d (d.key)}<Deck deck={d} />{/each}
+		</div>
+		<div class="cutnote" id="cut">
+			<h3>Four that were cut</h3>
+			<p>
+				The set started as twelve. These four came out to bring the table closer to even, and they might come back
+				some day. Each
+				has a page that says why it went and how it played.
+			</p>
+		</div>
+		<div class="decks cut">
+			{#each cutDecks as d (d.key)}<Deck deck={d} />{/each}
+		</div>
+	</section>
+
+	<Rule />
+
 	<section class="wrap" id="first-game">
 		<p class="eyebrow">If you have never played</p>
 		<h2>Your first game</h2>
@@ -140,32 +167,6 @@
 					{/each}
 				</dl>
 			</div>
-		</div>
-	</section>
-
-	<OrbRow />
-
-	<section class="wrap" id="decks">
-		<p class="eyebrow">The decks</p>
-		<h2>Eight animals</h2>
-		<p class="sub">
-			The drawing on each is the one that goes on its box lid. The dots are the deck’s colours. Open one to see how it
-			plays and the help card that comes with it, or follow its name to its own page, where every card in the deck is
-			listed.
-		</p>
-		<div class="decks">
-			{#each decks as d (d.key)}<Deck deck={d} />{/each}
-		</div>
-		<div class="cutnote" id="cut">
-			<h3>Four that were cut</h3>
-			<p>
-				The set started as twelve. These four came out to bring the table closer to even, and they might come back
-				some day. Each
-				has a page that says why it went and how it played.
-			</p>
-		</div>
-		<div class="decks cut">
-			{#each cutDecks as d (d.key)}<Deck deck={d} />{/each}
 		</div>
 	</section>
 
@@ -212,7 +213,7 @@
 		</div>
 	</section>
 
-	<OrbRow />
+	<Rule />
 
 	<section class="wrap" id="boxes">
 		<p class="eyebrow">The boxes</p>
@@ -256,12 +257,19 @@
 		</div>
 	</section>
 
-	<OrbRow />
+	<Rule />
 
 	<section class="wrap" id="even">
 		<p class="eyebrow">Keeping it even</p>
 		<h2>What two thousand computer games showed</h2>
 		<div class="prose">
+			<p class="aside">
+				The computer is a clumsy player. It blocks rarely and picks on whoever is weakest, and it could not pilot the
+				frogs or the otters at all. Few of its games were between these eight alone, so small gaps between decks
+				mean little. The numbers are a guide, and real games with real people will be the test.
+			</p>
+			<details class="more">
+				<summary><span class="when-shut">How the set was measured</span><span class="when-open">How the set was measured · close</span></summary>
 			<p>
 				The set started as twelve decks. An open-source Magic engine played 2,199 four-player games between them, each
 				weak deck playing both its most thematic list and a stronger one. At an even table a deck wins one game in
@@ -279,11 +287,8 @@
 				it ride in the deck’s sideboard. So each deck can be played full of its animal, or a little sharper once its
 				owner knows the ropes.
 			</p>
-			<p class="aside">
-				The computer is a clumsy player. It blocks rarely and picks on whoever is weakest, and it could not pilot the
-				frogs or the otters at all. Few of its games were between these eight alone, so small gaps between decks
-				mean little. The numbers are a guide, and real games with real people will be the test.
-			</p>
+			</details>
+			<p class="listlink"><a class="btn dark" href="/games">Every game, with charts</a></p>
 		</div>
 	</section>
 

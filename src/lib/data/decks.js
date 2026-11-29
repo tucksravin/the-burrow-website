@@ -110,20 +110,6 @@ const TAGLINE = {
 	rats: 'There is always another.',
 };
 
-// How each of the eight did in the computer's 2,199 games (tools/commander-sim/measure/lift1/standings.json in the
-// workspace repo), as wins in a hundred, where an even table is 25. `themed` is the all-animal list, `stronger` the
-// stronger list measured beside it, `prints` which of the two is in the sleeve. No entry: the computer could not
-// pilot the deck. Few of the games were between these eight alone, so a few points either way mean nothing.
-export const EVEN = 25;
-const RESULT = {
-	cats: { themed: 28, prints: 'themed' },
-	bello: { themed: 21, stronger: 38, prints: 'themed' },
-	fox: { themed: 11, stronger: 28, prints: 'themed' },
-	bears: { themed: 19, stronger: 25, prints: 'stronger' },
-	squirrels: { themed: 21, stronger: 25, prints: 'themed' },
-	mice: { themed: 20, stronger: 23, prints: 'themed' }
-};
-
 // A deck's address on the site, where it differs from its key in the copied data. The raccoons' deck is `bello`
 // in the print path, after its commander; the operator calls it the raccoons everywhere (28 November 2026).
 const SLUG = { bello: 'raccoons' };
@@ -138,7 +124,6 @@ function build([key, name, colours, line, why], cut) {
 		slug: SLUG[key] ?? key,
 		name,
 		tagline: TAGLINE[key],
-		result: RESULT[key] ?? null,
 		line,
 		cut,
 		why: why ?? [],

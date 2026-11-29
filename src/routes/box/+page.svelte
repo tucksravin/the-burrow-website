@@ -6,6 +6,7 @@
 	import plan from '#lib/data/box/plan.svg?raw';
 	import Lid from '#lib/components/Lid.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
+	import Rule from '#lib/components/Rule.svelte';
 	import Stump from '#lib/components/Stump.svelte';
 
 	const title = 'The box · The Burrow';
@@ -96,7 +97,7 @@
 		</figure>
 	</section>
 
-	<OrbRow />
+	<Rule />
 
 	<section class="wrap" id="how">
 		<p class="eyebrow">How it works</p>
@@ -140,7 +141,7 @@
 		</div>
 	</section>
 
-	<OrbRow />
+	<Rule />
 
 	<section class="wrap" id="stump">
 		<p class="eyebrow">Where the boxes will live</p>

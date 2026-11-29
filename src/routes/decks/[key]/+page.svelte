@@ -1,5 +1,7 @@
 <script>
-	import { allDecks, CARD_PICTURES, colourNames, deck as find, EVEN } from '#lib/data/decks.js';
+	import { allDecks, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
+	import { inSleeve, label, pct, resultsFor, runs } from '#lib/data/sim.js';
+	import Rule from '#lib/components/Rule.svelte';
 	import DeckList from '#lib/components/DeckList.svelte';
 	import HowToCard from '#lib/components/HowToCard.svelte';
 	import Lid from '#lib/components/Lid.svelte';
@@ -9,6 +11,8 @@
 	let { data } = $props();
 	const deck = $derived(find(data.key));
 	const colours = $derived(colourNames(deck));
+	const results = $derived(resultsFor(deck.key));
+	const lit = $derived(deck.colours.join(''));
 	const at = $derived(allDecks.indexOf(deck));
 	const before = $derived(allDecks[(at + allDecks.length - 1) % allDecks.length]);
 	const after = $derived(allDecks[(at + 1) % allDecks.length]);
@@ -61,7 +65,7 @@
 				</p>
 			</div>
 		</section>
-		<OrbRow />
+		<OrbRow {lit} />
 	{/if}
 
 	<section class="wrap" id="plays">
@@ -98,45 +102,41 @@
 		</div>
 	</section>
 
-	<OrbRow />
+	<Rule />
 
-	{#if !deck.cut}
+	{#if !deck.cut || results.length}
 		<section class="wrap" id="result">
 			<p class="eyebrow">Keeping it even</p>
 			<h2>How it did against the computer</h2>
 			<div class="prose">
-				{#if deck.result}
-					{@const r = deck.result}
-					<ul class="numbers results">
-						<li class:prints={r.prints === 'themed'}>
-							<b>{r.themed} in 100</b><span>games won by the all-animal list{r.prints === 'themed' ? ', the one in the sleeve' : ''}</span>
-						</li>
-						{#if r.stronger}
-							<li class:prints={r.prints === 'stronger'}>
-								<b>{r.stronger} in 100</b><span
-									>by the stronger list{r.prints === 'stronger'
-										? ', the one in the sleeve'
-										: ', built from the sideboard'}</span
-								>
-							</li>
-						{/if}
-						<li><b>{EVEN} in 100</b><span>an even table of four</span></li>
-					</ul>
+				{#if results.length}
+					{#each results as { run, rows }}
+						<h3 class="runhead">{run.games.toLocaleString('en-GB')} games{run === runs[0] ? ', the latest run' : ', an earlier run'}</h3>
+						<ul class="numbers results">
+							{#each rows as row}
+								<li class:prints={inSleeve(row)}>
+									<b>{pct(row.rate)}</b>
+									<span>{label(row).variant}{inSleeve(row) ? ', the one in the sleeve' : ''}<br />good to {pct(row.lo)}–{pct(row.hi)}</span>
+								</li>
+							{/each}
+							<li><b>25%</b><span>an even table of four</span></li>
+						</ul>
+					{/each}
 					<p class="aside">
-						From 2,199 four-player games played by a computer, which blocks rarely and picks on whoever is weakest. Few
-						of those games were between these eight decks alone, so a few points either way mean nothing.
-						<a href="/#even">How the set was measured.</a>
+						Games played by a computer, which blocks rarely and picks on whoever is weakest. Each run had other lists in
+						it, so compare a deck with itself, not one run with another.
+						<a href="/games">Every game, with charts.</a>
 					</p>
 				{:else}
 					<p class="big">No result. The computer could not pilot this deck, so it has no numbers at all.</p>
 					<p class="aside">
-						It will be judged by real games with real people. <a href="/#even">How the rest of the set was measured.</a>
+						It will be judged by real games with real people. <a href="/games">How the rest of the set did.</a>
 					</p>
 				{/if}
 			</div>
 		</section>
 
-		<OrbRow />
+		<Rule />
 	{/if}
 
 	<section class="wrap" id="card">
@@ -156,7 +156,7 @@
 		</div>
 	</section>
 
-	<OrbRow />
+	<Rule />
 
 	<section class="wrap" id="list">
 		<p class="eyebrow">Every card</p>

@@ -19,6 +19,7 @@ Node 22.17 or newer (`.nvmrc` says 24).
 |---|---|
 | `src/routes/+page.svelte` | The front page: its sections and its words |
 | `src/routes/+error.svelte` | A wrong address: "Nobody's home in this burrow". Netlify serves it through `404.html`, which `adapter-static` writes as its fallback page (`vite.config.js`) |
+| `src/routes/games/+page.svelte` | The computer's games at `/games`: for each finished run a chart of every list's win rate with the range it is good to, whether each stronger list helped, and every number as a table |
 | `src/routes/box/+page.svelte` | The plan of the deck box at `/box`: its sizes, three drawings, how it works, and the operator's idea for the holder (a real stump, treated, stained, probably epoxied, with a gap cut for each box) |
 | `src/routes/+layout.svelte` | The bar across the top (`Nav`) and the footer, on every page, and the fade between pages (a view transition where the browser has them, a plain fade-in where it does not, nothing for a reader who asks for reduced motion) |
 | `src/routes/decks/[key]/` | A page for each deck at `/decks/<name>`, twelve in all. The address is the deck's key in the data, except the raccoons: their key is `bello` (the print path's name, after the commander) and their address is `/decks/raccoons` (`SLUG` in `decks.js`; `static/_redirects` sends the old address on). Cut decks also say why they were cut |
@@ -27,6 +28,7 @@ Node 22.17 or newer (`.nvmrc` says 24).
 | `src/lib/data/decks.js` | The decks: name, colours and one line each, and for the four cut decks why they went, joined to the how-to text and lid drawings |
 | `src/lib/data/howto.json`, `src/lib/data/lids/`, `src/lib/data/lists/` | Copied data; see below |
 | `src/lib/assets/stump.svg`, `static/favicon.svg`, `static/favicon-48.png`, `static/apple-touch-icon.png` | The logo, and the favicon made from it: the stump in pale gilt on the card back's night |
+| `tools/export_sim.py` | Copies every finished simulation run out of the `workspace` repo into `src/lib/data/sim.json` |
 | `tools/export_box.py` | Copies the box's drawings and sizes, and the logo, out of the `workspace` repo |
 | `tools/fetch_printings.py`, `tools/pick_printings.py` | Fetch every printing of every listed card from Scryfall into a cache you name, then pick the one whose art best suits each deck into `src/lib/data/printings.json`. Run both, then `export_lists.py` |
 | `tools/export_lists.py` | Copies each deck's full list out of the `workspace` repo into `src/lib/data/lists/` |
@@ -54,17 +56,22 @@ The site builds on its own. These were copied from the operator's `workspace` re
 | The reasons and numbers in `CUT` in `src/lib/data/decks.js` | `decisions/2026-11-28-1730-commander-cut-to-ten.md` |
 | `src/lib/data/lids/<deck>.svg` | `the-bench/projects/commander-deck-carousel/art/brush-keisai/<deck>.svg`. The circus and the rats were cut before that set was drawn, so theirs are from `art/brush/`, the earlier brush set, which is not drawn over Keisai |
 | `src/lib/data/lists/<deck>.json` | Written by `python3 tools/export_lists.py /path/to/workspace`. For the eight: the sleeve and sideboard the print path builds (`pools()` in `tools/commander-print/fetch.py`) and the tokens in `tools/commander-print/tokens.json`. For the four cut decks: the full-theme list and sideboard in `tools/commander-sim/page/work/decks/final_page.json`; their tokens were never counted. Card types are from `decks/scry.json` beside it. Each picture is the printing in `src/lib/data/printings.json` |
+| `src/lib/data/sim.json` | Written by `python3 tools/export_sim.py /path/to/workspace` from `tools/commander-sim/measure/<run>/standings.json` and `lifts.json`, with which list is in each sleeve from `tools/commander-print/adopted.json`. **Run it again whenever a run finishes**: a new run shows on `/games` and on each deck's page with no other change. A sentence introducing a run is in `NOTE` in the games page; a run without one still shows |
 | `src/lib/data/printings.json` | Written by `tools/pick_printings.py`: for each deck and card, the printing whose art suits the deck best. The deck's own world first, then Bloomburrow, then Eldraine and Lorwyn, then any printing from Magic's own worlds; a crossover printing (Avatar, Star Trek, Marvel and the rest) only when the card has no other. These are the site's pictures, not the printer's: the print path keeps its own picks in `tools/commander-print/printings.json` |
 | `src/lib/data/box/*.svg`, `facts.json` | Written by `python3 tools/export_box.py /path/to/workspace` from `the-bench/projects/commander-deck-carousel/doc-src/deckbox.py` (`fig_section`, `fig_front`, `fig_plan` and its sizes). The words on the box page are rewritten from that script's concept sheet, `deck-box-standard.pdf`; check them against it if the box changes |
 | `src/lib/assets/stump.svg` | `tools/commander-print/backs/stumps/S1.svg`, the stump the operator picked for the card back (same script) |
 | `static/img/full/*.jpg` | The same help cards and reference cards at the size of the cut card, 750 x 1050, for the gallery |
 | `static/img/*.jpg` | The print path's renders, cropped to the cut line (36 of 822 pixels off each edge) and sized to 520 wide for help cards: `back.jpg` from `render.py backs plain`, the six reference-card sides from `render.py reference`, each deck's help card from `render.py howto <deck>` |
 
-`decks.js` also holds each deck's tagline (`TAGLINE`, first drafts written for the site) and each of the eight's result against the computer (`RESULT`, from `tools/commander-sim/measure/lift1/standings.json` in the workspace repo, with which list is in the sleeve from `tools/commander-print/adopted.json`).
+`decks.js` also holds each deck's tagline (`TAGLINE`). Each deck's results against the computer come from `sim.json` through `src/lib/data/sim.js`.
 
 `decks.js` stops the build if a deck has no how-to text or no lid drawing, or if `howto.json` holds a deck the site does not show. To bring a cut deck back, move its row from `CUT` to `IN_THE_SET`.
 
 Every deck's page carries its full list. No Magic card art is stored in this repo: the only pictures here are of cards that are ours. With `CARD_PICTURES` on in `decks.js`, a list opens as names, and pointing at a name, or tapping it, shows the card from Scryfall's image server (`cards.scryfall.io`). A Names / Pictures switch turns the whole list into pictures; the choice is kept in the browser (`deck-view` in local storage) and names is the default. Every card has a picture. Turn `CARD_PICTURES` off and the lists are names only, with no switch.
+
+## The box's lid drawing
+
+`tools/export_box.py` adds two things to the bench's drawing of the lid from above, for the site only: the squirrels' lid drawing on its face, and the five colour windows in their colours. It changes no size. Which colour is in which window is the card back's order, not something the bench has fixed.
 
 ## The lid credits
 

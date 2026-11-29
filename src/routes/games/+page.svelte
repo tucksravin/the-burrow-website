@@ -1,0 +1,109 @@
+<script>
+	import { change, runs, label, inSleeve, pct, standing } from '#lib/data/sim.js';
+	import OrbRow from '#lib/components/OrbRow.svelte';
+	import WinChart from '#lib/components/WinChart.svelte';
+
+	const title = 'The games · The Burrow';
+	const description = 'What a computer found when it played the Burrow’s decks against each other, a few thousand games at a time.';
+	const total = runs.reduce((n, r) => n + r.games, 0);
+	const NOTE = {
+		lift1: 'The first measuring run: every deck on its all-animal list, and the weak ones also on a stronger list, all in one league with the four decks that were later cut.',
+		lift2: 'The second run: the stronger lists that worked in the first, and new ones for the decks still behind. Sixteen lists share the wins here, several of them versions of one deck, so a rate reads lower than it would at a table of eight.'
+	};
+	const day = (d) => (d ? new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '');
+	// each list beside the list it was made from, in the same run
+	const lifts = (run) =>
+		run.rows
+			.filter((r) => r.base && run.rows.some((b) => b.list === r.base))
+			.map((r) => ({ r, b: run.rows.find((b) => b.list === r.base) }))
+			.sort((p, q) => q.r.rate - q.b.rate - (p.r.rate - p.b.rate));
+</script>
+
+<svelte:head>
+	<title>{title}</title>
+	<meta name="description" content={description} />
+	<meta property="og:title" content={title} />
+	<meta property="og:description" content={description} />
+	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/img/back.jpg" />
+</svelte:head>
+
+<header class="hero boxhero">
+	<div class="wrap">
+		<p class="eyebrow">Keeping it even</p>
+		<h1>The games</h1>
+		<p class="lead">
+			A computer has played these decks against each other {total.toLocaleString('en-GB')} times so far, four at a
+			table. This is everything it found, as it stands.
+		</p>
+		<p class="status">
+			The computer is a clumsy player. It blocks rarely, picks on whoever is weakest, and could not pilot the frogs or
+			the otters at all. Read the numbers as a guide; real games with real people are the test.
+		</p>
+	</div>
+</header>
+
+<main>
+	<section class="wrap" id="read">
+		<p class="eyebrow">Before the numbers</p>
+		<h2>How to read them</h2>
+		<ul class="three">
+			<li><h3>25% is even</h3><p>Four decks at a table, so an even deck wins one game in four. The rule down each chart marks it.</p></li>
+			<li><h3>The line is the honest part</h3><p>Each dot is what happened. The line through it is the range the true rate plausibly lies in. Where two lines overlap, the games cannot tell those lists apart.</p></li>
+			<li><h3>A list, not a deck</h3><p>Most decks were played in more than one version: all its animal, and a stronger list built from its sideboard. Each has its own row.</p></li>
+		</ul>
+	</section>
+
+	{#each runs as run, i (run.name)}
+		<OrbRow />
+		<section class="wrap run" id={run.name}>
+			<p class="eyebrow">{i === 0 ? 'The latest run' : 'An earlier run'} · {day(run.date)}</p>
+			<h2>{run.games.toLocaleString('en-GB')} games</h2>
+			{#if NOTE[run.name]}<p class="sub">{NOTE[run.name]}</p>{/if}
+			<WinChart rows={run.rows} />
+
+			{#if lifts(run).length}
+				<h3>Did the stronger lists help?</h3>
+				<ul class="tokens liftlist">
+					{#each lifts(run) as { r, b }}
+						{@const l = label(r)}
+						{@const c = change(r, b)}
+						{@const sign = (n) => (n > 0 ? `+${n}` : `${n}`)}
+						<li>
+							<b>{l.name}</b> <span class="q">{l.variant}, against {label(b).variant === l.variant ? 'the same' : label(b).variant}</span>
+							<span class="what">
+								{pct(b.rate)} to {pct(r.rate)}: {sign(c.points)} points, good to {sign(c.lo)} to {sign(c.hi)}. {c.verdict}
+							</span>
+						</li>
+					{/each}
+				</ul>
+			{/if}
+
+			<details class="astext">
+				<summary>Every number, as a table</summary>
+				<div class="scroll">
+					<table class="simtable">
+						<thead>
+							<tr><th scope="col">List</th><th scope="col">Games</th><th scope="col">Wins</th><th scope="col">Win rate</th><th scope="col">Good to</th><th scope="col">First out</th><th scope="col">Average finish</th><th scope="col">Commander cast</th></tr>
+						</thead>
+						<tbody>
+							{#each run.rows as row}
+								{@const l = label(row)}
+								<tr>
+									<th scope="row">{l.name}<small>{l.variant}{inSleeve(row) ? ' · in the sleeve' : standing(row) === 'cut' ? ' · cut' : ''}</small></th>
+									<td>{row.games}</td><td>{row.wins}</td><td>{pct(row.rate)}</td><td>{pct(row.lo)}–{pct(row.hi)}</td><td>{pct(row.first_out)}</td><td>{row.place.toFixed(2)}</td><td>{pct(row.commander)}</td>
+								</tr>
+							{/each}
+						</tbody>
+					</table>
+				</div>
+			</details>
+		</section>
+	{/each}
+
+	<section class="thoughts ask">
+		<div class="wrap">
+			<h2>Seen something the computer missed?</h2>
+			<p><a class="btn dark" href="/#thoughts">Tell me what you think</a></p>
+		</div>
+	</section>
+</main>

@@ -93,16 +93,17 @@ function mana(text) {
 	});
 }
 
-// A few words for each deck, under its name. The operator asked for taglines (28 November 2026); these are first drafts.
+// A few words for each deck, under its name. The operator's own (28 November 2026): frogs, raccoons, mice, squirrels,
+// foxes and bears. The cats', the otters' and the four cut decks' are first drafts written for the site.
 const TAGLINE = {
-	frogs: 'In, out, and in again.',
+	frogs: 'Plip plop, plip plop, plip plop.',
 	cats: 'Many paws, one pounce.',
-	bello: 'Even the chairs fight.',
-	mice: 'Small, brave and armed.',
+	bello: 'Trash attack!',
+	mice: 'Tiny, yet fierce.',
 	otters: 'Every spell makes a splash.',
-	squirrels: 'Never just one.',
-	fox: 'One fox, dressed for everything.',
-	bears: 'More bears. Bigger bears.',
+	squirrels: 'There’s never only one.',
+	fox: 'Dress for success.',
+	bears: 'There’s always a bigger bear.',
 	birds: 'The sky is theirs.',
 	bats: 'A little off the top, every bite.',
 	circus: 'The show must end.',

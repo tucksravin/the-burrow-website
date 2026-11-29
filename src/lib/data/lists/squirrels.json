@@ -320,7 +320,7 @@
     },
     {
      "name": "Forest",
-     "q": 8,
+     "q": 9,
      "img": "https://cards.scryfall.io/normal/front/b/d/bddc66f7-4e94-4857-ba7d-6b0083d0bfa0.jpg"
     },
     {
@@ -391,16 +391,16 @@
     {
      "name": "Woodland Cemetery",
      "img": "https://cards.scryfall.io/normal/front/7/a/7ab2f083-b674-4f8d-897b-9dc84ff85658.jpg"
-    },
-    {
-     "name": "Yavimaya, Cradle of Growth",
-     "img": "https://cards.scryfall.io/normal/front/8/a/8a12b4f7-8f6b-4a3c-9114-825e1b2099a0.jpg"
     }
    ]
   }
  ],
  "total": 100,
  "sideboard": [
+  {
+   "name": "Yavimaya, Cradle of Growth",
+   "img": "https://cards.scryfall.io/normal/front/8/a/8a12b4f7-8f6b-4a3c-9114-825e1b2099a0.jpg"
+  },
   {
    "name": "Beastmaster Ascension",
    "img": "https://cards.scryfall.io/normal/front/1/b/1bccf8a9-d135-431e-bcc0-15ab29f8f8cb.jpg"

@@ -2,6 +2,17 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 4:34pm PT: copies refreshed after the print path changed
+
+The Commander decks session wrote that it had renamed the deck on its cards and changed two lists. Checked in the workspace repo (commit `c25d425` and `fetch.pools()`), then copied again. On the branch `refresh-copies`, not merged.
+
+- The raccoons' help card now reads "The raccoons": its two pictures at both sizes, and `howto.json`. The other help and reference cards rendered the same as the copies already here, so git shows no change to them; the rules corrections and the moved gilt band were picked up in the "true to what prints" entry.
+- Lists: the frogs' hundred lost Pollywog Symbiote and gained Aether Channeler, Eternal Witness and a ninth Forest, with Leyline of Abundance now in the sideboard (16 cards there); the squirrels' Yavimaya, Cradle of Growth moved to the sideboard (28). Both still count to 100.
+- Pictures re-picked for the changed lists; nothing new had to be fetched.
+- Checked: `npm run check` and `npm run build` clean.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 4:30pm PT: a gallery when a card is clicked
 
 The operator, while the raccoons branch waited on him: "need a zoom / gallery mode when clicking on a card rather than just opening the jpg, breaks the flow". Added to the same branch, `raccoons-transitions`, not merged.

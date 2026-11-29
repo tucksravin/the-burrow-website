@@ -13,6 +13,8 @@
 		if (event.currentTarget.open && window.matchMedia('(min-width: 861px)').matches) {
 			requestAnimationFrame(() => article.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
 		}
+		// shut from its own heading: if the grid closing up has carried the deck off the top of the window, bring it back
+		if (!event.currentTarget.open) requestAnimationFrame(() => article.getBoundingClientRect().top < 0 && article.scrollIntoView({ block: 'nearest' }));
 	}
 	function close() {
 		fold.open = false;

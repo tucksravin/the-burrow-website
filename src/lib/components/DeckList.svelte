@@ -44,7 +44,9 @@
 		let left = x + 20;
 		if (left + width > vw - 8) left = x - 20 - width;
 		if (left < 8) left = Math.max(8, (vw - width) / 2);
-		const top = Math.max(8, Math.min(y - height / 2, vh - 8 - height));
+		// never over the bar across the top
+		const bar = (document.querySelector('nav.site')?.getBoundingClientRect().bottom ?? 0) + 8;
+		const top = Math.max(bar, Math.min(y - height / 2, vh - 8 - height));
 		clearTimeout(hiding);
 		shown = { img: card.img, name: card.name, left, top, width };
 	}

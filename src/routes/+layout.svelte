@@ -30,7 +30,11 @@
 		});
 	});
 	afterNavigate(() => {
-		requestAnimationFrame(() => (document.documentElement.style.scrollBehavior = ''));
+		requestAnimationFrame(() => {
+			document.documentElement.style.scrollBehavior = '';
+			// smooth scrolling starts only once the page has arrived, so an address with a # opens at its place and does not slide there
+			document.documentElement.classList.add('ready');
+		});
 	});
 </script>
 

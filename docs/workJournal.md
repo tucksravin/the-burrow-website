@@ -2,7 +2,7 @@
 
 Newest first. Times in PT.
 
-## 28 November 2026, 7:00pm PT: the small things, and a deep review
+## 28 November 2026, 6:56pm PT: the small things, and a deep review
 
 The operator asked for every small thing left over and a deep review of the whole site. On the branch `polish-and-review`, not merged. Five reviewers read the site (copy, facts against the workspace, code, performance and security, functional testing); what they found is fixed here unless listed at the foot.
 
@@ -13,10 +13,16 @@ The operator asked for every small thing left over and a deep review of the whol
 - **Bugs.** The gallery stayed open over the next page after the Back button; it closes on navigation now. The suggested commander's card stayed after the form was sent. Enter in the commander box with the list open could send the form. A slow Scryfall left "Looking…" up for good; it gives up after eight seconds. The chart's scale stopped at 50% whatever the data; its rows were 32 tab stops with links the keyboard could not reach, and are now reached through their links. Opening a deck scrolled smoothly even when the reader asks for less motion. List names in the results assumed a deck's key has no hyphen; runs on one day sorted lift10 before lift9.
 - **The stylesheet.** The three dated sections of overrides are folded into the rules they change: 711 lines to 621, each property set once, four rules that selected nothing removed. Forty-five screenshots (ten pages and states at three widths, and the gallery, focus ring, chart tooltip and scrolled bar) are identical before and after.
 
+- **From the testing of the live site** (no blocker; no errors on any page). The commander box now asks Scryfall for names only, so typing search syntax finds nothing odd. An address with a `#` opens at its place and no longer slides there. A deck shut from its own heading is brought back into view. The card preview no longer covers the bar. The chart's reading opens upward on the last rows. In forced colours (Windows high contrast) the chart's dots and ranges were invisible; they take the system's colours now. A first print stylesheet: ink on white, folds open, no bar or form.
+
 Left as they are, on purpose:
 - The lid drawings travel with every page (56 KB, about 20 KB compressed, fetched once and kept). Splitting them out saves little now that built files are cached for a year.
 - A wrong address with scripts off is a blank page: the 404 page is drawn by script.
 - Older browsers (Firefox before 121, Safari before 17.5) get a plainer page in places: no fade on the gallery, an open deck stays in its tile. Nothing breaks.
+- Type sizes are in pixels, so a browser's "larger text" setting does not enlarge them; zoom does. Moving the stylesheet to `rem` is a job of its own.
+- With scripts off, the names-or-pictures switch, card-name buttons and "Copy the list" do nothing; the plain-text list and the fold-outs still work.
+- The gallery's stage is empty for the seconds a first picture takes on a slow connection. The wide tables on `/data` and `/box/plans` scroll sideways without a hint.
+- Not tested: Safari, Firefox, a real phone, a screen reader, a real send of the form.
 - The export scripts write as they go, so one that fails half-way leaves some files new and some old. `git status` shows it; `git checkout .` undoes it.
 
 `npm run check` and `npm run build` pass.

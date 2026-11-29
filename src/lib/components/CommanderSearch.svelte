@@ -45,9 +45,12 @@
 		timer = setTimeout(() => look(q), 280);
 	}
 
+	// What is typed is a name, never search syntax: each word is asked for as part of a name ("t:goblin" finds nothing).
+	const asNames = (q) => q.split(/\s+/).map((w) => w.replace(/["\\]/g, '')).filter(Boolean).map((w) => `name:"${w}"`).join(' ');
+
 	async function look(q) {
 		request = new AbortController();
-		const url = 'https://api.scryfall.com/cards/search?' + new URLSearchParams({ q: `is:commander game:paper ${q}`, order: 'edhrec', unique: 'cards' });
+		const url = 'https://api.scryfall.com/cards/search?' + new URLSearchParams({ q: `is:commander game:paper ${asNames(q)}`, order: 'edhrec', unique: 'cards' });
 		try {
 			const r = await fetch(url, { signal: AbortSignal.any([request.signal, AbortSignal.timeout(8000)]), headers: { Accept: 'application/json' } });
 			if (r.status === 404) {

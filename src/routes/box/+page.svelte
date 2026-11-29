@@ -22,7 +22,7 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
-	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/img/back.jpg" />
+	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/og.jpg" />
 </svelte:head>
 
 <header class="hero boxhero">
@@ -70,7 +70,7 @@
 
 		<figure>
 			<!-- svelte-ignore a11y_no_noninteractive_tabindex: the drawing scrolls sideways on a phone, so the keyboard must be able to reach it -->
-			<div class="dwgwrap" tabindex="0" role="region" aria-label="The box cut through, front to back">{@html section}</div>
+			<div class="dwgwrap studded" tabindex="0" role="region" aria-label="The box cut through, front to back">{@html section}</div>
 			<figcaption>
 				<b>Cut through, front to back.</b> The front is at the left. Dark is the outer shell and base; pale is the
 				two inner layers, the base plates, the three layers of the lid and the two dividers. Grey is the magnets, and
@@ -80,7 +80,7 @@
 
 		<figure>
 			<!-- svelte-ignore a11y_no_noninteractive_tabindex: the drawing scrolls sideways on a phone, so the keyboard must be able to reach it -->
-			<div class="dwgwrap" tabindex="0" role="region" aria-label="The front of the box, and the lid from above">{@html front}</div>
+			<div class="dwgwrap studded" tabindex="0" role="region" aria-label="The front of the box, and the lid from above">{@html front}</div>
 			<figcaption>
 				<b>The front, and the lid from above.</b> The commander shows through a window in the front. The five small
 				holes in the lid are the colour windows. The dashed circles are the magnets hidden inside the lid.
@@ -89,7 +89,7 @@
 
 		<figure>
 			<!-- svelte-ignore a11y_no_noninteractive_tabindex: the drawing scrolls sideways on a phone, so the keyboard must be able to reach it -->
-			<div class="dwgwrap" tabindex="0" role="region" aria-label="The box from above, and the slot it stands in">{@html plan}</div>
+			<div class="dwgwrap studded" tabindex="0" role="region" aria-label="The box from above, and the slot it stands in">{@html plan}</div>
 			<figcaption>
 				<b>From above with the lid off, and the slot it stands in.</b> Left, the three layers, the commander’s pocket
 				at the front and the slots the dividers drop into. Right, the slot: any shelf, case or carousel made later

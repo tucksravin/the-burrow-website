@@ -2,6 +2,16 @@
 	import { page } from '$app/state';
 	import Stump from './Stump.svelte';
 
+	// On a phone the bar is two rows. Scrolling down tucks the second away; any scroll up, or the top of the page, brings it back.
+	let tucked = $state(false);
+	let last = 0;
+	function scrolled() {
+		const y = window.scrollY;
+		if (Math.abs(y - last) < 8) return;
+		tucked = y > last && y > 160;
+		last = y;
+	}
+
 	const links = [
 		['/#decks', 'The decks', (p) => p.startsWith('/decks')],
 		['/#cards', 'The cards', () => false],
@@ -10,7 +20,9 @@
 	];
 </script>
 
-<nav class="site" aria-label="The Burrow">
+<svelte:window onscroll={scrolled} />
+
+<nav class="site" class:tucked aria-label="The Burrow">
 	<div class="wrap">
 		<a class="home" href="/" aria-current={page.url.pathname === '/' ? 'page' : undefined}>
 			<Stump /><span>The Burrow</span>

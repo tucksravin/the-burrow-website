@@ -32,7 +32,7 @@
 	}
 </script>
 
-<form name="burrow-thoughts" method="POST" data-netlify="true" netlify-honeypot="nest" onsubmit={send}>
+<form class="studded" name="burrow-thoughts" method="POST" data-netlify="true" netlify-honeypot="nest" onsubmit={send}>
 	<input type="hidden" name="form-name" value="burrow-thoughts" />
 	<p class="hp"><label>Leave this empty <input name="nest" tabindex="-1" autocomplete="off" /></label></p>
 	<label><span>Your name <small>needed</small></span> <input name="name" autocomplete="name" required /></label>

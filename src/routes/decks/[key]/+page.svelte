@@ -25,10 +25,10 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
-	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/img/{deck.key}-a.jpg" />
+	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/og/{deck.slug}.jpg" />
 </svelte:head>
 
-<header class="hero deckhero" class:cut={deck.cut} style="--deck-a: var(--o{deck.colours[0]}); --deck-b: var(--o{deck.colours.at(-1)})">
+<header class="hero deckhero" class:cut={deck.cut} data-set-aside={deck.cut ? 'set aside 28 Nov' : undefined} style="--deck-a: var(--o{deck.colours[0]}); --deck-b: var(--o{deck.colours.at(-1)})">
 	<div class="wrap">
 		<div class="hero-grid">
 			<div class="hero-text">
@@ -56,7 +56,8 @@
 	{#if deck.cut}
 		<section class="wrap" id="why">
 			<p class="eyebrow">Why it was cut</p>
-			<h2>The set started as twelve decks, and eight stayed</h2>
+			<h2>{deck.whyTitle}</h2>
+			<p class="sub">The set started as twelve decks, and eight stayed.</p>
 			<div class="prose">
 				{#each deck.why as reason}<p>{reason}</p>{/each}
 				<p class="aside">
@@ -131,7 +132,7 @@
 					<p class="aside">
 						Games played by a computer, which blocks rarely and picks on whoever is weakest. Each run had other lists in
 						it, so compare a deck with itself, not one run with another.
-						<a href="/data">Every game, with charts.</a>
+						<a href="/data">All the data, with charts.</a>
 					</p>
 				{:else}
 					<p class="big">No result. The computer could not pilot this deck, so it has no numbers at all.</p>

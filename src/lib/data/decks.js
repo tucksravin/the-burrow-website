@@ -110,6 +110,14 @@ const TAGLINE = {
 	rats: 'There is always another.',
 };
 
+// The heading over each cut deck's reasons. Drafts written for the site, in the taglines' voice.
+const WHY_TITLE = {
+	birds: 'Nobody could reach them',
+	bats: 'Same sky, same trouble',
+	circus: 'Not an animal in the ring',
+	rats: 'Outnumbered by squirrels'
+};
+
 // A deck's address on the site, where it differs from its key in the copied data. The raccoons' deck is `bello`
 // in the print path, after its commander; the operator calls it the raccoons everywhere (28 November 2026).
 const SLUG = { bello: 'raccoons' };
@@ -124,6 +132,7 @@ function build([key, name, colours, line, why], cut) {
 		slug: SLUG[key] ?? key,
 		name,
 		tagline: TAGLINE[key],
+		whyTitle: WHY_TITLE[key] ?? null,
 		line,
 		cut,
 		why: why ?? [],

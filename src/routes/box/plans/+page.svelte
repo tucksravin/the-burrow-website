@@ -28,7 +28,7 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
-	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/img/back.jpg" />
+	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/og.jpg" />
 </svelte:head>
 
 <header class="hero boxhero">

@@ -674,3 +674,37 @@ div.plans-md { padding-block: 0; max-width: 40em; }
 .part.walnut .pic { background: #8a6a4f; }
 .part.walnut .pic svg [stroke] { stroke: #f3e8cf; }
 .sleevenote { margin-top: 28px; max-width: 34em; }
+
+/* =====================================================================================================
+   The small things of 28 November 2026.
+   ===================================================================================================== */
+
+/* --- real grain on the lids: turbulence stretched along the board, in place of the ruled stripes */
+.lid { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='340'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.42' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.42  0 0 0 0 0.27  0 0 0 0 0.12  0.9 0 0 0 -0.34'/%3E%3C/filter%3E%3Crect width='600' height='340' filter='url(%23g)'/%3E%3C/svg%3E") center / cover, var(--wood); }
+
+/* --- the card back's four studs, at the corners of the form and the drawing panels */
+.studded { position: relative; --stud: radial-gradient(circle closest-side at 50% 50%, #e9995c 0 22%, #b5542a 55%, #6b2c12 92%, transparent 100%); background-image: var(--stud), var(--stud), var(--stud), var(--stud); background-size: 10px 10px; background-repeat: no-repeat; background-position: 8px 8px, calc(100% - 8px) 8px, 8px calc(100% - 8px), calc(100% - 8px) calc(100% - 8px); }
+form.studded { background-color: var(--paper); }
+.dwgwrap.studded { background-color: var(--paper-lift); }
+
+/* --- a cut deck is set aside, and says so on a paper tag hung from its lid */
+.lidlink { position: relative; }
+.tag, .deckhero.cut[data-set-aside]::after { font-family: var(--text); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); background: var(--paper-hi); padding: 4px 10px 4px 16px; border-radius: 2px 6px 6px 2px; box-shadow: 0 2px 5px rgba(21, 16, 10, 0.3); rotate: 6deg; }
+.tag { position: absolute; right: -6px; top: 10px; }
+.tag::before, .deckhero.cut[data-set-aside]::after { background-image: radial-gradient(circle at 8px 50%, var(--walnut) 0 2px, transparent 2.5px); background-color: var(--paper-hi); }
+.tag::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background-color: transparent; }
+.decks.cut .tag { filter: none; }
+.deckhero { position: relative; }
+.deckhero.cut[data-set-aside]::after { content: attr(data-set-aside); position: absolute; right: max(20px, calc(50% - 540px + 20px)); top: 30px; }
+@media (max-width: 600px) { .decks.cut .tag { font-size: 10px; right: -4px; top: 4px; padding: 3px 7px 3px 13px; } }
+
+/* --- on a phone the bar's second row tucks away on the way down the page. The bar keeps its height in the page
+   (changing it would move the page under the reader's thumb); its lower part is clipped from view instead. */
+@media (max-width: 860px) {
+  nav.site { clip-path: inset(0); transition: clip-path 0.2s ease; }
+  nav.site.tucked { clip-path: inset(0 0 40px 0); }
+  nav.site ul { transition: opacity 0.2s ease; }
+  nav.site.tucked ul { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) { nav.site, nav.site ul { transition: none; } }
+

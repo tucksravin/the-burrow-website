@@ -22,7 +22,7 @@
 </script>
 
 <article class="deck" id={deck.slug} bind:this={article}>
-	<a class="lidlink" href="/decks/{deck.slug}" tabindex="-1" aria-hidden="true"><Lid {deck} /></a>
+	<a class="lidlink" href="/decks/{deck.slug}" tabindex="-1" aria-hidden="true"><Lid {deck} />{#if deck.cut}<span class="tag">set aside</span>{/if}</a>
 	<div class="deck-text">
 		<h3><a href="/decks/{deck.slug}">{deck.name}</a></h3>
 		<p class="tagline">{deck.tagline}</p>

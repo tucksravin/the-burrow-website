@@ -42,7 +42,7 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
-	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/img/back.jpg" />
+	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/og.jpg" />
 </svelte:head>
 
 <header class="hero">
@@ -289,7 +289,7 @@
 				sideboard, so a deck can be played a little sharper once its owner knows the ropes.
 			</p>
 			</details>
-			<p class="listlink"><a class="btn dark" href="/data">Every game, with charts</a></p>
+			<p class="listlink"><a class="btn dark" href="/data">All the data, with charts</a></p>
 		</div>
 	</section>
 

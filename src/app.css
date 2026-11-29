@@ -617,3 +617,52 @@ details.more > p:first-of-type { margin-top: 8px; }
 .cmdr-picked { grid-template-columns: 96px minmax(0, 1fr); }
 .cmdr-picked img { border-radius: 4.75% / 3.5%; box-shadow: 0 4px 10px rgba(42, 18, 6, 0.25); }
 ::placeholder { color: var(--ink-soft); opacity: 0.8; font-style: italic; }
+
+/* --- the games: standard error beside each rate, and p against an even table */
+.wrow { grid-template-columns: minmax(150px, 230px) minmax(0, 1fr) 62px 84px; }
+.wrow .val small { display: block; font-size: 12.5px; color: var(--ink-soft); }
+.wrow .pval { font-size: 14px; font-variant-numeric: tabular-nums; color: var(--ink-soft); text-align: right; white-space: nowrap; }
+.wrow .pval.far { color: var(--ink); font-weight: 600; }
+.wrow .colhead { font-size: 11.5px; line-height: 1.2; color: var(--ink-soft); text-align: right; align-self: end; }
+.statnote { margin-top: 36px; }
+.statnote h3 { margin-bottom: 10px; }
+@media (max-width: 600px) {
+  .wrow { grid-template-columns: minmax(0, 104px) minmax(0, 1fr) 44px 62px; gap: 0 8px; }
+  .wrow .pval { font-size: 12px; }
+  .wrow .colhead { font-size: 10.5px; }
+}
+
+/* --- the full plans */
+.crumb { font-size: 15px; margin: 0 0 18px 0; color: var(--on-night-soft); }
+.crumb a { color: var(--gilt-pale); }
+.planlink { margin: 0 0 22px 0; }
+.mat { margin: 34px 0 14px 0; }
+.partgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+.part { margin: 0; border: 1px solid rgba(92, 63, 44, 0.3); border-radius: 8px; overflow: hidden; background: var(--paper-lift); display: flex; flex-direction: column; }
+.part .pic { height: 170px; display: grid; place-items: center; padding: 14px; background: var(--wood); }
+.part.dark .pic { background: #cbb08a; }
+.part.clear .pic { background: #e9eee9; }
+.part .pic svg { display: block; max-height: 100%; height: auto; overflow: visible; }
+.part .pic svg [stroke] { stroke: #3a2416; stroke-width: 1.1px; vector-effect: non-scaling-stroke; }
+.part .pic svg [fill="#000000"] { fill: var(--ember); }
+.part figcaption { margin: 0; padding: 10px 12px 12px 12px; font-style: normal; display: grid; gap: 2px; border-top: 1px solid rgba(92, 63, 44, 0.3); }
+.part figcaption b { font-family: var(--display); font-weight: 400; font-size: 18px; line-height: 1.2; color: var(--ink); font-variation-settings: "SOFT" 100, "WONK" 1; }
+.part figcaption b::first-letter { text-transform: uppercase; }
+.part figcaption span { font-size: 14px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.part .get { display: flex; gap: 14px; margin-top: 4px; }
+.part .get a { font-weight: 600; font-size: 14px; }
+.jump { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px 12px; }
+.jump a { display: inline-block; padding: 7px 14px; border: 1.5px solid var(--walnut); border-radius: 999px; text-decoration: none; color: var(--walnut); font-weight: 600; font-size: 16px; }
+.jump a:hover { background: rgba(92, 63, 44, 0.1); }
+.plans-md { padding-block: 36px; }
+section.plans-md { border-top: 1px solid rgba(92, 63, 44, 0.2); scroll-margin-top: 60px; }
+div.plans-md { padding-block: 0; max-width: 40em; }
+.plans-md > p, .plans-md > ul, .plans-md > ol { max-width: 40em; }
+.plans-md ol, .plans-md ul { padding-left: 24px; }
+.plans-md li { margin-bottom: 10px; }
+.plans-md li > ul, .plans-md li > ol { margin-top: 8px; }
+.plans-md code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.86em; background: rgba(92, 63, 44, 0.1); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+.plans-md table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 16px; margin: 18px 0; max-width: 100%; }
+.plans-md th { text-align: left; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ember); padding: 0 18px 8px 0; white-space: nowrap; }
+.plans-md td { padding: 8px 18px 8px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); vertical-align: top; min-width: 7em; }
+.plans-md ol > li::marker { font-family: var(--display); color: var(--ember); }

@@ -35,7 +35,7 @@
 				inside, and the deck’s animal on the lid.
 			</p>
 			<p class="status">
-				One test box is drawn and ready to order. None has been cut, so every size and fit here is still on paper.
+				Two test boxes are drawn and ready to order. None has been cut, so every size and fit here is still on paper.
 			</p>
 		</div>
 		<Lid deck={deck('squirrels')} />
@@ -46,6 +46,7 @@
 	<section class="wrap" id="idea">
 		<p class="eyebrow">What it is</p>
 		<h2>Three layers, three bays, no hinges</h2>
+		<p class="listlink planlink"><a class="btn dark" href="/box/plans">The full plans: every part, and how to build it</a></p>
 		<div class="prose">
 			<p>
 				Every wall is three sheets thick: a pale liner, a pale middle layer and a dark shell. The pale layers stop at
@@ -111,9 +112,9 @@
 						lets a thumb push the card back up.
 					</li>
 					<li>
-						<b>The lid.</b> A flat slab of three pale layers, engraved, that stands a little proud of the rim. Two
-						magnets along its back edge meet magnets in the top of the back wall, so it seats one way round and
-						snaps home.
+						<b>The lid.</b> A flat slab of three pale layers, engraved on both faces. It drops in at the back and slides
+						forward a few millimetres to lock under four small hooks in the rim, so it stays on with the box any way
+						up. Magnets hidden inside it settle it in place, and turned over it seats with its other face up.
 					</li>
 					<li>
 						<b>The colours.</b> Five small windows in a ring near the front of the lid. Inside the lid each has a
@@ -135,6 +136,10 @@
 					<li>
 						<b>The finger dips.</b> The inner layers dip along the middle of each long side, under the lid, so fingers
 						can get round a handful of cards.
+					</li>
+					<li>
+						<b>Boxes that join.</b> Small magnets in the sides, front and back pull boxes facing the same way together,
+						so a set stands as a block with every lid showing.
 					</li>
 				</ul>
 			</div>

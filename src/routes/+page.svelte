@@ -243,14 +243,14 @@
 						<b>Three bays inside.</b> One for the deck, one for its sideboard and tokens, and a small one for dice, with
 						a sloped floor so they roll to your fingers.
 					</li>
-					<li><b>Magnets, no hinges.</b> The lid lifts off and snaps back.</li>
+					<li><b>No hinges.</b> The lid drops in, slides forward to lock, and magnets settle it.</li>
 					<li>
 						<b>A stump to hold them, one day.</b> The plan is a real tree stump, stained and sealed, with a gap cut
 						for each box.
 					</li>
 				</ul>
 				<p class="status dark">
-					One test box is drawn and ready to order. None has been cut, so every fit is still on paper.
+					Two test boxes are drawn and ready to order. None has been cut, so every fit is still on paper.
 				</p>
 				<p class="listlink"><a class="btn dark" href="/box">See the plan of the box</a></p>
 			</div>

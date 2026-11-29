@@ -7,6 +7,11 @@ Writes src/lib/data/box/{section,front,plan}.svg from the functions that draw th
 src/lib/data/box/facts.json with the sizes that script works out. It only imports deckbox.py and calls those
 functions; it writes nothing in the workspace. Needs what deckbox.py needs (see the bench project's README).
 Also copies the logo, the S1 stump (tools/commander-print/backs/stumps/S1.svg), to src/lib/assets/stump.svg.
+
+And the full plans, for /box/plans: the order pack the bench makes (order/test-boxes/). Its instructions go to
+src/lib/data/box/ORDER.md, and a list of its parts, read from the tables in those instructions, to parts.json.
+Every part file goes to static/box/parts/ (the SVG to cut from and the DXF), with the whole pack as
+static/box/test-boxes.zip and the concept sheet as static/box/deck-box-standard.pdf, so each can be fetched.
 """
 import contextlib, io, json, os, shutil, sys
 
@@ -50,4 +55,29 @@ facts = dict(outside=[B.OUT_W, B.OUT_D, round(B.OUT_H if hasattr(B, "OUT_H") els
              slot=[B.SLOT_W, B.SLOT_D, B.SLOT_H], slot_magnet=[B.MAG_D, B.MAG_T])
 json.dump(facts, open(os.path.join(OUT, "facts.json"), "w"), indent=1)
 shutil.copy(os.path.join(WS, "tools", "commander-print", "backs", "stumps", "S1.svg"), os.path.join(HERE, "src", "lib", "assets", "stump.svg"))
+
+# ---- the full plans
+BENCH = os.path.join(WS, "the-bench", "projects", "commander-deck-carousel")
+PACK = os.path.join(BENCH, "order", "test-boxes")
+STATIC = os.path.join(HERE, "static", "box")
+shutil.rmtree(os.path.join(STATIC, "parts"), ignore_errors=True)
+shutil.copytree(os.path.join(PACK, "parts"), os.path.join(STATIC, "parts"))
+shutil.copy(os.path.join(BENCH, "order", "test-boxes.zip"), os.path.join(STATIC, "test-boxes.zip"))
+shutil.copy(os.path.join(BENCH, "deck-box-standard.pdf"), os.path.join(STATIC, "deck-box-standard.pdf"))
+order = open(os.path.join(PACK, "ORDER.md"), encoding="utf-8").read()
+open(os.path.join(OUT, "ORDER.md"), "w", encoding="utf-8").write(order)
+parts = []; material = None
+for line in order.splitlines():
+    if line.startswith("### "): material = line[4:].strip()
+    if line.startswith("## ") and not line.startswith("## The files"): material = None if parts else material
+    m = re.match(r"\| `parts/(\w+)/([\w-]+)` \| (.*?) \| (.*?) \| (.*?) \|", line)
+    if m and material:
+        folder, stem, count, size, engraved = m.groups()
+        svg = open(os.path.join(PACK, "parts", folder, stem + ".svg"), encoding="utf-8").read()
+        parts.append(dict(folder=folder, stem=stem, material=material, count=count.strip(), size=size.strip(),
+                          engraved=engraved.strip() == "yes", name=re.sub(r"^\d+-", "", stem).replace("-", " "),
+                          viewBox=re.search(r'viewBox="([^"]+)"', svg).group(1),
+                          body=re.sub(r"^.*?<svg[^>]*>|</svg>\s*$", "", svg, flags=re.S).strip()))
+json.dump(parts, open(os.path.join(OUT, "parts.json"), "w", encoding="utf-8"), ensure_ascii=False)
 print(facts)
+print(len(parts), "parts;", sum(len(f) for _, _, f in os.walk(os.path.join(STATIC, "parts"))), "part files")

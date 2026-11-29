@@ -31,14 +31,63 @@ export const resultsFor = (key) =>
 
 export const pct = (x) => `${Math.round(x * 100)}%`;
 
+// --- statistics. Each game has one winner among four lists, so a list's wins in n games are read as a binomial count.
+
+const lgamma = (() => {
+	const c = [76.18009172947146, -86.50532032941677, 24.01409824083091, -1.231739572450155, 0.001208650973866179, -0.000005395239384953];
+	return (x) => {
+		let y = x;
+		let t = x + 5.5;
+		t -= (x + 0.5) * Math.log(t);
+		let ser = 1.000000000190015;
+		for (const cj of c) ser += cj / ++y;
+		return -t + Math.log((2.5066282746310005 * ser) / x);
+	};
+})();
+const logPmf = (k, n, p) => lgamma(n + 1) - lgamma(k + 1) - lgamma(n - k + 1) + k * Math.log(p) + (n - k) * Math.log(1 - p);
+
+/** The standard error of a win rate, as a fraction: sqrt(p(1-p)/n). */
+export const se = (row) => Math.sqrt((row.rate * (1 - row.rate)) / row.games);
+
 /**
- * One list beside the list it was made from, in the same run: the change in win rate in points, and the range that
- * change is good to (95%, the two rates taken as independent). The sim's own lift report reads the runs the same way.
+ * The p-value of a list's wins against an even table: the chance that a truly even deck (25%) would land at least
+ * this far from 25% in this many games. Exact binomial, two-sided: every outcome no likelier than the one seen.
+ */
+export function pEven(row) {
+	const seen = logPmf(row.wins, row.games, EVEN);
+	let p = 0;
+	for (let k = 0; k <= row.games; k++) {
+		const l = logPmf(k, row.games, EVEN);
+		if (l <= seen + 1e-9) p += Math.exp(l);
+	}
+	return Math.min(1, p);
+}
+
+// the normal curve's two tails beyond z
+function twoTail(z) {
+	const x = Math.abs(z) / Math.SQRT2;
+	const t = 1 / (1 + 0.3275911 * x);
+	const erf = 1 - ((((1.061405429 * t - 1.453152027) * t + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x);
+	return 1 - erf;
+}
+
+/** A p-value as people write it. */
+export const pText = (p) => (p < 0.001 ? 'p < 0.001' : `p = ${p < 0.01 ? p.toFixed(3) : p.toFixed(2)}`);
+/** A fraction as points, to one decimal: 0.021 is "2.1". */
+export const points = (x) => (x * 100).toFixed(1);
+
+/**
+ * One list beside the list it was made from, in the same run: the change in win rate in points, its standard error,
+ * the range it is good to (95%), and the p-value of a two-proportion z-test that the two rates are the same.
+ * The sim's own lift report reads the runs the same way.
  */
 export function change(row, base) {
 	const d = row.rate - base.rate;
-	const se = Math.sqrt((row.rate * (1 - row.rate)) / row.games + (base.rate * (1 - base.rate)) / base.games);
-	const lo = Math.round((d - 1.96 * se) * 100);
-	const hi = Math.round((d + 1.96 * se) * 100);
-	return { points: Math.round(d * 100), lo, hi, verdict: lo > 0 ? 'It helped.' : hi < 0 ? 'It made things worse.' : 'Not shown either way.' };
+	const s = Math.sqrt((row.rate * (1 - row.rate)) / row.games + (base.rate * (1 - base.rate)) / base.games);
+	const pooled = (row.wins + base.wins) / (row.games + base.games);
+	const sp = Math.sqrt(pooled * (1 - pooled) * (1 / row.games + 1 / base.games));
+	const p = sp ? twoTail(d / sp) : 1;
+	const lo = Math.round((d - 1.96 * s) * 100);
+	const hi = Math.round((d + 1.96 * s) * 100);
+	return { points: Math.round(d * 100), se: s, p, lo, hi, verdict: lo > 0 ? 'It helped.' : hi < 0 ? 'It made things worse.' : 'Not shown either way.' };
 }

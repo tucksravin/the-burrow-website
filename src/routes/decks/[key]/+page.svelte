@@ -1,6 +1,6 @@
 <script>
 	import { allDecks, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
-	import { inSleeve, label, pct, resultsFor, runs } from '#lib/data/sim.js';
+	import { inSleeve, label, pct, pEven, points, pText, resultsFor, runs, se } from '#lib/data/sim.js';
 	import Rule from '#lib/components/Rule.svelte';
 	import DeckList from '#lib/components/DeckList.svelte';
 	import HowToCard from '#lib/components/HowToCard.svelte';
@@ -116,7 +116,7 @@
 							{#each rows as row}
 								<li class:prints={inSleeve(row)}>
 									<b>{pct(row.rate)}</b>
-									<span>{label(row).variant}{inSleeve(row) ? ', the one in the sleeve' : ''}<br />good to {pct(row.lo)}–{pct(row.hi)}</span>
+									<span>{label(row).variant}{inSleeve(row) ? ', the one in the sleeve' : ''}<br />± {points(se(row))}, good to {pct(row.lo)}–{pct(row.hi)}<br />{pText(pEven(row))} against even</span>
 								</li>
 							{/each}
 							<li><b>25%</b><span>an even table of four</span></li>

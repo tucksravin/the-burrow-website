@@ -1,7 +1,7 @@
 <script>
 	// Win rates of one run, one row a list: a dot at the rate, a line across the range the truth plausibly lies in,
 	// and a rule at 25%, which is an even table of four. Sorted as the run sorted them, best first.
-	import { EVEN, inSleeve, label, pct, standing } from '#lib/data/sim.js';
+	import { EVEN, inSleeve, label, pct, pEven, points, pText, se, standing } from '#lib/data/sim.js';
 
 	let { rows, max = 0.5 } = $props();
 	let tip = $state(null);
@@ -16,7 +16,8 @@
 			{#each ticks as t}<i class="tick" style="left: {x(t)}">{pct(t)}</i>{/each}
 			<i class="tick even" style="left: {x(EVEN)}">even</i>
 		</span>
-		<span></span>
+		<span class="colhead">rate ± std. error</span>
+		<span class="colhead">against even</span>
 	</div>
 	{#each rows as row (row.list)}
 		{@const l = label(row)}
@@ -42,11 +43,13 @@
 				<i class="range" style="left: {x(row.lo)}; width: calc({x(row.hi)} - {x(row.lo)})"></i>
 				<i class="dot" style="left: {x(row.rate)}"></i>
 			</span>
-			<span class="val">{pct(row.rate)}</span>
+			<span class="val">{pct(row.rate)}<small>± {points(se(row))}</small></span>
+			<span class="pval" class:far={pEven(row) < 0.05}>{pText(pEven(row))}</span>
 			{#if tip === row.list}
 				<span class="tip" role="status">
 					<b>{l.name}, {l.variant}</b>
-					{row.wins} wins in {row.games} games: {pct(row.rate)}, good to {pct(row.lo)}–{pct(row.hi)}. First out in
+					{row.wins} wins in {row.games} games: {pct(row.rate)} ± {points(se(row))} (standard error), good to
+					{pct(row.lo)}–{pct(row.hi)}. Against an even 25%, {pText(pEven(row))}. First out in
 					{pct(row.first_out)} of games; average finish {row.place.toFixed(2)} of 4; commander cast in {pct(row.commander)}.
 				</span>
 			{/if}

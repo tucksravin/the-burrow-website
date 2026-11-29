@@ -1,5 +1,5 @@
 <script>
-	import { change, runs, label, inSleeve, pct, standing } from '#lib/data/sim.js';
+	import { change, runs, label, inSleeve, pct, pEven, points, pText, se, standing } from '#lib/data/sim.js';
 	import OrbRow from '#lib/components/OrbRow.svelte';
 	import WinChart from '#lib/components/WinChart.svelte';
 
@@ -51,6 +51,24 @@
 			<li><h3>The line is the honest part</h3><p>Each dot is what happened. The line through it is the range the true rate plausibly lies in. Where two lines overlap, the games cannot tell those lists apart.</p></li>
 			<li><h3>A list, not a deck</h3><p>Most decks were played in more than one version: all its animal, and a stronger list built from its sideboard. Each has its own row.</p></li>
 		</ul>
+		<div class="prose statnote">
+			<h3>The two numbers beside each rate</h3>
+			<p>
+				<b>± standard error</b> is how far a rate would typically wobble if the same games were played again: the
+				square root of p(1 − p)/n, in points. The line on the chart is about two of these either side.
+			</p>
+			<p>
+				<b>p against even</b> is the chance that a truly even deck, one that wins a quarter of the time, would land at
+				least this far from 25% in this many games (an exact binomial test, both directions). Small means the list is
+				probably not even. For a stronger list beside the one it came from, p is the chance of a gap this wide if the
+				two were really the same (a two-proportion z-test).
+			</p>
+			<p class="aside">
+				Two cautions. Sixteen lists are tested in each run, so one p below 0.05 is expected by luck alone; take 0.003
+				as the bar if you want to be strict. And the lists share games, four to a table, with several versions of one
+				deck in a run, so the rates are not independent and every range here is a little too narrow.
+			</p>
+		</div>
 	</section>
 
 	{#each runs as run, i (run.name)}
@@ -71,7 +89,7 @@
 						<li>
 							<b>{l.name}</b> <span class="q">{l.variant}, against {label(b).variant === l.variant ? 'the same' : label(b).variant}</span>
 							<span class="what">
-								{pct(b.rate)} to {pct(r.rate)}: {sign(c.points)} points, good to {sign(c.lo)} to {sign(c.hi)}. {c.verdict}
+								{pct(b.rate)} to {pct(r.rate)}: {sign(c.points)} points ± {points(c.se)} (standard error), good to {sign(c.lo)} to {sign(c.hi)}, {pText(c.p)}. {c.verdict}
 							</span>
 						</li>
 					{/each}
@@ -83,14 +101,14 @@
 				<div class="scroll">
 					<table class="simtable">
 						<thead>
-							<tr><th scope="col">List</th><th scope="col">Games</th><th scope="col">Wins</th><th scope="col">Win rate</th><th scope="col">Good to</th><th scope="col">First out</th><th scope="col">Average finish</th><th scope="col">Commander cast</th></tr>
+							<tr><th scope="col">List</th><th scope="col">Games</th><th scope="col">Wins</th><th scope="col">Win rate</th><th scope="col">Std. error</th><th scope="col">Good to</th><th scope="col">p against even</th><th scope="col">First out</th><th scope="col">Average finish</th><th scope="col">Commander cast</th></tr>
 						</thead>
 						<tbody>
 							{#each run.rows as row}
 								{@const l = label(row)}
 								<tr>
 									<th scope="row">{l.name}<small>{l.variant}{inSleeve(row) ? ' · in the sleeve' : standing(row) === 'cut' ? ' · cut' : ''}</small></th>
-									<td>{row.games}</td><td>{row.wins}</td><td>{pct(row.rate)}</td><td>{pct(row.lo)}–{pct(row.hi)}</td><td>{pct(row.first_out)}</td><td>{row.place.toFixed(2)}</td><td>{pct(row.commander)}</td>
+									<td>{row.games}</td><td>{row.wins}</td><td>{pct(row.rate)}</td><td>± {points(se(row))}</td><td>{pct(row.lo)}–{pct(row.hi)}</td><td>{pText(pEven(row)).replace('p ', '').replace('= ', '')}</td><td>{pct(row.first_out)}</td><td>{row.place.toFixed(2)}</td><td>{pct(row.commander)}</td>
 								</tr>
 							{/each}
 						</tbody>

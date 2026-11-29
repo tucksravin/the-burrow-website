@@ -2,6 +2,17 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 5:48pm PT: p-values and standard errors; the box's full plans
+
+The operator asked for p-values and "std" on the games, and whether the full plans for the boxes are on the site, to show and to build from. They were not: the box page had three drawings and a description. On the branch `stats-and-plans`, not merged.
+
+- **Statistics.** Each list now shows its standard error beside its rate (± points) and a p-value against an even table, in the chart, the hover reading, the table and on each deck's page. Each stronger list shows the standard error and p-value of its change. I took "std" to be the standard error of the win rate; a win is yes or no, so there is no other spread to give. The p against even is an exact two-sided binomial test, checked against a separate calculation in Python (cats 147 of 537: 0.213; mice 91 of 534: 0.0000128). The page explains both numbers and gives two cautions: sixteen lists are tested in a run, so 0.05 is too easy a bar (0.003 is the strict one), and lists share games, so the ranges are a little narrow.
+- **The full plans**, `/box/plans`, linked from the box page: all 27 part files of the two test boxes drawn at one scale, each with its SVG and DXF; the whole pack as a zip and the concept sheet as a PDF; and the bench's instructions as written: where to order and in what, notes for the order, what to buy, the build steps, and the weak points it knows of. `tools/export_box.py` copies all of it; it writes nothing in the bench.
+- **The box page was out of date.** The bench has moved on since it was copied: the lid now drops in and slides forward to lock under four hooks, boxes join side by side and front to back by magnets, and the test order is a pair (box 02 has a helmet face on its lid). The box page and the front page's boxes section say so now. "Magnets, no hinges; the lid lifts off and snaps back" was no longer true.
+- Checked at 320, 390, 768 and 1280 wide: the plans, the games, the box, a deck page and the front page, no sideways scroll, no errors; the zip, PDF, a DXF and an SVG all download. `npm run check` and `npm run build` clean.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026: the mice's three swords
 
 The Commander decks session wrote that the print picks had changed. The site's pictures are its own picks, so that changed nothing here; but running the exports to check showed the mice's sideboard had gained three cards in the print path: Sword of Body and Mind, Sword of Light and Shadow, Sword of War and Peace (29 in the sideboard, was 26). Copied, with a picture picked for each. On the branch `mice-refresh`, not merged. The simulation export was run too and had nothing new.

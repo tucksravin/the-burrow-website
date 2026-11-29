@@ -12,7 +12,7 @@
 		</p>
 		<p class="fine">
 			A fan project for a home table. Magic: The Gathering, its card names and its rules belong to Wizards of the
-			Coast, and this site is not affiliated with them. An Incidental Fox production.
+			Coast, and this site is not affiliated with them. An <a href="https://www.tuckerlemos.com/">Incidental Fox Productions</a> project.
 		</p>
 	</div>
 </footer>

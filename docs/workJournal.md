@@ -2,6 +2,10 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 7:39pm PT: the footer links to Incidental Fox Productions
+
+The operator asked for an Incidental Fox Productions link to his website. The footer's last line now reads "An Incidental Fox Productions project", linked to `https://www.tuckerlemos.com/`, in pale gilt like the rest of the foot. On the branch `fox-link`. `npm run check` and `npm run build` pass.
+
 ## 28 November 2026, 6:56pm PT: the small things, and a deep review
 
 The operator asked for every small thing left over and a deep review of the whole site. On the branch `polish-and-review`, not merged. Five reviewers read the site (copy, facts against the workspace, code, performance and security, functional testing); what they found is fixed here unless listed at the foot.

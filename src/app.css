@@ -345,3 +345,8 @@ nav.site .say { white-space: nowrap; flex: none; }
 .numbers.results li.prints { border-top-color: var(--ember); }
 .numbers.results li.prints b { color: var(--ember); }
 #first-game .facts { padding-left: 20px; }
+
+/* a tagline stays on one line: it is sized from the width of its column, so the longest one just fits */
+.deck-text, .deckhero .hero-text { container-type: inline-size; }
+.tagline { white-space: nowrap; font-size: clamp(12px, 7.3cqi, 19px); }
+.deckhero .tagline { font-size: clamp(14px, 7.3cqi, 30px); }

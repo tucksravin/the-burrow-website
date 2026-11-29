@@ -2,6 +2,19 @@
 
 Newest first. Times in PT.
 
+## 28 November 2026, 4:24pm PT: the most thematic art for each card
+
+The operator: "can you find the most thematic art version for each card? there's a lot of avatar in your default options". On the branch `themed-art`, not merged.
+
+- The pictures had been Scryfall's default printing of each card, which is usually the newest. Measured against every printing of the 988 cards on the site: 256 of 1,208 pictures were crossover printings, 138 of them Star Trek Commander. (He said Avatar; only 11 were Avatar. The crossovers as a whole were the trouble.)
+- `tools/fetch_printings.py` fetches every paper printing of each card from Scryfall (one request a card, under ten a second) into a cache that is not committed. `tools/pick_printings.py` picks one per deck and card: the deck's own world, then Bloomburrow, then Eldraine and Lorwyn, then the newest plain-frame printing from Magic's own worlds, and a crossover only when the card has no other. It is the print path's rule with the storybook step and the crossover penalty added. A crossover is told by Scryfall's triangle stamp or its `universesbeyond` promo type, plus Secret Lair drops.
+- After: 48 of 1,237 pictures are crossover printings, every one a card that exists in no other printing (Bosco, the Hobbit bears, Momo and so on). Every card now has a picture; before, one to eight a deck had none.
+- The rule ranks sets, it does not look at the art. Nobody has looked at 1,237 pictures; I looked at the bears' first rows.
+- The pictures are now the site's own picks and can differ from the printing in the sleeve. The note under each list says so.
+- Checked: `npm run check` and `npm run build` clean; 25 picture addresses sampled all answer; the bears in pictures view show no broken picture.
+
+Usage: n/a (the session reported no rate-limit status, cost or tokens).
+
 ## 28 November 2026, 4:15pm PT: made true to what prints, after the plan review
 
 A correction first: the times on the four entries below this one ("about 4:25pm" to "about 5:10pm") and on the deck pages entry ("about 4:00pm") were my guesses and ran ahead of the clock. This entry's time is read from the clock. The commit times in git are right for all of them.

@@ -126,7 +126,7 @@
 			{#if CARD_PICTURES}Point at a name, or tap it, to see the card, or switch the whole list to pictures.{/if}
 		</p>
 		<DeckList {deck} list={data.list} pictures={CARD_PICTURES} />
-		{#if CARD_PICTURES}<p class="picnote">Card pictures are served by Scryfall and belong to Wizards of the Coast.</p>{/if}
+		{#if CARD_PICTURES}<p class="picnote">Card pictures are served by Scryfall and belong to Wizards of the Coast. Each shows the printing whose art best suits the deck, which is not always the printing in the sleeve.</p>{/if}
 	</section>
 
 	<nav class="wrap turn" aria-label="Other decks">

@@ -7,8 +7,9 @@ so the site and the printer's order cannot disagree: the sleeve of a hundred, th
 (tools/commander-print/tokens.json). For the four cut decks it is the full-theme list and sideboard they had when
 they were cut (tools/commander-sim/page/work/decks/final_page.json); their tokens were never counted.
 
-Card types come from decks/scry.json and picture addresses from hover/urls.json (Scryfall's own image addresses),
-both in tools/commander-sim/page/work/. Nothing is fetched from the network.
+Card types come from decks/scry.json in tools/commander-sim/page/work/. Each picture is the printing that
+tools/pick_printings.py chose for the deck (src/lib/data/printings.json), as an address on Scryfall's image server;
+a card with no pick falls back to hover/urls.json beside scry.json. Nothing is fetched from the network.
 """
 import json, os, sys
 
@@ -30,14 +31,19 @@ URLS = json.load(open(os.path.join(WORK, "hover", "urls.json"), encoding="utf-8"
 PAGE = json.load(open(os.path.join(WORK, "decks", "final_page.json"), encoding="utf-8"))["decks"]
 TOKENS = json.load(open(os.path.join(PRINT, "tokens.json"), encoding="utf-8"))
 POOLS = fetch.pools()
+_picks = os.path.join(os.path.dirname(OUT), "printings.json")
+PICKS = json.load(open(_picks, encoding="utf-8")) if os.path.exists(_picks) else {}
+DECK = None   # the deck being written, so card() can find its pick
 front = lambda n: n.split(" // ")[0]
 
 
 def card(name, q=1):
     c = {"name": name}
     if q > 1: c["q"] = q
+    pick = PICKS.get(DECK, {}).get(name)
     url = URLS.get(name) or URLS.get(front(name))
-    if url: c["img"] = url.split("?")[0]
+    if pick: c["img"] = "https://cards.scryfall.io/normal/front/%s/%s/%s.jpg" % (pick["id"][0], pick["id"][1], pick["id"])
+    elif url: c["img"] = url.split("?")[0]
     return c
 
 
@@ -73,6 +79,7 @@ def deck(key):
 
 os.makedirs(OUT, exist_ok=True)
 for key in fetch.DECKS + CUT:
+    DECK = key
     d = deck(key)
     json.dump(d, open(os.path.join(OUT, key + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     cards = d["commanders"] + [c for g in d["groups"] for c in g["cards"]] + d["sideboard"]

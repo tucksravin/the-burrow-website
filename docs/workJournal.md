@@ -2,6 +2,16 @@
 
 Newest first. Times in PT.
 
+## 30 November 2026, 11:29am PT: "led by" a size smaller on the front page's decks
+
+The operator: "for the deck intro, make the led by type a bit smaller so chatterfang doesn't break onto two line". On the branch `led-by-smaller`.
+
+- `.who` on the front page's deck tiles goes from 16px to 15px. "led by Chatterfang, Squirrel General" was the one line that wrapped, from 1100 wide up; measured at eight widths from 360 to 1440, no deck's line wraps now. 15.5px still wrapped.
+- The larger line on each deck's own page (17px, on the dark head) is unchanged.
+- `npm run check` and `npm run build` clean.
+
+Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.
+
 ## 30 November 2026, 10:52am PT: the carousel's controls in the Incidental Fox style
 
 The operator: "then take a pass at the controls to put them in the incidental fox style". On the branch `fox-controls`.

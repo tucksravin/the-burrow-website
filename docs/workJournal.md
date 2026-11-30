@@ -2,6 +2,19 @@
 
 Newest first. Times in PT.
 
+## 30 November 2026, 10:52am PT: the carousel's controls in the Incidental Fox style
+
+The operator: "then take a pass at the controls to put them in the incidental fox style". On the branch `fox-controls`.
+
+- Read `brand/README.md` in `workspace` first. The kit labels with words and has no icon set, sets controls in Fantasque Sans Mono bold on one line, gives pressed things eased square corners (3px), separates with a line and no shadow, and draws focus as a solid 2px ring.
+- So the arrows and dots are gone. Under the reference cards: **Before**, a count in the slug line ("1 to 4 of 6", "6 of 6" on a phone), **Next**. Outlined, 3px corners, no fill; the hover fills with ink as the kit's primary button does; at an end the button fades and keeps the keyboard's place. They sit at the left, as the kit aligns.
+- The colours stay the Burrow's (ink, walnut, paper), not the kit's slate: I took "style" as shape and type. The kit's brass, heather and signal are not used.
+- Fantasque Sans Mono regular and bold are copied in unchanged with the licence (70 KB). It is the face on the Burrow's own cards, so it sits well under them.
+- I read "the controls" as the carousel's. The site's other buttons (the pills, the gallery's round arrows, the Names / Pictures switch) are unchanged.
+- Checked: `npm run check` and `npm run build` clean; at 1280, 768 and 390 wide the font loads, Next walks to the end, the count reads right, no sideways scroll of the page, no errors.
+
+Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.
+
 ## 30 November 2026, 10:43am PT: a design pass; the reference cards step sideways properly
 
 The operator: "do another design pass, the help cards side scroll doesn't look great right now", looking at real screenshots and using work from his other sites where it carries over. On the branch `design-pass`.

@@ -2,6 +2,19 @@
 
 Newest first. Times in PT.
 
+## 30 November 2026, 10:43am PT: a design pass; the reference cards step sideways properly
+
+The operator: "do another design pass, the help cards side scroll doesn't look great right now", looking at real screenshots and using work from his other sites where it carries over. On the branch `design-pass`.
+
+- **What was wrong.** The six reference-card sides on the front page were a bare sideways scroll: at desktop width the fourth card was cut in half under a fade, with no arrow, dot or scrollbar to say how to reach the rest; on a phone the row ran off both edges the same way.
+- **Now a carousel** (`src/lib/components/Carousel.svelte`). Whole cards in view: four at desktop width, three on a tablet, and on a phone one with the edge of the next showing. Under it, a before and a next arrow and a dot for each position, the current one a gilt pill. The arrows dim at the ends and keep the keyboard's place; arrow keys step the row from any of its controls; a tap on a card still opens it large.
+- **What carried over from his other sites** is the shape of their slider: cards-per-view so nothing is cut, arrows that go `aria-disabled` at the ends, pill dots with a full-size hit area, arrow-key stepping, and the carousel and slide roles. The code is new and plain: the row is the browser's own scroll with snapping, so a swipe or trackpad works with no library, and with scripts off it is still a row that scrolls. Nothing of theirs is copied in.
+- **The rest of the pass.** Looked at full-page screenshots of the front page, a deck page (the frogs) and the box page at 1280 and 390 wide. Nothing else changed: the other sideways scrolls (the box drawings, wide tables) are meant, and say so.
+- Checked: `npm run check` and `npm run build` clean. In Chromium at 1280, 768 and 390 wide: 3, 4 and 6 positions, the next arrow walks to the last and dims, no sideways scroll of the page, no errors.
+- Not tested: Safari, a real phone.
+
+Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.
+
 ## 29 November 2026, 1:15pm PT: the cards as they print, and the swaps as a table
 
 From the brief `briefs/Burrow website cards as printed.md` in the `workspace` repo, at the operator's word to the Commander decks session: "can we show the cards as they appeared and keep a table of the swaps on the bottom?" On the branch `cards-as-printed`, merged at his word.

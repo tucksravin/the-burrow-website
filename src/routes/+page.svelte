@@ -1,6 +1,7 @@
 <script>
 	import { decks, cutDecks, deck } from '#lib/data/decks.js';
 	import { runs } from '#lib/data/sim.js';
+	import Carousel from '#lib/components/Carousel.svelte';
 	import Deck from '#lib/components/Deck.svelte';
 	import Lid from '#lib/components/Lid.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
@@ -204,16 +205,17 @@
 				</p>
 			</div>
 		</div>
-<div class="strip" role="group" aria-label="The three reference cards, front and back">
-			{#each reference as [file, alt, caption], i}
+		<Carousel count={reference.length} label="The three reference cards, front and back">
+			{#snippet children(i)}
+				{@const [file, alt, caption] = reference[i]}
 				<figure>
 					<button type="button" class="zoom" onclick={() => openGallery(ours, i + 1)} aria-label="{caption}, shown large">
 						<img src="/img/{file}.webp" width="600" height="840" loading="lazy" {alt} />
 					</button>
 					<figcaption>{caption}</figcaption>
 				</figure>
-			{/each}
-		</div>
+			{/snippet}
+		</Carousel>
 	</section>
 
 	<Rule />

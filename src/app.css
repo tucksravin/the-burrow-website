@@ -89,7 +89,7 @@ details li { margin-bottom: 4px; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .pair a { display: block; }
 .pairnote { font-size: 15px; font-style: italic; color: var(--ink-soft); margin: 8px 0 0 0; }
-.pair img, .strip img, .backfig img { border-radius: 4.6% / 3.3%; box-shadow: 0 8px 18px rgba(42, 18, 6, 0.25); }
+.pair img, .carousel img, .backfig img { border-radius: 4.6% / 3.3%; box-shadow: 0 8px 18px rgba(42, 18, 6, 0.25); }
 
 /* the cards and the boxes */
 .split { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 48px; align-items: center; }
@@ -98,9 +98,26 @@ figure { margin: 0; }
 figcaption, .cap { font-size: 15px; font-style: italic; color: var(--ink-soft); margin-top: 12px; line-height: 1.4; }
 .backfig { max-width: 300px; justify-self: center; }
 /* the cards that scroll sideways run to the screen's edge on a phone, and fade where there is more */
-.strip { display: flex; gap: 20px; overflow-x: auto; padding: 12px 56px 18px 4px; margin-top: 28px; scroll-snap-type: x proximity; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); }
-.strip figure { flex: 0 0 min(250px, 68vw); scroll-snap-align: start; }
-.strip figcaption { font-style: normal; }
+/* a row to step through sideways: --per whole cards in view, arrows and dots under it */
+.carousel { --per: 4; --cgap: 22px; margin-top: 32px; }
+.carousel .track { display: flex; gap: var(--cgap); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 8px 10px 20px 10px; margin-inline: -10px; scroll-padding-inline: 10px; }
+.carousel .track::-webkit-scrollbar { display: none; }
+.carousel .slide { flex: 0 0 calc((100% - (var(--per) - 1) * var(--cgap)) / var(--per)); min-width: 0; scroll-snap-align: start; }
+.carousel figcaption { font-style: normal; }
+.ccontrols { display: flex; justify-content: center; align-items: center; gap: 14px; min-height: 44px; margin-top: 4px; }
+.cbtn { width: 44px; height: 44px; flex: none; display: grid; place-items: center; padding: 0; border-radius: 50%; border: 1.5px solid var(--walnut); background: transparent; color: var(--walnut); cursor: pointer; transition: background 0.15s ease, color 0.15s ease, opacity 0.15s ease; }
+.cbtn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cbtn:hover { background: var(--walnut); color: var(--paper); }
+.cbtn[aria-disabled="true"] { opacity: 0.35; cursor: default; background: transparent; color: var(--walnut); }
+.cdots { display: flex; gap: 2px; }
+.cdot { min-width: 24px; height: 44px; display: grid; place-items: center; padding: 0 4px; border: 0; background: none; cursor: pointer; }
+.cdot span { display: block; width: 10px; height: 10px; border-radius: 999px; background: rgba(92, 63, 44, 0.35); transition: width 0.2s ease, background 0.2s ease; }
+.cdot:hover span { background: rgba(92, 63, 44, 0.6); }
+.cdot[aria-current="true"] { cursor: default; }
+.cdot[aria-current="true"] span { width: 28px; background: var(--gilt); }
+@media (max-width: 860px) { .carousel { --per: 3; --cgap: 16px; } }
+/* on a phone one card, with the edge of the next to say there is more; the row runs to the screen's right edge */
+@media (max-width: 560px) { .carousel { --per: 1.3; } .carousel .track { margin-inline: calc(-1 * var(--gutter-l)) calc(-1 * var(--gutter-r)); padding-inline: var(--gutter-l) var(--gutter-r); scroll-padding-inline: var(--gutter-l) var(--gutter-r); } }
 .facts { padding-left: 20px; margin: 0 0 18px 0; }
 .facts li { margin-bottom: 10px; }
 .biglid { min-width: 0; }
@@ -130,7 +147,7 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
   .split, .split.rev, .thoughts .split { grid-template-columns: 1fr; gap: 28px; }
   .decks { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 }
-@media (prefers-reduced-motion: reduce) { html.ready { scroll-behavior: auto; } .btn { transition: none; } }
+@media (prefers-reduced-motion: reduce) { html.ready { scroll-behavior: auto; } .btn, .cbtn, .cdot span { transition: none; } }
 
 /* links from the front page to each deck's own page */
 .deck h3 a { color: inherit; text-decoration: none; display: inline-block; padding-block: 4px; }
@@ -436,7 +453,6 @@ h3.slug { line-height: 1.55; }
 .preview span { color: var(--on-night-soft); font-style: italic; font-size: 16px; padding: 16px; text-align: center; }
 .preview img { width: 100%; height: 100%; object-fit: cover; }
 
-@media (max-width: 860px) { .strip { margin-inline: calc(-1 * var(--gutter-l)) calc(-1 * var(--gutter-r)); padding-inline: var(--gutter-l) 56px; } }
 
 /* the gallery: it fades in, the page behind does not scroll, the arrows sit either side of the caption */
 html:has(dialog.gallery[open]) { overflow: hidden; }
@@ -660,12 +676,12 @@ form.studded { background-color: var(--paper); }
 
 /* on paper: ink on white, nothing that only works on a screen, and every fold open */
 @media print {
-  nav.site, .thoughts, .gallery, .preview, .viewrow, .copyrow, .actions, .turn, .parade { display: none; }
+  nav.site, .thoughts, .gallery, .preview, .viewrow, .copyrow, .actions, .turn, .parade, .ccontrols { display: none; }
   .hero, .deckhero, .deckhero.cut, footer { background: none; color: var(--ink); }
   .hero h1, .hero .eyebrow, .lead, .status, .crumb, .crumb a, .deckhero .who, .deckhero .colours, .deckhero .tagline, footer .sign, footer .credit { color: var(--ink); text-shadow: none; }
   body { background: #fff; font-size: 12pt; }
   section.wrap { padding-block: 24px; }
   details::details-content { content-visibility: visible; display: block; }
   .deck, .grp, figure, .part { break-inside: avoid; }
-  .strip { overflow: visible; flex-wrap: wrap; -webkit-mask-image: none; mask-image: none; }
+  .carousel .track { overflow: visible; flex-wrap: wrap; }
 }

@@ -2,6 +2,16 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 3:55pm PT: a tagline for each second commander
+
+The operator: "there need to be different taglines for the different commanders also". On the branch `commander-taglines`: `SECOND_TAGLINE` in `decks.js`, sixteen first drafts written from each second commander's plan, and the hero shows the leading commander's. The build stops if a printed deck has none. The first commanders' taglines are unchanged.
+
+Checked: `npm run check` and `npm run build`; in Chromium, all sixteen pages' taglines flip with the switch and back, with no script errors.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 1 December 2026, 3:40pm PT: the deck page in a new order, and the numbers per commander
 
 The operator: "numbers should go last on the deck pages", "the how to card also", "plan > deck > numbers > how to card. and the numbers should be per commander after tonights run".

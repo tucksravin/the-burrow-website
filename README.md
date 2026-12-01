@@ -112,7 +112,7 @@ Each of the sixteen can be led by a second commander with a small package of swa
 
 A bar under the site's own (`.cmdbar`) carries the commander's name and the switch, two buttons with `aria-pressed`. It is sticky: it stays just under the site's bar at any scroll position, its height measured by the page, and on a phone it rises with the site's bar when that tucks its second row away (`--tuck` in `src/app.css`). Jumps to a place on the page stop below both bars. Switching flips the whole page:
 
-- the hero's "led by" line;
+- the hero's tagline (`SECOND_TAGLINE` in `decks.js`, one for each deck with a second commander) and its "led by" line;
 - "How it plays": the plan, each turn, cards to look for, remember and words. For the eight that is the second commander's own plan, `second.json`. A later add has no full plan for its second: it shows `plan` from `alternates.json` (or `side/<deck>/alternate.json`) and keeps the first commander's other parts, labelled as the first's;
 - the full list: with the second chosen, the package is shown as "Takes out" and "Puts in" above the list, the cards new to the hundred are marked "in" in the list and in pictures, and the sideboard is the box's cards beside that hundred (the cards taken out go in, the cards put in come out). A basic land whose count the package changes is in the lists, but not marked;
 - the numbers against the computer: only the lists that commander led. A list led by the second carries `trades.second` in `sim.json`; every other list is the first's. A commander with no games yet says so.

@@ -111,7 +111,7 @@
 			<div class="hero-text">
 				<p class="eyebrow">{deck.cut ? 'Cut from the set' : deck.later ? 'A later add' : 'One of the eight'}</p>
 				<h1>{deck.name}</h1>
-				<p class="tagline">{deck.tagline}</p>
+				<p class="tagline">{leading && deck.secondTagline ? deck.secondTagline : deck.tagline}</p>
 				<p class="who">led by {leader}{#if second}, or by {curly(leading ? firstName : secondName)}{/if}</p>
 				<p class="meta">
 					<span class="orbs" role="img" aria-label={colours}>

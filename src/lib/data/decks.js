@@ -123,6 +123,28 @@ const TAGLINE = {
 	diggers: 'Always digging for more.'
 };
 
+// The second commander's few words, shown under the deck's name while the second leads its page (the operator, 1 December
+// 2026: "there need to be different taglines for the different commanders also"). First drafts written for the site from
+// each commander's plan, for him to approve. Every deck with a second commander has one.
+const SECOND_TAGLINE = {
+	bello: 'More raccoons, more mana.',
+	fox: 'Nothing gets through the fur.',
+	frogs: 'Bigger spells, bigger frog.',
+	mice: 'Strength in numbers.',
+	otters: 'Twice the splash.',
+	squirrels: 'One becomes two.',
+	lizards: 'What’s yours is ours.',
+	turtles: 'Put down roots.',
+	bears: 'Bigger bears, sooner.',
+	cats: 'Every pounce leaves its mark.',
+	wolves: 'A friend in every fight.',
+	rabbits: 'Twice as big every hop.',
+	diggers: 'Go on, block him.',
+	bats: 'Every loss is their loss.',
+	birds: 'Wings up, every turn.',
+	rats: 'Lose one, gain a swarm.'
+};
+
 // The heading over the cut deck's reasons. A draft written for the site, in the taglines' voice.
 const WHY_TITLE = {
 	circus: 'Not an animal in the ring'
@@ -160,6 +182,7 @@ function build([key, name, colours, line, why], cut, later = false) {
 		slug: SLUG[key] ?? key,
 		name,
 		tagline: TAGLINE[key],
+		secondTagline: SECOND_TAGLINE[key] ?? null,
 		whyTitle: WHY_TITLE[key] ?? null,
 		line,
 		cut,
@@ -191,6 +214,7 @@ export const printedDecks = [...decks, ...laterDecks].filter((d) => d.printed);
 export const everyDeck = [...decks, ...laterDecks, ...cutDecks];
 
 if (everyDeck.length !== Object.keys(howto).length) throw new Error("the site's decks must be the decks in howto.json");
+for (const d of printedDecks) if (!d.secondTagline) throw new Error(`no second commander's tagline for ${d.key}`);
 for (const key of Object.keys(secondPlans).filter((k) => !k.startsWith('_')))
 	if (!everyDeck.some((d) => d.key === key)) throw new Error(`second.json has a plan for ${key}, which the site does not show`);
 

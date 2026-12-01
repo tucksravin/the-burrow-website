@@ -6718,11 +6718,6 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
-"Bolas's Citadel": {
-"id": "d2124603-d20e-40eb-97f0-a66323397ac2",
-"set": "war",
-"set_name": "War of the Spark"
-},
 "Bonebind Orator": {
 "id": "faf226fa-ca09-4468-8804-87b2a7de2c66",
 "set": "blb",
@@ -6908,16 +6903,6 @@
 "set": "lcc",
 "set_name": "The Lost Caverns of Ixalan Commander"
 },
-"Idol of Oblivion": {
-"id": "6b87b385-0ad9-4aa7-8a7e-c42b9c002a99",
-"set": "blc",
-"set_name": "Bloomburrow Commander"
-},
-"Jaheira, Friend of the Forest": {
-"id": "feb7ad1b-4466-48f7-b46d-cc83d4e22b51",
-"set": "clb",
-"set_name": "Commander Legends: Battle for Baldur's Gate"
-},
 "Krosan Beast": {
 "id": "af822507-fd4c-454b-ab07-106c81c535bf",
 "set": "ody",
@@ -7000,11 +6985,6 @@
 },
 "Path of Ancestry": {
 "id": "821cb722-146d-447e-907d-dc97baa5bc4f",
-"set": "blc",
-"set_name": "Bloomburrow Commander"
-},
-"Plumb the Forbidden": {
-"id": "eaea189c-9973-435e-975d-dc47a331b28a",
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
@@ -7133,10 +7113,10 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
-"The Unbeatable Squirrel Girl": {
-"id": "d8b94ebb-0b3a-4e68-8c0c-3a61ac32f3ef",
-"set": "msh",
-"set_name": "Marvel Super Heroes"
+"Thornvault Forager": {
+"id": "8c2d6b02-a453-40f9-992a-5c5542987cfb",
+"set": "blb",
+"set_name": "Bloomburrow"
 },
 "Three Tree City": {
 "id": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",

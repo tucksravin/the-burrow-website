@@ -2,6 +2,26 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 10:30am PT: the squirrels' list re-exported (Thornvault Forager in, Squirrel Girl out)
+
+Found, not fixed, in the league-report entry below: the site's squirrels list still had The Unbeatable Squirrel Girl in its hundred and Thornvault Forager in the sideboard. The print path has had them the other way round since `c4bbe8c` in `workspace` (`squirrels-art2`, adopted in `adopted.json`; Squirrel Girl in `cut.json`, Thornvault Forager in `added.json`). On the branch `squirrels-thornvault`, from `main` at `8f2f910`.
+
+- **Verified first.** The check on `squirrels.json` printed `['The Unbeatable Squirrel Girl']`, so the work was still needed.
+- **The list.** I ran `export_lists.py` for the squirrels only. Thornvault Forager is in the hundred's creatures, and The Unbeatable Squirrel Girl is gone from the list entirely: the print path has her in `cut` (printed nowhere), not in the sideboard. The result is 100 cards, 21 in the sideboard (the print path's 21) and 17 tokens. No other deck's list changed.
+- **Thornvault Forager prints with its official art.** It is not in `site-art/index.json`'s `art` or in `art_swaps.json`, so nothing waits on the laptop. Its sleeve printing is Bloomburrow `8c2d6b02`, and the site's pick is the same printing. The pick came from `fetch_printings.py` and `pick_printings.py` for the squirrels; no other squirrels pick changed. The five picks for cards no longer in the squirrels' list (Squirrel Girl and four earlier cuts) dropped out.
+- **One credit repointed by hand.** The re-export at first took the ArtStation picture off the squirrels' Human Soldier token. `bab1ddb` in `workspace` moved that token from printing `6007af81` to `631c2c16` ("pictures kept"), but `art.json` still tied the credit to the old printing. `export_art.py` cannot run against `workspace` now: it stops on the bears' Beast token, because `art_swaps.json` has round five's picks and `site-art/` has not been rebuilt with them. So I changed only that credit's `token` to `631c2c16`, the value `export_art.py` itself takes from the token's `scan` in `art_swaps.json`. The token keeps its printed picture, and its comparison printing in the table is now the one the print path uses.
+- **Left as they are:**
+  - Squirrel Girl's fan card in `static/cards/squirrels/` and her credit in `art.json`. No list shows them now. They go the next time `export_art.py --pictures all` runs after `site-art/` is rebuilt on the laptop. The counts in `CLAUDE.md` and `README.md` (424 stored, 6 fan-made cards) still count her until then.
+  - The bears' Food token has the same stale `token` id (`d0e54f01`, now `6f1077f8` in `art_swaps.json`). The bears' list was not re-exported, so the site still shows that token as printed. A bears re-export would drop the token's picture unless the credit is repointed the same way or `export_art.py` runs first.
+- Checked:
+  - `npm run check` and `npm run build` are clean.
+  - The built `/decks/squirrels/printed` reads "100 in the sleeves, 21 in the sideboard and 17 token cards", with 54 pictures not an official printing's (55 before, less Squirrel Girl).
+  - In Chromium at 1280, the Thornvault Forager tile loads from Scryfall. Squirrel Girl is on neither `/decks/squirrels` nor its `printed/` page, and there are no console errors.
+
+Backlog: none (no item for this; found in the league-report work).
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a (`get_session` returned neither).
+
 ## 1 December 2026, 10:02am PT: the data page as a blog, with a page for each run
 
 The operator, about 8:30am PT on 1 December: "get a full report with data up on the website", and "give each run its own page in the blog with a top level summary of so far above them"; then, about 8:58am PT, "hold it until later adds lands then build it". Brief: `briefs/2026-12-01-1634-burrow-website-league-report.md` in `workspace`. On the branch `league-report`, from `main` at `192eb10` (the Later adds merge).

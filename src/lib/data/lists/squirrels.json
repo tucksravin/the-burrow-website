@@ -243,15 +243,9 @@
      "img": "https://cards.scryfall.io/normal/front/7/9/791d9ea0-c70a-47a6-b8a3-0f5d36a5c44d.jpg"
     },
     {
-     "name": "The Unbeatable Squirrel Girl",
-     "art": {
-      "kind": "fan card",
-      "artist": "KeithCubes",
-      "link": "https://drive.google.com/file/d/1QlOiLBx3sk86AfT9fxLWdVka7kKQ7OOA/view",
-      "file": "/cards/squirrels/the-unbeatable-squirrel-girl.webp"
-     },
-     "print": "d8b94ebb-0b3a-4e68-8c0c-3a61ac32f3ef",
-     "img": "https://cards.scryfall.io/normal/front/d/8/d8b94ebb-0b3a-4e68-8c0c-3a61ac32f3ef.jpg"
+     "name": "Thornvault Forager",
+     "print": "8c2d6b02-a453-40f9-992a-5c5542987cfb",
+     "img": "https://cards.scryfall.io/normal/front/8/c/8c2d6b02-a453-40f9-992a-5c5542987cfb.jpg"
     },
     {
      "name": "Tireless Provisioner",
@@ -1024,11 +1018,6 @@
    "name": "Gaea's Cradle",
    "print": "25b0b816-0583-44aa-9dc5-f3ff48993a51",
    "img": "https://cards.scryfall.io/normal/front/2/5/25b0b816-0583-44aa-9dc5-f3ff48993a51.jpg"
-  },
-  {
-   "name": "Thornvault Forager",
-   "print": "8c2d6b02-a453-40f9-992a-5c5542987cfb",
-   "img": "https://cards.scryfall.io/normal/front/8/c/8c2d6b02-a453-40f9-992a-5c5542987cfb.jpg"
   }
  ],
  "tokens": [
@@ -1049,7 +1038,7 @@
     "link": "https://www.artstation.com/artwork/qADLAz",
     "file": "/cards/squirrels/human-soldier-token.webp"
    },
-   "img": "https://cards.scryfall.io/normal/front/6/0/6007af81-4541-4b55-90ea-03d365362ae5.jpg"
+   "img": "https://cards.scryfall.io/normal/front/6/3/631c2c16-132d-4607-ab7e-207a6af188e5.jpg"
   },
   {
    "name": "Insect",

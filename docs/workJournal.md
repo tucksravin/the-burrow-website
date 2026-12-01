@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 11:03am PT: the rabbits' lid redrawn, without a bow
+
+The operator had the wolf and rabbit started again from the top, then: "I like the rabbit but remove the bow". The rabbits' lid is now the bench's sitting hare with its ears up and no bow (blind readers 9 and 9). The wolf's one more try (Voja's saddle) did not read, so the standing profile wolf of the entry below stays. Bench journal: `the-bench/docs/workJournal.md` in `workspace`. Checked: `npm run check` and `npm run build` clean.
+
+Usage: rate limit `allowed_warning` (seven-day window); cost and tokens as in the bench journal.
+
 ## 1 December 2026, 10:55am PT: the later adds' lid drawings
 
 The operator: "draw for the later adds". The five lids were drawn on the bench (`workspace` `main`, `the-bench/projects/commander-deck-carousel/doc-src/brushkeisai.py`, journal in `the-bench/docs/workJournal.md`): the brush over Keisai, each with its commander's prop where blind readers named it. On the branch `later-lids`.

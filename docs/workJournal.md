@@ -13,7 +13,7 @@ On the branch `commander-bar`:
 
 Checked: `npm run check` and `npm run build`. In Chromium, all sixteen printed decks at 1280 px and at iPhone 13 width: the bar sits flush under the site's bar at the top, at the list, after switching and at the foot of the page; switching by keyboard (Enter) flips the plan, the led-by line, the bar's name and the "in" marks; `#second` opens on the second; a jump to `#list` lands below the bar; no sideways scroll; no script errors. The cut deck has no bar. No art file touched.
 
-Not merged: the plans' words wait on the operator's reading.
+Merged at his word ("merge as it is", `decisions/2026-12-01-2222-burrow-site-commander-bar.md` in `workspace`), about 2:50pm PT: `main` fast-forwarded to the branch, live within about 30 seconds.
 
 Backlog: none.
 

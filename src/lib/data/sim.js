@@ -1,30 +1,50 @@
 // The computer's games, as the site shows them. sim.json is written by tools/export_sim.py from the operator's
-// workspace repo; a new run appears here, on /data and on the deck pages without any change to this file.
+// workspace repo; a new run appears here, on /data, at /data/<run> and on the deck pages without any change to this
+// file. What is written about each run is in runs.js.
 import sim from './sim.json';
-import { allDecks } from './decks.js';
+import { everyDeck } from './decks.js';
+import { RUN_TEXT } from './runs.js';
 
 export const EVEN = 0.25;
+/** Every finished run, newest first. */
 export const runs = sim.runs;
+/** A run by its name. */
+export const run = (name) => runs.find((r) => r.name === name);
+/** What is written about a run: its title, why it ran, what it showed. A run with nothing written still shows. */
+export const about = (name) => RUN_TEXT[name] ?? {};
 
 // what the lists are called in the sim, by the first word after the deck's key
-const VARIANT = { '': 'all-animal list', up: 'stronger list' };
+const VARIANT = { up: 'stronger list', down: 'toned-down list', sim: 'a measuring list, never printed', print: 'as it printed then' };
 
-/** What to call one list of one run: its deck, and which version of the deck it is. */
-export function label(row) {
+/** A commander's short name: "Goreclaw, Terror of Qal Sisma" is Goreclaw. */
+export const shortName = (name) => name.split(',')[0];
+
+/**
+ * What to call one list of one run: its deck, and which version of the deck it is. Where the list's name alone would
+ * mislead in that run (a later add's first list, an older list), runs.js names it.
+ */
+export function label(row, runName) {
 	if (row.list === 'alela') return { name: 'The faeries', variant: 'my own deck, for comparison' };
-	const d = allDecks.find((x) => x.key === row.deck);
+	const d = everyDeck.find((x) => x.key === row.deck);
 	// the deck's key may itself hold a hyphen, so the suffix is what follows the key, not what follows the first hyphen
 	const suffix = row.list.startsWith(row.deck) ? row.list.slice(row.deck.length + 1) : row.list.split('-').slice(1).join('-');
-	return { name: d?.name ?? row.list, variant: VARIANT[suffix] ?? VARIANT[suffix.split('-')[0]] ?? `the “${suffix}” list`, deck: d };
+	const named = about(runName).names?.[row.list];
+	let variant;
+	if (named) variant = named;
+	else if (row.trades?.second) variant = `led by ${shortName(row.trades.second)}, its second commander`;
+	else if (suffix === 'art') variant = row.prints ? 'as it prints' : 'as it printed then';
+	else if (suffix === '') variant = d?.later ? 'its own list' : 'all-animal list';
+	else variant = VARIANT[suffix] ?? VARIANT[suffix.split('-')[0]] ?? `the “${suffix}” list`;
+	return { name: d?.name ?? row.list, variant, deck: d };
 }
 
-/** Is this the list that goes in the deck's sleeve? */
-export const inSleeve = (row) => standing(row) === 'in' && sim.sleeve[row.deck] === row.list;
+/** Is this list, card for card and with the same commander, the hundred that prints for its deck today? */
+export const inSleeve = (row) => !!row.prints;
 
-/** Whether the deck is one of the eight, was cut, or is not part of the set at all. */
+/** Whether the deck is one of the eight, a later add, cut, or not part of the Burrow at all. */
 export function standing(row) {
-	const d = allDecks.find((x) => x.key === row.deck);
-	return !d ? 'outside' : d.cut ? 'cut' : 'in';
+	const d = everyDeck.find((x) => x.key === row.deck);
+	return !d ? 'outside' : d.cut ? 'cut' : d.later ? 'later' : 'in';
 }
 
 /** True when the exact list in a deck's sleeve was played in some run. Sleeves change after a run; then no row is theirs. */
@@ -33,6 +53,23 @@ export const sleeveMeasured = (key) => runs.some((run) => run.rows.some((r) => r
 /** Every result a deck has, newest run first. */
 export const resultsFor = (key) =>
 	runs.map((run) => ({ run, rows: run.rows.filter((r) => r.deck === key) })).filter((x) => x.rows.length);
+
+/** A run's day, as the site writes dates: "1 December 2026". */
+export const day = (d) => (d ? new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '');
+
+/** Each list beside the list it was measured against in the same run, the biggest gain first. */
+export const lifts = (run) =>
+	run.rows
+		.filter((r) => r.base && run.rows.some((b) => b.list === r.base))
+		.map((r) => ({ r, b: run.rows.find((b) => b.list === r.base) }))
+		.sort((p, q) => q.r.rate - q.b.rate - (p.r.rate - p.b.rate));
+
+/** Each list led by its second commander beside its deck's own list in the same run, the strongest deck first. */
+export const seconds = (run) =>
+	run.rows
+		.filter((r) => r.trades?.second && run.rows.some((b) => b.list === r.trades.against))
+		.map((r) => ({ r, b: run.rows.find((b) => b.list === r.trades.against) }))
+		.sort((p, q) => q.b.rate - p.b.rate);
 
 export const pct = (x) => `${Math.round(x * 100)}%`;
 

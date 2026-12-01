@@ -1,6 +1,6 @@
 <script>
 	import { everyDeck, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
-	import { inSleeve, label, pct, pEven, points, pText, resultsFor, runs, se, sleeveMeasured } from '#lib/data/sim.js';
+	import { about, day, inSleeve, label, pct, pEven, points, pText, resultsFor, se, sleeveMeasured } from '#lib/data/sim.js';
 	import Rule from '#lib/components/Rule.svelte';
 	import DeckList from '#lib/components/DeckList.svelte';
 	import HowToCard from '#lib/components/HowToCard.svelte';
@@ -12,6 +12,8 @@
 	const deck = $derived(find(data.key));
 	const colours = $derived(colourNames(deck));
 	const results = $derived(resultsFor(deck.key));
+	// the newest runs in full; the rest fold away
+	const RECENT = 3;
 	const lit = $derived(deck.colours.join(''));
 	const at = $derived(everyDeck.indexOf(deck));
 	const before = $derived(everyDeck[(at + everyDeck.length - 1) % everyDeck.length]);
@@ -124,28 +126,38 @@
 			<h2>How it did against the computer</h2>
 			<div class="prose">
 				{#if results.length}
-					{#each results as { run, rows }}
-						<h3 class="runhead">{run.games.toLocaleString('en-GB')} games{run === runs[0] ? ', the latest run' : ', an earlier run'}</h3>
+					<p>
+						Played in {results.length} {results.length === 1 ? 'run' : 'runs'} of the computer’s games, newest first.
+						An even table of four wins 25%.
+					</p>
+					{#snippet played({ run, rows })}
+						<h3 class="runhead"><a href="/data/{run.name}">{about(run.name).title ?? run.name}</a> <span class="q">· {about(run.name).when ?? day(run.date)} · {run.games.toLocaleString('en-GB')} games</span></h3>
 						<ul class="numbers results">
 							{#each rows as row}
 								<li class:prints={inSleeve(row)}>
 									<b>{pct(row.rate)}</b>
-									<span>{label(row).variant}{inSleeve(row) ? ', the one in the sleeve' : ''}<br />± {points(se(row))} points, likely {pct(row.lo)}–{pct(row.hi)}<br />{pText(pEven(row))} against even</span>
+									<span>{label(row, run.name).variant}{inSleeve(row) ? ', the hundred in the sleeve today' : ''}<br />± {points(se(row))} points, likely {pct(row.lo)}–{pct(row.hi)}<br />{pText(pEven(row))} against even</span>
 								</li>
 							{/each}
-							<li><b>25%</b><span>an even table of four</span></li>
 						</ul>
-					{/each}
+					{/snippet}
+					{#each results.slice(0, RECENT) as result}{@render played(result)}{/each}
+					{#if results.length > RECENT}
+						<details class="more">
+							<summary>{results.length - RECENT} earlier {results.length - RECENT === 1 ? 'run' : 'runs'}</summary>
+							{#each results.slice(RECENT) as result}{@render played(result)}{/each}
+						</details>
+					{/if}
 					{#if !deck.cut && !sleeveMeasured(deck.key)}
 						<p>
-							<b>The list in the sleeve is none of these.</b> What prints is the all-animal list with a few cards changed
-							since these games, so the all-animal figure is the nearest guide. The stronger list is a different build.
+							<b>The hundred in the sleeve is none of these.</b> Cards have been swapped since these games, so read the
+							nearest list as a guide.
 						</p>
 					{/if}
 					<p class="aside">
 						Games played by a computer, which blocks rarely and picks on whoever is weakest. Each run had other lists in
 						it, so compare a deck with itself, not one run with another.
-						<a href="/data#read">How to read these numbers</a>, and <a href="/data">all the data, with charts.</a>
+						<a href="/data#read">How to read these numbers</a>, and <a href="/data">all the data, with where things stand.</a>
 					</p>
 				{:else}
 					<p class="big">No numbers yet. The computer could not play this deck in its first two runs.</p>

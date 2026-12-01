@@ -1,0 +1,89 @@
+<script>
+	// How a deck plays, opened over the front page: its plan, what to do each turn, and its how-to card.
+	// Before and Next (or the arrow keys, or a swipe) page through the decks, round and round;
+	// Escape, the close button or a click outside closes it. The controls are the carousel's.
+	import { plays } from '#lib/plays.svelte.js';
+	import { colourNames } from '#lib/data/decks.js';
+	import HowToCard from './HowToCard.svelte';
+	import Orb from './Orb.svelte';
+
+	let { decks } = $props();
+	let dialog = $state();
+	let sheet = $state();
+	let startX = null;
+
+	const open = $derived(plays.index >= 0);
+	const deck = $derived(open ? decks[plays.index] : null);
+
+	$effect(() => {
+		if (!dialog) return;
+		if (open && !dialog.open) dialog.showModal();
+		if (!open && dialog.open) dialog.close();
+	});
+	const close = () => (plays.index = -1);
+	function step(by) {
+		plays.index = (plays.index + by + decks.length) % decks.length;
+		sheet?.scrollTo(0, 0);
+	}
+	function key(event) {
+		// a card opened large from here has the arrow keys while it is open
+		if (event.target.closest('dialog') !== dialog) return;
+		if (event.key === 'ArrowRight') step(1);
+		if (event.key === 'ArrowLeft') step(-1);
+	}
+	function touchend(event) {
+		if (startX === null) return;
+		const dx = event.changedTouches[0].clientX - startX;
+		if (Math.abs(dx) > 70) step(dx < 0 ? 1 : -1);
+		startX = null;
+	}
+</script>
+
+<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions: the dialog closes on Escape by itself; the click is for the dark around the sheet -->
+<dialog
+	bind:this={dialog}
+	class="plays"
+	aria-labelledby="plays-name"
+	onclose={close}
+	onkeydown={key}
+	onclick={(e) => e.target === dialog && close()}
+	ontouchstart={(e) => (startX = e.touches[0].clientX)}
+	ontouchend={touchend}
+>
+	{#if deck}
+		<div class="sheet" bind:this={sheet}>
+			<button type="button" class="gbtn close" aria-label="Close" onclick={close}>×</button>
+			{#key deck.key}
+				<div class="playsbody">
+					<div class="plays-text">
+						<p class="eyebrow">How it plays</p>
+						<h2 id="plays-name">{deck.name}</h2>
+						<p class="tagline">{deck.tagline}</p>
+						<p class="meta">
+							<span class="orbs" role="img" aria-label={colourNames(deck)}>
+								{#each deck.colours as colour}<Orb {colour} />{/each}
+							</span>
+							<span class="who">led by {deck.commander}</span>
+						</p>
+						<p class="plan">{deck.plan}</p>
+						<h3 class="slug">Each turn</h3>
+						<ol>
+							{#each deck.eachTurn as turn}<li>{turn}</li>{/each}
+						</ol>
+						<p class="pairnote"><a href="/decks/{deck.slug}" aria-label="{deck.name}: its own page">The deck’s own page</a></p>
+						<p class="pairnote"><a href="/decks/{deck.slug}#list" aria-label="{deck.name}: the full list of a hundred cards">The full list of a hundred cards</a></p>
+					</div>
+					<div class="plays-card">
+						<HowToCard {deck} />
+						<p class="pairnote">Its how-to card, front and back. Tap one to read it large.</p>
+					</div>
+				</div>
+			{/key}
+			<div class="ccontrols">
+				<button type="button" class="cbtn" onclick={() => step(-1)}>Before</button>
+				<p class="ccount" aria-live="polite" aria-atomic="true">{plays.index + 1} of {decks.length}</p>
+				<button type="button" class="cbtn" onclick={() => step(1)}>Next</button>
+			</div>
+		</div>
+	{/if}
+</dialog>

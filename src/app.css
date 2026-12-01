@@ -318,17 +318,6 @@ footer { view-transition-name: site-footer; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
 
-/* an open deck on the front page takes the whole row on a wide screen, so its fold-out has room to be read */
-@media (min-width: 861px) {
-  .deck:has(details[open]) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 0 36px; align-items: start; background: #f8f0dc; border: 1px solid rgba(92, 63, 44, 0.3); border-radius: 10px; padding: 24px; }
-  .deck:has(details[open]) .deck-text { padding-top: 0; }
-  .deck:has(details[open]) .fold { display: grid; grid-template-columns: 1fr; gap: 0 40px; align-items: start; }
-  .deck:has(details[open]) .fold-text { max-width: 34em; }
-}
-
-.fold-text .pairnote { font-size: 16px; }
-.fold-card { margin-top: 12px; }
-@media (min-width: 861px) { .deck:has(details[open]) .fold-card { margin-top: 0; } }
 
 /* a card opened large */
 .zoom, button.ci { display: block; width: 100%; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in; font: inherit; color: inherit; border-radius: 4.6% / 3.3%; }
@@ -378,19 +367,8 @@ p, li, dd, figcaption { text-wrap: pretty; }
 .decks { grid-auto-flow: dense; }
 .deck { display: flex; flex-direction: column; }
 .deck-text { flex: 1; display: flex; flex-direction: column; }
-.deck-text > details, .deck-text > .cutlink { margin-top: auto; }
+.deck-text > .playslink, .deck-text > .cutlink { margin-top: auto; }
 summary::marker { color: var(--gilt); }
-summary .when-open, details[open] > summary .when-shut { display: none; }
-details[open] > summary .when-open { display: inline; }
-.linklike { font: inherit; color: var(--ember); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
-@media (min-width: 861px) {
-  .deck:has(details[open]) { display: grid; scroll-margin-top: 76px; }
-  .deck:has(details[open]) .deck-text { display: block; }
-}
-@media (min-width: 1100px) {
-  .deck:has(details[open]) .fold { grid-template-columns: minmax(18em, 1fr) minmax(0, 320px); }
-}
-@media (min-width: 861px) and (max-width: 1099px) { .deck:has(details[open]) .fold-card { margin-top: 16px; max-width: 360px; } }
 /* the four that were cut, on a phone: a small lid beside the name, tagline and link, so four fit in little more than a screen */
 @media (max-width: 600px) {
   .decks.cut { gap: 22px; }
@@ -454,7 +432,7 @@ h3.slug { line-height: 1.55; }
 
 
 /* the gallery: it fades in, the page behind does not scroll, the arrows sit either side of the caption */
-html:has(dialog.gallery[open]) { overflow: hidden; }
+html:has(dialog[open]) { overflow: hidden; }
 dialog.gallery { opacity: 0; transition: opacity 0.18s ease, display 0.18s allow-discrete, overlay 0.18s allow-discrete; }
 dialog.gallery[open] { opacity: 1; }
 @starting-style { dialog.gallery[open] { opacity: 0; } }
@@ -712,3 +690,30 @@ html.open .gate { display: none; }
 .gaterow { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 22px 0 8px 0; }
 .gaterow input { width: 11em; text-align: center; }
 @media print { .gate { display: none; } }
+
+/* How it plays, opened over the front page (Plays.svelte): a paper sheet, the plan beside the how-to card, the carousel's controls at its foot. */
+.playslink { border-top: 1px solid var(--rule); padding: 10px 0; font-weight: 600; }
+.playslink a { color: var(--walnut); }
+dialog.plays { border: 0; padding: 0; background: transparent; color: var(--ink); width: min(960px, calc(100vw - 24px)); max-width: none; max-height: calc(100dvh - 24px); overflow: visible; opacity: 0; transition: opacity 0.18s ease, display 0.18s allow-discrete, overlay 0.18s allow-discrete; }
+dialog.plays[open] { opacity: 1; }
+@starting-style { dialog.plays[open] { opacity: 0; } }
+dialog.plays::backdrop { background: rgba(21, 16, 10, 0.86); }
+.plays .sheet { position: relative; max-height: calc(100dvh - 24px); overflow-y: auto; overscroll-behavior: contain; background: var(--paper-lift); border: 1px solid rgba(92, 63, 44, 0.4); border-radius: 10px; padding: 32px 36px 20px 36px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5); }
+.playsbody { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: 0 40px; align-items: start; min-height: 420px; }
+.plays h2 { font-size: clamp(34px, 6vw, 52px); margin: 0; padding-right: 48px; }
+.plays .tagline { font-family: var(--display); font-style: italic; font-size: 20px; color: var(--ember); margin: 4px 0 10px 0; }
+.plays .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 16px 0; color: var(--ink-soft); font-size: 16px; }
+.plays .plan { font-size: 20px; line-height: 1.45; margin: 0 0 18px 0; }
+.plays ol { margin: 0 0 16px 0; padding-left: 22px; }
+.plays li { margin-bottom: 4px; }
+.plays-text .pairnote { font-size: 16px; }
+.plays .ccontrols { justify-content: space-between; margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.plays .ccount { min-width: 0; }
+@media (max-width: 760px) {
+  .plays .sheet { padding: 24px 20px 14px 20px; }
+  .playsbody { grid-template-columns: 1fr; min-height: 0; }
+  .plays-card { margin-top: 20px; }
+  .plays .ccontrols { position: sticky; bottom: -14px; margin-inline: -20px; padding: 12px 20px 14px 20px; background: var(--paper-lift); }
+}
+@media (prefers-reduced-motion: reduce) { dialog.plays { transition: none; } }
+@media print { dialog.plays { display: none; } }

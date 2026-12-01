@@ -3,6 +3,7 @@
 	import { runs } from '#lib/data/sim.js';
 	import Carousel from '#lib/components/Carousel.svelte';
 	import Deck from '#lib/components/Deck.svelte';
+	import Plays from '#lib/components/Plays.svelte';
 	import Lid from '#lib/components/Lid.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
 	import Rule from '#lib/components/Rule.svelte';
@@ -130,8 +131,9 @@
 			listed.
 		</p>
 		<div class="decks">
-			{#each decks as d (d.key)}<Deck deck={d} />{/each}
+			{#each decks as d, i (d.key)}<Deck deck={d} at={i} />{/each}
 		</div>
+		<Plays {decks} />
 		<div class="cutnote" id="cut">
 			<h3>Four that were cut</h3>
 			<p>

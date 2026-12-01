@@ -2,6 +2,20 @@
 
 Newest first. Times in PT.
 
+## 30 November 2026, 5:12pm PT: "How it plays" opens over the page, and pages through the decks
+
+The operator: "the how it plays text for the decks should be a modal, not a dropdown, and you should be able to page through them". On the branch `how-it-plays-modal`.
+
+- On the front page each of the eight decks had a fold-out, "How it plays". It is now a link that opens a sheet over the page (`Plays.svelte`, opened through `src/lib/plays.svelte.js`): the deck's name, tagline, colours and commander, its plan, what to do each turn, the links to its page and list, and its how-to card beside the text (under it on a phone).
+- Before and Next page through the eight, round and round, with "3 of 8" between them; the arrow keys and a swipe do the same. They are the carousel's controls. Escape, the close button or a click outside closes it. On a phone the controls stay at the foot while the sheet scrolls.
+- The how-to card still opens large from the sheet, over it; closing the card leaves the sheet open, and the arrow keys belong to the card while it is up.
+- With scripts off the link goes to the plan on the deck's own page (`/decks/<name>#plays`).
+- The fold-out's rules are taken out of `src/app.css` (the open deck taking the whole row). The cut decks never had one and are unchanged; so are the deck pages, where the plan is on the page.
+- Checked: `npm run check` and `npm run build` clean. In Chromium at 1280, 768 and 390 wide: eight links, no fold-out left; Next walks all eight and comes round; the left arrow and Before step back; the card opens over the sheet and its arrow does not turn the deck; Escape and a click outside close it; the sheet fits the window, no sideways scroll, no errors.
+- Not tested: Safari, a real phone.
+
+Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.
+
 ## 30 November 2026, 4:59pm PT: every card as it prints, a page for each of the eight; the lists brought up to date
 
 From the brief `briefs/Burrow website every card.md` in the `workspace` repo, at the operator's word to the Commander decks session: "yeah build that page for all eight decks, roll it into the website". On the branch `every-card`, merged at his word; the ask and his answer are `decisions/2026-12-01-0059-burrow-site-every-card.md` in `workspace`.

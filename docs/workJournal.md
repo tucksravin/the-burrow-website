@@ -15,6 +15,8 @@ The operator, after the squirrels' re-export below: "repoint the bears' Food tok
   - The build has 423 cards in `build/cards/` and no Squirrel Girl file.
   - The squirrels' `printed/` page still reads 54 pictures not an official printing's, and the bears' 52, as before.
 
+Merged to `main` at his word (AskUserQuestion, about 11:13am PT: "Merge now"; `decisions/2026-12-01-1912-burrow-website-art-tidy-merge.md` in `workspace`), as a fast-forward of `main` at `7afea7d`. Check and build passed again before the push.
+
 Backlog: none.
 
 Usage: rate limit `allowed_warning` (seven-day window, not in overage); this session so far $2.64, 91 input and 25,887 output tokens, 6.62M cache read, 99,645 cache write (`get_session`).

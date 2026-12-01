@@ -2,6 +2,23 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 2:35pm PT: a floating commander bar, and the second commanders' plans
+
+The operator: "write a plan for both versions of the deck for each of the 8 and put the toggle and commander at the top of the page, and have it float along with you to toggle whenever" (brief `briefs/2026-12-01-2350-burrow-site-two-commander-pages.md` in `workspace`). Its Verify held: the switch sat only above the full list, and "How it plays" showed only the first plan.
+
+On the branch `commander-bar`:
+- `src/lib/data/second.json`, copied from `workspace`: the second commander's full plan for each of the eight, in the how-to card's shape. `decks.js` shapes both plans with one function (`plays()`) and gives each deck `secondPlan`.
+- The deck page: a bar under the site's own, sticky, with the commander's name and the two-way switch (real buttons, `aria-pressed`). It measures the site's bar to sit flush under it and, on a phone, rises with it when its second row tucks away (`--tuck`, now one value in `src/app.css`, used by both). Switching flips the hero's "led by" line, "How it plays" and the list. A later add shows its one-line plan and keeps the first commander's other parts, labelled as the first's. The how-to card pictures say they are the first commander's while the second leads. The old box above the list keeps its swaps lists and gives up its switch; the old switch rules are gone from `app.css`. `#second` still opens on the second, and a jump to any other place on the page no longer resets the commander (the first try did; the check caught it).
+- Jumps to a place on the page stop below both bars (`scroll-padding-top` while the bar is on the page).
+
+Checked: `npm run check` and `npm run build`. In Chromium, all sixteen printed decks at 1280 px and at iPhone 13 width: the bar sits flush under the site's bar at the top, at the list, after switching and at the foot of the page; switching by keyboard (Enter) flips the plan, the led-by line, the bar's name and the "in" marks; `#second` opens on the second; a jump to `#list` lands below the bar; no sideways scroll; no script errors. The cut deck has no bar. No art file touched.
+
+Not merged: the plans' words wait on the operator's reading.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 1 December 2026, 3:55pm PT: the lizards' Jasper Flint package, eight cards
 
 The operator: the lizards "don't actually have an alt deck yet, all it does is switch to jasper flint, which doesn't really play with the deck as written". He chose an eight-card package (`decisions/2026-12-01-2143-burrow-lizards-jasper-package.md` in `workspace`):

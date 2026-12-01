@@ -32,12 +32,14 @@
 		[...data.list.commanders, ...data.list.groups.flatMap((g) => g.cards), ...data.list.sideboard, ...(data.list.tokens ?? [])].filter((c) => c.pending).length
 	);
 	// The deck's two commanders: the first, on its how-to card, and the second with its package of swaps (alternates.json
-	// in the workspace). The switch shows either one's hundred; the cards new to it are marked.
+	// in the workspace). The bar under the site's own switches the whole page between them: the hero's line, the plan,
+	// and the hundred, with the cards new to it marked. The address ends #second while the second leads.
 	const second = $derived(data.list.second ?? null);
 	let lead = $state(0); // 0: the first commander, 1: the second
+	const fromHash = () => (typeof location !== 'undefined' && location.hash === '#second' ? 1 : 0);
 	$effect.pre(() => {
 		data.key;
-		lead = typeof location !== 'undefined' && location.hash === '#second' ? 1 : 0;
+		lead = fromHash();
 	});
 	function setLead(i) {
 		lead = i;
@@ -54,6 +56,24 @@
 	const tally = (list) => [...list.reduce((m, n) => m.set(n, (m.get(n) ?? 0) + 1), new Map())];
 	// the cards marked in the second hundred: those new to it, not a basic land whose count changed
 	const putIn = $derived(second ? second.in.filter((n) => !names(data.list).includes(n)) : []);
+	// which commander leads the page now, 0 or 1 (a deck with no second is always led by its first)
+	const leading = $derived(lead && second ? 1 : 0);
+	// The plan shown: the second's own where one is written (the eight). A later add shows its one-line plan and keeps
+	// the first commander's other parts, labelled as the first's.
+	const how = $derived(leading && deck.secondPlan ? deck.secondPlan : deck);
+	const onlyLine = $derived(leading && !deck.secondPlan);
+	const leader = $derived(curly(leading ? secondName : firstName));
+	// a commander's name up to its comma, for the switch's buttons: "Muerra", "Bello"
+	const short = (name) => curly(name.split(',')[0]);
+	// The bar sits just under the site's bar, whose height changes (two rows on a phone, fonts arriving), so it is measured.
+	let navH = $state(0);
+	$effect(() => {
+		const nav = document.querySelector('nav.site');
+		if (!nav) return;
+		const ro = new ResizeObserver(() => (navH = nav.offsetHeight));
+		ro.observe(nav);
+		return () => ro.disconnect();
+	});
 </script>
 
 <svelte:head>
@@ -64,6 +84,22 @@
 	<meta property="og:image" content={deck.og ? `https://the-burrow.tuckerlemos.com/og/${deck.slug}.jpg` : 'https://the-burrow.tuckerlemos.com/og.jpg'} />
 </svelte:head>
 
+<!-- #second typed or pasted into the address takes the page to the second, and no # at all to the first; a jump to
+	any other place on the page leaves the commander as it is -->
+<svelte:window onhashchange={() => { if (location.hash === '#second' || !location.hash) lead = fromHash(); }} />
+
+{#if second}
+	<div class="cmdbar" style={navH ? `--nav-h: ${navH}px` : undefined}>
+		<div class="wrap">
+			<p class="cmdname"><span class="slug">Led by</span> <b>{leader}</b></p>
+			<p class="cmdswitch" role="group" aria-label="Lead the deck with">
+				<button type="button" aria-pressed={leading === 0} onclick={() => setLead(0)}><span>First</span>{short(firstName)}</button>
+				<button type="button" aria-pressed={leading === 1} onclick={() => setLead(1)}><span>Second</span>{short(secondName)}</button>
+			</p>
+		</div>
+	</div>
+{/if}
+
 <header class="hero deckhero" class:cut={deck.cut} data-set-aside={deck.cut ? 'set aside 28 Nov' : undefined} style="--deck-a: var(--o{deck.colours[0]}); --deck-b: var(--o{deck.colours.at(-1)})">
 	<div class="wrap">
 		<div class="hero-grid">
@@ -71,7 +107,7 @@
 				<p class="eyebrow">{deck.cut ? 'Cut from the set' : deck.later ? 'A later add' : 'One of the eight'}</p>
 				<h1>{deck.name}</h1>
 				<p class="tagline">{deck.tagline}</p>
-				<p class="who">led by {deck.commander}{#if second}, or by {curly(secondName)}{/if}</p>
+				<p class="who">led by {leader}{#if second}, or by {curly(leading ? firstName : secondName)}{/if}</p>
 				<p class="meta">
 					<span class="orbs" role="img" aria-label={colours}>
 						{#each deck.colours as colour}<Orb {colour} />{/each}
@@ -110,29 +146,33 @@
 	<section class="wrap" id="plays">
 		<p class="eyebrow">How it plays</p>
 		<h2>{deck.cut ? 'The plan it had' : 'The plan'}</h2>
+		{#if second}<p class="sub">With {leader} leading.</p>{/if}
 		<div class="split plan">
 			<div class="prose">
-				<p class="big">{deck.plan}</p>
+				<p class="big">{onlyLine ? curly(second.plan) : how.plan}</p>
+				{#if onlyLine}
+					<p class="aside">The rest of this plan is {curly(firstName)}’s, the first commander’s, from the deck’s how-to card.</p>
+				{/if}
 				<h3>Each turn</h3>
 				<ol>
-					{#each deck.eachTurn as step}<li>{step}</li>{/each}
+					{#each how.eachTurn as step}<li>{step}</li>{/each}
 				</ol>
 				<h3>Remember</h3>
 				<ul class="facts">
-					{#each deck.remember as thing}<li>{thing}</li>{/each}
+					{#each how.remember as thing}<li>{thing}</li>{/each}
 				</ul>
 			</div>
 			<div class="prose">
 				<h3>Cards to look for</h3>
 				<dl class="terms">
-					{#each deck.lookFor as { card, why }}
+					{#each how.lookFor as { card, why }}
 						<dt>{card}</dt>
 						<dd>{why}</dd>
 					{/each}
 				</dl>
 				<h3>Words on its cards</h3>
 				<dl class="terms">
-					{#each deck.words as { word, means }}
+					{#each how.words as { word, means }}
 						<dt>{word}</dt>
 						<dd>{means}</dd>
 					{/each}
@@ -205,6 +245,7 @@
 				The card that would have gone in the box, front and back. Tap one to read it large.
 			{:else}
 				The card that goes in the box with the deck, front and back. Tap one to read it large.
+				{#if leading}There is one card for each deck, and it is {curly(firstName)}’s, the first commander’s.{/if}
 			{/if}
 		</p>
 			</div>
@@ -227,14 +268,9 @@
 			{#if CARD_PICTURES}Point at a name, or tap it, to see the card, or switch the whole list to pictures.{/if}
 		</p>
 		{#if second}
-			<div class="leadbar" id="second">
-				<p class="slug">Two ways to lead it</p>
-				<p class="leadrow" role="group" aria-label="Lead the deck with">
-					<button type="button" class="lbtn" aria-pressed={lead === 0} onclick={() => setLead(0)}><span>First</span>{curly(firstName)}</button>
-					<button type="button" class="lbtn" aria-pressed={lead === 1} onclick={() => setLead(1)}><span>Second</span>{curly(secondName)}</button>
-				</p>
-				<p class="leadplan">{lead ? curly(second.plan) : deck.plan}</p>
-				{#if lead}
+			<div class="leadbar">
+				<p class="slug">{leading ? `The hundred ${leader} leads` : 'Two ways to lead it'}</p>
+				{#if leading}
 					<div class="package">
 						{#if second.out.length}
 							<div>
@@ -254,11 +290,11 @@
 						</p>
 					</div>
 				{:else}
-					<p class="sub leadhint">Switch to {curly(secondName)} to see the hundred it leads, with the cards it swaps marked.</p>
+					<p class="sub leadhint">This is the hundred {curly(firstName)} leads. Switch to {curly(secondName)} in the bar at the top to see the hundred it leads, with the cards it swaps marked.</p>
 				{/if}
 			</div>
 		{/if}
-		<DeckList {deck} list={shownList} pictures={CARD_PICTURES} marked={lead && second ? putIn : []}>
+		<DeckList {deck} list={shownList} pictures={CARD_PICTURES} marked={leading ? putIn : []}>
 			{#snippet beside()}
 				{#if CARD_PICTURES && deck.printed}
 					<p class="everylink"><a class="btn dark" href="/decks/{deck.slug}/printed">Every card as it prints</a></p>

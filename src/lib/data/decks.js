@@ -1,6 +1,9 @@
 // The decks of the Burrow: the eight in the set, the later adds and the one that was cut. What the site says about each,
 // joined to its how-to text and its lid drawing. README.md says where howto.json and lids/ come from.
 import howto from './howto.json';
+// The second commander's full plan, in the how-to card's shape, for the eight (tools/commander-print/howto/second.json in
+// the workspace repo). A later add has none: its page shows the one-line plan in its list's `second` instead.
+import secondPlans from './second.json';
 
 const svgs = import.meta.glob('./lids/*.svg', { query: '?raw', import: 'default', eager: true });
 
@@ -137,6 +140,18 @@ export const curly = (text) =>
 		.replace(/(?<=[\p{L}\p{N}.,!?])"/gu, '”')
 		.replace(/"/g, '“');
 
+/** A commander's plan as the page shows it: the how-to card's fields, with mana in words and quotes curled. */
+function plays(h) {
+	return {
+		commander: curly(h.commander),
+		plan: curly(mana(h.plan)),
+		eachTurn: h.each_turn.map((t) => curly(mana(t))),
+		lookFor: h.look_for.map(({ card, why }) => ({ card: curly(card), why: curly(mana(why)) })),
+		remember: h.remember.map((t) => curly(mana(t))),
+		words: h.words.map(({ word, means }) => ({ word, means: curly(mana(means)) }))
+	};
+}
+
 function build([key, name, colours, line, why], cut, later = false) {
 	const h = howto[key];
 	if (!h) throw new Error(`no how-to text for ${key}`);
@@ -155,12 +170,9 @@ function build([key, name, colours, line, why], cut, later = false) {
 		og: OG.has(key),
 		why: why ?? [],
 		colours: [...colours],
-		commander: curly(h.commander),
-		plan: curly(mana(h.plan)),
-		eachTurn: h.each_turn.map((t) => curly(mana(t))),
-		lookFor: h.look_for.map(({ card, why }) => ({ card: curly(card), why: curly(mana(why)) })),
-		remember: h.remember.map((t) => curly(mana(t))),
-		words: h.words.map(({ word, means }) => ({ word, means: curly(mana(means)) })),
+		...plays(h),
+		// the second commander's full plan, where one is written; null for a later add and the cut
+		secondPlan: secondPlans[key] ? plays(secondPlans[key]) : null,
 		lid: lid(key, later)
 	};
 }
@@ -179,6 +191,8 @@ export const printedDecks = [...decks, ...laterDecks].filter((d) => d.printed);
 export const everyDeck = [...decks, ...laterDecks, ...cutDecks];
 
 if (everyDeck.length !== Object.keys(howto).length) throw new Error("the site's decks must be the decks in howto.json");
+for (const key of Object.keys(secondPlans).filter((k) => !k.startsWith('_')))
+	if (!everyDeck.some((d) => d.key === key)) throw new Error(`second.json has a plan for ${key}, which the site does not show`);
 
 /** A deck by its address on the site, or by its key in the data. */
 export const deck = (id) => everyDeck.find((d) => d.slug === id) ?? everyDeck.find((d) => d.key === id);

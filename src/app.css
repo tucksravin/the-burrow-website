@@ -18,6 +18,8 @@
   --display: "Fraunces Variable", "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --text: "Newsreader Variable", "Newsreader", "Iowan Old Style", Georgia, serif;
   --gutter-l: max(20px, env(safe-area-inset-left, 0px)); --gutter-r: max(20px, env(safe-area-inset-right, 0px));
+  /* how much of the site's bar tucks away on a phone (its second row), and the deck page's commander bar rises with it */
+  --tuck: 40px;
 }
 * { box-sizing: border-box; }
 html.ready { scroll-behavior: smooth; }
@@ -673,7 +675,7 @@ form.studded { background-color: var(--paper); }
    (changing it would move the page under the reader's thumb); its lower part is clipped from view instead. */
 @media (max-width: 860px) {
   nav.site { clip-path: inset(0); transition: clip-path 0.2s ease; }
-  nav.site.tucked { clip-path: inset(0 0 40px 0); }
+  nav.site.tucked { clip-path: inset(0 0 var(--tuck) 0); }
   nav.site ul { transition: opacity 0.2s ease; }
   nav.site.tucked ul { opacity: 0; }
 }
@@ -721,15 +723,37 @@ form.studded { background-color: var(--paper); }
 .listbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 0 0 22px 0; }
 .listbar .viewrow, .listbar .everylink { margin: 0; }
 .everylink .btn { padding: calc(9px + 0.14em) 20px calc(9px - 0.14em) 20px; font-size: 16px; }
-/* the commander switch on a deck page: two ways to lead it, the plan, and what the second's package swaps */
+/* the commander bar on a deck page: who leads, and the switch between the two. It rides just under the site's bar
+   (whose height the page measures into --nav-h), and on a phone it rises with that bar as its second row tucks away. */
+.cmdbar { position: sticky; top: var(--nav-h, 56px); z-index: 4; background: var(--paper-hi); border-bottom: 1px solid var(--rule); box-shadow: 0 8px 14px -12px rgba(42, 18, 6, 0.5); transition: top 0.2s ease; }
+.cmdbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 6px 18px; min-height: 52px; }
+.cmdname { margin: 0; min-width: 0; font-family: var(--display); font-size: 19px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cmdname .slug { margin: 0 6px 0 0; font-family: var(--text); vertical-align: 2px; }
+.cmdname b { font-weight: 600; color: var(--ink); }
+.cmdswitch { display: flex; flex: none; margin: 0; padding: 2px; border: 1.5px solid var(--walnut); border-radius: 999px; }
+.cmdswitch button { font: inherit; font-size: 15px; font-weight: 600; line-height: 1.2; white-space: nowrap; padding: 6px 14px; border: 0; border-radius: 999px; background: transparent; color: var(--walnut); cursor: pointer; }
+.cmdswitch button span { margin-right: 6px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.75; }
+.cmdswitch button[aria-pressed="true"] { background: var(--walnut); color: var(--paper); }
+.cmdswitch button:not([aria-pressed="true"]):hover { background: rgba(92, 63, 44, 0.1); }
+.cmdswitch :focus-visible { outline-offset: 1px; border-radius: 999px; }
+/* a jump to a place on the page stops below both bars */
+html:has(.cmdbar) { scroll-padding-top: 116px; }
+@media (max-width: 860px) {
+  html:has(.cmdbar) { scroll-padding-top: 140px; }
+  html:has(nav.site.tucked) .cmdbar { top: calc(var(--nav-h, 84px) - var(--tuck)); }
+}
+/* on a phone the switch takes the room it needs and the name gives way; each button shows as much of its name as fits */
+@media (max-width: 560px) {
+  .cmdbar .wrap { gap: 10px; min-height: 48px; }
+  .cmdname { flex: none; }
+  .cmdname b, .cmdswitch button span { display: none; }
+  .cmdswitch { flex: 1 1 auto; min-width: 0; }
+  .cmdswitch button { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 14px; padding: 6px 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .cmdbar { transition: none; } }
+/* what the second's package swaps, beside the list */
 .leadbar { margin: 0 0 30px 0; padding: 18px 20px 20px 20px; border: 1.5px solid var(--walnut); border-radius: 14px; max-width: 46em; }
 .leadbar > .slug { margin: 0 0 10px 0; font-size: 13px; font-weight: 600; }
-.leadrow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 14px 0; }
-.lbtn { font: inherit; font-size: 17px; font-weight: 600; line-height: 1.25; text-align: left; padding: 10px 14px; border: 1.5px solid var(--walnut); border-radius: 10px; background: transparent; color: var(--walnut); cursor: pointer; }
-.lbtn span { display: block; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; opacity: 0.75; }
-.lbtn[aria-pressed="true"] { background: var(--walnut); color: var(--paper); }
-.lbtn:not([aria-pressed="true"]):hover { background: rgba(92, 63, 44, 0.1); }
-.leadplan { font-size: 18px; margin: 0 0 8px 0; }
 .leadbar .sub { margin: 0; }
 .package { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 20px; }
 .package > .sub { grid-column: 1 / -1; margin-top: 8px; }
@@ -738,7 +762,7 @@ form.studded { background-color: var(--paper); }
 .putin { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 0 7px; border-radius: 999px; background: var(--gilt); color: var(--night); vertical-align: 2px; }
 .ci .putin { position: absolute; left: 6px; bottom: 6px; font-size: 13px; padding: 1px 8px; vertical-align: 0; }
 .grp li.new { font-weight: 600; }
-@media (max-width: 500px) { .leadrow, .package { grid-template-columns: 1fr; } .leadbar { padding: 14px 14px 16px 14px; } }
+@media (max-width: 500px) { .package { grid-template-columns: 1fr; } .leadbar { padding: 14px 14px 16px 14px; } }
 @media (max-width: 860px) { .tiles { --across: 3; gap: 18px 14px; } }
 @media (max-width: 560px) { .printjump { font-size: 15px; gap: 4px 14px; } .tiles { --across: 2; gap: 14px 10px; } .tname { font-size: 14px; } .mark { margin-left: 6px; font-size: 10px; } }
 

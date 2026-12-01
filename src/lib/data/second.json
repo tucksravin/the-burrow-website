@@ -1,0 +1,403 @@
+{
+ "_note": "The second commander's plan for each of the eight, in the how-to card's shape (howto.json's fields). Each describes the hundred decklist.second() builds from alternates.json. Written 1 December 2026 against Scryfall's card text; the operator's to approve.",
+ "bello": {
+  "title": "The Raccoons",
+  "commander": "Muerra, Trash Tactician",
+  "plan": "Each turn, before combat, Muerra gives you a red or green mana for each Raccoon you have. Spend big: your fourth mana in a turn gains you 3 life, and your eighth lets you play the top two cards of your deck.",
+  "each_turn": [
+   "Play Raccoons: each one is another mana from Muerra next turn.",
+   "Spend Muerra's mana before combat; it is gone once your first main phase ends.",
+   "Attack with the Raccoons that win their fights."
+  ],
+  "look_for": [
+   {
+    "card": "Roaming Throne",
+    "why": "Name Raccoon: Muerra's mana, life and cards all come twice."
+   },
+   {
+    "card": "Molten Echoes",
+    "why": "Name Raccoon: each Raccoon that arrives brings a copy that can attack at once, for that turn."
+   },
+   {
+    "card": "Vanquisher's Banner",
+    "why": "Name Raccoon: they get +1/+1, and each Raccoon you cast draws a card."
+   }
+  ],
+  "remember": [
+   "When a card asks you to name a creature type, name Raccoon. Changelings are every type, so they are Raccoons too.",
+   "Expend counts only mana spent casting spells, not mana spent on abilities."
+  ],
+  "words": [
+   {
+    "word": "expend",
+    "means": "You expend 4 as you spend your fourth mana in a turn on casting spells."
+   },
+   {
+    "word": "changeling",
+    "means": "This card is every creature type."
+   },
+   {
+    "word": "exile",
+    "means": "Put a card out of the game, face up."
+   },
+   {
+    "word": "ward",
+    "means": "A spell or ability that targets it is countered unless its owner pays the cost."
+   },
+   {
+    "word": "haste",
+    "means": "It can attack and tap the turn it enters."
+   }
+  ]
+ },
+ "fox": {
+  "title": "The Fox",
+  "commander": "Rune-Tail, Kitsune Ascendant",
+  "plan": "You start at 40 life, so Rune-Tail flips as soon as it comes into play, and then all damage to your creatures is prevented. Put Auras on your creatures and attack; blockers can't hurt them.",
+  "each_turn": [
+   "Cast Rune-Tail early, while you have 30 or more life, so it flips at once.",
+   "Cast a creature, then put Auras on it.",
+   "Attack with your enchanted creatures, and block freely."
+  ],
+  "look_for": [
+   {
+    "card": "Pariah",
+    "why": "Damage to you goes to its creature instead, and Rune-Tail prevents it."
+   },
+   {
+    "card": "Angelic Destiny",
+    "why": "+4/+4, flying and first strike; if the creature dies, the Aura returns to your hand."
+   },
+   {
+    "card": "Eidolon of Countless Battles",
+    "why": "Bestowed on a creature: +1/+1 for each creature and each Aura you control."
+   }
+  ],
+  "remember": [
+   "Once flipped, Rune-Tail stays flipped. If it leaves play and comes back, it needs 30 or more life to flip again.",
+   "It prevents only damage: destroy, exile and -1/-1 still work on your creatures."
+  ],
+  "words": [
+   {
+    "word": "flip",
+    "means": "Turn the card upside down and use the text that is now the right way up."
+   },
+   {
+    "word": "Aura",
+    "means": "An enchantment that attaches to a creature and changes it."
+   },
+   {
+    "word": "bestow",
+    "means": "Cast it as an Aura on a creature. If that creature leaves, it becomes a creature again."
+   },
+   {
+    "word": "protection",
+    "means": "Can't be damaged, enchanted, blocked or targeted by the named thing."
+   },
+   {
+    "word": "lifelink",
+    "means": "Damage it deals also gains you that much life."
+   }
+  ]
+ },
+ "frogs": {
+  "title": "The Frogs",
+  "commander": "Berta, Wise Extrapolator",
+  "plan": "Each spell you cast for more mana than Berta's power puts a +1/+1 counter on her, and each time she gets counters she gives you a mana. Cast big spells, then turn spare mana into Fractal tokens.",
+  "each_turn": [
+   "Cast spells cheapest first: each must cost more than Berta's power to grow her.",
+   "Spend the mana she gives back on your next spell.",
+   "At the end of an opponent's turn, tap Berta and pay your spare mana for a Fractal with that many counters."
+  ],
+  "look_for": [
+   {
+    "card": "Sunshower Druid",
+    "why": "Put its counter on Berta, and she gives you a mana."
+   },
+   {
+    "card": "Beast Whisperer",
+    "why": "Draws a card each time you cast a creature."
+   },
+   {
+    "card": "Trollbred Guardian",
+    "why": "Your creatures with +1/+1 counters have trample, Berta and the Fractals too."
+   }
+  ],
+  "remember": [
+   "The bigger Berta grows, the more a spell must cost to grow her again.",
+   "Mana Berta gives is lost if it is not spent in the same step."
+  ],
+  "words": [
+   {
+    "word": "increment",
+    "means": "When you spend more mana on a spell than this creature's power or toughness, it gets a +1/+1 counter."
+   },
+   {
+    "word": "evolve",
+    "means": "When a creature of yours arrives with more power or toughness than this one, this one gets a +1/+1 counter."
+   },
+   {
+    "word": "X",
+    "means": "A number you choose; pay that much mana."
+   },
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "reach",
+    "means": "Can block creatures with flying."
+   }
+  ]
+ },
+ "mice": {
+  "title": "The Mice",
+  "commander": "Mabel, Valley Hero",
+  "plan": "Each time a creature of yours comes into play, Mabel puts a +1/+1 counter on a creature that came in this turn. Bring out several creatures and tokens each turn, and grow them.",
+  "each_turn": [
+   "Cast creatures and token makers in the same turn, as many as you can.",
+   "Put each counter on the creature from this turn that will hit hardest.",
+   "Attack with creatures bigger than their blockers."
+  ],
+  "look_for": [
+   {
+    "card": "Hop to It",
+    "why": "Three Rabbits at once: three counters from Mabel."
+   },
+   {
+    "card": "Warren Warleader",
+    "why": "When you attack: a new Rabbit attacking too, or +1/+1 for every attacker."
+   },
+   {
+    "card": "Heartfire Hero",
+    "why": "Mabel's counter targets it, so valiant adds another; when it dies it hits each opponent for its power."
+   }
+  ],
+  "remember": [
+   "The counter can go on any creature that came in this turn, not only the newest. Tokens count.",
+   "Pay for offspring when you can: the 1/1 copy is another creature coming in, so another counter."
+  ],
+  "words": [
+   {
+    "word": "offspring",
+    "means": "Pay the extra cost: a 1/1 copy arrives with it."
+   },
+   {
+    "word": "valiant",
+    "means": "A bonus the first time each turn your spell or ability targets it."
+   },
+   {
+    "word": "equip",
+    "means": "In your main phase, pay the cost to attach it to your creature."
+   },
+   {
+    "word": "ward",
+    "means": "A spell or ability that targets it is countered unless its owner pays the cost."
+   },
+   {
+    "word": "haste",
+    "means": "It can attack and tap the turn it enters."
+   }
+  ]
+ },
+ "otters": {
+  "title": "The Otters",
+  "commander": "Alania, Divergent Storm",
+  "plan": "Each turn, the first instant, the first sorcery and the first Otter you cast can be copied, if you let an opponent draw a card. Cast cheap spells and copy the ones worth having twice.",
+  "each_turn": [
+   "Cast an instant, a sorcery and an Otter: the first of each can be copied.",
+   "Copy only when the copy is worth more to you than a card to an opponent.",
+   "Keep an instant for other players' turns: the first one there can be copied too."
+  ],
+  "look_for": [
+   {
+    "card": "Archmage Emeritus",
+    "why": "Draws a card for each instant or sorcery you cast or copy."
+   },
+   {
+    "card": "Daring Waverider",
+    "why": "An Otter: copy it, and each one casts a spell from your graveyard for free."
+   },
+   {
+    "card": "Goblin Electromancer",
+    "why": "Your instants and sorceries cost 1 mana less."
+   }
+  ],
+  "remember": [
+   "Copying is your choice, and the opponent you pick draws a card each time.",
+   "A copy is not cast, so cards that say 'whenever you cast' don't count it. A copied Otter becomes a token."
+  ],
+  "words": [
+   {
+    "word": "copy",
+    "means": "Another of the same spell, which does the same thing; you may pick new targets."
+   },
+   {
+    "word": "prowess",
+    "means": "Each noncreature spell you cast gives it +1/+1 this turn."
+   },
+   {
+    "word": "magecraft",
+    "means": "Happens whenever you cast or copy an instant or sorcery."
+   },
+   {
+    "word": "flash",
+    "means": "Cast it any time you could cast an instant."
+   },
+   {
+    "word": "scry",
+    "means": "Look at the top cards; put any of them on the bottom."
+   }
+  ]
+ },
+ "squirrels": {
+  "title": "The Squirrels",
+  "commander": "Hazel of the Rootbloom",
+  "plan": "Hazel turns your tokens into mana: tap her, pay 2 life and tap any number of your tokens for that much mana. At the end of your turn she copies one of your tokens, or a Squirrel token twice.",
+  "each_turn": [
+   "Cast token makers early; every token is another mana for Hazel.",
+   "Attack, then tap Hazel and the tokens that stayed home for mana to cast more.",
+   "At the end of your turn, have Hazel copy a Squirrel token: two more."
+  ],
+  "look_for": [
+   {
+    "card": "Chatterfang, Squirrel General",
+    "why": "Each token you make brings a Squirrel too, so Hazel's two copies become four."
+   },
+   {
+    "card": "Squirrel Nest",
+    "why": "Tap its land for a Squirrel token each turn."
+   },
+   {
+    "card": "Deranged Hermit",
+    "why": "Four Squirrels at once, and Squirrels get +1/+1 while it stays."
+   }
+  ],
+  "remember": [
+   "Tokens can be tapped for Hazel's mana the turn they arrive; only Hazel must have been out since your turn began.",
+   "Each use of Hazel's mana costs 2 life."
+  ],
+  "words": [
+   {
+    "word": "token",
+    "means": "A creature or object made by a card, not a card itself. It is gone once it leaves play."
+   },
+   {
+    "word": "Food",
+    "means": "A token: pay {2}, tap and sacrifice it to gain 3 life."
+   },
+   {
+    "word": "Treasure",
+    "means": "A token you sacrifice for one mana of any colour."
+   },
+   {
+    "word": "sacrifice",
+    "means": "Put your own permanent into your graveyard."
+   },
+   {
+    "word": "storm",
+    "means": "Copy this spell once for each spell cast before it this turn."
+   }
+  ]
+ },
+ "lizards": {
+  "title": "The Lizards",
+  "commander": "Laughing Jasper Flint",
+  "plan": "At the start of each of your turns, Jasper exiles the top cards of an opponent's deck, one for each outlaw you have. This turn you may cast the spells among them, with mana of any colour.",
+  "each_turn": [
+   "Cast outlaws early: each one is another card Jasper takes next turn.",
+   "Cast what Jasper took first; what you don't cast this turn stays out of the game.",
+   "Attack with your lizards where the blockers are small."
+  ],
+  "look_for": [
+   {
+    "card": "Hellspur Posse Boss",
+    "why": "Two Mercenary tokens, both outlaws, and your other outlaws get haste."
+   },
+   {
+    "card": "Mezzio Mugger",
+    "why": "Each time it attacks, you may play the top card of every deck this turn."
+   },
+   {
+    "card": "Riveteers Requisitioner",
+    "why": "A cheap outlaw; when it dies, you get a Treasure."
+   }
+  ],
+  "remember": [
+   "Outlaws are Assassins, Mercenaries, Pirates, Rogues and Warlocks: read the creature's type. Jasper is one.",
+   "From the cards Jasper takes you may cast spells only, not play lands."
+  ],
+  "words": [
+   {
+    "word": "outlaw",
+    "means": "An Assassin, Mercenary, Pirate, Rogue or Warlock."
+   },
+   {
+    "word": "upkeep",
+    "means": "The start of your turn, just after you untap."
+   },
+   {
+    "word": "exile",
+    "means": "Put a card out of the game, face up."
+   },
+   {
+    "word": "blitz",
+    "means": "Cast it for its blitz cost: it has haste and draws a card when it dies, but it is sacrificed at the end of the turn."
+   },
+   {
+    "word": "disguise",
+    "means": "Cast it face down for 3 mana as a 2/2 with ward 2; turn it face up any time for its disguise cost."
+   }
+  ]
+ },
+ "turtles": {
+  "title": "The Turtles",
+  "commander": "Gretchen Titchwillow",
+  "plan": "For 4 mana, Gretchen draws you a card and lets you put a land from your hand into play, as often as you can pay. Wall up with turtles, crabs and walls, then cast The Pride of Hull Clade cheaply and send a creature in to draw.",
+  "each_turn": [
+   "Cast turtles, crabs and walls: the most toughness first.",
+   "Keep 4 mana open; at the end of an opponent's turn, pay it to Gretchen.",
+   "Cast The Pride of Hull Clade when it costs 4 mana or less."
+  ],
+  "look_for": [
+   {
+    "card": "The Pride of Hull Clade",
+    "why": "Costs 1 less for each point of toughness you have out. Pay 4 to let a creature attack, even a wall; if it hits a player, draw cards equal to its toughness."
+   },
+   {
+    "card": "Assault Formation",
+    "why": "Your creatures deal combat damage equal to their toughness."
+   },
+   {
+    "card": "Whispersilk Cloak",
+    "why": "Its creature can't be blocked: send it with the Pride's ability."
+   }
+  ],
+  "remember": [
+   "Gretchen doesn't tap: use her on any player's turn, as often as you can pay.",
+   "The Pride is in the deck now, not beside it: Gretchen's cards help you find it."
+  ],
+  "words": [
+   {
+    "word": "defender",
+    "means": "It can't attack (the Pride lets one)."
+   },
+   {
+    "word": "toughness",
+    "means": "The second number: damage it takes before it dies."
+   },
+   {
+    "word": "hexproof",
+    "means": "Opponents' spells and abilities can't target it."
+   },
+   {
+    "word": "reach",
+    "means": "Can block creatures with flying."
+   },
+   {
+    "word": "ward",
+    "means": "A spell or ability that targets it is countered unless its owner pays the cost."
+   }
+  ]
+ }
+}

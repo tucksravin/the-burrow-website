@@ -2,6 +2,7 @@
 	import '../app.css';
 	import Footer from '#lib/components/Footer.svelte';
 	import Gallery from '#lib/components/Gallery.svelte';
+	import Gate from '#lib/components/Gate.svelte';
 	import Nav from '#lib/components/Nav.svelte';
 
 	import { afterNavigate, onNavigate } from '$app/navigation';
@@ -38,6 +39,7 @@
 	});
 </script>
 
+<Gate />
 <Nav />
 {#key page.url.pathname}
 	<div class="page">{@render children()}</div>

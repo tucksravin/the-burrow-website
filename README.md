@@ -26,7 +26,7 @@ Node 22.17 or newer (`.nvmrc` says 24).
 | `src/routes/decks/[key]/` | A page for each deck at `/decks/<name>`, twelve in all. The address is the deck's key in the data, except the raccoons: their key is `bello` (the print path's name, after the commander) and their address is `/decks/raccoons` (`SLUG` in `decks.js`; `static/_redirects` sends the old address on). Cut decks also say why they were cut |
 | `src/routes/decks/[key]/printed/` | Every card of a deck as it prints, at `/decks/<name>/printed`, for the eight in the set: the hundred in the sleeves (the commander first, a basic land once for each different picture with its count), the sideboard and the tokens, as large tiles (four across, three on a tablet, two on a phone) that open in the gallery. A card printed with other art is marked and shown from `static/cards/`; every other card shows the printing in the sleeve (`print` in its list), from Scryfall. A switch shows only the cards with other art. Each deck's list links to it |
 | `src/routes/+layout.js` | Turns on prerendering for every page |
-| `src/lib/components/` | `Deck` (one deck on the front page), `HowToCard` (a deck's help card, front and back), `DeckList` (a deck's full list, sideboard and tokens, with a copy button, card pictures on pointing or tapping, and the table of cards printed with other art), `Lid` (a box lid with its drawing), `Orb` and `OrbRow` (the five colours), `ThoughtsForm` (the form), `Nav`, `Footer`, `Stump` (the logo), `Carousel` (a row to step through sideways, whole cards in view, with Before, Next and a count under it in the Incidental Fox kit's manner: the reference cards on the front page; how many show at once is `--per` on `.carousel` in `src/app.css`), `Gallery` (a card opened large over the page; any component opens it through `src/lib/gallery.svelte.js`) |
+| `src/lib/components/` | `Deck` (one deck on the front page), `HowToCard` (a deck's help card, front and back), `DeckList` (a deck's full list, sideboard and tokens, with a copy button, card pictures on pointing or tapping, and the table of cards printed with other art), `Lid` (a box lid with its drawing), `Orb` and `OrbRow` (the five colours), `ThoughtsForm` (the form), `Nav`, `Footer`, `Stump` (the logo), `Carousel` (a row to step through sideways, whole cards in view, with Before, Next and a count under it in the Incidental Fox kit's manner: the reference cards on the front page; how many show at once is `--per` on `.carousel` in `src/app.css`), `Gallery` (a card opened large over the page; any component opens it through `src/lib/gallery.svelte.js`), `Gate` (the word at the door; see "The word at the door") |
 | `src/lib/data/decks.js` | The decks: name, colours and one line each, and for the four cut decks why they went, joined to the how-to text and lid drawings |
 | `src/lib/data/howto.json`, `src/lib/data/lids/`, `src/lib/data/lists/` | Copied data; see below |
 | `src/lib/assets/stump.svg`, `static/favicon.svg`, `static/favicon-48.png`, `static/apple-touch-icon.png` | The logo, and the favicon made from it: the stump in pale gilt on the card back's night |
@@ -37,7 +37,7 @@ Node 22.17 or newer (`.nvmrc` says 24).
 | `tools/export_lists.py` | Copies each deck's full list out of the `workspace` repo into `src/lib/data/lists/` |
 | `src/app.css` | The whole look |
 | `static/img/` | The pictures of the cards that are ours |
-| `static/cards/` | The 234 cards and tokens printed with other art, as printed. Written by `tools/export_art.py --pictures all` |
+| `static/cards/` | The 416 cards and tokens printed with other art, as printed. Written by `tools/export_art.py --pictures all` |
 | `vite.config.js` | SvelteKit 3 is configured here; there is no `svelte.config.js` |
 | `netlify.toml` | Build `npm run build`, publish `build` |
 
@@ -79,16 +79,22 @@ Every deck's page carries its full list. The only Magic card art stored in this 
 
 ## Cards printed with other art
 
-The art pass of 28 November 2026 (on record in the `workspace` repo's `decisions/`) left 234 cards and tokens across the eight decks printing with a picture no official printing has: 223 with another picture set into the real card frame, the artist named at the card's foot, and 11 whole cards made by fans.
+The art work up to 30 November 2026 (on record in the `workspace` repo's `decisions/`) left 416 cards and tokens across the eight decks printing with a picture no official printing has: 405 with another picture set into the real card frame, the artist named at the card's foot, and 11 whole cards made by fans. It was 234 on 29 November.
 
-The operator's ruling (29 November 2026, `decisions/2026-11-29-2103-burrow-site-cards-as-printed.md` in `workspace`): **show the cards as they print, all 234, and keep a table of the swaps at the bottom.** It replaces his ruling of that morning, to store nothing and serve the art from its source.
+The operator's ruling (29 November 2026, `decisions/2026-11-29-2103-burrow-site-cards-as-printed.md` in `workspace`): **show the cards as they print, all 234, and keep a table of the swaps at the bottom.** It replaces his ruling of that morning, to store nothing and serve the art from its source. On 30 November he chose all 416 the same way (`decisions/2026-12-01-0059-burrow-site-every-card.md`), with the whole site behind a shared word.
 
-- `python3 tools/export_art.py /path/to/workspace --pictures all` (needs Pillow) writes each card as printed to `static/cards/<deck>/<slug>.webp`, 488 x 680, from the print path's renders in `tools/commander-print/site-art/`, 16.4 MB in all, and gives its credit in `art.json` a `file`. It empties `static/cards/` first. Run `export_lists.py` after it.
+- `python3 tools/export_art.py /path/to/workspace --pictures all` (needs Pillow) writes each card as printed to `static/cards/<deck>/<slug>.webp`, 488 x 680, from the print path's renders in `tools/commander-print/site-art/`, 29.9 MB in all, and gives its credit in `art.json` a `file`. It empties `static/cards/` first. Run `export_lists.py` after it.
 - A card whose credit has a `file` shows that picture wherever the list shows a card: on pointing or tapping, in the grid, in the gallery (captioned "as printed", with the artist and source). Its official picture stays in the data as `img`. Tokens are names to point at too, and show in the grid and the gallery; a token with no other art shows the printing the print path chose, from Scryfall.
-- `DeckList` ends each list with "Printed with other art", a table with one row for each swap: a small official printing (from Scryfall, to compare), the card, the art's artist, the card or source the art came from, its set, and a link. 215 use art from another Magic card and link to that card on Scryfall. 19 are other people's own work: 11 fan-made cards (Google Drive), 7 ArtStation pictures, and one fan-made token with no link on record. On a phone each row is a small block.
-- `--pictures wizards` stores only the 215 and the table marks the other 19 "not shown"; with no `--pictures` nothing is stored and every list shows official printings. `python3 tools/export_art.py --none`, then `export_lists.py`, takes the section away. Each of these empties `static/cards/`; the pictures stay in git history.
+- `DeckList` ends each list with "Printed with other art", a table with one row for each swap: a small official printing (from Scryfall, to compare), the card, the art's artist, the card or source the art came from, its set, and a link. 371 use art from another Magic card and link to that card on Scryfall. 45 are other people's own work: 11 fan-made cards (Google Drive), 7 ArtStation pictures, 14 pictures from Sorcery: Contested Realm, 9 from Armello, 3 from the World of Warcraft card game, and one fan-made token. The last 27 have no link on record, and the table says so. On a phone each row is a small block.
+- `--pictures wizards` stores only the 371 and the table marks the other 45 "not shown"; with no `--pictures` nothing is stored and every list shows official printings. `python3 tools/export_art.py --none`, then `export_lists.py`, takes the section away. Each of these empties `static/cards/`; the pictures stay in git history.
 
 A printed card is one file at one size, so in the gallery it is 488 x 680 where an official printing is Scryfall's 672 x 936.
+
+## The word at the door
+
+The whole site asks for one shared word before it shows anything (the operator, 30 November 2026). `src/lib/components/Gate.svelte`, in the layout, is the door; `src/app.css` hides the bar, the page and the footer until `<html>` has the class `open`; a script in `src/app.html` opens it before the page paints in a browser that has already given the word (kept in local storage as `burrow-word`). The word is compared by its SHA-256, which is in those two files; to change the word, change both.
+
+It is a courtesy, not a lock, and the operator said so: every page is still sent whole (so Netlify still finds the form, and a shared link still has its title and picture), and this repo is public. With scripts off the door cannot be opened.
 
 ## The numbers on the data page
 

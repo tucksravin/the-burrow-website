@@ -698,3 +698,17 @@ form.studded { background-color: var(--paper); }
 .everylink { margin: 0 0 28px 0; }
 @media (max-width: 860px) { .tiles { --across: 3; gap: 18px 14px; } }
 @media (max-width: 560px) { .tiles { --across: 2; gap: 14px 10px; } .tname { font-size: 14px; } .mark { margin-left: 6px; font-size: 10px; } }
+
+/* The word at the door (Gate.svelte): until <html> is `open`, the door is the whole page. */
+html:not(.open) nav.site, html:not(.open) .page, html:not(.open) footer, html:not(.open) dialog.gallery, html:not(.open) .preview { display: none; }
+html.open .gate { display: none; }
+.gate { min-height: 100dvh; display: grid; place-items: center; padding: 32px var(--gutter-r) 32px var(--gutter-l); background: radial-gradient(120% 95% at 50% 30%, #3a2613 0%, var(--bark) 45%, var(--night) 85%); color: var(--on-night); text-align: center; }
+.gate form { max-width: 24em; gap: 0; padding: 32px 28px; color: var(--ink); }
+.gate form p { margin: 0; }
+.gate .sign { display: flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--display); font-size: 22px; color: var(--walnut); }
+.gate .sign .stump { width: 34px; height: 34px; }
+.gate h1 { font-size: clamp(36px, 9vw, 52px); margin: 14px 0 10px 0; }
+.gate label { font-size: 18px; font-weight: 400; }
+.gaterow { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 22px 0 8px 0; }
+.gaterow input { width: 11em; text-align: center; }
+@media print { .gate { display: none; } }

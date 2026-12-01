@@ -2,6 +2,23 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 11:12am PT: Squirrel Girl's fan card taken down; the bears' Food token credit repointed
+
+The operator, after the squirrels' re-export below: "repoint the bears' Food token id the same way, remove squirrel girl". On the branch `art-tidy`, from `main` at `7afea7d`.
+
+- **Squirrel Girl's fan card is gone.** I deleted `static/cards/squirrels/the-unbeatable-squirrel-girl.webp` (by KeithCubes) and removed its credit from `art.json`. No list showed either one after the squirrels' re-export. The site now stores 423 cards as printed. 41 are other people's own work, including 5 fan-made cards. `CLAUDE.md` and `README.md` say so, and so does the README's size, now 30.3 MB. The next `export_art.py` run after `site-art/` is rebuilt leaves her out on its own: she is in `cut` there, with no render.
+- **The bears' Food token credit** now names printing `6f1077f8`, the token's base printing in `art_swaps.json` since `bab1ddb`, instead of `d0e54f01`. This is the same hand repoint as the squirrels' Human Soldier token, so a later bears re-export keeps its picture. I did not re-export the bears' list: it still shows the token as printed, with the old comparison printing.
+- **The bears cannot be re-exported here.** `export_lists.py` for the bears stops on four cards with no picture as printed: Galewind Moose, Hivespine Wolverine, Rust-Shield Rampager and Fecund Greenshell. `workspace` commit `860074a` ("The eight: lizards and turtles in, bears and cats to the later adds, at his word") changed the eight. The site does not follow that yet: it still shows the bears and cats in the eight, and the lizards and turtles as later adds. That needs its own job. I restored the bears' list the failed run had written.
+- **Not changed:** every list (the squirrels' re-export came out the same) and the run history on the data pages, which still names Squirrel Girl where she played.
+- Checked:
+  - `npm run check` and `npm run build` are clean.
+  - The build has 423 cards in `build/cards/` and no Squirrel Girl file.
+  - The squirrels' `printed/` page still reads 54 pictures not an official printing's, and the bears' 52, as before.
+
+Backlog: none.
+
+Usage: rate limit `allowed_warning` (seven-day window, not in overage); this session so far $2.64, 91 input and 25,887 output tokens, 6.62M cache read, 99,645 cache write (`get_session`).
+
 ## 1 December 2026, 11:03am PT: the rabbits' lid redrawn, without a bow
 
 The operator had the wolf and rabbit started again from the top, then: "I like the rabbit but remove the bow". The rabbits' lid is now the bench's sitting hare with its ears up and no bow (blind readers 9 and 9). The wolf's one more try (Voja's saddle) did not read, so the standing profile wolf of the entry below stays. Bench journal: `the-bench/docs/workJournal.md` in `workspace`. Checked: `npm run check` and `npm run build` clean.

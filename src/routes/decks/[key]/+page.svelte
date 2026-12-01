@@ -1,5 +1,5 @@
 <script>
-	import { everyDeck, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
+	import { everyDeck, CARD_PICTURES, colourNames, curly, deck as find } from '#lib/data/decks.js';
 	import { about, day, inSleeve, label, pct, pEven, points, pText, resultsFor, se, sleeveMeasured } from '#lib/data/sim.js';
 	import Rule from '#lib/components/Rule.svelte';
 	import DeckList from '#lib/components/DeckList.svelte';
@@ -31,6 +31,29 @@
 	const pending = $derived(
 		[...data.list.commanders, ...data.list.groups.flatMap((g) => g.cards), ...data.list.sideboard, ...(data.list.tokens ?? [])].filter((c) => c.pending).length
 	);
+	// The deck's two commanders: the first, on its how-to card, and the second with its package of swaps (alternates.json
+	// in the workspace). The switch shows either one's hundred; the cards new to it are marked.
+	const second = $derived(data.list.second ?? null);
+	let lead = $state(0); // 0: the first commander, 1: the second
+	$effect.pre(() => {
+		data.key;
+		lead = typeof location !== 'undefined' && location.hash === '#second' ? 1 : 0;
+	});
+	function setLead(i) {
+		lead = i;
+		history.replaceState(history.state, '', i ? '#second' : location.pathname + location.search);
+	}
+	const shownList = $derived(lead && second ? { ...second, tokens: data.list.tokens } : data.list);
+	const firstName = $derived(data.list.commanders[0].name);
+	const secondName = $derived(second?.commanders[0].name);
+	const names = (l) => [...l.commanders, ...l.groups.flatMap((g) => g.cards)].map((c) => c.name);
+	// whether the second commander was already in the hundred, and whether the first stays in the second's
+	const secondWasIn = $derived(second ? names(data.list).includes(secondName) : false);
+	const firstStays = $derived(second ? names(second).includes(firstName) : false);
+	// the package as the reader sees it: each name once, with its count (a basic land can move by several)
+	const tally = (list) => [...list.reduce((m, n) => m.set(n, (m.get(n) ?? 0) + 1), new Map())];
+	// the cards marked in the second hundred: those new to it, not a basic land whose count changed
+	const putIn = $derived(second ? second.in.filter((n) => !names(data.list).includes(n)) : []);
 </script>
 
 <svelte:head>
@@ -48,7 +71,7 @@
 				<p class="eyebrow">{deck.cut ? 'Cut from the set' : deck.later ? 'A later add' : 'One of the eight'}</p>
 				<h1>{deck.name}</h1>
 				<p class="tagline">{deck.tagline}</p>
-				<p class="who">led by {deck.commander}</p>
+				<p class="who">led by {deck.commander}{#if second}, or by {curly(secondName)}{/if}</p>
 				<p class="meta">
 					<span class="orbs" role="img" aria-label={colours}>
 						{#each deck.colours as colour}<Orb {colour} />{/each}
@@ -198,14 +221,44 @@
 		<p class="sub">
 			{#if deck.cut}
 				The hundred cards as they stood when the deck was cut.
-			{:else if deck.later}
-				The hundred cards that go in the sleeves.
 			{:else}
 				The hundred cards that go in the sleeves, as they will be printed.
 			{/if}
 			{#if CARD_PICTURES}Point at a name, or tap it, to see the card, or switch the whole list to pictures.{/if}
 		</p>
-		<DeckList {deck} list={data.list} pictures={CARD_PICTURES}>
+		{#if second}
+			<div class="leadbar" id="second">
+				<p class="slug">Two ways to lead it</p>
+				<p class="leadrow" role="group" aria-label="Lead the deck with">
+					<button type="button" class="lbtn" aria-pressed={lead === 0} onclick={() => setLead(0)}><span>First</span>{curly(firstName)}</button>
+					<button type="button" class="lbtn" aria-pressed={lead === 1} onclick={() => setLead(1)}><span>Second</span>{curly(secondName)}</button>
+				</p>
+				<p class="leadplan">{lead ? curly(second.plan) : deck.plan}</p>
+				{#if lead}
+					<div class="package">
+						{#if second.out.length}
+							<div>
+								<h3 class="slug">Takes out · {second.out.length}</h3>
+								<ul>{#each tally(second.out) as [name, n]}<li>{curly(name)}{#if n > 1}{' '}<span class="q">× {n}</span>{/if}</li>{/each}</ul>
+							</div>
+							<div>
+								<h3 class="slug">Puts in · {second.in.length}</h3>
+								<ul>{#each tally(second.in) as [name, n]}<li>{curly(name)}{#if n > 1}{' '}<span class="q">× {n}</span>{/if}{#if name === secondName}<span class="q"> · leads</span>{/if}</li>{/each}</ul>
+							</div>
+						{/if}
+						<p class="sub">
+							{#if !second.out.length}The same hundred, with no cards swapped.{/if}
+							{#if secondWasIn}{curly(secondName)} moves up from the ninety-nine to lead.{/if}
+							{firstStays ? `${curly(firstName)} plays in the ninety-nine instead.` : `${curly(firstName)} goes in the box.`}
+							{#if putIn.length}The cards new to the hundred are marked in the list; the ones taken out ride in the sideboard.{/if}
+						</p>
+					</div>
+				{:else}
+					<p class="sub leadhint">Switch to {curly(secondName)} to see the hundred it leads, with the cards it swaps marked.</p>
+				{/if}
+			</div>
+		{/if}
+		<DeckList {deck} list={shownList} pictures={CARD_PICTURES} marked={lead && second ? putIn : []}>
 			{#snippet beside()}
 				{#if CARD_PICTURES && deck.printed}
 					<p class="everylink"><a class="btn dark" href="/decks/{deck.slug}/printed">Every card as it prints</a></p>

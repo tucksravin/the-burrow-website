@@ -721,6 +721,24 @@ form.studded { background-color: var(--paper); }
 .listbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 0 0 22px 0; }
 .listbar .viewrow, .listbar .everylink { margin: 0; }
 .everylink .btn { padding: calc(9px + 0.14em) 20px calc(9px - 0.14em) 20px; font-size: 16px; }
+/* the commander switch on a deck page: two ways to lead it, the plan, and what the second's package swaps */
+.leadbar { margin: 0 0 30px 0; padding: 18px 20px 20px 20px; border: 1.5px solid var(--walnut); border-radius: 14px; max-width: 46em; }
+.leadbar > .slug { margin: 0 0 10px 0; font-size: 13px; font-weight: 600; }
+.leadrow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 14px 0; }
+.lbtn { font: inherit; font-size: 17px; font-weight: 600; line-height: 1.25; text-align: left; padding: 10px 14px; border: 1.5px solid var(--walnut); border-radius: 10px; background: transparent; color: var(--walnut); cursor: pointer; }
+.lbtn span { display: block; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; opacity: 0.75; }
+.lbtn[aria-pressed="true"] { background: var(--walnut); color: var(--paper); }
+.lbtn:not([aria-pressed="true"]):hover { background: rgba(92, 63, 44, 0.1); }
+.leadplan { font-size: 18px; margin: 0 0 8px 0; }
+.leadbar .sub { margin: 0; }
+.package { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 20px; }
+.package > .sub { grid-column: 1 / -1; margin-top: 8px; }
+.package h3.slug { margin: 8px 0 4px 0; font-size: 13px; font-weight: 600; font-family: var(--text); }
+.package ul { list-style: none; margin: 0; padding: 0; font-size: 16px; line-height: 1.4; }
+.putin { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 0 7px; border-radius: 999px; background: var(--gilt); color: var(--night); vertical-align: 2px; }
+.ci .putin { position: absolute; left: 6px; bottom: 6px; font-size: 13px; padding: 1px 8px; vertical-align: 0; }
+.grp li.new { font-weight: 600; }
+@media (max-width: 500px) { .leadrow, .package { grid-template-columns: 1fr; } .leadbar { padding: 14px 14px 16px 14px; } }
 @media (max-width: 860px) { .tiles { --across: 3; gap: 18px 14px; } }
 @media (max-width: 560px) { .printjump { font-size: 15px; gap: 4px 14px; } .tiles { --across: 2; gap: 14px 10px; } .tname { font-size: 14px; } .mark { margin-left: 6px; font-size: 10px; } }
 

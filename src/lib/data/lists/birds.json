@@ -3,7 +3,7 @@
   {
    "name": "Kastral, the Windcrested",
    "print": "75a84790-665b-4a23-a00f-84d1009e3d28",
-   "img": "https://cards.scryfall.io/normal/front/7/5/75a84790-665b-4a23-a00f-84d1009e3d28.jpg"
+   "img": "https://cards.scryfall.io/normal/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg"
   }
  ],
  "groups": [
@@ -13,9 +13,17 @@
    "cards": [
     {
      "name": "Augury Owl",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Cyril Van Der Haegen",
+      "from": "Sage Owl",
+      "set": "M10",
+      "crop": "https://cards.scryfall.io/art_crop/front/d/4/d48af662-25a3-46a0-a48c-ba8cc417490c.jpg",
+      "link": "https://scryfall.com/card/d48af662-25a3-46a0-a48c-ba8cc417490c",
+      "file": "/cards/birds/augury-owl.webp"
+     },
      "print": "42b8b752-086c-4d7c-a0a2-e359819c550e",
-     "img": "https://cards.scryfall.io/normal/front/4/2/42b8b752-086c-4d7c-a0a2-e359819c550e.jpg"
+     "img": "https://cards.scryfall.io/normal/front/e/2/e25dd284-ccc5-423c-830d-d3d331212293.jpg"
     },
     {
      "name": "Battleflight Eagle",
@@ -29,14 +37,22 @@
     },
     {
      "name": "Beacon Hawk",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "James Paick",
+      "from": "Eddytrail Hawk",
+      "set": "KLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/8/1/81dcaec6-4cb9-46d8-aed1-46f33c67dff2.jpg",
+      "link": "https://scryfall.com/card/81dcaec6-4cb9-46d8-aed1-46f33c67dff2",
+      "file": "/cards/birds/beacon-hawk.webp"
+     },
      "print": "be04ea4a-087e-4a6d-9973-0778a1ed2b7e",
      "img": "https://cards.scryfall.io/normal/front/b/e/be04ea4a-087e-4a6d-9973-0778a1ed2b7e.jpg"
     },
     {
      "name": "Carrier Pigeons",
      "print": "5543b08d-d470-435e-83d9-a3a84c1cc2e6",
-     "img": "https://cards.scryfall.io/normal/front/5/5/5543b08d-d470-435e-83d9-a3a84c1cc2e6.jpg"
+     "img": "https://cards.scryfall.io/normal/front/9/d/9d68befe-78bc-4d9c-968b-f7e6b3042f27.jpg"
     },
     {
      "name": "Clinquant Skymage",
@@ -46,12 +62,12 @@
     {
      "name": "Cloudchaser Eagle",
      "print": "3a70a6da-dea3-49c0-8c49-6a2229c3ac91",
-     "img": "https://cards.scryfall.io/normal/front/3/a/3a70a6da-dea3-49c0-8c49-6a2229c3ac91.jpg"
+     "img": "https://cards.scryfall.io/normal/front/8/c/8c95d068-e153-4ac9-bce6-c79ef4fe101d.jpg"
     },
     {
      "name": "Cloudfin Raptor",
      "print": "013bedfc-6916-49f3-b6bf-de81ec00d4a1",
-     "img": "https://cards.scryfall.io/normal/front/0/1/013bedfc-6916-49f3-b6bf-de81ec00d4a1.jpg"
+     "img": "https://cards.scryfall.io/normal/front/5/4/54bb0672-adb4-4aad-a4c0-77a0e7373bac.jpg"
     },
     {
      "name": "Colorful Feiyi Sparrow",
@@ -60,20 +76,36 @@
     },
     {
      "name": "Courier Hawk",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Dan Murayama Scott",
+      "from": "Pilfering Hawk",
+      "set": "KHM",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/6/76ee3829-8dec-4c0f-a6c2-ad47a1c94cfc.jpg",
+      "link": "https://scryfall.com/card/76ee3829-8dec-4c0f-a6c2-ad47a1c94cfc",
+      "file": "/cards/birds/courier-hawk.webp"
+     },
      "print": "d06a2fb5-248d-4d2d-aa06-f325d786e949",
-     "img": "https://cards.scryfall.io/normal/front/d/0/d06a2fb5-248d-4d2d-aa06-f325d786e949.jpg"
+     "img": "https://cards.scryfall.io/normal/front/9/3/9395663f-c7af-4d51-ba2a-3b76db8c25ec.jpg"
     },
     {
      "name": "Eagle of the Watch",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Aaron Boyd",
+      "from": "Stormwatch Eagle",
+      "set": "PCY",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/1/21c3bb62-63b4-4b53-9e4d-edfc7487494b.jpg",
+      "link": "https://scryfall.com/card/21c3bb62-63b4-4b53-9e4d-edfc7487494b",
+      "file": "/cards/birds/eagle-of-the-watch.webp"
+     },
      "print": "dc4b6fb1-dc06-48f4-aae2-aa8bbb573548",
-     "img": "https://cards.scryfall.io/normal/front/d/c/dc4b6fb1-dc06-48f4-aae2-aa8bbb573548.jpg"
+     "img": "https://cards.scryfall.io/normal/front/8/a/8af7956d-f811-49d3-bef7-07f294dcea3c.jpg"
     },
     {
      "name": "Empyrean Eagle",
      "print": "ac555709-c7cc-4c64-8a6f-8fe2bc149fcd",
-     "img": "https://cards.scryfall.io/normal/front/a/c/ac555709-c7cc-4c64-8a6f-8fe2bc149fcd.jpg"
+     "img": "https://cards.scryfall.io/normal/front/5/7/577e99a7-4a55-4314-8f08-2ae0c33b85c7.jpg"
     },
     {
      "name": "Finch Formation",
@@ -82,13 +114,29 @@
     },
     {
      "name": "Frost Trickster",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Suzanne Helmigh",
+      "from": "Blizzard Strix",
+      "set": "MH1",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/1/217dfa26-d3ad-4fe8-9db4-ddd753a4b679.jpg",
+      "link": "https://scryfall.com/card/217dfa26-d3ad-4fe8-9db4-ddd753a4b679",
+      "file": "/cards/birds/frost-trickster.webp"
+     },
      "print": "fd79c9cc-0a8c-4d88-96e2-cb177134a18d",
-     "img": "https://cards.scryfall.io/normal/front/f/d/fd79c9cc-0a8c-4d88-96e2-cb177134a18d.jpg"
+     "img": "https://cards.scryfall.io/normal/front/b/e/be2a0b62-7473-4c7e-9bf4-f0514bb2c151.jpg"
     },
     {
      "name": "Ghirapur Osprey",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Donato Giancola",
+      "from": "Cartographer's Hawk",
+      "set": "C20",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/b/1b1d26c3-ce06-4d46-87fc-7623edae85b2.jpg",
+      "link": "https://scryfall.com/card/1b1d26c3-ce06-4d46-87fc-7623edae85b2",
+      "file": "/cards/birds/ghirapur-osprey.webp"
+     },
      "print": "2186f382-2d68-4191-b490-a072f49eaabf",
      "img": "https://cards.scryfall.io/normal/front/2/1/2186f382-2d68-4191-b490-a072f49eaabf.jpg"
     },
@@ -99,30 +147,62 @@
     },
     {
      "name": "Healer's Hawk",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Mark Poole",
+      "from": "Mesa Falcon",
+      "set": "HML",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/4/04d2f5e2-fb95-48b0-b7bf-689d45fa8970.jpg",
+      "link": "https://scryfall.com/card/04d2f5e2-fb95-48b0-b7bf-689d45fa8970",
+      "file": "/cards/birds/healer-s-hawk.webp"
+     },
      "print": "3313bd5c-b657-47a3-822a-dd0d9165492a",
-     "img": "https://cards.scryfall.io/normal/front/3/3/3313bd5c-b657-47a3-822a-dd0d9165492a.jpg"
+     "img": "https://cards.scryfall.io/normal/front/0/6/069cfaa5-bba4-4503-b54e-b98fa9f0a0fc.jpg"
     },
     {
      "name": "Jackdaw Savior",
      "print": "4411204e-8387-4f1c-bfb3-1e3092d07937",
-     "img": "https://cards.scryfall.io/normal/front/4/4/4411204e-8387-4f1c-bfb3-1e3092d07937.jpg"
+     "img": "https://cards.scryfall.io/normal/front/1/2/121af600-6143-450a-9f87-12ce4833f1ec.jpg"
     },
     {
      "name": "Judge's Familiar",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Darrell Riche",
+      "from": "Loyal Gyrfalcon",
+      "set": "EVE",
+      "crop": "https://cards.scryfall.io/art_crop/front/5/4/547f9f53-0a54-4097-9bb5-8a39732c7016.jpg",
+      "link": "https://scryfall.com/card/547f9f53-0a54-4097-9bb5-8a39732c7016",
+      "file": "/cards/birds/judge-s-familiar.webp"
+     },
      "print": "0fc51899-3970-416b-b7de-fadbc9678955",
-     "img": "https://cards.scryfall.io/normal/front/0/f/0fc51899-3970-416b-b7de-fadbc9678955.jpg"
+     "img": "https://cards.scryfall.io/normal/front/e/d/ed363208-cf66-4205-8512-b999b67227d3.jpg"
     },
     {
      "name": "Kangee, Sky Warden",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Filip Burburan",
+      "from": "Akim, the Soaring Wind",
+      "set": "C20",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/3/23736c5f-bd1c-4505-8639-5fb92cd74b21.jpg",
+      "link": "https://scryfall.com/card/23736c5f-bd1c-4505-8639-5fb92cd74b21",
+      "file": "/cards/birds/kangee-sky-warden.webp"
+     },
      "print": "99988f41-99b4-4423-be5f-9dc4ec7d813b",
-     "img": "https://cards.scryfall.io/normal/front/9/9/99988f41-99b4-4423-be5f-9dc4ec7d813b.jpg"
+     "img": "https://cards.scryfall.io/normal/front/2/f/2f146425-749c-47f1-ae79-1c6cb113f425.jpg"
     },
     {
      "name": "Keeper of the Nine Gales",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Lars Grant-West",
+      "from": "Messenger Jays",
+      "set": "CN2",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/f/1fe7a4f0-d677-4ae2-883c-eb46d0999584.jpg",
+      "link": "https://scryfall.com/card/1fe7a4f0-d677-4ae2-883c-eb46d0999584",
+      "file": "/cards/birds/keeper-of-the-nine-gales.webp"
+     },
      "print": "f75eef50-b474-44bb-8222-3e473928304a",
      "img": "https://cards.scryfall.io/normal/front/f/7/f75eef50-b474-44bb-8222-3e473928304a.jpg"
     },
@@ -144,7 +224,7 @@
     {
      "name": "Mist Raven",
      "print": "0d98f0c4-021a-407a-8b0c-5500d804f959",
-     "img": "https://cards.scryfall.io/normal/front/0/d/0d98f0c4-021a-407a-8b0c-5500d804f959.jpg"
+     "img": "https://cards.scryfall.io/normal/front/5/5/557b7e56-36f7-489c-a0fe-039c463f8bc5.jpg"
     },
     {
      "name": "Mockingbird",
@@ -159,13 +239,21 @@
     {
      "name": "Owl Familiar",
      "print": "d9587bcb-0ece-4b36-85dc-76899e403b08",
-     "img": "https://cards.scryfall.io/normal/front/d/9/d9587bcb-0ece-4b36-85dc-76899e403b08.jpg"
+     "img": "https://cards.scryfall.io/normal/front/1/9/195a94de-8a30-408f-897b-b27845f102ad.jpg"
     },
     {
      "name": "Royal Falcon",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Mark Poole",
+      "from": "Mesa Falcon",
+      "set": "HML",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/c/7c2c7004-691b-4385-ad9b-60b93d474ebd.jpg",
+      "link": "https://scryfall.com/card/7c2c7004-691b-4385-ad9b-60b93d474ebd",
+      "file": "/cards/birds/royal-falcon.webp"
+     },
      "print": "11270682-d751-49e7-9c84-e47bde2f2647",
-     "img": "https://cards.scryfall.io/normal/front/1/1/11270682-d751-49e7-9c84-e47bde2f2647.jpg"
+     "img": "https://cards.scryfall.io/normal/front/1/0/10dfc217-ae94-4ff0-bf30-7131f97aa3c9.jpg"
     },
     {
      "name": "Rustwing Falcon",
@@ -175,17 +263,17 @@
     {
      "name": "Sage Aven",
      "print": "4c03afc5-7ca3-4ac6-a06e-091e2cce13a0",
-     "img": "https://cards.scryfall.io/normal/front/4/c/4c03afc5-7ca3-4ac6-a06e-091e2cce13a0.jpg"
+     "img": "https://cards.scryfall.io/normal/front/7/7/77249403-7dd4-4696-aa26-b061a2a19bee.jpg"
     },
     {
      "name": "Sage Owl",
      "print": "3ee2d6a1-8b1e-47e5-9720-5683ac458250",
-     "img": "https://cards.scryfall.io/normal/front/3/e/3ee2d6a1-8b1e-47e5-9720-5683ac458250.jpg"
+     "img": "https://cards.scryfall.io/normal/front/d/4/d48af662-25a3-46a0-a48c-ba8cc417490c.jpg"
     },
     {
      "name": "Sea Eagle",
      "print": "1bddb733-2100-42f8-8ea1-a55d516c5958",
-     "img": "https://cards.scryfall.io/normal/front/1/b/1bddb733-2100-42f8-8ea1-a55d516c5958.jpg"
+     "img": "https://cards.scryfall.io/normal/front/7/e/7e8cacd1-51e7-48af-a7ae-48832dc34a92.jpg"
     },
     {
      "name": "Seedpod Squire",
@@ -199,13 +287,29 @@
     },
     {
      "name": "Silver Raven",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Sandra Everingham",
+      "from": "Storm Crow",
+      "set": "ALL",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/d/2dbf72f7-2360-4105-beae-946556884e40.jpg",
+      "link": "https://scryfall.com/card/2dbf72f7-2360-4105-beae-946556884e40",
+      "file": "/cards/birds/silver-raven.webp"
+     },
      "print": "a671ec19-32f4-4fde-8ee0-1224471e79db",
      "img": "https://cards.scryfall.io/normal/front/a/6/a671ec19-32f4-4fde-8ee0-1224471e79db.jpg"
     },
     {
      "name": "Skymark Roc",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Scott Murphy",
+      "from": "Aetherstorm Roc",
+      "set": "KLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/9/79fb7541-7a27-40a5-aabd-fce26df03485.jpg",
+      "link": "https://scryfall.com/card/79fb7541-7a27-40a5-aabd-fce26df03485",
+      "file": "/cards/birds/skymark-roc.webp"
+     },
      "print": "60601296-2229-4c48-94cc-1903926750ce",
      "img": "https://cards.scryfall.io/normal/front/6/0/60601296-2229-4c48-94cc-1903926750ce.jpg"
     },
@@ -222,12 +326,12 @@
     {
      "name": "Storm Crow",
      "print": "7e573308-40d0-43ce-be04-dbab6bc1ed35",
-     "img": "https://cards.scryfall.io/normal/front/7/e/7e573308-40d0-43ce-be04-dbab6bc1ed35.jpg"
+     "img": "https://cards.scryfall.io/normal/front/9/0/90c7841a-360c-4094-84e4-3b5bf17c5c1c.jpg"
     },
     {
      "name": "Strix Lookout",
      "print": "fbd2422e-8e84-4c39-af29-3b4d38baee63",
-     "img": "https://cards.scryfall.io/normal/front/f/b/fbd2422e-8e84-4c39-af29-3b4d38baee63.jpg"
+     "img": "https://cards.scryfall.io/normal/front/3/b/3b0c77ab-15cd-49d8-ac5b-7b8b968d14cd.jpg"
     },
     {
      "name": "Suntail Hawk",
@@ -247,11 +351,19 @@
     {
      "name": "Thieving Magpie",
      "print": "2b6b23b9-4569-40ff-988f-ad1d5d3fe573",
-     "img": "https://cards.scryfall.io/normal/front/2/b/2b6b23b9-4569-40ff-988f-ad1d5d3fe573.jpg"
+     "img": "https://cards.scryfall.io/normal/front/1/f/1f9a1760-d681-471d-b3a2-ca5051b8bed3.jpg"
     },
     {
      "name": "Watcher of the Spheres",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Mark Poole",
+      "from": "Birds of Paradise",
+      "set": "LEA",
+      "crop": "https://cards.scryfall.io/art_crop/front/5/5/55fe6449-1f23-43dc-adee-d144cd505b5c.jpg",
+      "link": "https://scryfall.com/card/55fe6449-1f23-43dc-adee-d144cd505b5c",
+      "file": "/cards/birds/watcher-of-the-spheres.webp"
+     },
      "print": "354b9ea4-3d55-48cc-b426-c46b1d1bb397",
      "img": "https://cards.scryfall.io/normal/front/3/5/354b9ea4-3d55-48cc-b426-c46b1d1bb397.jpg"
     },
@@ -263,7 +375,7 @@
     {
      "name": "Wingmate Roc",
      "print": "25f0f6a2-b392-45e6-97c4-4f00016144d3",
-     "img": "https://cards.scryfall.io/normal/front/2/5/25f0f6a2-b392-45e6-97c4-4f00016144d3.jpg"
+     "img": "https://cards.scryfall.io/normal/front/1/6/16930385-796e-4e11-b439-d0dbda63d72d.jpg"
     },
     {
      "name": "Zephyr Falcon",
@@ -283,13 +395,29 @@
     },
     {
      "name": "Get Lost",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Abz J Harding",
+      "from": "Tempest Hawk",
+      "set": "TDM",
+      "crop": "https://cards.scryfall.io/art_crop/front/4/2/422f9453-ab12-4e3c-8c51-be87391395a1.jpg",
+      "link": "https://scryfall.com/card/422f9453-ab12-4e3c-8c51-be87391395a1",
+      "file": "/cards/birds/get-lost.webp"
+     },
      "print": "522aa72b-2b8c-484c-872b-f082101cee35",
      "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
     },
     {
      "name": "Lofty Denial",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Jesper Ejsing",
+      "from": "The Goose Mother",
+      "set": "WOE",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg",
+      "link": "https://scryfall.com/card/1024d5f1-69f4-4a09-ba83-6fcc249217fa",
+      "file": "/cards/birds/lofty-denial.webp"
+     },
      "print": "64832674-beb1-446e-b2f7-8a5e271139a5",
      "img": "https://cards.scryfall.io/normal/front/6/4/64832674-beb1-446e-b2f7-8a5e271139a5.jpg"
     },
@@ -301,7 +429,7 @@
     {
      "name": "Swords to Plowshares",
      "print": "375fd2cb-443b-4be4-ad60-6d1a8e74f510",
-     "img": "https://cards.scryfall.io/normal/front/3/7/375fd2cb-443b-4be4-ad60-6d1a8e74f510.jpg"
+     "img": "https://cards.scryfall.io/normal/front/9/4/948cdb9d-adae-4161-a233-7f7d28b3e1a7.jpg"
     }
    ]
   },
@@ -311,19 +439,27 @@
    "cards": [
     {
      "name": "Airborne Aid",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Lindsey Look",
+      "from": "Gilded Goose",
+      "set": "ELD",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/0/30377bf0-d9b1-4c14-8dde-f74b1e02d604.jpg",
+      "link": "https://scryfall.com/card/30377bf0-d9b1-4c14-8dde-f74b1e02d604",
+      "file": "/cards/birds/airborne-aid.webp"
+     },
      "print": "0aaa43b0-601f-4b99-a328-541b04d5696d",
      "img": "https://cards.scryfall.io/normal/front/0/a/0aaa43b0-601f-4b99-a328-541b04d5696d.jpg"
     },
     {
      "name": "Battle Screech",
      "print": "c3c38264-0d79-47d4-bca2-a20a991bbac9",
-     "img": "https://cards.scryfall.io/normal/front/c/3/c3c38264-0d79-47d4-bca2-a20a991bbac9.jpg"
+     "img": "https://cards.scryfall.io/normal/front/9/0/90301f8c-f7af-4179-8faf-9901931bba8d.jpg"
     },
     {
      "name": "Winged Words",
      "print": "ff765065-b160-49b6-99ac-cd695bd0d903",
-     "img": "https://cards.scryfall.io/normal/front/f/f/ff765065-b160-49b6-99ac-cd695bd0d903.jpg"
+     "img": "https://cards.scryfall.io/normal/front/4/b/4b1ec48d-46d6-4921-9937-ae7ac7154adf.jpg"
     }
    ]
   },
@@ -349,14 +485,22 @@
    "cards": [
     {
      "name": "Banishing Light",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Una Fricker",
+      "from": "Storm Crow",
+      "set": "POR",
+      "crop": "https://cards.scryfall.io/art_crop/front/d/f/dfe87b59-b456-4532-a695-0dea3110d878.jpg",
+      "link": "https://scryfall.com/card/dfe87b59-b456-4532-a695-0dea3110d878",
+      "file": "/cards/birds/banishing-light.webp"
+     },
      "print": "25a06f82-ebdb-4dd6-bfe8-958018ce557c",
      "img": "https://cards.scryfall.io/normal/front/2/5/25a06f82-ebdb-4dd6-bfe8-958018ce557c.jpg"
     },
     {
      "name": "Favorable Winds",
      "print": "4cbd57f1-9883-40a4-9b52-1649cee83815",
-     "img": "https://cards.scryfall.io/normal/front/4/c/4cbd57f1-9883-40a4-9b52-1649cee83815.jpg"
+     "img": "https://cards.scryfall.io/normal/front/c/c/cc11f0f5-ecdc-42a7-9f6a-ecdd44dbc0a2.jpg"
     },
     {
      "name": "Feather of Flight",
@@ -382,12 +526,12 @@
     {
      "name": "Deserted Beach",
      "print": "c092d9c5-538f-4667-9070-bdce7f8b522a",
-     "img": "https://cards.scryfall.io/normal/front/c/0/c092d9c5-538f-4667-9070-bdce7f8b522a.jpg"
+     "img": "https://cards.scryfall.io/normal/front/5/6/56dae4c4-3e71-4a32-979b-4e26d9c9e96c.jpg"
     },
     {
      "name": "Hallowed Fountain",
      "print": "19cba6be-7291-4788-9241-87dad3b68363",
-     "img": "https://cards.scryfall.io/normal/front/1/9/19cba6be-7291-4788-9241-87dad3b68363.jpg"
+     "img": "https://cards.scryfall.io/normal/front/e/0/e056b55f-82ed-4fe0-ab0c-bb20fa4a218a.jpg"
     },
     {
      "name": "Island",
@@ -411,7 +555,15 @@
     },
     {
      "name": "Lupinflower Village",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Titus Lunter",
+      "from": "Plains",
+      "set": "JMP",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/5/25d96d9e-c6c2-4c51-ac57-b63dee0cf27a.jpg",
+      "link": "https://scryfall.com/card/25d96d9e-c6c2-4c51-ac57-b63dee0cf27a",
+      "file": "/cards/birds/lupinflower-village.webp"
+     },
      "print": "8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d",
      "img": "https://cards.scryfall.io/normal/front/8/a/8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d.jpg"
     },
@@ -437,9 +589,17 @@
     },
     {
      "name": "Prairie Stream",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Jonas De Ro",
+      "from": "Plains",
+      "set": "DOM",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/2/023d333b-14f2-40ad-bb76-8b9e38040f89.jpg",
+      "link": "https://scryfall.com/card/023d333b-14f2-40ad-bb76-8b9e38040f89",
+      "file": "/cards/birds/prairie-stream.webp"
+     },
      "print": "9625911f-1dd3-4044-ac06-3c0c3198b6fd",
-     "img": "https://cards.scryfall.io/normal/front/9/6/9625911f-1dd3-4044-ac06-3c0c3198b6fd.jpg"
+     "img": "https://cards.scryfall.io/normal/front/e/b/ebe09b89-6b2d-4512-9bfd-b897810e8c40.jpg"
     },
     {
      "name": "Reliquary Tower",
@@ -449,7 +609,7 @@
     {
      "name": "Sea of Clouds",
      "print": "a521f3f6-f90c-4fde-9b53-0e7301a5f8b7",
-     "img": "https://cards.scryfall.io/normal/front/a/5/a521f3f6-f90c-4fde-9b53-0e7301a5f8b7.jpg"
+     "img": "https://cards.scryfall.io/normal/front/d/4/d4fb722f-40af-4bd1-b660-e8186b98f233.jpg"
     },
     {
      "name": "Three Tree City",
@@ -463,9 +623,17 @@
  "sideboard": [
   {
    "name": "Steel-Plume Marshal",
-   "pending": true,
+   "art": {
+    "kind": "pasted",
+    "artist": "Greg Simanson",
+    "from": "Wild Aesthir",
+    "set": "ALL",
+    "crop": "https://cards.scryfall.io/art_crop/front/f/f/ffecf097-a5b1-4bd9-ac3f-784bd44e447c.jpg",
+    "link": "https://scryfall.com/card/ffecf097-a5b1-4bd9-ac3f-784bd44e447c",
+    "file": "/cards/birds/steel-plume-marshal.webp"
+   },
    "print": "ddbcb165-0a60-493a-8cbb-ba8b36c527da",
-   "img": "https://cards.scryfall.io/normal/front/d/d/ddbcb165-0a60-493a-8cbb-ba8b36c527da.jpg"
+   "img": "https://cards.scryfall.io/normal/front/d/3/d35353c1-65a9-4ddc-b7c7-f15b93a7f21c.jpg"
   },
   {
    "name": "Dawnfeather Eagle",
@@ -475,7 +643,7 @@
   {
    "name": "Wild Aesthir",
    "print": "dd0decda-d77a-4b7b-8ca4-08528d476f51",
-   "img": "https://cards.scryfall.io/normal/front/d/d/dd0decda-d77a-4b7b-8ca4-08528d476f51.jpg"
+   "img": "https://cards.scryfall.io/normal/front/f/f/ffecf097-a5b1-4bd9-ac3f-784bd44e447c.jpg"
   },
   {
    "name": "Welkin Tern",
@@ -484,9 +652,17 @@
   },
   {
    "name": "Kangee's Lieutenant",
-   "pending": true,
+   "art": {
+    "kind": "pasted",
+    "artist": "Rob Alexander",
+    "from": "Squadron Hawk",
+    "set": "M11",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/e/beddd409-0154-45a5-a20d-833cf1b5e1f4.jpg",
+    "link": "https://scryfall.com/card/beddd409-0154-45a5-a20d-833cf1b5e1f4",
+    "file": "/cards/birds/kangee-s-lieutenant.webp"
+   },
    "print": "a0f431b3-6f4e-40a5-b9d1-f2c67b70544d",
-   "img": "https://cards.scryfall.io/normal/front/a/0/a0f431b3-6f4e-40a5-b9d1-f2c67b70544d.jpg"
+   "img": "https://cards.scryfall.io/normal/front/d/0/d0caf32b-ab0e-4207-9aaa-75c19f88cdd9.jpg"
   },
   {
    "name": "Territorial Roc",
@@ -496,13 +672,21 @@
   {
    "name": "Swan Song",
    "print": "40fc6412-df1c-4bfa-842b-8c3a6f14e19d",
-   "img": "https://cards.scryfall.io/normal/front/4/0/40fc6412-df1c-4bfa-842b-8c3a6f14e19d.jpg"
+   "img": "https://cards.scryfall.io/normal/front/8/3/83d0b761-d694-4232-9f40-5bd8c82a05f1.jpg"
   },
   {
    "name": "Aven Fisher",
-   "pending": true,
+   "art": {
+    "kind": "pasted",
+    "artist": "Volkan Baǵa",
+    "from": "Vexing Gull",
+    "set": "THB",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/6/869fee23-df75-448d-9fca-6ba6713d459f.jpg",
+    "link": "https://scryfall.com/card/869fee23-df75-448d-9fca-6ba6713d459f",
+    "file": "/cards/birds/aven-fisher.webp"
+   },
    "print": "5b27130d-2296-4076-9829-15ab63081896",
-   "img": "https://cards.scryfall.io/normal/front/5/b/5b27130d-2296-4076-9829-15ab63081896.jpg"
+   "img": "https://cards.scryfall.io/normal/front/9/2/92b8cd57-df68-4f6d-9612-21e66b9f0190.jpg"
   }
  ],
  "tokens": [
@@ -554,5 +738,715 @@
    "copies": 1,
    "img": "https://cards.scryfall.io/normal/front/6/4/64839118-09d2-4645-9d3c-f80755ac781f.jpg"
   }
- ]
+ ],
+ "second": {
+  "commanders": [
+   {
+    "name": "Kangee, Sky Warden",
+    "art": {
+     "kind": "pasted",
+     "artist": "Filip Burburan",
+     "from": "Akim, the Soaring Wind",
+     "set": "C20",
+     "crop": "https://cards.scryfall.io/art_crop/front/2/3/23736c5f-bd1c-4505-8639-5fb92cd74b21.jpg",
+     "link": "https://scryfall.com/card/23736c5f-bd1c-4505-8639-5fb92cd74b21",
+     "file": "/cards/birds/kangee-sky-warden.webp"
+    },
+    "print": "99988f41-99b4-4423-be5f-9dc4ec7d813b",
+    "img": "https://cards.scryfall.io/normal/front/2/f/2f146425-749c-47f1-ae79-1c6cb113f425.jpg"
+   }
+  ],
+  "groups": [
+   {
+    "name": "Creatures",
+    "count": 49,
+    "cards": [
+     {
+      "name": "Augury Owl",
+      "art": {
+       "kind": "pasted",
+       "artist": "Cyril Van Der Haegen",
+       "from": "Sage Owl",
+       "set": "M10",
+       "crop": "https://cards.scryfall.io/art_crop/front/d/4/d48af662-25a3-46a0-a48c-ba8cc417490c.jpg",
+       "link": "https://scryfall.com/card/d48af662-25a3-46a0-a48c-ba8cc417490c",
+       "file": "/cards/birds/augury-owl.webp"
+      },
+      "print": "42b8b752-086c-4d7c-a0a2-e359819c550e",
+      "img": "https://cards.scryfall.io/normal/front/e/2/e25dd284-ccc5-423c-830d-d3d331212293.jpg"
+     },
+     {
+      "name": "Battleflight Eagle",
+      "print": "4182dbd5-8eae-4f4b-86aa-2bfc24481800",
+      "img": "https://cards.scryfall.io/normal/front/4/1/4182dbd5-8eae-4f4b-86aa-2bfc24481800.jpg"
+     },
+     {
+      "name": "Bay Falcon",
+      "print": "df45268a-b757-4ad2-bab0-869058ee9186",
+      "img": "https://cards.scryfall.io/normal/front/d/f/df45268a-b757-4ad2-bab0-869058ee9186.jpg"
+     },
+     {
+      "name": "Beacon Hawk",
+      "art": {
+       "kind": "pasted",
+       "artist": "James Paick",
+       "from": "Eddytrail Hawk",
+       "set": "KLD",
+       "crop": "https://cards.scryfall.io/art_crop/front/8/1/81dcaec6-4cb9-46d8-aed1-46f33c67dff2.jpg",
+       "link": "https://scryfall.com/card/81dcaec6-4cb9-46d8-aed1-46f33c67dff2",
+       "file": "/cards/birds/beacon-hawk.webp"
+      },
+      "print": "be04ea4a-087e-4a6d-9973-0778a1ed2b7e",
+      "img": "https://cards.scryfall.io/normal/front/b/e/be04ea4a-087e-4a6d-9973-0778a1ed2b7e.jpg"
+     },
+     {
+      "name": "Clinquant Skymage",
+      "print": "36012810-0e83-4640-8ba7-7262229f1b84",
+      "img": "https://cards.scryfall.io/normal/front/3/6/36012810-0e83-4640-8ba7-7262229f1b84.jpg"
+     },
+     {
+      "name": "Cloudchaser Eagle",
+      "print": "3a70a6da-dea3-49c0-8c49-6a2229c3ac91",
+      "img": "https://cards.scryfall.io/normal/front/8/c/8c95d068-e153-4ac9-bce6-c79ef4fe101d.jpg"
+     },
+     {
+      "name": "Cloudfin Raptor",
+      "print": "013bedfc-6916-49f3-b6bf-de81ec00d4a1",
+      "img": "https://cards.scryfall.io/normal/front/5/4/54bb0672-adb4-4aad-a4c0-77a0e7373bac.jpg"
+     },
+     {
+      "name": "Colorful Feiyi Sparrow",
+      "print": "846169fb-8f63-4a0f-af94-e08af8927144",
+      "img": "https://cards.scryfall.io/normal/front/8/4/846169fb-8f63-4a0f-af94-e08af8927144.jpg"
+     },
+     {
+      "name": "Courier Hawk",
+      "art": {
+       "kind": "pasted",
+       "artist": "Dan Murayama Scott",
+       "from": "Pilfering Hawk",
+       "set": "KHM",
+       "crop": "https://cards.scryfall.io/art_crop/front/7/6/76ee3829-8dec-4c0f-a6c2-ad47a1c94cfc.jpg",
+       "link": "https://scryfall.com/card/76ee3829-8dec-4c0f-a6c2-ad47a1c94cfc",
+       "file": "/cards/birds/courier-hawk.webp"
+      },
+      "print": "d06a2fb5-248d-4d2d-aa06-f325d786e949",
+      "img": "https://cards.scryfall.io/normal/front/9/3/9395663f-c7af-4d51-ba2a-3b76db8c25ec.jpg"
+     },
+     {
+      "name": "Dawnfeather Eagle",
+      "print": "f7113ddc-cb3c-46da-a6c7-2567bd0affa9",
+      "img": "https://cards.scryfall.io/normal/front/f/7/f7113ddc-cb3c-46da-a6c7-2567bd0affa9.jpg"
+     },
+     {
+      "name": "Eagle of the Watch",
+      "art": {
+       "kind": "pasted",
+       "artist": "Aaron Boyd",
+       "from": "Stormwatch Eagle",
+       "set": "PCY",
+       "crop": "https://cards.scryfall.io/art_crop/front/2/1/21c3bb62-63b4-4b53-9e4d-edfc7487494b.jpg",
+       "link": "https://scryfall.com/card/21c3bb62-63b4-4b53-9e4d-edfc7487494b",
+       "file": "/cards/birds/eagle-of-the-watch.webp"
+      },
+      "print": "dc4b6fb1-dc06-48f4-aae2-aa8bbb573548",
+      "img": "https://cards.scryfall.io/normal/front/8/a/8af7956d-f811-49d3-bef7-07f294dcea3c.jpg"
+     },
+     {
+      "name": "Empyrean Eagle",
+      "print": "ac555709-c7cc-4c64-8a6f-8fe2bc149fcd",
+      "img": "https://cards.scryfall.io/normal/front/5/7/577e99a7-4a55-4314-8f08-2ae0c33b85c7.jpg"
+     },
+     {
+      "name": "Finch Formation",
+      "print": "1c671eab-d1ef-4d79-94eb-8b85f0d18699",
+      "img": "https://cards.scryfall.io/normal/front/1/c/1c671eab-d1ef-4d79-94eb-8b85f0d18699.jpg"
+     },
+     {
+      "name": "Frost Trickster",
+      "art": {
+       "kind": "pasted",
+       "artist": "Suzanne Helmigh",
+       "from": "Blizzard Strix",
+       "set": "MH1",
+       "crop": "https://cards.scryfall.io/art_crop/front/2/1/217dfa26-d3ad-4fe8-9db4-ddd753a4b679.jpg",
+       "link": "https://scryfall.com/card/217dfa26-d3ad-4fe8-9db4-ddd753a4b679",
+       "file": "/cards/birds/frost-trickster.webp"
+      },
+      "print": "fd79c9cc-0a8c-4d88-96e2-cb177134a18d",
+      "img": "https://cards.scryfall.io/normal/front/b/e/be2a0b62-7473-4c7e-9bf4-f0514bb2c151.jpg"
+     },
+     {
+      "name": "Ghirapur Osprey",
+      "art": {
+       "kind": "pasted",
+       "artist": "Donato Giancola",
+       "from": "Cartographer's Hawk",
+       "set": "C20",
+       "crop": "https://cards.scryfall.io/art_crop/front/1/b/1b1d26c3-ce06-4d46-87fc-7623edae85b2.jpg",
+       "link": "https://scryfall.com/card/1b1d26c3-ce06-4d46-87fc-7623edae85b2",
+       "file": "/cards/birds/ghirapur-osprey.webp"
+      },
+      "print": "2186f382-2d68-4191-b490-a072f49eaabf",
+      "img": "https://cards.scryfall.io/normal/front/2/1/2186f382-2d68-4191-b490-a072f49eaabf.jpg"
+     },
+     {
+      "name": "Harrier Strix",
+      "print": "70ca61a9-8938-41bf-bd14-5759f4de6521",
+      "img": "https://cards.scryfall.io/normal/front/7/0/70ca61a9-8938-41bf-bd14-5759f4de6521.jpg"
+     },
+     {
+      "name": "Healer's Hawk",
+      "art": {
+       "kind": "pasted",
+       "artist": "Mark Poole",
+       "from": "Mesa Falcon",
+       "set": "HML",
+       "crop": "https://cards.scryfall.io/art_crop/front/0/4/04d2f5e2-fb95-48b0-b7bf-689d45fa8970.jpg",
+       "link": "https://scryfall.com/card/04d2f5e2-fb95-48b0-b7bf-689d45fa8970",
+       "file": "/cards/birds/healer-s-hawk.webp"
+      },
+      "print": "3313bd5c-b657-47a3-822a-dd0d9165492a",
+      "img": "https://cards.scryfall.io/normal/front/0/6/069cfaa5-bba4-4503-b54e-b98fa9f0a0fc.jpg"
+     },
+     {
+      "name": "Jackdaw Savior",
+      "print": "4411204e-8387-4f1c-bfb3-1e3092d07937",
+      "img": "https://cards.scryfall.io/normal/front/1/2/121af600-6143-450a-9f87-12ce4833f1ec.jpg"
+     },
+     {
+      "name": "Judge's Familiar",
+      "art": {
+       "kind": "pasted",
+       "artist": "Darrell Riche",
+       "from": "Loyal Gyrfalcon",
+       "set": "EVE",
+       "crop": "https://cards.scryfall.io/art_crop/front/5/4/547f9f53-0a54-4097-9bb5-8a39732c7016.jpg",
+       "link": "https://scryfall.com/card/547f9f53-0a54-4097-9bb5-8a39732c7016",
+       "file": "/cards/birds/judge-s-familiar.webp"
+      },
+      "print": "0fc51899-3970-416b-b7de-fadbc9678955",
+      "img": "https://cards.scryfall.io/normal/front/e/d/ed363208-cf66-4205-8512-b999b67227d3.jpg"
+     },
+     {
+      "name": "Kangee's Lieutenant",
+      "art": {
+       "kind": "pasted",
+       "artist": "Rob Alexander",
+       "from": "Squadron Hawk",
+       "set": "M11",
+       "crop": "https://cards.scryfall.io/art_crop/front/b/e/beddd409-0154-45a5-a20d-833cf1b5e1f4.jpg",
+       "link": "https://scryfall.com/card/beddd409-0154-45a5-a20d-833cf1b5e1f4",
+       "file": "/cards/birds/kangee-s-lieutenant.webp"
+      },
+      "print": "a0f431b3-6f4e-40a5-b9d1-f2c67b70544d",
+      "img": "https://cards.scryfall.io/normal/front/d/0/d0caf32b-ab0e-4207-9aaa-75c19f88cdd9.jpg"
+     },
+     {
+      "name": "Kastral, the Windcrested",
+      "print": "75a84790-665b-4a23-a00f-84d1009e3d28",
+      "img": "https://cards.scryfall.io/normal/front/e/b/ebf68793-22a2-4a59-9d37-6791584edca1.jpg"
+     },
+     {
+      "name": "Kingfisher",
+      "print": "442bc3ba-00b3-4616-a5b2-55524ff8a736",
+      "img": "https://cards.scryfall.io/normal/front/4/4/442bc3ba-00b3-4616-a5b2-55524ff8a736.jpg"
+     },
+     {
+      "name": "Knightfisher",
+      "print": "c7fb7f4f-2153-4527-8f11-adbf508d3533",
+      "img": "https://cards.scryfall.io/normal/front/c/7/c7fb7f4f-2153-4527-8f11-adbf508d3533.jpg"
+     },
+     {
+      "name": "Lifecreed Duo",
+      "print": "ca543405-5e12-48a0-9a77-082ac9bcb2f2",
+      "img": "https://cards.scryfall.io/normal/front/c/a/ca543405-5e12-48a0-9a77-082ac9bcb2f2.jpg"
+     },
+     {
+      "name": "Mist Raven",
+      "print": "0d98f0c4-021a-407a-8b0c-5500d804f959",
+      "img": "https://cards.scryfall.io/normal/front/5/5/557b7e56-36f7-489c-a0fe-039c463f8bc5.jpg"
+     },
+     {
+      "name": "Mockingbird",
+      "print": "ade32396-8841-4ba4-8852-d11146607f21",
+      "img": "https://cards.scryfall.io/normal/front/a/d/ade32396-8841-4ba4-8852-d11146607f21.jpg"
+     },
+     {
+      "name": "Owl Familiar",
+      "print": "d9587bcb-0ece-4b36-85dc-76899e403b08",
+      "img": "https://cards.scryfall.io/normal/front/1/9/195a94de-8a30-408f-897b-b27845f102ad.jpg"
+     },
+     {
+      "name": "Royal Falcon",
+      "art": {
+       "kind": "pasted",
+       "artist": "Mark Poole",
+       "from": "Mesa Falcon",
+       "set": "HML",
+       "crop": "https://cards.scryfall.io/art_crop/front/7/c/7c2c7004-691b-4385-ad9b-60b93d474ebd.jpg",
+       "link": "https://scryfall.com/card/7c2c7004-691b-4385-ad9b-60b93d474ebd",
+       "file": "/cards/birds/royal-falcon.webp"
+      },
+      "print": "11270682-d751-49e7-9c84-e47bde2f2647",
+      "img": "https://cards.scryfall.io/normal/front/1/0/10dfc217-ae94-4ff0-bf30-7131f97aa3c9.jpg"
+     },
+     {
+      "name": "Rustwing Falcon",
+      "print": "c6691e62-8887-41e8-8e74-76ee2353d45e",
+      "img": "https://cards.scryfall.io/normal/front/c/6/c6691e62-8887-41e8-8e74-76ee2353d45e.jpg"
+     },
+     {
+      "name": "Sea Eagle",
+      "print": "1bddb733-2100-42f8-8ea1-a55d516c5958",
+      "img": "https://cards.scryfall.io/normal/front/7/e/7e8cacd1-51e7-48af-a7ae-48832dc34a92.jpg"
+     },
+     {
+      "name": "Seedpod Squire",
+      "print": "f3684577-51ce-490e-9b59-b19c733be466",
+      "img": "https://cards.scryfall.io/normal/front/f/3/f3684577-51ce-490e-9b59-b19c733be466.jpg"
+     },
+     {
+      "name": "Shrike Force",
+      "print": "306fec2c-d8b7-4f4b-8f58-10e3b9f3158f",
+      "img": "https://cards.scryfall.io/normal/front/3/0/306fec2c-d8b7-4f4b-8f58-10e3b9f3158f.jpg"
+     },
+     {
+      "name": "Silver Raven",
+      "art": {
+       "kind": "pasted",
+       "artist": "Sandra Everingham",
+       "from": "Storm Crow",
+       "set": "ALL",
+       "crop": "https://cards.scryfall.io/art_crop/front/2/d/2dbf72f7-2360-4105-beae-946556884e40.jpg",
+       "link": "https://scryfall.com/card/2dbf72f7-2360-4105-beae-946556884e40",
+       "file": "/cards/birds/silver-raven.webp"
+      },
+      "print": "a671ec19-32f4-4fde-8ee0-1224471e79db",
+      "img": "https://cards.scryfall.io/normal/front/a/6/a671ec19-32f4-4fde-8ee0-1224471e79db.jpg"
+     },
+     {
+      "name": "Skymark Roc",
+      "art": {
+       "kind": "pasted",
+       "artist": "Scott Murphy",
+       "from": "Aetherstorm Roc",
+       "set": "KLD",
+       "crop": "https://cards.scryfall.io/art_crop/front/7/9/79fb7541-7a27-40a5-aabd-fce26df03485.jpg",
+       "link": "https://scryfall.com/card/79fb7541-7a27-40a5-aabd-fce26df03485",
+       "file": "/cards/birds/skymark-roc.webp"
+      },
+      "print": "60601296-2229-4c48-94cc-1903926750ce",
+      "img": "https://cards.scryfall.io/normal/front/6/0/60601296-2229-4c48-94cc-1903926750ce.jpg"
+     },
+     {
+      "name": "Skyswirl Harrier",
+      "print": "b951bc89-be0b-4330-8a13-e196e084d53c",
+      "img": "https://cards.scryfall.io/normal/front/b/9/b951bc89-be0b-4330-8a13-e196e084d53c.jpg"
+     },
+     {
+      "name": "Steel-Plume Marshal",
+      "art": {
+       "kind": "pasted",
+       "artist": "Greg Simanson",
+       "from": "Wild Aesthir",
+       "set": "ALL",
+       "crop": "https://cards.scryfall.io/art_crop/front/f/f/ffecf097-a5b1-4bd9-ac3f-784bd44e447c.jpg",
+       "link": "https://scryfall.com/card/ffecf097-a5b1-4bd9-ac3f-784bd44e447c",
+       "file": "/cards/birds/steel-plume-marshal.webp"
+      },
+      "print": "ddbcb165-0a60-493a-8cbb-ba8b36c527da",
+      "img": "https://cards.scryfall.io/normal/front/d/3/d35353c1-65a9-4ddc-b7c7-f15b93a7f21c.jpg"
+     },
+     {
+      "name": "Storm Crow",
+      "print": "7e573308-40d0-43ce-be04-dbab6bc1ed35",
+      "img": "https://cards.scryfall.io/normal/front/9/0/90c7841a-360c-4094-84e4-3b5bf17c5c1c.jpg"
+     },
+     {
+      "name": "Strix Lookout",
+      "print": "fbd2422e-8e84-4c39-af29-3b4d38baee63",
+      "img": "https://cards.scryfall.io/normal/front/3/b/3b0c77ab-15cd-49d8-ac5b-7b8b968d14cd.jpg"
+     },
+     {
+      "name": "Suntail Hawk",
+      "print": "28a1f83c-a9ef-463e-97b5-2ca3b7232f82",
+      "img": "https://cards.scryfall.io/normal/front/2/8/28a1f83c-a9ef-463e-97b5-2ca3b7232f82.jpg"
+     },
+     {
+      "name": "Supply-Line Cranes",
+      "print": "764bd86e-4156-4c58-9ce0-ca3dffbc7298",
+      "img": "https://cards.scryfall.io/normal/front/7/6/764bd86e-4156-4c58-9ce0-ca3dffbc7298.jpg"
+     },
+     {
+      "name": "Tempest Owl",
+      "print": "d173dda8-de9f-4148-b5be-85d1a4c4faf6",
+      "img": "https://cards.scryfall.io/normal/front/d/1/d173dda8-de9f-4148-b5be-85d1a4c4faf6.jpg"
+     },
+     {
+      "name": "Territorial Roc",
+      "print": "0c83aa5e-b607-4c4f-a5f6-db61c93a1152",
+      "img": "https://cards.scryfall.io/normal/front/0/c/0c83aa5e-b607-4c4f-a5f6-db61c93a1152.jpg"
+     },
+     {
+      "name": "Thieving Magpie",
+      "print": "2b6b23b9-4569-40ff-988f-ad1d5d3fe573",
+      "img": "https://cards.scryfall.io/normal/front/1/f/1f9a1760-d681-471d-b3a2-ca5051b8bed3.jpg"
+     },
+     {
+      "name": "Watcher of the Spheres",
+      "art": {
+       "kind": "pasted",
+       "artist": "Mark Poole",
+       "from": "Birds of Paradise",
+       "set": "LEA",
+       "crop": "https://cards.scryfall.io/art_crop/front/5/5/55fe6449-1f23-43dc-adee-d144cd505b5c.jpg",
+       "link": "https://scryfall.com/card/55fe6449-1f23-43dc-adee-d144cd505b5c",
+       "file": "/cards/birds/watcher-of-the-spheres.webp"
+      },
+      "print": "354b9ea4-3d55-48cc-b426-c46b1d1bb397",
+      "img": "https://cards.scryfall.io/normal/front/3/5/354b9ea4-3d55-48cc-b426-c46b1d1bb397.jpg"
+     },
+     {
+      "name": "Welkin Tern",
+      "print": "aa9b56b7-73f1-47fd-834b-37408482cebc",
+      "img": "https://cards.scryfall.io/normal/front/a/a/aa9b56b7-73f1-47fd-834b-37408482cebc.jpg"
+     },
+     {
+      "name": "Wild Aesthir",
+      "print": "dd0decda-d77a-4b7b-8ca4-08528d476f51",
+      "img": "https://cards.scryfall.io/normal/front/f/f/ffecf097-a5b1-4bd9-ac3f-784bd44e447c.jpg"
+     },
+     {
+      "name": "Windbrisk Raptor",
+      "print": "5df7b710-d44c-4ebc-be5b-f81d697086c4",
+      "img": "https://cards.scryfall.io/normal/front/5/d/5df7b710-d44c-4ebc-be5b-f81d697086c4.jpg"
+     },
+     {
+      "name": "Wingmate Roc",
+      "print": "25f0f6a2-b392-45e6-97c4-4f00016144d3",
+      "img": "https://cards.scryfall.io/normal/front/1/6/16930385-796e-4e11-b439-d0dbda63d72d.jpg"
+     },
+     {
+      "name": "Zephyr Falcon",
+      "print": "25a173fd-e10c-45f8-a6e5-ad7a747a8050",
+      "img": "https://cards.scryfall.io/normal/front/2/5/25a173fd-e10c-45f8-a6e5-ad7a747a8050.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Instants",
+    "count": 5,
+    "cards": [
+     {
+      "name": "Generous Gift",
+      "print": "ee0e17cb-a729-4be9-9fe3-e71ba45f0a6e",
+      "img": "https://cards.scryfall.io/normal/front/e/e/ee0e17cb-a729-4be9-9fe3-e71ba45f0a6e.jpg"
+     },
+     {
+      "name": "Get Lost",
+      "art": {
+       "kind": "pasted",
+       "artist": "Abz J Harding",
+       "from": "Tempest Hawk",
+       "set": "TDM",
+       "crop": "https://cards.scryfall.io/art_crop/front/4/2/422f9453-ab12-4e3c-8c51-be87391395a1.jpg",
+       "link": "https://scryfall.com/card/422f9453-ab12-4e3c-8c51-be87391395a1",
+       "file": "/cards/birds/get-lost.webp"
+      },
+      "print": "522aa72b-2b8c-484c-872b-f082101cee35",
+      "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
+     },
+     {
+      "name": "Lofty Denial",
+      "art": {
+       "kind": "pasted",
+       "artist": "Jesper Ejsing",
+       "from": "The Goose Mother",
+       "set": "WOE",
+       "crop": "https://cards.scryfall.io/art_crop/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg",
+       "link": "https://scryfall.com/card/1024d5f1-69f4-4a09-ba83-6fcc249217fa",
+       "file": "/cards/birds/lofty-denial.webp"
+      },
+      "print": "64832674-beb1-446e-b2f7-8a5e271139a5",
+      "img": "https://cards.scryfall.io/normal/front/6/4/64832674-beb1-446e-b2f7-8a5e271139a5.jpg"
+     },
+     {
+      "name": "Strix Serenade",
+      "print": "42ac5ac7-b2f9-4e6f-af41-7e42ac816374",
+      "img": "https://cards.scryfall.io/normal/front/4/2/42ac5ac7-b2f9-4e6f-af41-7e42ac816374.jpg"
+     },
+     {
+      "name": "Swords to Plowshares",
+      "print": "375fd2cb-443b-4be4-ad60-6d1a8e74f510",
+      "img": "https://cards.scryfall.io/normal/front/9/4/948cdb9d-adae-4161-a233-7f7d28b3e1a7.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Sorceries",
+    "count": 3,
+    "cards": [
+     {
+      "name": "Airborne Aid",
+      "art": {
+       "kind": "pasted",
+       "artist": "Lindsey Look",
+       "from": "Gilded Goose",
+       "set": "ELD",
+       "crop": "https://cards.scryfall.io/art_crop/front/3/0/30377bf0-d9b1-4c14-8dde-f74b1e02d604.jpg",
+       "link": "https://scryfall.com/card/30377bf0-d9b1-4c14-8dde-f74b1e02d604",
+       "file": "/cards/birds/airborne-aid.webp"
+      },
+      "print": "0aaa43b0-601f-4b99-a328-541b04d5696d",
+      "img": "https://cards.scryfall.io/normal/front/0/a/0aaa43b0-601f-4b99-a328-541b04d5696d.jpg"
+     },
+     {
+      "name": "Battle Screech",
+      "print": "c3c38264-0d79-47d4-bca2-a20a991bbac9",
+      "img": "https://cards.scryfall.io/normal/front/9/0/90301f8c-f7af-4179-8faf-9901931bba8d.jpg"
+     },
+     {
+      "name": "Winged Words",
+      "print": "ff765065-b160-49b6-99ac-cd695bd0d903",
+      "img": "https://cards.scryfall.io/normal/front/4/b/4b1ec48d-46d6-4921-9937-ae7ac7154adf.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Artifacts",
+    "count": 2,
+    "cards": [
+     {
+      "name": "Arcane Signet",
+      "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
+      "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
+     },
+     {
+      "name": "Sol Ring",
+      "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
+      "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Enchantments",
+    "count": 4,
+    "cards": [
+     {
+      "name": "Banishing Light",
+      "art": {
+       "kind": "pasted",
+       "artist": "Una Fricker",
+       "from": "Storm Crow",
+       "set": "POR",
+       "crop": "https://cards.scryfall.io/art_crop/front/d/f/dfe87b59-b456-4532-a695-0dea3110d878.jpg",
+       "link": "https://scryfall.com/card/dfe87b59-b456-4532-a695-0dea3110d878",
+       "file": "/cards/birds/banishing-light.webp"
+      },
+      "print": "25a06f82-ebdb-4dd6-bfe8-958018ce557c",
+      "img": "https://cards.scryfall.io/normal/front/2/5/25a06f82-ebdb-4dd6-bfe8-958018ce557c.jpg"
+     },
+     {
+      "name": "Favorable Winds",
+      "print": "4cbd57f1-9883-40a4-9b52-1649cee83815",
+      "img": "https://cards.scryfall.io/normal/front/c/c/cc11f0f5-ecdc-42a7-9f6a-ecdd44dbc0a2.jpg"
+     },
+     {
+      "name": "Feather of Flight",
+      "print": "9fb41503-8632-4bf1-9bfe-6d9b9993c337",
+      "img": "https://cards.scryfall.io/normal/front/9/f/9fb41503-8632-4bf1-9bfe-6d9b9993c337.jpg"
+     },
+     {
+      "name": "Murmuration",
+      "print": "561c9c4e-942e-40e8-b5f2-ac709a502f18",
+      "img": "https://cards.scryfall.io/normal/front/5/6/561c9c4e-942e-40e8-b5f2-ac709a502f18.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Lands",
+    "count": 36,
+    "cards": [
+     {
+      "name": "Command Tower",
+      "print": "63a39996-48b7-42bb-9759-a42382ee0468",
+      "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
+     },
+     {
+      "name": "Deserted Beach",
+      "print": "c092d9c5-538f-4667-9070-bdce7f8b522a",
+      "img": "https://cards.scryfall.io/normal/front/5/6/56dae4c4-3e71-4a32-979b-4e26d9c9e96c.jpg"
+     },
+     {
+      "name": "Hallowed Fountain",
+      "print": "19cba6be-7291-4788-9241-87dad3b68363",
+      "img": "https://cards.scryfall.io/normal/front/e/0/e056b55f-82ed-4fe0-ab0c-bb20fa4a218a.jpg"
+     },
+     {
+      "name": "Island",
+      "q": 13,
+      "img": "https://cards.scryfall.io/normal/front/1/0/10125dab-fe82-4796-b5db-3bd6ad389e1d.jpg",
+      "lands": [
+       {
+        "print": "c8c61b0c-408a-4ba5-9a1c-5208b5f7f8d0",
+        "q": 7
+       },
+       {
+        "print": "4134cd82-6e48-4fc0-bcb4-1e3af369ef82",
+        "q": 6
+       }
+      ]
+     },
+     {
+      "name": "Lilypad Village",
+      "print": "7e95a7cc-ed77-4ca4-80db-61c0fc68bf50",
+      "img": "https://cards.scryfall.io/normal/front/7/e/7e95a7cc-ed77-4ca4-80db-61c0fc68bf50.jpg"
+     },
+     {
+      "name": "Lupinflower Village",
+      "art": {
+       "kind": "pasted",
+       "artist": "Titus Lunter",
+       "from": "Plains",
+       "set": "JMP",
+       "crop": "https://cards.scryfall.io/art_crop/front/2/5/25d96d9e-c6c2-4c51-ac57-b63dee0cf27a.jpg",
+       "link": "https://scryfall.com/card/25d96d9e-c6c2-4c51-ac57-b63dee0cf27a",
+       "file": "/cards/birds/lupinflower-village.webp"
+      },
+      "print": "8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d",
+      "img": "https://cards.scryfall.io/normal/front/8/a/8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d.jpg"
+     },
+     {
+      "name": "Path of Ancestry",
+      "print": "821cb722-146d-447e-907d-dc97baa5bc4f",
+      "img": "https://cards.scryfall.io/normal/front/8/2/821cb722-146d-447e-907d-dc97baa5bc4f.jpg"
+     },
+     {
+      "name": "Plains",
+      "q": 13,
+      "img": "https://cards.scryfall.io/normal/front/0/3/031b61a1-db66-416d-8187-edc32123131f.jpg",
+      "lands": [
+       {
+        "print": "7ded4b2a-ba56-43da-8ea7-392b77fc2926",
+        "q": 7
+       },
+       {
+        "print": "6e6d4bb5-9da7-4d21-9cdc-1732ea61121a",
+        "q": 6
+       }
+      ]
+     },
+     {
+      "name": "Prairie Stream",
+      "art": {
+       "kind": "pasted",
+       "artist": "Jonas De Ro",
+       "from": "Plains",
+       "set": "DOM",
+       "crop": "https://cards.scryfall.io/art_crop/front/0/2/023d333b-14f2-40ad-bb76-8b9e38040f89.jpg",
+       "link": "https://scryfall.com/card/023d333b-14f2-40ad-bb76-8b9e38040f89",
+       "file": "/cards/birds/prairie-stream.webp"
+      },
+      "print": "9625911f-1dd3-4044-ac06-3c0c3198b6fd",
+      "img": "https://cards.scryfall.io/normal/front/e/b/ebe09b89-6b2d-4512-9bfd-b897810e8c40.jpg"
+     },
+     {
+      "name": "Reliquary Tower",
+      "print": "c4bb10b5-13ee-43b9-8d5f-4ef812373d20",
+      "img": "https://cards.scryfall.io/normal/front/c/4/c4bb10b5-13ee-43b9-8d5f-4ef812373d20.jpg"
+     },
+     {
+      "name": "Sea of Clouds",
+      "print": "a521f3f6-f90c-4fde-9b53-0e7301a5f8b7",
+      "img": "https://cards.scryfall.io/normal/front/d/4/d4fb722f-40af-4bd1-b660-e8186b98f233.jpg"
+     },
+     {
+      "name": "Three Tree City",
+      "print": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
+      "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
+     }
+    ]
+   }
+  ],
+  "total": 100,
+  "sideboard": [
+   {
+    "name": "Swan Song",
+    "print": "40fc6412-df1c-4bfa-842b-8c3a6f14e19d",
+    "img": "https://cards.scryfall.io/normal/front/8/3/83d0b761-d694-4232-9f40-5bd8c82a05f1.jpg"
+   },
+   {
+    "name": "Aven Fisher",
+    "art": {
+     "kind": "pasted",
+     "artist": "Volkan Baǵa",
+     "from": "Vexing Gull",
+     "set": "THB",
+     "crop": "https://cards.scryfall.io/art_crop/front/8/6/869fee23-df75-448d-9fca-6ba6713d459f.jpg",
+     "link": "https://scryfall.com/card/869fee23-df75-448d-9fca-6ba6713d459f",
+     "file": "/cards/birds/aven-fisher.webp"
+    },
+    "print": "5b27130d-2296-4076-9829-15ab63081896",
+    "img": "https://cards.scryfall.io/normal/front/9/2/92b8cd57-df68-4f6d-9612-21e66b9f0190.jpg"
+   },
+   {
+    "name": "Sage Owl",
+    "print": "3ee2d6a1-8b1e-47e5-9720-5683ac458250",
+    "img": "https://cards.scryfall.io/normal/front/d/4/d48af662-25a3-46a0-a48c-ba8cc417490c.jpg"
+   },
+   {
+    "name": "Sage Aven",
+    "print": "4c03afc5-7ca3-4ac6-a06e-091e2cce13a0",
+    "img": "https://cards.scryfall.io/normal/front/7/7/77249403-7dd4-4696-aa26-b061a2a19bee.jpg"
+   },
+   {
+    "name": "Spire Owl",
+    "print": "c66b2aa6-e891-4ae5-b6c9-1537b797c3ab",
+    "img": "https://cards.scryfall.io/normal/front/c/6/c66b2aa6-e891-4ae5-b6c9-1537b797c3ab.jpg"
+   },
+   {
+    "name": "Carrier Pigeons",
+    "print": "5543b08d-d470-435e-83d9-a3a84c1cc2e6",
+    "img": "https://cards.scryfall.io/normal/front/9/d/9d68befe-78bc-4d9c-968b-f7e6b3042f27.jpg"
+   },
+   {
+    "name": "Keeper of the Nine Gales",
+    "art": {
+     "kind": "pasted",
+     "artist": "Lars Grant-West",
+     "from": "Messenger Jays",
+     "set": "CN2",
+     "crop": "https://cards.scryfall.io/art_crop/front/1/f/1fe7a4f0-d677-4ae2-883c-eb46d0999584.jpg",
+     "link": "https://scryfall.com/card/1fe7a4f0-d677-4ae2-883c-eb46d0999584",
+     "file": "/cards/birds/keeper-of-the-nine-gales.webp"
+    },
+    "print": "f75eef50-b474-44bb-8222-3e473928304a",
+    "img": "https://cards.scryfall.io/normal/front/f/7/f75eef50-b474-44bb-8222-3e473928304a.jpg"
+   },
+   {
+    "name": "Nesting Dovehawk",
+    "print": "c58ff93f-7135-40af-92ce-358da48694dc",
+    "img": "https://cards.scryfall.io/normal/front/c/5/c58ff93f-7135-40af-92ce-358da48694dc.jpg"
+   }
+  ],
+  "plan": "Attack with every bird, every turn. When Kangee attacks, your attacking flyers get +2 power; when he blocks, your blocking flyers get +2 toughness.",
+  "why": "A bird already in the hundred, white-blue like Kastral. Kastral wins by bringing birds back and growing them slowly; Kangee by attacking wide at once, so the package swaps three slow look-at-the-top owls and two tap-and-wait birds for cheap attackers and attack pumps. Not measured; the 6 'in' cards print in the sideboard.",
+  "out": [
+   "Sage Owl",
+   "Sage Aven",
+   "Spire Owl",
+   "Carrier Pigeons",
+   "Keeper of the Nine Gales",
+   "Nesting Dovehawk"
+  ],
+  "in": [
+   "Steel-Plume Marshal",
+   "Dawnfeather Eagle",
+   "Wild Aesthir",
+   "Welkin Tern",
+   "Kangee's Lieutenant",
+   "Territorial Roc"
+  ]
+ }
 }

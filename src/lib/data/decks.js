@@ -48,12 +48,13 @@ const LATER_STATUS = {
 	rats: 'Cut on 28 November 2026, and back as a later add on 1 December, rebuilt as a side deck.'
 };
 
-// The decks whose how-to cards and cards as printed are on this site, rendered by the print path on the laptop. A deck
-// added to the print path since shows its how-to text without the card, and has no page of every card as it prints,
-// until the laptop renders it: add it here then. (The bats', birds' and rats' how-to card pictures here are of their
-// old lists, so they are left off.)
-const HOWTO_CARD = new Set(['bears', 'bello', 'cats', 'circus', 'fox', 'frogs', 'mice', 'otters', 'squirrels']);
-const PRINTED = new Set(['bears', 'bello', 'cats', 'fox', 'frogs', 'mice', 'otters', 'squirrels']);
+// The decks whose how-to cards and cards as printed are on this site. Since 1 December 2026 (site-art rebuilt at a9163d3,
+// and the how-to cards drawn with `render.py howto eight later`) that is all sixteen the print path prints, and the
+// circus's how-to card. A deck added to the print path later shows its how-to text without the card, and has no page of
+// every card as it prints, until it is rendered: add it here then.
+const SIXTEEN = ['bello', 'fox', 'frogs', 'mice', 'otters', 'squirrels', 'lizards', 'turtles', 'bears', 'cats', 'wolves', 'rabbits', 'diggers', 'bats', 'birds', 'rats'];
+const HOWTO_CARD = new Set([...SIXTEEN, 'circus']);
+const PRINTED = new Set(SIXTEEN);
 // The decks with a picture of their own for links shared elsewhere (static/og/<slug>.jpg); the rest use the site's.
 const OG = new Set(['bats', 'bears', 'birds', 'cats', 'circus', 'fox', 'frogs', 'mice', 'otters', 'bello', 'rats', 'squirrels']);
 

@@ -138,7 +138,8 @@
 			<h3>Later adds</h3>
 			<p>
 				Side decks, wired in after the eight and not part of the set yet. The bears and cats moved here from the eight on
-				1 December, and the bats, birds and rats came back from the cut. Each has a page with its plan and every card in it.
+				1 December, and the bats, birds and rats came back from the cut. Each has a page with its plan, its how-to card
+				and every card as it prints, and each can be led by either of two commanders.
 			</p>
 		</div>
 		<div class="decks later">

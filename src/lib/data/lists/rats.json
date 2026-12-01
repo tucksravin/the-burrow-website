@@ -19,7 +19,7 @@
     {
      "name": "Ayara, First of Locthwain",
      "print": "31d8b740-007d-40c5-a176-2e10ef246db7",
-     "img": "https://cards.scryfall.io/normal/front/3/1/31d8b740-007d-40c5-a176-2e10ef246db7.jpg"
+     "img": "https://cards.scryfall.io/normal/front/e/d/ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1.jpg"
     },
     {
      "name": "Chittering Witch",
@@ -28,7 +28,15 @@
     },
     {
      "name": "Engine Rat",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Daren Bader",
+      "from": "Scrib Nibblers",
+      "set": "WWK",
+      "crop": "https://cards.scryfall.io/art_crop/front/4/1/4170ddd3-53bd-4ec7-82c0-4fb48f400aa5.jpg",
+      "link": "https://scryfall.com/card/4170ddd3-53bd-4ec7-82c0-4fb48f400aa5",
+      "file": "/cards/rats/engine-rat.webp"
+     },
      "print": "949d6137-98d3-4f46-ab1e-08d7492af307",
      "img": "https://cards.scryfall.io/normal/front/9/4/949d6137-98d3-4f46-ab1e-08d7492af307.jpg"
     },
@@ -45,35 +53,59 @@
     {
      "name": "Marrow-Gnawer",
      "print": "72e4548b-c171-4f10-b896-af37543dcf0f",
-     "img": "https://cards.scryfall.io/normal/front/7/2/72e4548b-c171-4f10-b896-af37543dcf0f.jpg"
+     "img": "https://cards.scryfall.io/normal/front/0/7/073a04e9-7c18-469d-ac3b-941eb50a6f01.jpg"
     },
     {
      "name": "Nezumi Cutthroat",
      "print": "166af8cd-9690-4741-ade3-5d5f9723c431",
-     "img": "https://cards.scryfall.io/normal/front/1/6/166af8cd-9690-4741-ade3-5d5f9723c431.jpg"
+     "img": "https://cards.scryfall.io/normal/front/8/a/8a9c29bf-a177-40d5-9ade-129221222900.jpg"
     },
     {
      "name": "Nezumi Informant",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Heather Hudson",
+      "from": "Earsplitting Rats",
+      "set": "JUD",
+      "crop": "https://cards.scryfall.io/art_crop/front/5/d/5dad63b5-ced3-4150-ad84-1ca05a892840.jpg",
+      "link": "https://scryfall.com/card/5dad63b5-ced3-4150-ad84-1ca05a892840",
+      "file": "/cards/rats/nezumi-informant.webp"
+     },
      "print": "e36fbff8-471e-4cf8-8946-e1e5cdf598af",
      "img": "https://cards.scryfall.io/normal/front/e/3/e36fbff8-471e-4cf8-8946-e1e5cdf598af.jpg"
     },
     {
      "name": "Nezumi Prowler",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Kevin Sidharta",
+      "from": "Vren, the Relentless",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/6/5/6506277d-f031-4db5-9d16-bf2389094785.jpg",
+      "link": "https://scryfall.com/card/6506277d-f031-4db5-9d16-bf2389094785",
+      "file": "/cards/rats/nezumi-prowler.webp"
+     },
      "print": "ca911e9a-bd04-4531-a81e-3485e9cbe89e",
      "img": "https://cards.scryfall.io/normal/front/c/a/ca911e9a-bd04-4531-a81e-3485e9cbe89e.jpg"
     },
     {
      "name": "Ogre Slumlord",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Raph Lomotan",
+      "from": "Rat",
+      "set": "TBLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/c/1c0977b2-3342-4b7e-b1c7-f06bd8ab7fbf.jpg",
+      "link": "https://scryfall.com/card/1c0977b2-3342-4b7e-b1c7-f06bd8ab7fbf",
+      "file": "/cards/rats/ogre-slumlord.webp"
+     },
      "print": "29727bd1-9415-408a-99de-dd992e26e767",
-     "img": "https://cards.scryfall.io/normal/front/2/9/29727bd1-9415-408a-99de-dd992e26e767.jpg"
+     "img": "https://cards.scryfall.io/normal/front/b/7/b70293ae-d50d-44bf-aaa3-689727056ec5.jpg"
     },
     {
      "name": "Okiba-Gang Shinobi",
      "print": "5cd9297e-301e-4e70-af9b-3218eacacf8d",
-     "img": "https://cards.scryfall.io/normal/front/5/c/5cd9297e-301e-4e70-af9b-3218eacacf8d.jpg"
+     "img": "https://cards.scryfall.io/normal/front/4/0/402bbbd8-b490-4a5c-9083-f0103c8712cb.jpg"
     },
     {
      "name": "Old Flitterfang",
@@ -83,7 +115,7 @@
     {
      "name": "Pack Rat",
      "print": "f3864bc8-f86e-4c41-b454-e19d1939147b",
-     "img": "https://cards.scryfall.io/normal/front/f/3/f3864bc8-f86e-4c41-b454-e19d1939147b.jpg"
+     "img": "https://cards.scryfall.io/normal/front/d/5/d58013ef-d277-4104-a7c4-772d953f59a5.jpg"
     },
     {
      "name": "Persistent Marshstalker",
@@ -98,11 +130,19 @@
     {
      "name": "Piper of the Swarm",
      "print": "1e3dee73-b220-4da9-82ef-e3f551dccb17",
-     "img": "https://cards.scryfall.io/normal/front/1/e/1e3dee73-b220-4da9-82ef-e3f551dccb17.jpg"
+     "img": "https://cards.scryfall.io/normal/front/0/a/0a7962fe-b715-4981-86c3-223bad9b1899.jpg"
     },
     {
      "name": "Rancid Rats",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Alexander Mokhov",
+      "from": "Mindwhisker",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/a/aaa10f34-5bfd-4d87-8f07-58de3b0f5663.jpg",
+      "link": "https://scryfall.com/card/aaa10f34-5bfd-4d87-8f07-58de3b0f5663",
+      "file": "/cards/rats/rancid-rats.webp"
+     },
      "print": "336e0a75-8104-4e88-aad0-af7ac3efc115",
      "img": "https://cards.scryfall.io/normal/front/3/3/336e0a75-8104-4e88-aad0-af7ac3efc115.jpg"
     },
@@ -110,12 +150,12 @@
      "name": "Rat Colony",
      "q": 16,
      "print": "a4227afa-780b-4755-9b61-46255717c6be",
-     "img": "https://cards.scryfall.io/normal/front/a/4/a4227afa-780b-4755-9b61-46255717c6be.jpg"
+     "img": "https://cards.scryfall.io/normal/front/4/f/4f618e07-f06f-45d2-8512-e6cef88c0434.jpg"
     },
     {
      "name": "Ravenous Rats",
      "print": "8899244b-737a-43a9-9241-15a650b47bed",
-     "img": "https://cards.scryfall.io/normal/front/8/8/8899244b-737a-43a9-9241-15a650b47bed.jpg"
+     "img": "https://cards.scryfall.io/normal/front/f/8/f87e5072-525e-4b0b-a5c3-ee5e89a81e1d.jpg"
     },
     {
      "name": "Ruin Rat",
@@ -124,14 +164,22 @@
     },
     {
      "name": "Skullsnatcher",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Dave Kendall",
+      "from": "Thought Shucker",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/4/4/44b0d83b-cc41-4f82-892c-ef6d3293228a.jpg",
+      "link": "https://scryfall.com/card/44b0d83b-cc41-4f82-892c-ef6d3293228a",
+      "file": "/cards/rats/skullsnatcher.webp"
+     },
      "print": "6cb76fa1-a930-468d-bfd4-dd06c2a9fe9e",
-     "img": "https://cards.scryfall.io/normal/front/6/c/6cb76fa1-a930-468d-bfd4-dd06c2a9fe9e.jpg"
+     "img": "https://cards.scryfall.io/normal/front/0/7/07a48566-47cd-4214-879d-13bc76d2c1d2.jpg"
     },
     {
      "name": "Tangled Colony",
      "print": "45ba866b-eda5-45c0-8878-235abadc0a3c",
-     "img": "https://cards.scryfall.io/normal/front/4/5/45ba866b-eda5-45c0-8878-235abadc0a3c.jpg"
+     "img": "https://cards.scryfall.io/normal/front/7/7/77111ce8-6469-4bf7-882a-4ded1e5d7cad.jpg"
     },
     {
      "name": "Thornplate Intimidator",
@@ -140,9 +188,17 @@
     },
     {
      "name": "Throat Slitter",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Tuan Duong Chu",
+      "from": "Mind Drill Assailant",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/5/0/507ba708-ca9b-453e-b4c2-23b6650eb5a8.jpg",
+      "link": "https://scryfall.com/card/507ba708-ca9b-453e-b4c2-23b6650eb5a8",
+      "file": "/cards/rats/throat-slitter.webp"
+     },
      "print": "c4dcfdb4-c2ff-4fc5-aa2a-0c6e311d2910",
-     "img": "https://cards.scryfall.io/normal/front/c/4/c4dcfdb4-c2ff-4fc5-aa2a-0c6e311d2910.jpg"
+     "img": "https://cards.scryfall.io/normal/front/8/7/87126165-2cba-4a24-a3fc-3b5487e89d13.jpg"
     },
     {
      "name": "Twisted Sewer-Witch",
@@ -152,12 +208,12 @@
     {
      "name": "Typhoid Rats",
      "print": "4490ce65-c73a-4809-abd1-ccc3175bd2a4",
-     "img": "https://cards.scryfall.io/normal/front/4/4/4490ce65-c73a-4809-abd1-ccc3175bd2a4.jpg"
+     "img": "https://cards.scryfall.io/normal/front/6/c/6c37f680-770b-4d0e-8bf7-44ba3449d419.jpg"
     },
     {
      "name": "Valley Rotcaller",
      "print": "4278a127-5f3c-4948-88bd-2af4f6834a03",
-     "img": "https://cards.scryfall.io/normal/front/4/2/4278a127-5f3c-4948-88bd-2af4f6834a03.jpg"
+     "img": "https://cards.scryfall.io/normal/front/4/d/4da80a9a-b1d5-4fc5-92f7-36946195d0c7.jpg"
     },
     {
      "name": "Voracious Vermin",
@@ -187,15 +243,31 @@
     },
     {
      "name": "Deadly Dispute",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Carl Critchlow",
+      "from": "Ravenous Rats",
+      "set": "UDS",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/9/a9185188-9a32-4ccd-8f33-b0c299901d81.jpg",
+      "link": "https://scryfall.com/card/a9185188-9a32-4ccd-8f33-b0c299901d81",
+      "file": "/cards/rats/deadly-dispute.webp"
+     },
      "print": "a788df2d-75e7-4a3b-a046-7e264e40cbfa",
-     "img": "https://cards.scryfall.io/normal/front/a/7/a788df2d-75e7-4a3b-a046-7e264e40cbfa.jpg"
+     "img": "https://cards.scryfall.io/normal/front/6/1/61f2155e-c3b2-4c8e-b5b0-25dd5e29228c.jpg"
     },
     {
      "name": "Go for the Throat",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Anson Maddocks",
+      "from": "Plague Rats",
+      "set": "LEA",
+      "crop": "https://cards.scryfall.io/art_crop/front/b/3/b3724e40-0622-4aee-9334-6c9fff88bcd5.jpg",
+      "link": "https://scryfall.com/card/b3724e40-0622-4aee-9334-6c9fff88bcd5",
+      "file": "/cards/rats/go-for-the-throat.webp"
+     },
      "print": "3c6cb231-41df-409c-923e-100319f27ee3",
-     "img": "https://cards.scryfall.io/normal/front/3/c/3c6cb231-41df-409c-923e-100319f27ee3.jpg"
+     "img": "https://cards.scryfall.io/normal/front/2/3/239015f1-02ba-49d0-b11e-1d9729e9d57e.jpg"
     },
     {
      "name": "Rat Out",
@@ -204,15 +276,31 @@
     },
     {
      "name": "Village Rites",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Maxime Minard",
+      "from": "Innocuous Rat",
+      "set": "DSK",
+      "crop": "https://cards.scryfall.io/art_crop/front/9/4/94edbbc5-5673-4753-bfad-4432c4b7dca4.jpg",
+      "link": "https://scryfall.com/card/94edbbc5-5673-4753-bfad-4432c4b7dca4",
+      "file": "/cards/rats/village-rites.webp"
+     },
      "print": "9c0f60a6-b5c8-4704-8b61-94e8fc463e5d",
-     "img": "https://cards.scryfall.io/normal/front/9/c/9c0f60a6-b5c8-4704-8b61-94e8fc463e5d.jpg"
+     "img": "https://cards.scryfall.io/normal/front/4/2/42ed35e9-51cd-468a-86a9-9412553cf50d.jpg"
     },
     {
      "name": "Withering Torment",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Carl Critchlow",
+      "from": "Rat",
+      "set": "TSHM",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/a/1a85fe9d-ef18-46c4-88b0-cf2e222e30e4.jpg",
+      "link": "https://scryfall.com/card/1a85fe9d-ef18-46c4-88b0-cf2e222e30e4",
+      "file": "/cards/rats/withering-torment.webp"
+     },
      "print": "38048d14-3463-4157-951f-1d68ec78a64e",
-     "img": "https://cards.scryfall.io/normal/front/3/8/38048d14-3463-4157-951f-1d68ec78a64e.jpg"
+     "img": "https://cards.scryfall.io/normal/front/0/8/0868f94e-235d-4f65-a7af-8aacd58dd61e.jpg"
     }
    ]
   },
@@ -222,21 +310,45 @@
    "cards": [
     {
      "name": "Crippling Fear",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Thomas M. Baxa",
+      "from": "Relentless Rats",
+      "set": "5DN",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/c/1c9caf97-75c6-4e12-8724-1abe32212bef.jpg",
+      "link": "https://scryfall.com/card/1c9caf97-75c6-4e12-8724-1abe32212bef",
+      "file": "/cards/rats/crippling-fear.webp"
+     },
      "print": "7d9bd181-b99f-477e-bcfb-9b78cbf51224",
-     "img": "https://cards.scryfall.io/normal/front/7/d/7d9bd181-b99f-477e-bcfb-9b78cbf51224.jpg"
+     "img": "https://cards.scryfall.io/normal/front/7/1/713a28c0-0d12-4c62-bc91-59c2ddfc9ef8.jpg"
     },
     {
      "name": "Echoing Return",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Una Fricker",
+      "from": "Muck Rats",
+      "set": "P02",
+      "crop": "https://cards.scryfall.io/art_crop/front/d/e/ded268ef-f1a3-4d53-82f6-9562fe51c3e4.jpg",
+      "link": "https://scryfall.com/card/ded268ef-f1a3-4d53-82f6-9562fe51c3e4",
+      "file": "/cards/rats/echoing-return.webp"
+     },
      "print": "39eb0e67-f989-4430-b2d6-b8b647f0b7ca",
      "img": "https://cards.scryfall.io/normal/front/3/9/39eb0e67-f989-4430-b2d6-b8b647f0b7ca.jpg"
     },
     {
      "name": "Feed the Swarm",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Audrey Benjaminsen",
+      "from": "Wick, the Whorled Mind",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/4/f43a9d17-2b19-4e17-9b7e-667bf2285950.jpg",
+      "link": "https://scryfall.com/card/f43a9d17-2b19-4e17-9b7e-667bf2285950",
+      "file": "/cards/rats/feed-the-swarm.webp"
+     },
      "print": "f6b2eba7-862a-4efd-9f65-065fb2070855",
-     "img": "https://cards.scryfall.io/normal/front/f/6/f6b2eba7-862a-4efd-9f65-065fb2070855.jpg"
+     "img": "https://cards.scryfall.io/normal/front/e/6/e66d4541-160c-4137-98e7-0eaa692c7d7a.jpg"
     },
     {
      "name": "Foreboding Fruit",
@@ -250,7 +362,15 @@
     },
     {
      "name": "Swarmyard Massacre",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Kev Walker",
+      "from": "Swarm of Rats",
+      "set": "P02",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/1/f154e89e-bb64-4579-9ff5-f3fc1c480105.jpg",
+      "link": "https://scryfall.com/card/f154e89e-bb64-4579-9ff5-f3fc1c480105",
+      "file": "/cards/rats/swarmyard-massacre.webp"
+     },
      "print": "8486f472-afad-4fdd-a57a-d20d8871b543",
      "img": "https://cards.scryfall.io/normal/front/8/4/8486f472-afad-4fdd-a57a-d20d8871b543.jpg"
     }
@@ -262,20 +382,36 @@
    "cards": [
     {
      "name": "Banner of Kinship",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Colin MacNeil",
+      "from": "Muck Rats",
+      "set": "POR",
+      "crop": "https://cards.scryfall.io/art_crop/front/d/4/d4041226-7ce2-46d1-8844-20fa50b6568a.jpg",
+      "link": "https://scryfall.com/card/d4041226-7ce2-46d1-8844-20fa50b6568a",
+      "file": "/cards/rats/banner-of-kinship.webp"
+     },
      "print": "19a9b8b0-c1ba-48c3-8f90-6af6948274ee",
-     "img": "https://cards.scryfall.io/normal/front/1/9/19a9b8b0-c1ba-48c3-8f90-6af6948274ee.jpg"
+     "img": "https://cards.scryfall.io/normal/front/a/1/a14c16c0-4053-46b0-8fa6-be8b4a7a1c8a.jpg"
     },
     {
      "name": "Bontu's Monument",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Qi Baocheng",
+      "from": "Zodiac Rat",
+      "set": "PTK",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/b/fb6e5814-e1b5-48d2-9c4f-62b5727f333f.jpg",
+      "link": "https://scryfall.com/card/fb6e5814-e1b5-48d2-9c4f-62b5727f333f",
+      "file": "/cards/rats/bontu-s-monument.webp"
+     },
      "print": "e9b00377-9acc-47c4-ae2f-b396d7050a15",
-     "img": "https://cards.scryfall.io/normal/front/e/9/e9b00377-9acc-47c4-ae2f-b396d7050a15.jpg"
+     "img": "https://cards.scryfall.io/normal/front/b/4/b4d4daca-34ef-4a5a-97e6-21f7f6a2f481.jpg"
     },
     {
      "name": "Sol Ring",
      "print": "0d38ff41-a60c-4d70-92e4-4d3d3ab073a3",
-     "img": "https://cards.scryfall.io/normal/front/0/d/0d38ff41-a60c-4d70-92e4-4d3d3ab073a3.jpg"
+     "img": "https://cards.scryfall.io/normal/front/1/6/16fbbd8d-bb18-4a8b-95a4-30ad6d548f72.jpg"
     },
     {
      "name": "Three Bowls of Porridge",
@@ -284,9 +420,17 @@
     },
     {
      "name": "Vanquisher's Banner",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Tom Babbey",
+      "from": "Thriving Rats",
+      "set": "KLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/5/2/52ba911b-6a52-4430-8f61-63bdae25c16a.jpg",
+      "link": "https://scryfall.com/card/52ba911b-6a52-4430-8f61-63bdae25c16a",
+      "file": "/cards/rats/vanquisher-s-banner.webp"
+     },
      "print": "60b7a85f-3a30-4ece-9bbb-61f3c4b796b8",
-     "img": "https://cards.scryfall.io/normal/front/6/0/60b7a85f-3a30-4ece-9bbb-61f3c4b796b8.jpg"
+     "img": "https://cards.scryfall.io/normal/front/8/e/8eae5f95-909e-4de7-b767-8a16bdba5ede.jpg"
     }
    ]
   },
@@ -296,7 +440,15 @@
    "cards": [
     {
      "name": "Cover of Darkness",
-     "pending": true,
+     "art": {
+      "kind": "pasted",
+      "artist": "Tom Wänerstrand",
+      "from": "Ravenous Rats",
+      "set": "INV",
+      "crop": "https://cards.scryfall.io/art_crop/front/8/9/89e29069-add5-4099-b800-9f1e4402cc1a.jpg",
+      "link": "https://scryfall.com/card/89e29069-add5-4099-b800-9f1e4402cc1a",
+      "file": "/cards/rats/cover-of-darkness.webp"
+     },
      "print": "0d6d7d88-d82b-40f4-bf57-ec5d7c480689",
      "img": "https://cards.scryfall.io/normal/front/0/d/0d6d7d88-d82b-40f4-bf57-ec5d7c480689.jpg"
     },
@@ -314,7 +466,7 @@
     {
      "name": "Cabal Coffers",
      "print": "2b934c78-258e-4b1e-9783-ec9f734e8776",
-     "img": "https://cards.scryfall.io/normal/front/2/b/2b934c78-258e-4b1e-9783-ec9f734e8776.jpg"
+     "img": "https://cards.scryfall.io/normal/front/e/1/e1efb0d3-2c72-46ff-bdc1-1069967365a0.jpg"
     },
     {
      "name": "Swamp",
@@ -349,7 +501,7 @@
   {
    "name": "Chittering Rats",
    "print": "980135d5-dfaa-4beb-b4b3-1e256bb46e61",
-   "img": "https://cards.scryfall.io/normal/front/9/8/980135d5-dfaa-4beb-b4b3-1e256bb46e61.jpg"
+   "img": "https://cards.scryfall.io/normal/front/1/b/1b9993c2-eaf7-4163-bd19-8161025cad56.jpg"
   },
   {
    "name": "Insatiable Frugivore",
@@ -364,7 +516,7 @@
   {
    "name": "Crypt Rats",
    "print": "f9b2f697-01cc-4610-b4aa-cae83b38647a",
-   "img": "https://cards.scryfall.io/normal/front/f/9/f9b2f697-01cc-4610-b4aa-cae83b38647a.jpg"
+   "img": "https://cards.scryfall.io/normal/front/6/d/6dccdaba-7504-4df6-a079-d7fe450934ab.jpg"
   },
   {
    "name": "Gnawing Vermin",
@@ -374,7 +526,7 @@
   {
    "name": "Nezumi Bone-Reader",
    "print": "c0f27ff7-c7e4-4099-b3ac-6560c6ccba41",
-   "img": "https://cards.scryfall.io/normal/front/c/0/c0f27ff7-c7e4-4099-b3ac-6560c6ccba41.jpg"
+   "img": "https://cards.scryfall.io/normal/front/8/9/8987aa13-8d61-4db7-9680-63421e729325.jpg"
   }
  ],
  "tokens": [
@@ -412,7 +564,15 @@
    "name": "Thornplate Intimidator",
    "what": "1/1 black Creature — Rat Rogue: token copy of Thornplate Intimidator (offspring)",
    "copies": 1,
-   "pending": true,
+   "art": {
+    "kind": "pasted",
+    "artist": "Néstor Ossandón Leal",
+    "from": "Marrow-Gnawer",
+    "set": "BLC",
+    "crop": "https://cards.scryfall.io/art_crop/front/0/7/073a04e9-7c18-469d-ac3b-941eb50a6f01.jpg",
+    "link": "https://scryfall.com/card/073a04e9-7c18-469d-ac3b-941eb50a6f01",
+    "file": "/cards/rats/thornplate-intimidator-token.webp"
+   },
    "img": "https://cards.scryfall.io/normal/front/5/3/53fd3dd0-81b6-4f4a-86e6-920170017c92.jpg"
   },
   {
@@ -427,5 +587,549 @@
    "copies": 1,
    "img": "https://cards.scryfall.io/normal/front/f/f/ff0357fb-d90c-49c7-b16a-8b52ac686c3b.jpg"
   }
- ]
+ ],
+ "second": {
+  "commanders": [
+   {
+    "name": "Marrow-Gnawer",
+    "print": "72e4548b-c171-4f10-b896-af37543dcf0f",
+    "img": "https://cards.scryfall.io/normal/front/0/7/073a04e9-7c18-469d-ac3b-941eb50a6f01.jpg"
+   }
+  ],
+  "groups": [
+   {
+    "name": "Creatures",
+    "count": 48,
+    "cards": [
+     {
+      "name": "Ashcoat of the Shadow Swarm",
+      "print": "2fce5989-a2a0-4825-b90a-a1f78659b6e0",
+      "img": "https://cards.scryfall.io/normal/front/2/f/2fce5989-a2a0-4825-b90a-a1f78659b6e0.jpg"
+     },
+     {
+      "name": "Ayara, First of Locthwain",
+      "print": "31d8b740-007d-40c5-a176-2e10ef246db7",
+      "img": "https://cards.scryfall.io/normal/front/e/d/ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1.jpg"
+     },
+     {
+      "name": "Chittering Rats",
+      "print": "980135d5-dfaa-4beb-b4b3-1e256bb46e61",
+      "img": "https://cards.scryfall.io/normal/front/1/b/1b9993c2-eaf7-4163-bd19-8161025cad56.jpg"
+     },
+     {
+      "name": "Chittering Witch",
+      "print": "8c298940-4277-4145-9f2f-a284fd2e1a9d",
+      "img": "https://cards.scryfall.io/normal/front/8/c/8c298940-4277-4145-9f2f-a284fd2e1a9d.jpg"
+     },
+     {
+      "name": "Engine Rat",
+      "art": {
+       "kind": "pasted",
+       "artist": "Daren Bader",
+       "from": "Scrib Nibblers",
+       "set": "WWK",
+       "crop": "https://cards.scryfall.io/art_crop/front/4/1/4170ddd3-53bd-4ec7-82c0-4fb48f400aa5.jpg",
+       "link": "https://scryfall.com/card/4170ddd3-53bd-4ec7-82c0-4fb48f400aa5",
+       "file": "/cards/rats/engine-rat.webp"
+      },
+      "print": "949d6137-98d3-4f46-ab1e-08d7492af307",
+      "img": "https://cards.scryfall.io/normal/front/9/4/949d6137-98d3-4f46-ab1e-08d7492af307.jpg"
+     },
+     {
+      "name": "Gnawing Vermin",
+      "print": "2fa2fa48-ddb7-45f0-b183-4186df98f7cc",
+      "img": "https://cards.scryfall.io/normal/front/2/f/2fa2fa48-ddb7-45f0-b183-4186df98f7cc.jpg"
+     },
+     {
+      "name": "Ink-Eyes, Servant of Oni",
+      "print": "2e8a6a7e-7628-4cd8-ac5b-f3be93caaf81",
+      "img": "https://cards.scryfall.io/normal/front/2/e/2e8a6a7e-7628-4cd8-ac5b-f3be93caaf81.jpg"
+     },
+     {
+      "name": "Lord Skitter's Butcher",
+      "print": "21b31d2b-ef66-4e16-a75e-4e27eb5ebfe9",
+      "img": "https://cards.scryfall.io/normal/front/2/1/21b31d2b-ef66-4e16-a75e-4e27eb5ebfe9.jpg"
+     },
+     {
+      "name": "Lord Skitter, Sewer King",
+      "print": "729877be-4894-4ef5-9e60-de8a8fb2bdc0",
+      "img": "https://cards.scryfall.io/normal/front/7/2/729877be-4894-4ef5-9e60-de8a8fb2bdc0.jpg"
+     },
+     {
+      "name": "Nezumi Cutthroat",
+      "print": "166af8cd-9690-4741-ade3-5d5f9723c431",
+      "img": "https://cards.scryfall.io/normal/front/8/a/8a9c29bf-a177-40d5-9ade-129221222900.jpg"
+     },
+     {
+      "name": "Nezumi Informant",
+      "art": {
+       "kind": "pasted",
+       "artist": "Heather Hudson",
+       "from": "Earsplitting Rats",
+       "set": "JUD",
+       "crop": "https://cards.scryfall.io/art_crop/front/5/d/5dad63b5-ced3-4150-ad84-1ca05a892840.jpg",
+       "link": "https://scryfall.com/card/5dad63b5-ced3-4150-ad84-1ca05a892840",
+       "file": "/cards/rats/nezumi-informant.webp"
+      },
+      "print": "e36fbff8-471e-4cf8-8946-e1e5cdf598af",
+      "img": "https://cards.scryfall.io/normal/front/e/3/e36fbff8-471e-4cf8-8946-e1e5cdf598af.jpg"
+     },
+     {
+      "name": "Nezumi Prowler",
+      "art": {
+       "kind": "pasted",
+       "artist": "Kevin Sidharta",
+       "from": "Vren, the Relentless",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/6/5/6506277d-f031-4db5-9d16-bf2389094785.jpg",
+       "link": "https://scryfall.com/card/6506277d-f031-4db5-9d16-bf2389094785",
+       "file": "/cards/rats/nezumi-prowler.webp"
+      },
+      "print": "ca911e9a-bd04-4531-a81e-3485e9cbe89e",
+      "img": "https://cards.scryfall.io/normal/front/c/a/ca911e9a-bd04-4531-a81e-3485e9cbe89e.jpg"
+     },
+     {
+      "name": "Ogre Slumlord",
+      "art": {
+       "kind": "pasted",
+       "artist": "Raph Lomotan",
+       "from": "Rat",
+       "set": "TBLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/1/c/1c0977b2-3342-4b7e-b1c7-f06bd8ab7fbf.jpg",
+       "link": "https://scryfall.com/card/1c0977b2-3342-4b7e-b1c7-f06bd8ab7fbf",
+       "file": "/cards/rats/ogre-slumlord.webp"
+      },
+      "print": "29727bd1-9415-408a-99de-dd992e26e767",
+      "img": "https://cards.scryfall.io/normal/front/b/7/b70293ae-d50d-44bf-aaa3-689727056ec5.jpg"
+     },
+     {
+      "name": "Okiba-Gang Shinobi",
+      "print": "5cd9297e-301e-4e70-af9b-3218eacacf8d",
+      "img": "https://cards.scryfall.io/normal/front/4/0/402bbbd8-b490-4a5c-9083-f0103c8712cb.jpg"
+     },
+     {
+      "name": "Old Flitterfang",
+      "print": "67c77d6f-de14-423c-bf55-0fb289171004",
+      "img": "https://cards.scryfall.io/normal/front/6/7/67c77d6f-de14-423c-bf55-0fb289171004.jpg"
+     },
+     {
+      "name": "Pack Rat",
+      "print": "f3864bc8-f86e-4c41-b454-e19d1939147b",
+      "img": "https://cards.scryfall.io/normal/front/d/5/d58013ef-d277-4104-a7c4-772d953f59a5.jpg"
+     },
+     {
+      "name": "Persistent Marshstalker",
+      "print": "8b900c71-713b-4b7e-b4be-ad9f4aa0c139",
+      "img": "https://cards.scryfall.io/normal/front/8/b/8b900c71-713b-4b7e-b4be-ad9f4aa0c139.jpg"
+     },
+     {
+      "name": "Pestilence Rats",
+      "print": "bff7f6a6-0e90-4eb4-b76e-d98454975fb6",
+      "img": "https://cards.scryfall.io/normal/front/b/f/bff7f6a6-0e90-4eb4-b76e-d98454975fb6.jpg"
+     },
+     {
+      "name": "Piper of the Swarm",
+      "print": "1e3dee73-b220-4da9-82ef-e3f551dccb17",
+      "img": "https://cards.scryfall.io/normal/front/0/a/0a7962fe-b715-4981-86c3-223bad9b1899.jpg"
+     },
+     {
+      "name": "Rancid Rats",
+      "art": {
+       "kind": "pasted",
+       "artist": "Alexander Mokhov",
+       "from": "Mindwhisker",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/a/a/aaa10f34-5bfd-4d87-8f07-58de3b0f5663.jpg",
+       "link": "https://scryfall.com/card/aaa10f34-5bfd-4d87-8f07-58de3b0f5663",
+       "file": "/cards/rats/rancid-rats.webp"
+      },
+      "print": "336e0a75-8104-4e88-aad0-af7ac3efc115",
+      "img": "https://cards.scryfall.io/normal/front/3/3/336e0a75-8104-4e88-aad0-af7ac3efc115.jpg"
+     },
+     {
+      "name": "Rat Colony",
+      "q": 16,
+      "print": "a4227afa-780b-4755-9b61-46255717c6be",
+      "img": "https://cards.scryfall.io/normal/front/4/f/4f618e07-f06f-45d2-8512-e6cef88c0434.jpg"
+     },
+     {
+      "name": "Ravenous Rats",
+      "print": "8899244b-737a-43a9-9241-15a650b47bed",
+      "img": "https://cards.scryfall.io/normal/front/f/8/f87e5072-525e-4b0b-a5c3-ee5e89a81e1d.jpg"
+     },
+     {
+      "name": "Ruin Rat",
+      "print": "91652fe0-2064-4996-b484-a1f88e0023f7",
+      "img": "https://cards.scryfall.io/normal/front/9/1/91652fe0-2064-4996-b484-a1f88e0023f7.jpg"
+     },
+     {
+      "name": "Skullsnatcher",
+      "art": {
+       "kind": "pasted",
+       "artist": "Dave Kendall",
+       "from": "Thought Shucker",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/4/4/44b0d83b-cc41-4f82-892c-ef6d3293228a.jpg",
+       "link": "https://scryfall.com/card/44b0d83b-cc41-4f82-892c-ef6d3293228a",
+       "file": "/cards/rats/skullsnatcher.webp"
+      },
+      "print": "6cb76fa1-a930-468d-bfd4-dd06c2a9fe9e",
+      "img": "https://cards.scryfall.io/normal/front/0/7/07a48566-47cd-4214-879d-13bc76d2c1d2.jpg"
+     },
+     {
+      "name": "Tangled Colony",
+      "print": "45ba866b-eda5-45c0-8878-235abadc0a3c",
+      "img": "https://cards.scryfall.io/normal/front/7/7/77111ce8-6469-4bf7-882a-4ded1e5d7cad.jpg"
+     },
+     {
+      "name": "Thornplate Intimidator",
+      "print": "42f66c4a-feaa-4ba6-aa56-955b43329a9e",
+      "img": "https://cards.scryfall.io/normal/front/4/2/42f66c4a-feaa-4ba6-aa56-955b43329a9e.jpg"
+     },
+     {
+      "name": "Throat Slitter",
+      "art": {
+       "kind": "pasted",
+       "artist": "Tuan Duong Chu",
+       "from": "Mind Drill Assailant",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/5/0/507ba708-ca9b-453e-b4c2-23b6650eb5a8.jpg",
+       "link": "https://scryfall.com/card/507ba708-ca9b-453e-b4c2-23b6650eb5a8",
+       "file": "/cards/rats/throat-slitter.webp"
+      },
+      "print": "c4dcfdb4-c2ff-4fc5-aa2a-0c6e311d2910",
+      "img": "https://cards.scryfall.io/normal/front/8/7/87126165-2cba-4a24-a3fc-3b5487e89d13.jpg"
+     },
+     {
+      "name": "Twisted Sewer-Witch",
+      "print": "d6e3ddf7-582d-4923-be30-8428e52237e4",
+      "img": "https://cards.scryfall.io/normal/front/d/6/d6e3ddf7-582d-4923-be30-8428e52237e4.jpg"
+     },
+     {
+      "name": "Typhoid Rats",
+      "print": "4490ce65-c73a-4809-abd1-ccc3175bd2a4",
+      "img": "https://cards.scryfall.io/normal/front/6/c/6c37f680-770b-4d0e-8bf7-44ba3449d419.jpg"
+     },
+     {
+      "name": "Valley Rotcaller",
+      "print": "4278a127-5f3c-4948-88bd-2af4f6834a03",
+      "img": "https://cards.scryfall.io/normal/front/4/d/4da80a9a-b1d5-4fc5-92f7-36946195d0c7.jpg"
+     },
+     {
+      "name": "Voracious Vermin",
+      "print": "8059be65-3c73-49bb-a3b6-c346ce2f9fa4",
+      "img": "https://cards.scryfall.io/normal/front/8/0/8059be65-3c73-49bb-a3b6-c346ce2f9fa4.jpg"
+     },
+     {
+      "name": "Wave of Rats",
+      "print": "154dc126-67ca-4759-a424-37f0eb52e1fa",
+      "img": "https://cards.scryfall.io/normal/front/1/5/154dc126-67ca-4759-a424-37f0eb52e1fa.jpg"
+     },
+     {
+      "name": "Wick's Patrol",
+      "print": "5fa0c53d-fe7b-4b8b-ad81-7967ca318ff7",
+      "img": "https://cards.scryfall.io/normal/front/5/f/5fa0c53d-fe7b-4b8b-ad81-7967ca318ff7.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Instants",
+    "count": 6,
+    "cards": [
+     {
+      "name": "Bake into a Pie",
+      "print": "42a4d090-1bb7-4334-ab22-e2527391e79b",
+      "img": "https://cards.scryfall.io/normal/front/4/2/42a4d090-1bb7-4334-ab22-e2527391e79b.jpg"
+     },
+     {
+      "name": "Deadly Dispute",
+      "art": {
+       "kind": "pasted",
+       "artist": "Carl Critchlow",
+       "from": "Ravenous Rats",
+       "set": "UDS",
+       "crop": "https://cards.scryfall.io/art_crop/front/a/9/a9185188-9a32-4ccd-8f33-b0c299901d81.jpg",
+       "link": "https://scryfall.com/card/a9185188-9a32-4ccd-8f33-b0c299901d81",
+       "file": "/cards/rats/deadly-dispute.webp"
+      },
+      "print": "a788df2d-75e7-4a3b-a046-7e264e40cbfa",
+      "img": "https://cards.scryfall.io/normal/front/6/1/61f2155e-c3b2-4c8e-b5b0-25dd5e29228c.jpg"
+     },
+     {
+      "name": "Go for the Throat",
+      "art": {
+       "kind": "pasted",
+       "artist": "Anson Maddocks",
+       "from": "Plague Rats",
+       "set": "LEA",
+       "crop": "https://cards.scryfall.io/art_crop/front/b/3/b3724e40-0622-4aee-9334-6c9fff88bcd5.jpg",
+       "link": "https://scryfall.com/card/b3724e40-0622-4aee-9334-6c9fff88bcd5",
+       "file": "/cards/rats/go-for-the-throat.webp"
+      },
+      "print": "3c6cb231-41df-409c-923e-100319f27ee3",
+      "img": "https://cards.scryfall.io/normal/front/2/3/239015f1-02ba-49d0-b11e-1d9729e9d57e.jpg"
+     },
+     {
+      "name": "Rat Out",
+      "print": "f2c42755-bf91-4c75-95c6-d2a60ba3492a",
+      "img": "https://cards.scryfall.io/normal/front/f/2/f2c42755-bf91-4c75-95c6-d2a60ba3492a.jpg"
+     },
+     {
+      "name": "Village Rites",
+      "art": {
+       "kind": "pasted",
+       "artist": "Maxime Minard",
+       "from": "Innocuous Rat",
+       "set": "DSK",
+       "crop": "https://cards.scryfall.io/art_crop/front/9/4/94edbbc5-5673-4753-bfad-4432c4b7dca4.jpg",
+       "link": "https://scryfall.com/card/94edbbc5-5673-4753-bfad-4432c4b7dca4",
+       "file": "/cards/rats/village-rites.webp"
+      },
+      "print": "9c0f60a6-b5c8-4704-8b61-94e8fc463e5d",
+      "img": "https://cards.scryfall.io/normal/front/4/2/42ed35e9-51cd-468a-86a9-9412553cf50d.jpg"
+     },
+     {
+      "name": "Withering Torment",
+      "art": {
+       "kind": "pasted",
+       "artist": "Carl Critchlow",
+       "from": "Rat",
+       "set": "TSHM",
+       "crop": "https://cards.scryfall.io/art_crop/front/1/a/1a85fe9d-ef18-46c4-88b0-cf2e222e30e4.jpg",
+       "link": "https://scryfall.com/card/1a85fe9d-ef18-46c4-88b0-cf2e222e30e4",
+       "file": "/cards/rats/withering-torment.webp"
+      },
+      "print": "38048d14-3463-4157-951f-1d68ec78a64e",
+      "img": "https://cards.scryfall.io/normal/front/0/8/0868f94e-235d-4f65-a7af-8aacd58dd61e.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Sorceries",
+    "count": 6,
+    "cards": [
+     {
+      "name": "Crippling Fear",
+      "art": {
+       "kind": "pasted",
+       "artist": "Thomas M. Baxa",
+       "from": "Relentless Rats",
+       "set": "5DN",
+       "crop": "https://cards.scryfall.io/art_crop/front/1/c/1c9caf97-75c6-4e12-8724-1abe32212bef.jpg",
+       "link": "https://scryfall.com/card/1c9caf97-75c6-4e12-8724-1abe32212bef",
+       "file": "/cards/rats/crippling-fear.webp"
+      },
+      "print": "7d9bd181-b99f-477e-bcfb-9b78cbf51224",
+      "img": "https://cards.scryfall.io/normal/front/7/1/713a28c0-0d12-4c62-bc91-59c2ddfc9ef8.jpg"
+     },
+     {
+      "name": "Echoing Return",
+      "art": {
+       "kind": "pasted",
+       "artist": "Una Fricker",
+       "from": "Muck Rats",
+       "set": "P02",
+       "crop": "https://cards.scryfall.io/art_crop/front/d/e/ded268ef-f1a3-4d53-82f6-9562fe51c3e4.jpg",
+       "link": "https://scryfall.com/card/ded268ef-f1a3-4d53-82f6-9562fe51c3e4",
+       "file": "/cards/rats/echoing-return.webp"
+      },
+      "print": "39eb0e67-f989-4430-b2d6-b8b647f0b7ca",
+      "img": "https://cards.scryfall.io/normal/front/3/9/39eb0e67-f989-4430-b2d6-b8b647f0b7ca.jpg"
+     },
+     {
+      "name": "Feed the Swarm",
+      "art": {
+       "kind": "pasted",
+       "artist": "Audrey Benjaminsen",
+       "from": "Wick, the Whorled Mind",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/f/4/f43a9d17-2b19-4e17-9b7e-667bf2285950.jpg",
+       "link": "https://scryfall.com/card/f43a9d17-2b19-4e17-9b7e-667bf2285950",
+       "file": "/cards/rats/feed-the-swarm.webp"
+      },
+      "print": "f6b2eba7-862a-4efd-9f65-065fb2070855",
+      "img": "https://cards.scryfall.io/normal/front/e/6/e66d4541-160c-4137-98e7-0eaa692c7d7a.jpg"
+     },
+     {
+      "name": "Lab Rats",
+      "print": "3132c128-e0bd-4524-9526-914b3c7181fc",
+      "img": "https://cards.scryfall.io/normal/front/3/1/3132c128-e0bd-4524-9526-914b3c7181fc.jpg"
+     },
+     {
+      "name": "Revenge of the Rats",
+      "print": "1f463c55-39a0-4f2f-aae3-0c5540bde5b7",
+      "img": "https://cards.scryfall.io/normal/front/1/f/1f463c55-39a0-4f2f-aae3-0c5540bde5b7.jpg"
+     },
+     {
+      "name": "Swarmyard Massacre",
+      "art": {
+       "kind": "pasted",
+       "artist": "Kev Walker",
+       "from": "Swarm of Rats",
+       "set": "P02",
+       "crop": "https://cards.scryfall.io/art_crop/front/f/1/f154e89e-bb64-4579-9ff5-f3fc1c480105.jpg",
+       "link": "https://scryfall.com/card/f154e89e-bb64-4579-9ff5-f3fc1c480105",
+       "file": "/cards/rats/swarmyard-massacre.webp"
+      },
+      "print": "8486f472-afad-4fdd-a57a-d20d8871b543",
+      "img": "https://cards.scryfall.io/normal/front/8/4/8486f472-afad-4fdd-a57a-d20d8871b543.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Artifacts",
+    "count": 4,
+    "cards": [
+     {
+      "name": "Banner of Kinship",
+      "art": {
+       "kind": "pasted",
+       "artist": "Colin MacNeil",
+       "from": "Muck Rats",
+       "set": "POR",
+       "crop": "https://cards.scryfall.io/art_crop/front/d/4/d4041226-7ce2-46d1-8844-20fa50b6568a.jpg",
+       "link": "https://scryfall.com/card/d4041226-7ce2-46d1-8844-20fa50b6568a",
+       "file": "/cards/rats/banner-of-kinship.webp"
+      },
+      "print": "19a9b8b0-c1ba-48c3-8f90-6af6948274ee",
+      "img": "https://cards.scryfall.io/normal/front/a/1/a14c16c0-4053-46b0-8fa6-be8b4a7a1c8a.jpg"
+     },
+     {
+      "name": "Bontu's Monument",
+      "art": {
+       "kind": "pasted",
+       "artist": "Qi Baocheng",
+       "from": "Zodiac Rat",
+       "set": "PTK",
+       "crop": "https://cards.scryfall.io/art_crop/front/f/b/fb6e5814-e1b5-48d2-9c4f-62b5727f333f.jpg",
+       "link": "https://scryfall.com/card/fb6e5814-e1b5-48d2-9c4f-62b5727f333f",
+       "file": "/cards/rats/bontu-s-monument.webp"
+      },
+      "print": "e9b00377-9acc-47c4-ae2f-b396d7050a15",
+      "img": "https://cards.scryfall.io/normal/front/b/4/b4d4daca-34ef-4a5a-97e6-21f7f6a2f481.jpg"
+     },
+     {
+      "name": "Sol Ring",
+      "print": "0d38ff41-a60c-4d70-92e4-4d3d3ab073a3",
+      "img": "https://cards.scryfall.io/normal/front/1/6/16fbbd8d-bb18-4a8b-95a4-30ad6d548f72.jpg"
+     },
+     {
+      "name": "Vanquisher's Banner",
+      "art": {
+       "kind": "pasted",
+       "artist": "Tom Babbey",
+       "from": "Thriving Rats",
+       "set": "KLD",
+       "crop": "https://cards.scryfall.io/art_crop/front/5/2/52ba911b-6a52-4430-8f61-63bdae25c16a.jpg",
+       "link": "https://scryfall.com/card/52ba911b-6a52-4430-8f61-63bdae25c16a",
+       "file": "/cards/rats/vanquisher-s-banner.webp"
+      },
+      "print": "60b7a85f-3a30-4ece-9bbb-61f3c4b796b8",
+      "img": "https://cards.scryfall.io/normal/front/8/e/8eae5f95-909e-4de7-b767-8a16bdba5ede.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Enchantments",
+    "count": 1,
+    "cards": [
+     {
+      "name": "Lord Skitter's Blessing",
+      "print": "84f343a9-883f-4532-ae66-be6470d67d38",
+      "img": "https://cards.scryfall.io/normal/front/8/4/84f343a9-883f-4532-ae66-be6470d67d38.jpg"
+     }
+    ]
+   },
+   {
+    "name": "Lands",
+    "count": 34,
+    "cards": [
+     {
+      "name": "Cabal Coffers",
+      "print": "2b934c78-258e-4b1e-9783-ec9f734e8776",
+      "img": "https://cards.scryfall.io/normal/front/e/1/e1efb0d3-2c72-46ff-bdc1-1069967365a0.jpg"
+     },
+     {
+      "name": "Swamp",
+      "q": 32,
+      "img": "https://cards.scryfall.io/normal/front/f/0/f0de4ea5-77e6-474e-99f9-36192bbd37d5.jpg",
+      "lands": [
+       {
+        "print": "2f8705f4-c569-4d5f-bfd5-f076fbc78440",
+        "q": 16
+       },
+       {
+        "print": "d0a801ba-ebf7-4b9e-98c2-db50448845b7",
+        "q": 16
+       }
+      ]
+     },
+     {
+      "name": "Witch's Cottage",
+      "print": "b87891cd-b457-4dff-8d18-a7eaf6748fc6",
+      "img": "https://cards.scryfall.io/normal/front/b/8/b87891cd-b457-4dff-8d18-a7eaf6748fc6.jpg"
+     }
+    ]
+   }
+  ],
+  "total": 100,
+  "sideboard": [
+   {
+    "name": "Insatiable Frugivore",
+    "print": "2ef58a8f-ce72-40c2-b032-818cc16267ce",
+    "img": "https://cards.scryfall.io/normal/front/2/e/2ef58a8f-ce72-40c2-b032-818cc16267ce.jpg"
+   },
+   {
+    "name": "Ossuary Rats",
+    "print": "c93dc52c-6f62-45cc-a5e2-95f794e04b94",
+    "img": "https://cards.scryfall.io/normal/front/c/9/c93dc52c-6f62-45cc-a5e2-95f794e04b94.jpg"
+   },
+   {
+    "name": "Crypt Rats",
+    "print": "f9b2f697-01cc-4610-b4aa-cae83b38647a",
+    "img": "https://cards.scryfall.io/normal/front/6/d/6dccdaba-7504-4df6-a079-d7fe450934ab.jpg"
+   },
+   {
+    "name": "Nezumi Bone-Reader",
+    "print": "c0f27ff7-c7e4-4099-b3ac-6560c6ccba41",
+    "img": "https://cards.scryfall.io/normal/front/8/9/8987aa13-8d61-4db7-9680-63421e729325.jpg"
+   },
+   {
+    "name": "Cover of Darkness",
+    "art": {
+     "kind": "pasted",
+     "artist": "Tom Wänerstrand",
+     "from": "Ravenous Rats",
+     "set": "INV",
+     "crop": "https://cards.scryfall.io/art_crop/front/8/9/89e29069-add5-4099-b800-9f1e4402cc1a.jpg",
+     "link": "https://scryfall.com/card/89e29069-add5-4099-b800-9f1e4402cc1a",
+     "file": "/cards/rats/cover-of-darkness.webp"
+    },
+    "print": "0d6d7d88-d82b-40f4-bf57-ec5d7c480689",
+    "img": "https://cards.scryfall.io/normal/front/0/d/0d6d7d88-d82b-40f4-bf57-ec5d7c480689.jpg"
+   },
+   {
+    "name": "Three Bowls of Porridge",
+    "print": "a508e040-d1e5-46aa-8404-1adc18f0f8bd",
+    "img": "https://cards.scryfall.io/normal/front/a/5/a508e040-d1e5-46aa-8404-1adc18f0f8bd.jpg"
+   },
+   {
+    "name": "Foreboding Fruit",
+    "print": "c5f79ec4-3722-4fda-824b-e80dc7608d01",
+    "img": "https://cards.scryfall.io/normal/front/c/5/c5f79ec4-3722-4fda-824b-e80dc7608d01.jpg"
+   }
+  ],
+  "plan": "All your rats have fear: only black or artifact creatures can block them. Tap Marrow-Gnawer and sacrifice a rat to make a 1/1 rat for each rat you control, then send the pack in.",
+  "why": "A rat legend already in the hundred, black like Lord Skitter, so nothing is recoloured. Fear makes Cover of Darkness idle; three more rats from the sideboard feed his ability.",
+  "out": [
+   "Cover of Darkness",
+   "Three Bowls of Porridge",
+   "Foreboding Fruit"
+  ],
+  "in": [
+   "Lab Rats",
+   "Chittering Rats",
+   "Gnawing Vermin"
+  ]
+ }
 }

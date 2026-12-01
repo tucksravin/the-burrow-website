@@ -25,8 +25,8 @@ const IN_THE_SET = [
 // The later adds: side decks wired into the print path after the eight, not part of the set (the operator,
 // 30 November 2026: "the rabbits lizards and wolves should be listed as later adds, not part of the core 8 yet"; the
 // turtles and diggers joined them that evening). `LATER` in tools/commander-print/fetch.py in the workspace repo.
-// The bats, birds and rats have side lists too, but are not wired in, so they stay with the cut. No lid is drawn for
-// these yet. The lines are first drafts written for the site, from each deck's how-to card.
+// The bats, birds and rats have side lists too, but are not wired in, so they stay with the cut. Their lid drawings
+// were drawn on 1 December 2026, in the bench's brushkeisai.py. The lines are first drafts written for the site, from each deck's how-to card.
 const LATER = [
 	['wolves', 'The wolves', 'RGW', 'A pack of wolves led by Voja, drawing a card for every wolf each time he attacks.'],
 	['lizards', 'The lizards', 'BR', 'Lizards that poke every opponent, every turn, and grow from it.'],
@@ -83,7 +83,7 @@ const CUT = [
 	]
 ];
 
-/** The lid drawing's viewBox and paths, with the black fill taken off so it takes the page's ink. A later add has none yet. */
+/** The lid drawing's viewBox and paths, with the black fill taken off so it takes the page's ink. A later add may have none (a blank lid). */
 function lid(key, later) {
 	const svg = svgs[`./lids/${key}.svg`];
 	if (!svg && later) return null;

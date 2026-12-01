@@ -513,9 +513,9 @@ details.more > p:first-of-type { margin-top: 8px; }
 .wrow .dot { top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 2px var(--paper); }
 .wrow.sleeve .dot { background: var(--ember); width: 14px; height: 14px; margin: -7px 0 0 -7px; }
 .wrow.sleeve .who { font-weight: 600; }
-.wrow.cut .dot, .wrow.outside .dot { background: var(--paper); box-shadow: 0 0 0 2px var(--walnut) inset, 0 0 0 2px var(--paper); }
-.wrow.cut .range, .wrow.outside .range { background: rgba(92, 63, 44, 0.45); }
-.wrow.cut .who, .wrow.outside .who { color: var(--ink-soft); }
+.wrow.cut .dot, .wrow.outside .dot, .wrow.later:not(.sleeve) .dot { background: var(--paper); box-shadow: 0 0 0 2px var(--walnut) inset, 0 0 0 2px var(--paper); }
+.wrow.cut .range, .wrow.outside .range, .wrow.later:not(.sleeve) .range { background: rgba(92, 63, 44, 0.45); }
+.wrow.cut .who, .wrow.outside .who, .wrow.later:not(.sleeve) .who { color: var(--ink-soft); }
 .wrow:hover { background: rgba(92, 63, 44, 0.05); }
 .tip { position: absolute; z-index: 3; left: min(246px, 30%); top: calc(100% - 2px); max-width: 30em; background: var(--night); color: var(--on-night); font-size: 15px; line-height: 1.4; padding: 10px 14px; border-radius: 8px; box-shadow: 0 10px 24px rgba(21, 16, 10, 0.35); pointer-events: none; }
 .tip b { display: block; color: var(--paper-hi); }
@@ -534,6 +534,40 @@ details.more > p:first-of-type { margin-top: 8px; }
 .simtable th:first-child { text-align: left; font-weight: 600; }
 .simtable th small { display: block; font-weight: 400; color: var(--ink-soft); font-size: 13.5px; }
 .runhead { font-size: 19px; margin: 18px 0 0 0; }
+.runhead a { color: inherit; }
+.runhead .q { font-family: var(--text); font-size: 15.5px; }
+
+/* the data page's summary, and the runs as posts */
+.runname { font-style: italic; }
+.sofarhead { margin: 48px 0 14px 0; }
+.options { list-style: none; margin: 0; padding: 0; max-width: 46em; }
+.options > li { padding: 14px 0 6px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); }
+.options > li.pick { border-top: 2px solid var(--ember); }
+.opthead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 8px 0; font-size: 19px; }
+.optno { font-family: var(--display); font-size: 24px; color: var(--ember); min-width: 1ch; }
+.optpick { font-size: 12.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ember); }
+.options .facts { margin-left: 2ch; }
+.readtable td small, .predicted th small { display: block; font-size: 13px; color: var(--ink-soft); font-weight: 400; }
+.readtable thead a { color: inherit; }
+.readtable th a { color: inherit; text-decoration: none; }
+.readtable th a:hover { color: var(--ember); text-decoration: underline; }
+.readtable tr.cut th, .readtable tr.later th { color: var(--ink-soft); }
+.simtable.words th, .simtable.words td { white-space: normal; text-align: left; }
+.posts { list-style: none; margin: 0; padding: 0; max-width: 40em; }
+.post { padding: 22px 0 10px 0; border-top: 1px solid rgba(92, 63, 44, 0.25); }
+.post .eyebrow { margin-bottom: 6px; }
+.post h3 { margin: 0 0 8px 0; }
+.post h3 a { color: inherit; text-decoration: none; }
+.post h3 a:hover { color: var(--ember); text-decoration: underline; }
+.post p { margin: 0 0 8px 0; }
+.postmeta { font-size: 15.5px; color: var(--ink-soft); }
+
+/* a run's own page */
+.playedlist { margin-top: 28px; }
+.playedlist b a { color: inherit; }
+.playedlist em { display: block; font-style: normal; color: var(--ember); margin-top: 4px; }
+.tradenote { margin-top: 24px; max-width: 34em; }
+.nexthead { margin: 40px 0 10px 0; }
 @media (max-width: 600px) {
   .wrow { grid-template-columns: minmax(0, 104px) minmax(0, 1fr) 44px 62px; gap: 0 8px; }
   .wrow .who { font-size: 15.5px; }
@@ -650,7 +684,7 @@ form.studded { background-color: var(--paper); }
 @media (forced-colors: active) {
   .wrow .dot, .wrow .range, .winchart .key .dot, .winchart .key .k-range { background: CanvasText; }
   .wrow.sleeve .dot, .winchart .key .k-sleeve { background: Highlight; }
-  .wrow.cut .dot, .wrow.outside .dot, .winchart .key .k-out { background: Canvas; border: 2px solid CanvasText; box-shadow: none; }
+  .wrow.cut .dot, .wrow.outside .dot, .wrow.later:not(.sleeve) .dot, .winchart .key .k-out { background: Canvas; border: 2px solid CanvasText; box-shadow: none; }
   .tip { background: Canvas; color: CanvasText; border: 1px solid CanvasText; }
   .vbtn[aria-pressed="true"] { background: Highlight; color: HighlightText; }
   nav.site li a[aria-current="page"] { border-bottom-color: Highlight; }

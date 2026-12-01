@@ -3,7 +3,8 @@
 	// and a rule at 25%, which is an even table of four. Sorted as the run sorted them, best first.
 	import { EVEN, inSleeve, label, pct, pEven, points, pText, se, standing } from '#lib/data/sim.js';
 
-	let { rows } = $props();
+	// `run` is the run's name, so a list can be named as that run knew it
+	let { rows, run = '' } = $props();
 	// the scale runs to 50%, or further (to the next ten) if a list's range ever reaches past it
 	const max = $derived(Math.ceil(Math.max(0.5, ...rows.map((r) => r.hi)) * 10) / 10);
 	let tip = $state(null);
@@ -22,7 +23,7 @@
 		<span class="colhead">against even</span>
 	</div>
 	{#each rows as row (row.list)}
-		{@const l = label(row)}
+		{@const l = label(row, run)}
 		{@const kind = standing(row)}
 		<!-- Each row holds a reading that shows on hover. The keyboard reaches it through the deck's link; a row with no
 		     link (my own deck) takes the focus itself. -->
@@ -30,7 +31,7 @@
 		<div
 			class="wrow {kind}"
 			role="group"
-			aria-label="{l.name}, {l.variant}{inSleeve(row) ? ', in the sleeve' : kind === 'cut' ? ', cut' : ''}: {pct(row.rate)}"
+			aria-label="{l.name}, {l.variant}{inSleeve(row) ? ', in the sleeve' : kind === 'cut' ? ', cut' : kind === 'later' ? ', a later add' : ''}: {pct(row.rate)}"
 			class:sleeve={inSleeve(row)}
 			tabindex={l.deck ? undefined : 0}
 			onmouseenter={() => (tip = row.list)}
@@ -40,7 +41,7 @@
 		>
 			<span class="who">
 				{#if l.deck}<a href="/decks/{l.deck.slug}">{l.name}</a>{:else}{l.name}{/if}
-				<small>{l.variant}{inSleeve(row) ? ' · in the sleeve' : kind === 'cut' ? ' · cut' : ''}</small>
+				<small>{l.variant}{inSleeve(row) ? ' · in the sleeve' : kind === 'cut' ? ' · cut' : kind === 'later' ? ' · a later add' : ''}</small>
 			</span>
 			<span class="track">
 				<i class="evenline" style="left: {x(EVEN)}"></i>
@@ -60,9 +61,9 @@
 		</div>
 	{/each}
 	<p class="key" aria-hidden="true">
-		<span><i class="dot k-sleeve"></i> the list in the sleeve</span>
+		<span><i class="dot k-sleeve"></i> the hundred in the sleeve today</span>
 		<span><i class="dot k-in"></i> another list of one of the eight</span>
-		<span><i class="dot k-out"></i> cut, or not in the set</span>
+		<span><i class="dot k-out"></i> a later add, cut, or not a Burrow deck</span>
 		<span><i class="range k-range"></i> the range it is good to</span>
 	</p>
 </div>

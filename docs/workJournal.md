@@ -2,6 +2,45 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 10:02am PT: the data page as a blog, with a page for each run
+
+The operator, about 8:30am PT on 1 December: "get a full report with data up on the website", and "give each run its own page in the blog with a top level summary of so far above them"; then, about 8:58am PT, "hold it until later adds lands then build it". Brief: `briefs/2026-12-01-1634-burrow-website-league-report.md` in `workspace`. On the branch `league-report`, from `main` at `192eb10` (the Later adds merge).
+
+- **Verified first.** `sim.json` listed `['lift2', 'lift1']` and `/data` was one long page, so the work was still needed. No open branch did any of it (`stats-and-plans`, `first-game-results` and `the-data` are all in `main`). The later-adds merge had not touched `tools/export_sim.py`, `sim.js` or the data page, so the later adds were added to the export once.
+- **The export** (`tools/export_sim.py`) now:
+  - knows the five later adds (their rows had no deck);
+  - reads `relist.json` as well as `lifts.json`: each rebuilt list's source, reason and trades, kept through a later round (`pick1` keeps `pool1`'s fox-down), with every card traded in marked new when it prints nowhere for its deck. It finds exactly the decision file's six new frogs cards and twelve new otters cards;
+  - reads each second-commander list against its deck's own list in the same run, taking the commander and the package from the lists themselves;
+  - marks a list "in the sleeve" when it is, card for card and commander too, the hundred `fetch.pools()` builds today. It used to match by name, and `bears-art` names different hundreds in different runs;
+  - runs `fit.py` for `pick1`'s two eights;
+  - orders runs by when their standings were first committed, in PT. 7404766 rewrote 13 runs' standings today, so "last committed" would have dated them all 1 December;
+  - keeps rates to six places. At four, Goreclaw's 61 of 147 (41.497%) was stored as 0.415 and shown as 42%;
+  - no longer stops on `clement1`'s `lifts.json`, which is a list; the old export failed there.
+
+  It brought in 18 runs, every one with a `standings.json`. `thematic1` and `muerra1` have none and are not shown; the README says so.
+- **`/data`** opens with "Where things stand":
+  - the open question in the decision file, kept open, with his words from 9:44am PT when he parked it ("I'll want to take a deeper look before I choose the first eight, will do once the data is up and art is settled");
+  - its three options, the first marked as the overnight report's recommendation, each with `fit.py`'s predicted spread;
+  - the latest read of every deck across `sixteen1`, `pool1` and `pick1`, plus `pick1`'s second commanders;
+  - what the earlier runs settled.
+
+  Then how to read the numbers, then all 18 runs as posts, newest first.
+- **`/data/<run>`**, one page for each run: why it ran, what it played (each list, its trades, the new cards), its chart, each stronger or second-commander list beside its own, the predicted spreads (`pick1`), every number, what it showed, what came next, and links to the runs either side. The words are in `src/lib/data/runs.js`. I wrote the three overnight reports from the overnight journal, the decision file and both relists. An Opus agent drafted the other fifteen from the journals, `charts.py`'s ABOUT text and each run's records, checking every rate against `standings.json`. I checked its claims against the records and corrected one: `otters1`'s `mice-swords` is not today's hundred (it still has Hammer of Nazahn).
+- **The numbers are the corrected standings** (7404766), so a few differ by a point from the journal's and the decision file's tables (`pick1`'s bears 36%, not 37%). The trade reasons in `relist.json` begin with the uncorrected rate ("39% in sixteen1"), so the page leaves that part off.
+- **Since the brief:** P1-26 (c8bc764, 8:52am PT) fixed both of the build's findings: the wolves' package (Return of the Wildspeaker for Overrun) and the cats' (Mirari's Wake for Ajani). `pick1`'s page reports what the build found and that it is fixed. No printed hundred changed.
+- **Deck pages:** the later adds now show their results. Each deck shows its three newest runs, each linked to its page and dated by when it played, and folds the rest away. "In the sleeve" means today's hundred, as above.
+- **Not changed:** the deck count, the gate, the outside hosts, the print path, the decision file and anything else in `workspace`. No eight is called the set.
+- Checked:
+  - `npm run check` and `npm run build` are clean.
+  - The new `tools/check_sim.py` compares the built `sim.json` and every built run page with each run's `standings.json`. All 18 runs and 204 lists match on game count, wins, rate and range. The two eights' predictions match `fit.py` (18 and 14 points). Breaking one rate on purpose makes it fail.
+  - In Chromium at 1280 and 390, I loaded `/data`, all 18 run pages, the front page and four deck pages (bears, wolves, birds, otters). None scrolls sideways and none logs a console error. My options heading had reused the deck tiles' class `tag` and pushed the page 6px wide; it is now `optpick`.
+  - The built data pages contain none of "laptop", "session", "Claude", "operator" or the workspace's file paths.
+- **Found, not fixed:** the site's squirrels list is stale. Its hundred still has The Unbeatable Squirrel Girl, with Thornvault Forager in the sideboard; the print path has had them the other way round since c4bbe8c. The fix is `export_lists.py` for the squirrels.
+
+Backlog: P1-30 not done: waiting on his word to merge `league-report`.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a (`get_session` returned neither).
+
 ## 1 December 2026, 9:04am PT: a Later adds section after the eight
 
 The operator, 30 November, 6:50pm PT (`decisions/2026-12-01-0245-burrow-later-adds-wired.md` in `workspace`, question 4): "the website gets a Later adds section after the eight, on a branch, asked before merging". Brief: `briefs/2026-12-01-1633-P1-27-burrow-website-later-adds.md`, with `briefs/Burrow website later adds.md` as the job. On the branch `later-adds`.

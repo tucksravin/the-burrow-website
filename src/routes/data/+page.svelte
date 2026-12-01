@@ -1,29 +1,35 @@
 <script>
-	import { change, runs, label, inSleeve, pct, pEven, points, pText, resultsFor, se, sleeveMeasured, standing } from '#lib/data/sim.js';
-	import { allDecks } from '#lib/data/decks.js';
+	import { about, day, label, pct, run, runs, shortName } from '#lib/data/sim.js';
+	import { everyDeck } from '#lib/data/decks.js';
+	import { SO_FAR } from '#lib/data/runs.js';
+	import Blocks from '#lib/components/Blocks.svelte';
 	import OrbRow from '#lib/components/OrbRow.svelte';
-	import WinChart from '#lib/components/WinChart.svelte';
 
 	const title = 'The data · The Burrow';
-	const description = 'What a computer found when it played the Burrow’s decks against each other, a few thousand games at a time.';
+	const description = 'What a computer found when it played the Burrow’s decks against each other: where things stand, and every run, newest first.';
 	const total = runs.reduce((n, r) => n + r.games, 0);
-	const NOTE = {
-		lift1: 'The first measuring run: nine of the twelve decks on their all-animal lists (the computer could not play the frogs, the otters or the circus), the weak ones also on a stronger list, and my own faeries deck for comparison.',
-		lift2: 'The second run: the stronger lists that worked in the first, and new ones for the decks still behind. The birds, the bats and my faeries, none of them in the set, share the table and win more than their share, so the eight’s rates read lower here than they would among themselves. A third of these games also seated two versions of one deck.'
+
+	// the latest read of every deck: one column for each league of the night of 30 November, and the last one's second
+	// commanders. A deck's own list in a run is the row that is not led by its second commander.
+	const cols = SO_FAR.columns.map(run).filter(Boolean);
+	const last = cols.at(-1);
+	const own = (r, key) => r?.rows.find((x) => x.deck === key && !x.trades?.second);
+	const second = (key) => last?.rows.find((x) => x.deck === key && x.trades?.second);
+	const read = everyDeck
+		.filter((d) => cols.some((r) => own(r, d.key)))
+		.map((d) => ({ deck: d, cells: cols.map((r) => own(r, d.key)), alt: second(d.key) }))
+		.sort((a, b) => {
+			// by the newest read each deck has, strongest first
+			const at = (x) => x.cells.findLastIndex(Boolean);
+			return at(b) - at(a) || b.cells[at(b)].rate - a.cells[at(a)].rate;
+		});
+	// a cell's note: which version of the deck played, where it is not the list as it prints
+	const note = (row, r) => {
+		const v = label(row, r.name).variant;
+		return v === 'as it prints' ? '' : v;
 	};
-	// what a closer read of a run found about one list, from the operator's records
-	const LIFT_NOTE = {
-		'lift2:mice-swords': 'A closer read found most of this came from beating the plain mice at the same table; against other decks the gain was 2 points, not shown.'
-	};
-	const day = (d) => (d ? new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '');
-	// each list beside the list it was made from, in the same run
-	// decks of the eight whose sleeve is a list no run has played
-	const unmeasured = allDecks.filter((d) => !d.cut && resultsFor(d.key).length && !sleeveMeasured(d.key)).map((d) => d.name.toLowerCase());
-	const lifts = (run) =>
-		run.rows
-			.filter((r) => r.base && run.rows.some((b) => b.list === r.base))
-			.map((r) => ({ r, b: run.rows.find((b) => b.list === r.base) }))
-			.sort((p, q) => q.r.rate - q.b.rate - (p.r.rate - p.b.rate));
+	const predicted = (eight) => run('pick1')?.predict?.eights.find((e) => e.lists.length === eight.length && eight.every((l) => e.lists.includes(l)));
+	const latest = runs[0];
 </script>
 
 <svelte:head>
@@ -40,32 +46,113 @@
 		<h1>The data</h1>
 		<p class="lead">
 			A computer has played these decks against each other {total.toLocaleString('en-GB')} times so far, four at a
-			table. This is everything it found, as it stands.
+			table, in {runs.length} runs. Here is where things stand, then every run, newest first, each with its own page.
 		</p>
 		<p class="status">
-			The computer is a clumsy player. It blocks rarely, picks on whoever is weakest, and could not play the frogs or
-			the otters at all. Read the numbers as a guide; real games with real people are the test.
+			The computer is a clumsy player. It blocks rarely and picks on whoever is weakest. Read the numbers as a guide;
+			real games with real people are the test.
 		</p>
 	</div>
 </header>
 
 <main>
+	<section class="wrap" id="so-far">
+		<p class="eyebrow">So far · as of {day(latest.date)}</p>
+		<h2>Where things stand</h2>
+
+		<div class="prose">
+			<h3>The open question</h3>
+			<p class="big">{SO_FAR.question}</p>
+			{#if SO_FAR.answer}
+				<p><b>My answer:</b> {SO_FAR.answer}</p>
+			{:else}
+				<p>
+					It is mine to answer, and I have not yet. Nothing that prints has changed for it, and no eight below is
+					decided. Where it stands, in my words: “{SO_FAR.waiting}”
+				</p>
+			{/if}
+		</div>
+
+		<h3 class="sofarhead">The options</h3>
+		<ol class="options">
+			{#each SO_FAR.options as option, i}
+				{@const p = option.eight && predicted(option.eight)}
+				<li class:pick={option.pick}>
+					<p class="opthead">
+						<span class="optno">{i + 1}</span>
+						<b>{option.title}</b>
+						{#if option.pick}<span class="optpick">recommended in the overnight report</span>{/if}
+					</p>
+					<ul class="facts">
+						{#each option.points as point}<li>{point}</li>{/each}
+						{#if p}
+							<li>
+								Predicted in a league of its own, a spread of {Math.round(p.spread * 100)} points:
+								{Object.entries(p.predicted)
+									.sort((a, b) => b[1] - a[1])
+									.map(([list, v]) => {
+										const row = run('pick1').rows.find((r) => r.list === list) ?? run('pool1')?.rows.find((r) => r.list === list);
+										return `${label(row).name.replace(/^The /, 'the ')} ${pct(v)}`;
+									})
+									.join(', ')}.
+								<a href="/data/pick1#games">How this is predicted.</a>
+							</li>
+						{/if}
+					</ul>
+				</li>
+			{/each}
+		</ol>
+
+		<h3 class="sofarhead">The latest read of every deck</h3>
+		<p class="sub">
+			Win rates from the three leagues of the night of 30 November, with the range each is good to, and the last
+			league’s second commanders. Each league had a different field, so compare down a column, not across a row. A note
+			under a rate says which version of the deck played, where it was not the list as it prints.
+		</p>
+		<div class="scroll">
+			<table class="simtable readtable">
+				<thead>
+					<tr>
+						<th scope="col">Deck</th>
+						{#each cols as r}<th scope="col"><a href="/data/{r.name}">{about(r.name).title ?? r.name}</a><small>{r.name}</small></th>{/each}
+						<th scope="col">Led by its second commander<small>{last.name}</small></th>
+					</tr>
+				</thead>
+				<tbody>
+					{#each read as { deck, cells, alt }}
+						<tr class={deck.cut ? 'cut' : deck.later ? 'later' : ''}>
+							<th scope="row"><a href="/decks/{deck.slug}">{deck.name}</a><small>{deck.cut ? 'cut' : deck.later ? 'a later add' : 'one of the eight'}</small></th>
+							{#each cells as cell, i}
+								<td>{#if cell}{pct(cell.rate)} <span class="q">({pct(cell.lo)}–{pct(cell.hi)})</span>{#if note(cell, cols[i])}<small>{note(cell, cols[i])}</small>{/if}{:else}<span class="q">·</span>{/if}</td>
+							{/each}
+							<td>{#if alt}{pct(alt.rate)} <span class="q">({pct(alt.lo)}–{pct(alt.hi)})</span><small>{shortName(alt.trades.second)}</small>{:else}<span class="q">·</span>{/if}</td>
+						</tr>
+					{/each}
+				</tbody>
+			</table>
+		</div>
+		<p class="aside">
+			A dot means the deck did not play that league. The birds, bats and rats are not part of the set; they played the
+			first two leagues from their settled side lists. The figures here are the corrected standings of 1 December, so a
+			few differ by a point from what was first reported that morning.
+		</p>
+
+		{#if SO_FAR.settled.length}
+			<h3 class="sofarhead">What the earlier runs settled</h3>
+			<div class="prose"><Blocks blocks={SO_FAR.settled} /></div>
+		{/if}
+	</section>
+
+	<OrbRow />
+
 	<section class="wrap" id="read">
 		<p class="eyebrow">Before the numbers</p>
 		<h2>How to read them</h2>
 		<ul class="three">
 			<li><h3>25% is even</h3><p>Four decks at a table, so an even deck wins one game in four. The rule down each chart marks it.</p></li>
 			<li><h3>The line is the honest part</h3><p>Each dot is what happened. The line through it is the range the true rate plausibly lies in. Where two lines overlap, the games cannot tell those lists apart.</p></li>
-			<li><h3>A list, not a deck</h3><p>Most decks were played in more than one version: an all-animal list, and a stronger list built from its sideboard. Each has its own row. A list with a nickname, such as “full” or “swords”, is a later try at a stronger one.</p></li>
+			<li><h3>A list, not a deck</h3><p>Most decks were played in more than one version: as it prints, a stronger or toned-down list, or led by its second commander. Each has its own row, and each run’s page says what every list traded.</p></li>
 		</ul>
-		{#if unmeasured.length}
-			<p class="aside sleevenote">
-				Sleeves change after a run. A few cards have been swapped since these games in
-				{unmeasured.slice(0, -1).join(', ')}{unmeasured.length > 1 ? ' and ' : ''}{unmeasured.at(-1)}, so no row below
-				is exactly the list that prints for them. What prints is each deck’s all-animal list with one to four cards
-				changed, so the all-animal row is the nearest guide.
-			</p>
-		{/if}
 		<div class="prose statnote">
 			<h3>The two numbers beside each rate</h3>
 			<p>
@@ -79,59 +166,31 @@
 				two were really the same (a two-proportion z-test).
 			</p>
 			<p class="aside">
-				Two cautions. Sixteen lists are tested in each run, so one p below 0.05 is expected by luck alone; take 0.003
-				as the bar if you want to be strict. And the lists share games, four to a table, with several versions of one
-				deck in a run, so the rates are not independent and every range here is a little too narrow.
+				Two cautions. Up to sixteen lists are tested in a run, so one p below 0.05 is expected by luck alone; take 0.003
+				as the bar if you want to be strict. And the lists share games, four to a table, sometimes with several versions
+				of one deck in a run, so the rates are not independent and every range here is a little too narrow.
 			</p>
 		</div>
 	</section>
 
-	{#each runs as run, i (run.name)}
-		<OrbRow />
-		<section class="wrap run" id={run.name}>
-			<p class="eyebrow">{i === 0 ? 'The latest run' : 'An earlier run'} · {day(run.date)}</p>
-			<h2>{run.games.toLocaleString('en-GB')} games</h2>
-			{#if NOTE[run.name]}<p class="sub">{NOTE[run.name]}</p>{/if}
-			<WinChart rows={run.rows} />
+	<OrbRow />
 
-			{#if lifts(run).length}
-				<h3>Did the stronger lists help?</h3>
-				<ul class="tokens liftlist">
-					{#each lifts(run) as { r, b }}
-						{@const l = label(r)}
-						{@const c = change(r, b)}
-						{@const sign = (n) => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0')}
-						<li>
-							<b>{l.name}</b> <span class="q">{l.variant}, against {label(b).variant === l.variant ? 'the same' : label(b).variant}</span>
-							<span class="what">
-								{pct(b.rate)} to {pct(r.rate)}: {sign(c.points)} {Math.abs(c.points) === 1 ? 'point' : 'points'} ± {points(c.se)} (standard error), good to {sign(c.lo)} to {sign(c.hi)}, {pText(c.p)}. {c.verdict}{LIFT_NOTE[`${run.name}:${r.list}`] ? ' ' + LIFT_NOTE[`${run.name}:${r.list}`] : ''}
-							</span>
-						</li>
-					{/each}
-				</ul>
-			{/if}
-
-			<details class="astext">
-				<summary>Every number, as a table</summary>
-				<div class="scroll">
-					<table class="simtable">
-						<thead>
-							<tr><th scope="col">List</th><th scope="col">Games</th><th scope="col">Wins</th><th scope="col">Win rate</th><th scope="col">Std. error</th><th scope="col">Good to</th><th scope="col">p against even</th><th scope="col">First out</th><th scope="col">Average finish</th><th scope="col">Commander cast</th></tr>
-						</thead>
-						<tbody>
-							{#each run.rows as row}
-								{@const l = label(row)}
-								<tr>
-									<th scope="row">{l.name}<small>{l.variant}{inSleeve(row) ? ' · in the sleeve' : standing(row) === 'cut' ? ' · cut' : ''}</small></th>
-									<td>{row.games}</td><td>{row.wins}</td><td>{pct(row.rate)}</td><td>± {points(se(row))}</td><td>{pct(row.lo)}–{pct(row.hi)}</td><td>{pText(pEven(row)).replace('p ', '').replace('= ', '')}</td><td>{pct(row.first_out)}</td><td>{row.place.toFixed(2)}</td><td>{pct(row.commander)}</td>
-								</tr>
-							{/each}
-						</tbody>
-					</table>
-				</div>
-			</details>
-		</section>
-	{/each}
+	<section class="wrap" id="runs">
+		<p class="eyebrow">Every run, newest first</p>
+		<h2>The runs</h2>
+		<p class="sub">Each run is a league: a fixed set of lists, played four at a table until it was stopped. Each has its own page, with why it ran, what it played, every number, and what it showed.</p>
+		<ol class="posts">
+			{#each runs as r (r.name)}
+				{@const t = about(r.name)}
+				<li class="post">
+					<p class="eyebrow">{t.when ?? day(r.date)}</p>
+					<h3><a href="/data/{r.name}">{t.title ?? `The run called ${r.name}`}</a></h3>
+					{#if t.for}<p>{t.for}</p>{/if}
+					<p class="postmeta">{r.games.toLocaleString('en-GB')} games · {r.rows.length} lists · <span class="runname">{r.name}</span> · <a href="/data/{r.name}">Read the report</a></p>
+				</li>
+			{/each}
+		</ol>
+	</section>
 
 	<section class="thoughts ask">
 		<div class="wrap">

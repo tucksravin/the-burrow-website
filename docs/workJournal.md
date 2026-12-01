@@ -15,7 +15,9 @@ From the brief `briefs/2026-12-01-2045-burrow-website-sixteen-decks.md` in `work
 - **Not done:** `export_sim.py` here dated every run to one moment, because this `workspace` clone is shallow and the tool orders runs by commit time; I put `sim.json` back. Run it on a full clone. The "in the sleeve" marks on run results still follow the old eight's lists. The new eight's league plays tonight. Share pictures (`static/og/`) are as `new-eight` left them.
 - Checked: `npm run check` (0 errors), `npm run build`, `check_sim.py` (18 runs, 204 lists match). In Chromium at 1280 px and iPhone 13 width: every deck page loads with no script error or 404, all sixteen switches change the commander and mark the package, every how-to card shows, all sixteen every-card pages answer 200.
 
-Backlog: P1-7 not done: the site's lists match the print path's on `sixteen-decks-2`, waiting on his word to merge.
+Merged to `main` at his word (AskUserQuestion, about 12:50pm PT: "Merge as it is"; `decisions/2026-12-01-2034-burrow-website-sixteen-decks-merge.md` in `workspace`), as a fast-forward from `5e53742` to `15acb0e`. Check and build passed before the push. Live about 40 seconds later: `/decks/lizards/printed` and `/img/lizards-a.webp` answer 200. The stale branch `sixteen-decks` is still on GitHub; delete it when convenient.
+
+Backlog: P1-7 done by this merge.
 
 Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a (`get_session` returned none).
 

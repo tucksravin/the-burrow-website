@@ -2,78 +2,163 @@
  "commanders": [
   {
    "name": "Arahbo, Roar of the World",
+   "art": {
+    "kind": "pasted",
+    "artist": "Howard Lyon",
+    "from": "Diamond Lion",
+    "set": "MH2",
+    "crop": "https://cards.scryfall.io/art_crop/front/3/1/317a8ed5-1ec2-4a5d-a606-8c6ba781c8a3.jpg",
+    "link": "https://scryfall.com/card/317a8ed5-1ec2-4a5d-a606-8c6ba781c8a3",
+    "file": "/cards/cats/arahbo-roar-of-the-world.webp"
+   },
+   "print": "81dc3d00-97cd-4549-b5a4-15a1e08767f5",
    "img": "https://cards.scryfall.io/normal/front/8/1/81dc3d00-97cd-4549-b5a4-15a1e08767f5.jpg"
   }
  ],
  "groups": [
   {
    "name": "Creatures",
-   "count": 47,
+   "count": 48,
    "cards": [
     {
      "name": "Adorned Pouncer",
+     "art": {
+      "kind": "pasted",
+      "artist": "Matt Stewart",
+      "from": "Pouncing Cheetah",
+      "set": "AKH",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/c/fca8a590-75c1-4e85-b8b7-8c0c0f18b96e.jpg",
+      "link": "https://scryfall.com/card/fca8a590-75c1-4e85-b8b7-8c0c0f18b96e",
+      "file": "/cards/cats/adorned-pouncer.webp"
+     },
+     "print": "865e267d-450c-4eeb-b61d-bd0ec5d8534a",
      "img": "https://cards.scryfall.io/normal/front/8/6/865e267d-450c-4eeb-b61d-bd0ec5d8534a.jpg"
     },
     {
      "name": "Ajani's Chosen",
+     "art": {
+      "kind": "pasted",
+      "artist": "Johannes Voss",
+      "from": "Guardian Lions",
+      "set": "M13",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/d/3defc506-537e-4659-815d-5dab15fbf199.jpg",
+      "link": "https://scryfall.com/card/3defc506-537e-4659-815d-5dab15fbf199",
+      "file": "/cards/cats/ajani-s-chosen.webp"
+     },
+     "print": "bc20cca0-303f-4463-85ae-26b80ff26211",
      "img": "https://cards.scryfall.io/normal/front/e/0/e0cb62f0-624a-4b7c-b237-1d3a8ac23eaa.jpg"
     },
     {
      "name": "Ajani's Pridemate",
+     "art": {
+      "kind": "pasted",
+      "artist": "Igor Kieryluk",
+      "from": "Riparian Tiger",
+      "set": "KLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/c/c/ccf7e050-9631-431c-bcae-f74d91d537b0.jpg",
+      "link": "https://scryfall.com/card/ccf7e050-9631-431c-bcae-f74d91d537b0",
+      "file": "/cards/cats/ajani-s-pridemate.webp"
+     },
+     "print": "c2b8706a-184f-4be4-b2d5-809e740ede89",
      "img": "https://cards.scryfall.io/normal/front/c/2/c2b8706a-184f-4be4-b2d5-809e740ede89.jpg"
     },
     {
      "name": "Alms Collector",
+     "art": {
+      "kind": "pasted",
+      "artist": "Dan Murayama Scott",
+      "from": "Initiate's Companion",
+      "set": "AKH",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/0/0046b802-bc71-44af-8925-666684d5fc87.jpg",
+      "link": "https://scryfall.com/card/0046b802-bc71-44af-8925-666684d5fc87",
+      "file": "/cards/cats/alms-collector.webp"
+     },
+     "print": "367ac07a-a30f-4ebf-8877-27cd9ebe2f71",
      "img": "https://cards.scryfall.io/normal/front/3/6/367ac07a-a30f-4ebf-8877-27cd9ebe2f71.jpg"
     },
     {
      "name": "Arahbo, the First Fang",
+     "print": "524a5d93-26ed-436d-a437-dc9460acce98",
      "img": "https://cards.scryfall.io/normal/front/5/2/524a5d93-26ed-436d-a437-dc9460acce98.jpg"
     },
     {
      "name": "Armored Skyhunter",
+     "art": {
+      "kind": "pasted",
+      "artist": "Ilse Gort",
+      "from": "Felidar Savior",
+      "set": "FDN",
+      "crop": "https://cards.scryfall.io/art_crop/front/c/d/cd092b14-d72f-4de0-8f19-1338661b9e3b.jpg",
+      "link": "https://scryfall.com/card/cd092b14-d72f-4de0-8f19-1338661b9e3b",
+      "file": "/cards/cats/armored-skyhunter.webp"
+     },
+     "print": "707e9d2e-3934-4b90-878d-4699ac1cbe89",
      "img": "https://cards.scryfall.io/normal/front/7/0/707e9d2e-3934-4b90-878d-4699ac1cbe89.jpg"
     },
     {
      "name": "Avacyn's Pilgrim",
      "art": {
       "kind": "pasted",
-      "artist": "Mathias Kollros",
-      "from": "Oreskos Sun Guide",
-      "set": "BNG",
-      "crop": "https://cards.scryfall.io/art_crop/front/0/6/064435e7-20ea-4ba4-b039-a945afeeb5c6.jpg",
-      "link": "https://scryfall.com/card/064435e7-20ea-4ba4-b039-a945afeeb5c6",
+      "artist": "Ashley Mackenzie",
+      "from": "Escape to the Wilds",
+      "set": "SLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/9/e9359896-2c8f-4841-8bbb-3231e5a47221.jpg",
+      "link": "https://scryfall.com/card/e9359896-2c8f-4841-8bbb-3231e5a47221",
       "file": "/cards/cats/avacyn-s-pilgrim.webp"
      },
+     "print": "418bf817-433a-4d9a-bea7-827014184269",
      "img": "https://cards.scryfall.io/normal/front/4/1/418bf817-433a-4d9a-bea7-827014184269.jpg"
     },
     {
      "name": "Balan, Wandering Knight",
+     "art": {
+      "kind": "pasted",
+      "artist": "Daniel Ljunggren",
+      "from": "Loam Lion",
+      "set": "WWK",
+      "crop": "https://cards.scryfall.io/art_crop/front/4/e/4edfbb5f-6cb4-4971-b159-ee5f875ba260.jpg",
+      "link": "https://scryfall.com/card/4edfbb5f-6cb4-4971-b159-ee5f875ba260",
+      "file": "/cards/cats/balan-wandering-knight.webp"
+     },
+     "print": "049ebad9-bf65-48e2-9640-c11b5f04e38b",
      "img": "https://cards.scryfall.io/normal/front/0/4/049ebad9-bf65-48e2-9640-c11b5f04e38b.jpg"
     },
     {
      "name": "Brimaz, King of Oreskos",
+     "art": {
+      "kind": "pasted",
+      "artist": "Stuart Griffin",
+      "from": "Jamuraan Lion",
+      "set": "VIS",
+      "crop": "https://cards.scryfall.io/art_crop/front/b/f/bfc681f5-9fff-48b6-98d9-e85c85e582a3.jpg",
+      "link": "https://scryfall.com/card/bfc681f5-9fff-48b6-98d9-e85c85e582a3",
+      "file": "/cards/cats/brimaz-king-of-oreskos.webp"
+     },
+     "print": "f2fd4bf5-7ed6-4a90-b0ba-ba886342859a",
      "img": "https://cards.scryfall.io/normal/front/f/2/f2fd4bf5-7ed6-4a90-b0ba-ba886342859a.jpg"
     },
     {
      "name": "Bronzehide Lion",
+     "print": "8fdafadb-fa04-4282-b576-b85e79c242c9",
      "img": "https://cards.scryfall.io/normal/front/8/f/8fdafadb-fa04-4282-b576-b85e79c242c9.jpg"
     },
     {
      "name": "Elvish Mystic",
      "art": {
       "kind": "pasted",
-      "artist": "Zoltan Boros & Gabor Szikszai",
-      "from": "Nacatl Outlander",
-      "set": "CON",
-      "crop": "https://cards.scryfall.io/art_crop/front/1/2/12b5b694-46c8-4cb0-ab6b-4bc67c04cc7f.jpg",
-      "link": "https://scryfall.com/card/12b5b694-46c8-4cb0-ab6b-4bc67c04cc7f",
+      "artist": "Alayna Danner",
+      "from": "Forest",
+      "set": "SLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/4/0/4016e556-5597-440d-b737-b419acb4e44e.jpg",
+      "link": "https://scryfall.com/card/4016e556-5597-440d-b737-b419acb4e44e",
       "file": "/cards/cats/elvish-mystic.webp"
      },
+     "print": "4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0",
      "img": "https://cards.scryfall.io/normal/front/4/b/4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0.jpg"
     },
     {
      "name": "Feline Sovereign",
+     "print": "84a9485a-d356-4cbe-b257-b62008a21328",
      "img": "https://cards.scryfall.io/normal/front/8/4/84a9485a-d356-4cbe-b257-b62008a21328.jpg"
     },
     {
@@ -87,108 +172,238 @@
       "link": "https://scryfall.com/card/a9757246-e782-4d7a-8273-d9efe284edaf",
       "file": "/cards/cats/fleecemane-lion.webp"
      },
+     "print": "ef4e1c37-d520-4025-bd56-15ec452f6842",
      "img": "https://cards.scryfall.io/normal/front/e/f/ef4e1c37-d520-4025-bd56-15ec452f6842.jpg"
     },
     {
      "name": "Fyndhorn Elves",
      "art": {
       "kind": "pasted",
-      "artist": "Anna Pavleeva",
-      "from": "Hazel of the Rootbloom",
-      "set": "BLC",
-      "crop": "https://cards.scryfall.io/art_crop/front/1/2/1269ca79-907e-4932-9e77-a9a5d2929060.jpg",
-      "link": "https://scryfall.com/card/1269ca79-907e-4932-9e77-a9a5d2929060",
+      "artist": "Alayna Danner",
+      "from": "Forest",
+      "set": "SLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/9/79053ce4-62d4-416c-b001-93740521fd07.jpg",
+      "link": "https://scryfall.com/card/79053ce4-62d4-416c-b001-93740521fd07",
       "file": "/cards/cats/fyndhorn-elves.webp"
      },
+     "print": "f9f617e9-4142-4c49-ad6e-aaaeee91d59c",
      "img": "https://cards.scryfall.io/normal/front/f/9/f9f617e9-4142-4c49-ad6e-aaaeee91d59c.jpg"
     },
     {
      "name": "Helpful Hunter",
+     "print": "1b9a0e91-80b5-428f-8f08-931d0631be14",
      "img": "https://cards.scryfall.io/normal/front/1/b/1b9a0e91-80b5-428f-8f08-931d0631be14.jpg"
     },
     {
      "name": "Hungry Lynx",
+     "print": "c0ad6f84-8ede-4411-9979-cefee255fa70",
      "img": "https://cards.scryfall.io/normal/front/c/0/c0ad6f84-8ede-4411-9979-cefee255fa70.jpg"
     },
     {
      "name": "Jareth, Leonine Titan",
+     "art": {
+      "kind": "pasted",
+      "artist": "Heikala",
+      "from": "Felidar Sovereign",
+      "set": "SLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/4/f48ad345-9db0-4e37-8d9d-a67e47e7eb14.jpg",
+      "link": "https://scryfall.com/card/f48ad345-9db0-4e37-8d9d-a67e47e7eb14",
+      "file": "/cards/cats/jareth-leonine-titan.webp"
+     },
+     "print": "bf57d9ec-d161-4cb4-989b-72278bfdba4c",
      "img": "https://cards.scryfall.io/normal/front/b/f/bf57d9ec-d161-4cb4-989b-72278bfdba4c.jpg"
     },
     {
      "name": "Jazal Goldmane",
+     "art": {
+      "kind": "pasted",
+      "artist": "Janine Johnston",
+      "from": "Jungle Lion",
+      "set": "POR",
+      "crop": "https://cards.scryfall.io/art_crop/front/6/1/613ceee3-92c7-46f1-8267-d6229ab15df5.jpg",
+      "link": "https://scryfall.com/card/613ceee3-92c7-46f1-8267-d6229ab15df5",
+      "file": "/cards/cats/jazal-goldmane.webp"
+     },
+     "print": "eb9666d0-2100-40e0-a065-165ccc5c0d28",
      "img": "https://cards.scryfall.io/normal/front/e/b/eb9666d0-2100-40e0-a065-165ccc5c0d28.jpg"
     },
     {
      "name": "Jedit Ojanen of Efrava",
+     "art": {
+      "kind": "pasted",
+      "artist": "Colin MacNeil",
+      "from": "Stalking Tiger",
+      "set": "POR",
+      "crop": "https://cards.scryfall.io/art_crop/front/c/b/cbc78337-2d1a-4a1d-8630-fcf7a7f6abce.jpg",
+      "link": "https://scryfall.com/card/cbc78337-2d1a-4a1d-8630-fcf7a7f6abce",
+      "file": "/cards/cats/jedit-ojanen-of-efrava.webp"
+     },
+     "print": "aba23c7b-27c0-440b-b9b2-f1cd3892ba7b",
      "img": "https://cards.scryfall.io/normal/front/a/b/aba23c7b-27c0-440b-b9b2-f1cd3892ba7b.jpg"
     },
     {
      "name": "Kaheera, the Orphanguard",
+     "print": "d4ebed0b-8060-4a7b-a060-5cfcd2172b16",
      "img": "https://cards.scryfall.io/normal/front/d/4/d4ebed0b-8060-4a7b-a060-5cfcd2172b16.jpg"
     },
     {
      "name": "Keeper of Fables",
+     "print": "3e7d8c13-bfab-4501-8773-64adbfeb0957",
      "img": "https://cards.scryfall.io/normal/front/6/7/6754d6cf-3506-48b5-a0ef-8a90b8dd2701.jpg"
     },
     {
      "name": "King of the Pride",
+     "print": "7cd32e14-4062-4700-8558-f4693d4814e1",
      "img": "https://cards.scryfall.io/normal/front/7/c/7cd32e14-4062-4700-8558-f4693d4814e1.jpg"
     },
     {
      "name": "Kutzil, Malamet Exemplar",
+     "art": {
+      "kind": "pasted",
+      "artist": "Michael Komarck",
+      "from": "Scythe Tiger",
+      "set": "ZEN",
+      "crop": "https://cards.scryfall.io/art_crop/front/9/d/9d289043-edb5-4a7e-801b-4881709edb32.jpg",
+      "link": "https://scryfall.com/card/9d289043-edb5-4a7e-801b-4881709edb32",
+      "file": "/cards/cats/kutzil-malamet-exemplar.webp"
+     },
+     "print": "c9f88a40-a6ed-4c1f-a309-011aca1acddd",
      "img": "https://cards.scryfall.io/normal/front/c/9/c9f88a40-a6ed-4c1f-a309-011aca1acddd.jpg"
     },
     {
      "name": "Leonin Elder",
+     "art": {
+      "kind": "pasted",
+      "artist": "David Palumbo",
+      "from": "Sanctuary Cat",
+      "set": "DKA",
+      "crop": "https://cards.scryfall.io/art_crop/front/9/6/96865440-01ad-40f2-90d7-9ecd0b4efecc.jpg",
+      "link": "https://scryfall.com/card/96865440-01ad-40f2-90d7-9ecd0b4efecc",
+      "file": "/cards/cats/leonin-elder.webp"
+     },
+     "print": "e9b766e7-fe4a-47fb-949b-e046b5a38d91",
      "img": "https://cards.scryfall.io/normal/front/e/9/e9b766e7-fe4a-47fb-949b-e046b5a38d91.jpg"
     },
     {
      "name": "Leonin Lightscribe",
+     "art": {
+      "kind": "pasted",
+      "artist": "Julie Dillon",
+      "from": "Enduring Curiosity",
+      "set": "DSK",
+      "crop": "https://cards.scryfall.io/art_crop/front/8/6/8616629e-08f9-41ad-bfec-f86c8096f1cb.jpg",
+      "link": "https://scryfall.com/card/8616629e-08f9-41ad-bfec-f86c8096f1cb",
+      "file": "/cards/cats/leonin-lightscribe.webp"
+     },
+     "print": "2a465d7b-398c-444b-9eae-331ea2513f6d",
      "img": "https://cards.scryfall.io/normal/front/2/a/2a465d7b-398c-444b-9eae-331ea2513f6d.jpg"
     },
     {
      "name": "Leonin Relic-Warder",
+     "art": {
+      "kind": "pasted",
+      "artist": "Andrea Radeck",
+      "from": "Cat",
+      "set": "SLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/4/340fb06f-4bb0-4d23-b08c-8b1da4a8c2ad.jpg",
+      "link": "https://scryfall.com/card/340fb06f-4bb0-4d23-b08c-8b1da4a8c2ad",
+      "file": "/cards/cats/leonin-relic-warder.webp"
+     },
+     "print": "c938a21a-ea74-4cc1-a175-08b9b98b2e4e",
      "img": "https://cards.scryfall.io/normal/front/c/9/c938a21a-ea74-4cc1-a175-08b9b98b2e4e.jpg"
     },
     {
      "name": "Leonin Shikari",
+     "art": {
+      "kind": "pasted",
+      "artist": "Nic Klein",
+      "from": "Steppe Lynx",
+      "set": "ZEN",
+      "crop": "https://cards.scryfall.io/art_crop/front/b/0/b0aaec1c-8084-4468-82e7-2e4cc5ebe244.jpg",
+      "link": "https://scryfall.com/card/b0aaec1c-8084-4468-82e7-2e4cc5ebe244",
+      "file": "/cards/cats/leonin-shikari.webp"
+     },
+     "print": "47db94ce-e9f3-4bc3-b05f-17fde1d91329",
      "img": "https://cards.scryfall.io/normal/front/4/7/47db94ce-e9f3-4bc3-b05f-17fde1d91329.jpg"
     },
     {
      "name": "Leonin Warleader",
+     "art": {
+      "kind": "pasted",
+      "artist": "Hector Ortiz",
+      "from": "Rescue Leopard",
+      "set": "TDM",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/5/056136a8-84be-477c-b654-63238fb8236e.jpg",
+      "link": "https://scryfall.com/card/056136a8-84be-477c-b654-63238fb8236e",
+      "file": "/cards/cats/leonin-warleader.webp"
+     },
+     "print": "b24820fa-7cef-4396-920c-810dd06e3887",
      "img": "https://cards.scryfall.io/normal/front/b/2/b24820fa-7cef-4396-920c-810dd06e3887.jpg"
     },
     {
      "name": "Lion Sash",
+     "art": {
+      "kind": "pasted",
+      "artist": "Jonathan Kuo",
+      "from": "Prowling Caracal",
+      "set": "RNA",
+      "crop": "https://cards.scryfall.io/art_crop/front/c/5/c5382fc4-3384-449e-a83f-43a59158d55b.jpg",
+      "link": "https://scryfall.com/card/c5382fc4-3384-449e-a83f-43a59158d55b",
+      "file": "/cards/cats/lion-sash.webp"
+     },
+     "print": "3e1766e9-2fa7-4446-a255-7beea1467ece",
      "img": "https://cards.scryfall.io/normal/front/3/e/3e1766e9-2fa7-4446-a255-7beea1467ece.jpg"
     },
     {
      "name": "Llanowar Elves",
      "art": {
       "kind": "pasted",
-      "artist": "Ekaterina Burmak",
-      "from": "Greenhouse Propagator",
-      "set": "FRA",
-      "crop": "https://cards.scryfall.io/art_crop/front/a/5/a56e0f91-b128-4693-a949-53cb403f4fbf.jpg",
-      "link": "https://scryfall.com/card/a56e0f91-b128-4693-a949-53cb403f4fbf",
+      "artist": "Rebecca Guay",
+      "from": "Lynx",
+      "set": "P02",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/e/2e8648e1-bc40-4eff-ad7b-ab0b62a47570.jpg",
+      "link": "https://scryfall.com/card/2e8648e1-bc40-4eff-ad7b-ab0b62a47570",
       "file": "/cards/cats/llanowar-elves.webp"
      },
+     "print": "5368ce20-0970-4630-8c46-439db2231a39",
      "img": "https://cards.scryfall.io/normal/front/5/3/5368ce20-0970-4630-8c46-439db2231a39.jpg"
     },
     {
      "name": "Mirri, Weatherlight Duelist",
+     "art": {
+      "kind": "pasted",
+      "artist": "Svetlin Velinov",
+      "from": "Mesa Lynx",
+      "set": "ZNR",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/6/f65af09b-656f-4d81-b95d-b4f902e56bb7.jpg",
+      "link": "https://scryfall.com/card/f65af09b-656f-4d81-b95d-b4f902e56bb7",
+      "file": "/cards/cats/mirri-weatherlight-duelist.webp"
+     },
+     "print": "db44fe95-6a32-4d6f-a32f-72491381f495",
      "img": "https://cards.scryfall.io/normal/front/d/b/db44fe95-6a32-4d6f-a32f-72491381f495.jpg"
     },
     {
      "name": "Ocelot Pride",
+     "print": "89cf6f57-230f-497e-a14e-ad1e8737fd42",
      "img": "https://cards.scryfall.io/normal/front/8/9/89cf6f57-230f-497e-a14e-ad1e8737fd42.jpg"
     },
     {
      "name": "Prava of the Steel Legion",
+     "art": {
+      "kind": "pasted",
+      "artist": "Christopher Moeller",
+      "from": "Stonework Puma",
+      "set": "ZEN",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/5/05460615-4c24-487f-841a-ca14106e5688.jpg",
+      "link": "https://scryfall.com/card/05460615-4c24-487f-841a-ca14106e5688",
+      "file": "/cards/cats/prava-of-the-steel-legion.webp"
+     },
+     "print": "2d27adb4-939d-46ba-b1e8-00282694c362",
      "img": "https://cards.scryfall.io/normal/front/2/d/2d27adb4-939d-46ba-b1e8-00282694c362.jpg"
     },
     {
      "name": "Pride Sovereign",
+     "print": "dd3d32b7-672f-4ceb-a1c9-17daefd2cb0c",
      "img": "https://cards.scryfall.io/normal/front/d/d/dd3d32b7-672f-4ceb-a1c9-17daefd2cb0c.jpg"
     },
     {
@@ -202,65 +417,154 @@
       "link": "https://scryfall.com/card/b742117a-8a72-43b9-b05d-274829d138a2",
       "file": "/cards/cats/pridemalkin.webp"
      },
+     "print": "91a3ef02-a5d6-4282-ae00-2f58d956c94f",
      "img": "https://cards.scryfall.io/normal/front/9/1/91a3ef02-a5d6-4282-ae00-2f58d956c94f.jpg"
     },
     {
      "name": "Prowling Serpopard",
+     "art": {
+      "kind": "pasted",
+      "artist": "Fang Yue",
+      "from": "Trained Cheetah",
+      "set": "PTK",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/b/ab242eab-5cab-41a0-bcf8-93a6919e4558.jpg",
+      "link": "https://scryfall.com/card/ab242eab-5cab-41a0-bcf8-93a6919e4558",
+      "file": "/cards/cats/prowling-serpopard.webp"
+     },
+     "print": "88d1c576-0203-4ede-8728-1efa87c33d20",
      "img": "https://cards.scryfall.io/normal/front/8/8/88d1c576-0203-4ede-8728-1efa87c33d20.jpg"
     },
     {
      "name": "Qala, Ajani's Pridemate",
+     "art": {
+      "kind": "pasted",
+      "artist": "Iris Compiet",
+      "from": "Undergrowth Leopard",
+      "set": "TDM",
+      "crop": "https://cards.scryfall.io/art_crop/front/6/7/67ab8f9a-b17c-452f-b4ef-a3f91909e3de.jpg",
+      "link": "https://scryfall.com/card/67ab8f9a-b17c-452f-b4ef-a3f91909e3de",
+      "file": "/cards/cats/qala-ajani-s-pridemate.webp"
+     },
+     "print": "3cf1e9ab-343d-462c-a71e-e12b101aa0b4",
      "img": "https://cards.scryfall.io/normal/front/3/c/3cf1e9ab-343d-462c-a71e-e12b101aa0b4.jpg"
     },
     {
      "name": "Qasali Pridemage",
+     "art": {
+      "kind": "pasted",
+      "artist": "Daniel Ljunggren",
+      "from": "Scythe Leopard",
+      "set": "BFZ",
+      "crop": "https://cards.scryfall.io/art_crop/front/8/9/89ef0054-a290-4c41-846d-12f8119c52ae.jpg",
+      "link": "https://scryfall.com/card/89ef0054-a290-4c41-846d-12f8119c52ae",
+      "file": "/cards/cats/qasali-pridemage.webp"
+     },
+     "print": "a103646d-b363-4896-a48f-0527d746587e",
      "img": "https://cards.scryfall.io/normal/front/a/1/a103646d-b363-4896-a48f-0527d746587e.jpg"
     },
     {
      "name": "Qasali Slingers",
+     "art": {
+      "kind": "pasted",
+      "artist": "Winona Nelson",
+      "from": "Aetherstream Leopard",
+      "set": "AER",
+      "crop": "https://cards.scryfall.io/art_crop/front/6/f/6f3a727a-5eca-44de-aa8f-0d2573db83eb.jpg",
+      "link": "https://scryfall.com/card/6f3a727a-5eca-44de-aa8f-0d2573db83eb",
+      "file": "/cards/cats/qasali-slingers.webp"
+     },
+     "print": "40e21394-146e-4648-b81e-63659c0c4764",
      "img": "https://cards.scryfall.io/normal/front/4/0/40e21394-146e-4648-b81e-63659c0c4764.jpg"
     },
     {
      "name": "Regal Caracal",
+     "print": "b6310a82-73db-40cb-ae64-6f07f869024c",
      "img": "https://cards.scryfall.io/normal/front/b/6/b6310a82-73db-40cb-ae64-6f07f869024c.jpg"
     },
     {
      "name": "Runadi, Behemoth Caller",
+     "art": {
+      "kind": "pasted",
+      "artist": "Zoltan Boros",
+      "from": "Longtusk Cub",
+      "set": "KLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/c/4/c4de778a-4419-49a5-9dcf-5d0095c873fa.jpg",
+      "link": "https://scryfall.com/card/c4de778a-4419-49a5-9dcf-5d0095c873fa",
+      "file": "/cards/cats/runadi-behemoth-caller.webp"
+     },
+     "print": "f4f5500f-e82c-44f3-8be8-cee4c86824b1",
      "img": "https://cards.scryfall.io/normal/front/f/4/f4f5500f-e82c-44f3-8be8-cee4c86824b1.jpg"
     },
     {
      "name": "Sacred Cat",
+     "print": "08891c78-13c1-4d84-aa9c-78346b3b7d18",
      "img": "https://cards.scryfall.io/normal/front/0/8/08891c78-13c1-4d84-aa9c-78346b3b7d18.jpg"
     },
     {
+     "name": "Scythecat Cub",
+     "print": "b3dd3c7d-4685-4579-b483-14ddaaaddf5b",
+     "img": "https://cards.scryfall.io/normal/front/b/3/b3dd3c7d-4685-4579-b483-14ddaaaddf5b.jpg"
+    },
+    {
      "name": "Skyhunter Skirmisher",
+     "art": {
+      "kind": "pasted",
+      "artist": "Slawomir Maniak",
+      "from": "Skycat Sovereign",
+      "set": "IKO",
+      "crop": "https://cards.scryfall.io/art_crop/front/6/2/6209dbfd-b765-44c5-b3ad-94f6e0705926.jpg",
+      "link": "https://scryfall.com/card/6209dbfd-b765-44c5-b3ad-94f6e0705926",
+      "file": "/cards/cats/skyhunter-skirmisher.webp"
+     },
+     "print": "adbf772f-ebdf-4c04-996f-0dbf1826049b",
      "img": "https://cards.scryfall.io/normal/front/a/d/adbf772f-ebdf-4c04-996f-0dbf1826049b.jpg"
     },
     {
      "name": "Skyhunter Strike Force",
+     "art": {
+      "kind": "pasted",
+      "artist": "John Tedrick",
+      "from": "Leori, Sparktouched Hunter",
+      "set": "CMM",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/4/342979de-041e-4026-94c5-fc457ecde95d.jpg",
+      "link": "https://scryfall.com/card/342979de-041e-4026-94c5-fc457ecde95d",
+      "file": "/cards/cats/skyhunter-strike-force.webp"
+     },
+     "print": "beddac9b-e39c-4c7e-8ae7-0c3152178934",
      "img": "https://cards.scryfall.io/normal/front/b/e/beddac9b-e39c-4c7e-8ae7-0c3152178934.jpg"
     },
     {
      "name": "Skyknight Squire",
+     "art": {
+      "kind": "pasted",
+      "artist": "Steve Prescott",
+      "from": "Felidar Cub",
+      "set": "BFZ",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/a/ea76a183-e15c-4968-b29d-91c074aa8681.jpg",
+      "link": "https://scryfall.com/card/ea76a183-e15c-4968-b29d-91c074aa8681",
+      "file": "/cards/cats/skyknight-squire.webp"
+     },
+     "print": "fcfe4e62-c153-47b8-8e09-cedaf91f53d8",
      "img": "https://cards.scryfall.io/normal/front/f/c/fcfe4e62-c153-47b8-8e09-cedaf91f53d8.jpg"
     },
     {
      "name": "Sovereign Okinec Ahau",
+     "art": {
+      "kind": "pasted",
+      "artist": "Fajareka Setiawan",
+      "from": "Iridescent Tiger",
+      "set": "TDM",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/3/e3abbc8b-2bf8-478e-a541-f8019d150054.jpg",
+      "link": "https://scryfall.com/card/e3abbc8b-2bf8-478e-a541-f8019d150054",
+      "file": "/cards/cats/sovereign-okinec-ahau.webp"
+     },
+     "print": "70c75aa7-e2f9-4a69-8086-c982019ca714",
      "img": "https://cards.scryfall.io/normal/front/7/0/70c75aa7-e2f9-4a69-8086-c982019ca714.jpg"
     },
     {
      "name": "Whitemane Lion",
+     "print": "a358def9-65a0-4741-896c-b2a8c8947768",
      "img": "https://cards.scryfall.io/normal/front/a/3/a358def9-65a0-4741-896c-b2a8c8947768.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Planeswalkers",
-   "count": 1,
-   "cards": [
-    {
-     "name": "Ajani, Caller of the Pride",
-     "img": "https://cards.scryfall.io/normal/front/5/9/59793f1c-8c7e-433e-9c09-40aa3ce931a1.jpg"
     }
    ]
   },
@@ -279,14 +583,35 @@
       "link": "https://scryfall.com/card/fe39e38e-76e5-4883-b530-d3e30e88ccad",
       "file": "/cards/cats/beast-within.webp"
      },
+     "print": "15d24a9b-05a0-4759-80eb-22743ed5c228",
      "img": "https://cards.scryfall.io/normal/front/6/0/601c59cf-f3df-4003-9ae9-613a1d4a620b.jpg"
     },
     {
      "name": "Generous Gift",
+     "art": {
+      "kind": "pasted",
+      "artist": "Milivoj Ćeran",
+      "from": "Generous Stray",
+      "set": "GRN",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/2/3289db66-231f-4370-aca6-644d75bee293.jpg",
+      "link": "https://scryfall.com/card/3289db66-231f-4370-aca6-644d75bee293",
+      "file": "/cards/cats/generous-gift.webp"
+     },
+     "print": "ee0e17cb-a729-4be9-9fe3-e71ba45f0a6e",
      "img": "https://cards.scryfall.io/normal/front/e/e/ee0e17cb-a729-4be9-9fe3-e71ba45f0a6e.jpg"
     },
     {
      "name": "Get Lost",
+     "art": {
+      "kind": "pasted",
+      "artist": "Samuel Perin",
+      "from": "Chaos Warp",
+      "set": "SLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/4/f/4f694292-3a9d-4d65-8917-d70a9efd3a88.jpg",
+      "link": "https://scryfall.com/card/4f694292-3a9d-4d65-8917-d70a9efd3a88",
+      "file": "/cards/cats/get-lost.webp"
+     },
+     "print": "522aa72b-2b8c-484c-872b-f082101cee35",
      "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
     },
     {
@@ -300,23 +625,35 @@
       "link": "https://scryfall.com/card/ba10fbc2-193a-4516-a8dd-8b5f8b33a9de",
       "file": "/cards/cats/heroic-intervention.webp"
      },
+     "print": "e32c67d1-187f-40df-b3b3-6036f5c92834",
      "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
     },
     {
      "name": "Return of the Wildspeaker",
      "art": {
       "kind": "pasted",
-      "artist": "Dmitry Burmak",
-      "from": "Giant Growth",
-      "set": "BLB",
-      "crop": "https://cards.scryfall.io/art_crop/front/e/7/e70722d6-b4d5-45c2-9488-9a5eb0bdb9bd.jpg",
-      "link": "https://scryfall.com/card/e70722d6-b4d5-45c2-9488-9a5eb0bdb9bd",
+      "artist": "Svetlin Velinov",
+      "from": "Savai Thundermane",
+      "set": "IKO",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/3/73d3925c-cf7d-4546-bc70-33f04d4b7566.jpg",
+      "link": "https://scryfall.com/card/73d3925c-cf7d-4546-bc70-33f04d4b7566",
       "file": "/cards/cats/return-of-the-wildspeaker.webp"
      },
+     "print": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146",
      "img": "https://cards.scryfall.io/normal/front/2/f/2fa1dac5-51ba-403e-b48b-d2c0d23a8146.jpg"
     },
     {
      "name": "Swords to Plowshares",
+     "art": {
+      "kind": "pasted",
+      "artist": "Eric Deschamps",
+      "from": "Diminish",
+      "set": "M11",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/9/298a8e4c-2bcf-4302-bef8-f126fe865f08.jpg",
+      "link": "https://scryfall.com/card/298a8e4c-2bcf-4302-bef8-f126fe865f08",
+      "file": "/cards/cats/swords-to-plowshares.webp"
+     },
+     "print": "948cdb9d-adae-4161-a233-7f7d28b3e1a7",
      "img": "https://cards.scryfall.io/normal/front/9/4/948cdb9d-adae-4161-a233-7f7d28b3e1a7.jpg"
     }
    ]
@@ -327,30 +664,79 @@
    "cards": [
     {
      "name": "Arcane Signet",
+     "art": {
+      "kind": "pasted",
+      "artist": "Raoul Vitale",
+      "from": "Mox Pearl",
+      "set": "OVNT",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/7/a7b3a48d-c555-4c42-8ce6-9b9b637251ca.jpg",
+      "link": "https://scryfall.com/card/a7b3a48d-c555-4c42-8ce6-9b9b637251ca",
+      "file": "/cards/cats/arcane-signet.webp"
+     },
+     "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
      "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
     },
     {
      "name": "Lightning Greaves",
+     "art": {
+      "kind": "pasted",
+      "artist": "Nablange",
+      "from": "Pouncing Jaguar",
+      "set": "PMDA",
+      "crop": "https://cards.scryfall.io/art_crop/front/c/c/ccb36368-afd5-472b-a409-73d04541e026.jpg",
+      "link": "https://scryfall.com/card/ccb36368-afd5-472b-a409-73d04541e026",
+      "file": "/cards/cats/lightning-greaves.webp"
+     },
+     "print": "da9da49d-e319-4897-9ab6-57c7c69478a6",
      "img": "https://cards.scryfall.io/normal/front/0/8/08005be9-fbf4-43e6-a742-b1fb8196c4a5.jpg"
     },
     {
      "name": "Patchwork Banner",
+     "print": "a8a982c8-bc08-44ba-b3ed-9e4b124615d6",
      "img": "https://cards.scryfall.io/normal/front/a/8/a8a982c8-bc08-44ba-b3ed-9e4b124615d6.jpg"
     },
     {
      "name": "Selesnya Signet",
+     "print": "dc137850-df52-400c-95e2-45bf25a3e62c",
      "img": "https://cards.scryfall.io/normal/front/d/c/dc137850-df52-400c-95e2-45bf25a3e62c.jpg"
     },
     {
      "name": "Sol Ring",
+     "art": {
+      "kind": "pasted",
+      "artist": "Séverine Pineaux",
+      "from": "Ring of Morrigan, Sorcery: Contested Realm",
+      "file": "/cards/cats/sol-ring.webp"
+     },
+     "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
      "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
     },
     {
      "name": "Swiftfoot Boots",
+     "art": {
+      "kind": "pasted",
+      "artist": "Steve Prescott",
+      "from": "Arcane Flight",
+      "set": "DOM",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/9/09fbb1c0-ba57-4a5a-8ad6-77fbc6aeeec9.jpg",
+      "link": "https://scryfall.com/card/09fbb1c0-ba57-4a5a-8ad6-77fbc6aeeec9",
+      "file": "/cards/cats/swiftfoot-boots.webp"
+     },
+     "print": "70161846-6582-49f0-a466-083f1283e85d",
      "img": "https://cards.scryfall.io/normal/front/7/0/70161846-6582-49f0-a466-083f1283e85d.jpg"
     },
     {
      "name": "Talisman of Unity",
+     "art": {
+      "kind": "pasted",
+      "artist": "Winona Nelson",
+      "from": "Selesnya Locket",
+      "set": "GRN",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/a/ea0c04b9-c7fc-4204-9af2-5d1987bdd97e.jpg",
+      "link": "https://scryfall.com/card/ea0c04b9-c7fc-4204-9af2-5d1987bdd97e",
+      "file": "/cards/cats/talisman-of-unity.webp"
+     },
+     "print": "89e8443d-daf4-4cef-9080-d7568b5c540e",
      "img": "https://cards.scryfall.io/normal/front/8/9/89e8443d-daf4-4cef-9080-d7568b5c540e.jpg"
     }
    ]
@@ -361,6 +747,7 @@
    "cards": [
     {
      "name": "Felidar Retreat",
+     "print": "89e3cc09-5057-4c05-88fc-d6cda809fc74",
      "img": "https://cards.scryfall.io/normal/front/8/9/89e3cc09-5057-4c05-88fc-d6cda809fc74.jpg"
     },
     {
@@ -374,6 +761,7 @@
       "link": "https://scryfall.com/card/c2cad902-ffd2-4bab-b114-b4b6df2ac6b3",
       "file": "/cards/cats/tribute-to-the-world-tree.webp"
      },
+     "print": "c0cdeaba-fc21-44e6-bf99-aa1ff379401b",
      "img": "https://cards.scryfall.io/normal/front/c/0/c0cdeaba-fc21-44e6-bf99-aa1ff379401b.jpg"
     },
     {
@@ -387,6 +775,7 @@
       "link": "https://scryfall.com/card/c4a2b15f-c289-4270-830c-50577325b97a",
       "file": "/cards/cats/utopia-sprawl.webp"
      },
+     "print": "5ea568df-04a1-4012-98ec-ba75e189e0ca",
      "img": "https://cards.scryfall.io/normal/front/6/1/612c2a10-b978-4000-894b-12d5f14afc97.jpg"
     }
    ]
@@ -397,14 +786,17 @@
    "cards": [
     {
      "name": "Animal Sanctuary",
+     "print": "f8d7a2c7-666d-4fc6-bac8-ef8eb66e355d",
      "img": "https://cards.scryfall.io/normal/front/f/8/f8d7a2c7-666d-4fc6-bac8-ef8eb66e355d.jpg"
     },
     {
      "name": "Bountiful Promenade",
+     "print": "5125a8d8-344d-4419-b37a-ddf343493c5f",
      "img": "https://cards.scryfall.io/normal/front/5/1/5125a8d8-344d-4419-b37a-ddf343493c5f.jpg"
     },
     {
      "name": "Branchloft Pathway",
+     "print": "0511e232-2a72-40f5-a400-4f7ebc442d17",
      "img": "https://cards.scryfall.io/normal/front/0/5/0511e232-2a72-40f5-a400-4f7ebc442d17.jpg"
     },
     {
@@ -418,27 +810,47 @@
       "link": "https://scryfall.com/card/ecfa2cc9-e427-4104-bad7-b0294e392b1f",
       "file": "/cards/cats/brushland.webp"
      },
+     "print": "0f04a729-2e7e-459b-83ca-7d57b6b13ac3",
      "img": "https://cards.scryfall.io/normal/front/0/f/0f04a729-2e7e-459b-83ca-7d57b6b13ac3.jpg"
     },
     {
      "name": "Canopy Vista",
+     "print": "9ed2a7c6-aa51-4b0e-a2d7-5f8d12c42e78",
      "img": "https://cards.scryfall.io/normal/front/9/e/9ed2a7c6-aa51-4b0e-a2d7-5f8d12c42e78.jpg"
     },
     {
      "name": "Cavern of Souls",
+     "print": "3aad15a2-8a1b-4460-9b06-e85863081878",
      "img": "https://cards.scryfall.io/normal/front/3/a/3aad15a2-8a1b-4460-9b06-e85863081878.jpg"
     },
     {
      "name": "Command Tower",
+     "print": "63a39996-48b7-42bb-9759-a42382ee0468",
      "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
     },
     {
      "name": "Forest",
      "q": 8,
-     "img": "https://cards.scryfall.io/normal/front/b/d/bddc66f7-4e94-4857-ba7d-6b0083d0bfa0.jpg"
+     "img": "https://cards.scryfall.io/normal/front/b/d/bddc66f7-4e94-4857-ba7d-6b0083d0bfa0.jpg",
+     "lands": [
+      {
+       "print": "208014f4-eed8-4856-a9d9-dbac10c4aa6a",
+       "q": 8
+      }
+     ]
     },
     {
      "name": "Fortified Village",
+     "art": {
+      "kind": "pasted",
+      "artist": "Jung Park",
+      "from": "Bretagard Stronghold",
+      "set": "KHM",
+      "crop": "https://cards.scryfall.io/art_crop/front/2/4/24a0f2e2-cfd7-4374-a172-4357d5de47bb.jpg",
+      "link": "https://scryfall.com/card/24a0f2e2-cfd7-4374-a172-4357d5de47bb",
+      "file": "/cards/cats/fortified-village.webp"
+     },
+     "print": "9fdac3b7-5b79-47f7-bae1-da9e801a929b",
      "img": "https://cards.scryfall.io/normal/front/9/f/9fdac3b7-5b79-47f7-bae1-da9e801a929b.jpg"
     },
     {
@@ -452,31 +864,52 @@
       "link": "https://scryfall.com/card/ec435e54-628a-43bd-8804-cbc37e375bce",
       "file": "/cards/cats/gavony-township.webp"
      },
+     "print": "ce46c4e2-a515-41d7-8d70-d20cf4925996",
      "img": "https://cards.scryfall.io/normal/front/c/e/ce46c4e2-a515-41d7-8d70-d20cf4925996.jpg"
     },
     {
      "name": "Hushwood Verge",
+     "print": "ec288d76-c1f5-471b-8a53-504f88469c1b",
      "img": "https://cards.scryfall.io/normal/front/e/c/ec288d76-c1f5-471b-8a53-504f88469c1b.jpg"
     },
     {
      "name": "Overgrown Farmland",
+     "print": "178e61e4-472f-42cd-9d3b-4880c2acc527",
      "img": "https://cards.scryfall.io/normal/front/1/7/178e61e4-472f-42cd-9d3b-4880c2acc527.jpg"
     },
     {
      "name": "Path of Ancestry",
+     "print": "821cb722-146d-447e-907d-dc97baa5bc4f",
      "img": "https://cards.scryfall.io/normal/front/8/2/821cb722-146d-447e-907d-dc97baa5bc4f.jpg"
     },
     {
      "name": "Plains",
      "q": 9,
-     "img": "https://cards.scryfall.io/normal/front/0/3/031b61a1-db66-416d-8187-edc32123131f.jpg"
+     "img": "https://cards.scryfall.io/normal/front/0/3/031b61a1-db66-416d-8187-edc32123131f.jpg",
+     "lands": [
+      {
+       "print": "11a94c04-b6d3-4118-b252-5146eedae4e8",
+       "q": 9
+      }
+     ]
     },
     {
      "name": "Razorverge Thicket",
+     "print": "7c55f26b-4c18-4418-b30f-64c73e3f884d",
      "img": "https://cards.scryfall.io/normal/front/7/c/7c55f26b-4c18-4418-b30f-64c73e3f884d.jpg"
     },
     {
      "name": "Rogue's Passage",
+     "art": {
+      "kind": "pasted",
+      "artist": "Alayna Danner",
+      "from": "Branch of Vitu-Ghazi",
+      "set": "MKM",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/3/73a8169f-b858-47a5-9c76-2e7c50ad4ecd.jpg",
+      "link": "https://scryfall.com/card/73a8169f-b858-47a5-9c76-2e7c50ad4ecd",
+      "file": "/cards/cats/rogue-s-passage.webp"
+     },
+     "print": "2e38a5d6-9e99-4ace-ad2b-8dced251a0f2",
      "img": "https://cards.scryfall.io/normal/front/2/e/2e38a5d6-9e99-4ace-ad2b-8dced251a0f2.jpg"
     },
     {
@@ -490,18 +923,22 @@
       "link": "https://scryfall.com/card/a535790b-d416-4807-bca0-acf6b192101c",
       "file": "/cards/cats/selesnya-sanctuary.webp"
      },
+     "print": "fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7",
      "img": "https://cards.scryfall.io/normal/front/f/d/fdc53c6a-8e28-4314-9bcf-b31b6c6f56d7.jpg"
     },
     {
      "name": "Sunpetal Grove",
+     "print": "1eb0d965-a7a1-4dfc-9867-adbf153e72be",
      "img": "https://cards.scryfall.io/normal/front/1/e/1eb0d965-a7a1-4dfc-9867-adbf153e72be.jpg"
     },
     {
      "name": "Temple Garden",
+     "print": "6cdd2a74-63b3-4ff2-9c5a-a85dee63c3c9",
      "img": "https://cards.scryfall.io/normal/front/6/c/6cdd2a74-63b3-4ff2-9c5a-a85dee63c3c9.jpg"
     },
     {
      "name": "Three Tree City",
+     "print": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
      "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
     }
    ]
@@ -509,6 +946,20 @@
  ],
  "total": 100,
  "sideboard": [
+  {
+   "name": "Ajani, Caller of the Pride",
+   "art": {
+    "kind": "pasted",
+    "artist": "Carl Critchlow",
+    "from": "Pride of Lions",
+    "set": "DDH",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/5/b521602b-d44b-4c7a-8b28-de0a7cda434b.jpg",
+    "link": "https://scryfall.com/card/b521602b-d44b-4c7a-8b28-de0a7cda434b",
+    "file": "/cards/cats/ajani-caller-of-the-pride.webp"
+   },
+   "print": "33e44e04-8330-49ca-906c-bb9bf0bc84ce",
+   "img": "https://cards.scryfall.io/normal/front/5/9/59793f1c-8c7e-433e-9c09-40aa3ce931a1.jpg"
+  },
   {
    "name": "Teferi's Protection",
    "art": {
@@ -520,82 +971,136 @@
     "link": "https://scryfall.com/card/667cf0b6-1dd9-420a-abf8-f6a698aafea7",
     "file": "/cards/cats/teferi-s-protection.webp"
    },
+   "print": "483fa1cb-1e35-44f2-a143-98c0f107f5ca",
    "img": "https://cards.scryfall.io/normal/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg"
   },
   {
    "name": "Sylvan Library",
+   "print": "6ada256f-2e55-4c1f-b4d3-d7b10b498956",
    "img": "https://cards.scryfall.io/normal/front/6/a/6ada256f-2e55-4c1f-b4d3-d7b10b498956.jpg"
   },
   {
-   "name": "Scythecat Cub",
-   "img": "https://cards.scryfall.io/normal/front/b/3/b3dd3c7d-4685-4579-b483-14ddaaaddf5b.jpg"
-  },
-  {
    "name": "Bast, Panther Goddess",
+   "print": "c53a05f1-8e95-4a39-b2a3-a21d3d19b5b3",
    "img": "https://cards.scryfall.io/normal/front/c/5/c53a05f1-8e95-4a39-b2a3-a21d3d19b5b3.jpg"
   },
   {
-   "name": "Shadowspear",
-   "img": "https://cards.scryfall.io/normal/front/9/3/939c6e19-4b27-4023-bb9c-ae440f91e21c.jpg"
-  },
-  {
    "name": "Doubling Season",
+   "print": "f2c4f80e-84a0-463b-82c3-5c6503809351",
    "img": "https://cards.scryfall.io/normal/front/f/2/f2c4f80e-84a0-463b-82c3-5c6503809351.jpg"
   },
   {
    "name": "Rancor",
+   "art": {
+    "kind": "pasted",
+    "artist": "Johan Grenier",
+    "from": "Chandra's Embercat",
+    "set": "M20",
+    "crop": "https://cards.scryfall.io/art_crop/front/3/0/30f9c266-f32e-4483-9709-f83675331688.jpg",
+    "link": "https://scryfall.com/card/30f9c266-f32e-4483-9709-f83675331688",
+    "file": "/cards/cats/rancor.webp"
+   },
+   "print": "86d6b411-4a31-4bfc-8dd6-e19f553bb29b",
    "img": "https://cards.scryfall.io/normal/front/8/6/86d6b411-4a31-4bfc-8dd6-e19f553bb29b.jpg"
   },
   {
-   "name": "Smothering Tithe",
-   "img": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg"
-  },
-  {
    "name": "Aura Shards",
+   "art": {
+    "kind": "pasted",
+    "artist": "Tomasz Jedruszek",
+    "from": "Selective Adaptation",
+    "set": "C20",
+    "crop": "https://cards.scryfall.io/art_crop/front/a/d/adbd8ffa-c7d3-4ef6-b3a7-8a967b50ce49.jpg",
+    "link": "https://scryfall.com/card/adbd8ffa-c7d3-4ef6-b3a7-8a967b50ce49",
+    "file": "/cards/cats/aura-shards.webp"
+   },
+   "print": "a6222cc6-996e-4b73-af87-e837bf1eb921",
    "img": "https://cards.scryfall.io/normal/front/a/6/a6222cc6-996e-4b73-af87-e837bf1eb921.jpg"
   },
   {
    "name": "The Great Henge",
+   "print": "6340e0f3-7f9c-4d71-8daf-e1be5505eb5b",
    "img": "https://cards.scryfall.io/normal/front/a/f/af915ed2-1f34-43f6-85f5-2430325b720f.jpg"
   },
   {
    "name": "Mirari's Wake",
+   "art": {
+    "kind": "pasted",
+    "artist": "SimzArt",
+    "from": "Boseiju, Who Shelters All",
+    "set": "SLD",
+    "crop": "https://cards.scryfall.io/art_crop/front/4/5/45e69d82-bd5f-41bb-952e-b799da54a23e.jpg",
+    "link": "https://scryfall.com/card/45e69d82-bd5f-41bb-952e-b799da54a23e",
+    "file": "/cards/cats/mirari-s-wake.webp"
+   },
+   "print": "ef4fa4e8-39e8-47a6-b975-ff5d46e59edd",
    "img": "https://cards.scryfall.io/normal/front/e/f/ef4fa4e8-39e8-47a6-b975-ff5d46e59edd.jpg"
   },
   {
    "name": "Unnatural Growth",
+   "art": {
+    "kind": "pasted",
+    "artist": "Kekai Kotaki",
+    "from": "Cubwarden",
+    "set": "IKO",
+    "crop": "https://cards.scryfall.io/art_crop/front/c/c/cc322744-5d8f-448d-b868-381bb86b68f9.jpg",
+    "link": "https://scryfall.com/card/cc322744-5d8f-448d-b868-381bb86b68f9",
+    "file": "/cards/cats/unnatural-growth.webp"
+   },
+   "print": "5a9d47cc-157b-4070-ae00-da1c5d7b94de",
    "img": "https://cards.scryfall.io/normal/front/5/a/5a9d47cc-157b-4070-ae00-da1c5d7b94de.jpg"
   },
   {
    "name": "Beastmaster Ascension",
+   "art": {
+    "kind": "pasted",
+    "artist": "Samuel Perin",
+    "from": "Aggravated Assault",
+    "set": "SLD",
+    "crop": "https://cards.scryfall.io/art_crop/front/a/6/a6a8223a-98f9-43b9-aa89-b6a2c6fcaebe.jpg",
+    "link": "https://scryfall.com/card/a6a8223a-98f9-43b9-aa89-b6a2c6fcaebe",
+    "file": "/cards/cats/beastmaster-ascension.webp"
+   },
+   "print": "1bccf8a9-d135-431e-bcc0-15ab29f8f8cb",
    "img": "https://cards.scryfall.io/normal/front/1/b/1bccf8a9-d135-431e-bcc0-15ab29f8f8cb.jpg"
   },
   {
-   "name": "Guardian Project",
-   "img": "https://cards.scryfall.io/normal/front/2/c/2c523ef7-d6c4-4887-9a4e-0c2bc6f63676.jpg"
-  },
-  {
-   "name": "Felidar Guardian",
-   "img": "https://cards.scryfall.io/normal/front/4/4/44bdbed8-5d21-4bf5-8a32-9623b1139c85.jpg"
-  },
-  {
    "name": "Temur Sabertooth",
+   "art": {
+    "kind": "pasted",
+    "artist": "Melissa A. Benson",
+    "from": "Sabretooth Tiger",
+    "set": "ICE",
+    "crop": "https://cards.scryfall.io/art_crop/front/6/9/6914c5a8-2114-41c5-a471-ca97524d622f.jpg",
+    "link": "https://scryfall.com/card/6914c5a8-2114-41c5-a471-ca97524d622f",
+    "file": "/cards/cats/temur-sabertooth.webp"
+   },
+   "print": "c3a5a175-e963-42cc-a0ba-d8914bb93c00",
    "img": "https://cards.scryfall.io/normal/front/c/3/c3a5a175-e963-42cc-a0ba-d8914bb93c00.jpg"
   },
   {
-   "name": "Felidar Sovereign",
-   "img": "https://cards.scryfall.io/normal/front/8/4/842884e7-c16f-4e17-86e3-dd60bc6c4149.jpg"
-  },
-  {
-   "name": "Hammer of Nazahn",
-   "img": "https://cards.scryfall.io/normal/front/e/7/e77a8ac1-f40d-423e-a0b3-0a8e236a6c1e.jpg"
-  },
-  {
    "name": "Herald's Horn",
+   "art": {
+    "kind": "pasted",
+    "artist": "Andrea Modesti",
+    "from": "Horn of Caerleon, Sorcery: Contested Realm",
+    "file": "/cards/cats/herald-s-horn.webp"
+   },
+   "print": "d5ba6786-c812-4744-bb2e-f180010b18b7",
    "img": "https://cards.scryfall.io/normal/front/d/5/d5ba6786-c812-4744-bb2e-f180010b18b7.jpg"
   },
   {
    "name": "Vanquisher's Banner",
+   "art": {
+    "kind": "pasted",
+    "artist": "Paul Scott Canavan",
+    "from": "Nine Lives",
+    "set": "M21",
+    "crop": "https://cards.scryfall.io/art_crop/front/e/7/e70b7a73-484e-48f1-944c-3d38866cdc20.jpg",
+    "link": "https://scryfall.com/card/e70b7a73-484e-48f1-944c-3d38866cdc20",
+    "file": "/cards/cats/vanquisher-s-banner.webp"
+   },
+   "print": "8eae5f95-909e-4de7-b767-8a16bdba5ede",
    "img": "https://cards.scryfall.io/normal/front/8/e/8eae5f95-909e-4de7-b767-8a16bdba5ede.jpg"
   }
  ],
@@ -604,6 +1109,15 @@
    "name": "Beast",
    "what": "3/3 green Creature — Beast",
    "copies": 2,
+   "art": {
+    "kind": "pasted",
+    "artist": "Ilse Gort",
+    "from": "Prowling Felidar",
+    "set": "ZNR",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/9/b9d1c11a-a32c-449c-95c6-450dce6c26d2.jpg",
+    "link": "https://scryfall.com/card/b9d1c11a-a32c-449c-95c6-450dce6c26d2",
+    "file": "/cards/cats/beast-token.webp"
+   },
    "img": "https://cards.scryfall.io/normal/front/d/9/d93d0098-2147-4e84-af15-91dec8b98d21.jpg"
   },
   {
@@ -622,6 +1136,15 @@
    "name": "Cat",
    "what": "1/1 white Creature — Cat: Lifelink",
    "copies": 2,
+   "art": {
+    "kind": "pasted",
+    "artist": "Fiona Hsieh",
+    "from": "Lucky Offering",
+    "set": "NEO",
+    "crop": "https://cards.scryfall.io/art_crop/front/2/4/24bbdeb0-9165-4874-a853-d19c20c250ef.jpg",
+    "link": "https://scryfall.com/card/24bbdeb0-9165-4874-a853-d19c20c250ef",
+    "file": "/cards/cats/cat-token.webp"
+   },
    "img": "https://cards.scryfall.io/normal/front/9/0/902fba98-92b7-461b-ac6e-29cb2c4e307f.jpg"
   },
   {
@@ -640,6 +1163,15 @@
    "name": "Cat Warrior",
    "what": "2/2 green Creature — Cat Warrior: Forestwalk",
    "copies": 2,
+   "art": {
+    "kind": "pasted",
+    "artist": "Igor Kieryluk",
+    "from": "Canopy Cover",
+    "set": "WWK",
+    "crop": "https://cards.scryfall.io/art_crop/front/4/f/4fcc34db-60be-4017-adfa-6bdfacec793f.jpg",
+    "link": "https://scryfall.com/card/4fcc34db-60be-4017-adfa-6bdfacec793f",
+    "file": "/cards/cats/cat-warrior-token.webp"
+   },
    "img": "https://cards.scryfall.io/normal/front/2/9/29c4e4f2-0040-4490-b357-660d729ad9cc.jpg"
   },
   {
@@ -660,11 +1192,11 @@
    "copies": 2,
    "art": {
     "kind": "pasted",
-    "artist": "Wisnu Tan",
-    "from": "Hero of the Pride",
-    "set": "THB",
-    "crop": "https://cards.scryfall.io/art_crop/front/8/1/81b56863-a52a-4559-a662-f6d9145d5804.jpg",
-    "link": "https://scryfall.com/card/81b56863-a52a-4559-a662-f6d9145d5804",
+    "artist": "Terese Nielsen",
+    "from": "Silvercoat Lion",
+    "set": "M10",
+    "crop": "https://cards.scryfall.io/art_crop/front/e/a/ea82996f-a05f-4831-9bbd-3281ebca9a61.jpg",
+    "link": "https://scryfall.com/card/ea82996f-a05f-4831-9bbd-3281ebca9a61",
     "file": "/cards/cats/soldier-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/2/3/23b4c4d7-5b53-417a-a61b-df56eec4a274.jpg"
@@ -673,6 +1205,15 @@
    "name": "Adorned Pouncer",
    "what": "4/4 black Creature — Zombie Cat: Double strike",
    "copies": 1,
+   "art": {
+    "kind": "pasted",
+    "artist": "Brian Valeza",
+    "from": "Guenhwyvar",
+    "set": "TAFR",
+    "crop": "https://cards.scryfall.io/art_crop/front/6/b/6b2c8f52-1580-42d5-8434-c4c70e31e31b.jpg",
+    "link": "https://scryfall.com/card/6b2c8f52-1580-42d5-8434-c4c70e31e31b",
+    "file": "/cards/cats/adorned-pouncer-token.webp"
+   },
    "img": "https://cards.scryfall.io/normal/front/7/1/71dc8556-a658-40e1-8a93-6a62af208a28.jpg"
   },
   {
@@ -681,11 +1222,11 @@
    "copies": 1,
    "art": {
     "kind": "pasted",
-    "artist": "Winona Nelson",
-    "from": "Oreskos Explorer",
-    "set": "C15",
-    "crop": "https://cards.scryfall.io/art_crop/front/f/2/f287995c-504d-4c95-883d-fe55013caf2e.jpg",
-    "link": "https://scryfall.com/card/f287995c-504d-4c95-883d-fe55013caf2e",
+    "artist": "Julian Kok Joon Wen",
+    "from": "Expedition Map",
+    "set": "LCC",
+    "crop": "https://cards.scryfall.io/art_crop/front/9/9/99486234-ad21-4cf7-be29-da22687ac66a.jpg",
+    "link": "https://scryfall.com/card/99486234-ad21-4cf7-be29-da22687ac66a",
     "file": "/cards/cats/map-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/6/4/64839118-09d2-4645-9d3c-f80755ac781f.jpg"
@@ -695,12 +1236,6 @@
    "what": "1/1 white Creature — Zombie Cat: Lifelink",
    "copies": 1,
    "img": "https://cards.scryfall.io/normal/front/5/6/56ea5f68-3818-43d3-9b7b-c344305a8423.jpg"
-  },
-  {
-   "name": "Treasure",
-   "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
-   "copies": 1,
-   "img": "https://cards.scryfall.io/normal/front/c/b/cb7b5024-3a0b-4f14-977e-ba6c4c2567c9.jpg"
   }
  ]
 }

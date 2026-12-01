@@ -2,88 +2,131 @@
  "commanders": [
   {
    "name": "Bria, Riptide Rogue",
+   "print": "390c96b3-68da-4a42-89ab-d9ccc79ce0dd",
    "img": "https://cards.scryfall.io/normal/front/3/9/390c96b3-68da-4a42-89ab-d9ccc79ce0dd.jpg"
   }
  ],
  "groups": [
   {
    "name": "Creatures",
-   "count": 24,
+   "count": 25,
    "cards": [
     {
      "name": "Alania's Pathmaker",
+     "print": "d3871fe6-e26e-4ab4-bd81-7e3c7b8135c1",
      "img": "https://cards.scryfall.io/normal/front/d/3/d3871fe6-e26e-4ab4-bd81-7e3c7b8135c1.jpg"
     },
     {
      "name": "Alania, Divergent Storm",
+     "print": "436d6a84-4cea-4ca7-94aa-9d08280652af",
      "img": "https://cards.scryfall.io/normal/front/4/3/436d6a84-4cea-4ca7-94aa-9d08280652af.jpg"
     },
     {
      "name": "Balmor, Battlemage Captain",
+     "print": "0b45ab13-9bb6-48af-8b37-d97b25801ac8",
      "img": "https://cards.scryfall.io/normal/front/0/b/0b45ab13-9bb6-48af-8b37-d97b25801ac8.jpg"
     },
     {
      "name": "Coruscation Mage",
+     "print": "dc2c1de0-6233-469a-be72-a050b97d2c8f",
      "img": "https://cards.scryfall.io/normal/front/d/c/dc2c1de0-6233-469a-be72-a050b97d2c8f.jpg"
     },
     {
      "name": "Daring Waverider",
+     "print": "19422406-0c1a-497e-bed1-708bc556491a",
      "img": "https://cards.scryfall.io/normal/front/1/9/19422406-0c1a-497e-bed1-708bc556491a.jpg"
     },
     {
      "name": "Eon Frolicker",
+     "print": "acaec4bf-69c8-43c1-960f-cb5b5bff660a",
      "img": "https://cards.scryfall.io/normal/front/a/c/acaec4bf-69c8-43c1-960f-cb5b5bff660a.jpg"
     },
     {
      "name": "Frolicking Familiar",
+     "print": "64c432d5-4f5b-44ac-9d61-891e78460d58",
      "img": "https://cards.scryfall.io/normal/front/6/4/64c432d5-4f5b-44ac-9d61-891e78460d58.jpg"
     },
     {
      "name": "Harnesser of Storms",
+     "print": "b56beeb6-88ca-475e-8654-1d4e8b4aa3c0",
      "img": "https://cards.scryfall.io/normal/front/b/5/b56beeb6-88ca-475e-8654-1d4e8b4aa3c0.jpg"
     },
     {
      "name": "Kindlespark Duo",
+     "print": "a839fba3-1b66-4dd1-bf43-9b015b44fc81",
      "img": "https://cards.scryfall.io/normal/front/a/8/a839fba3-1b66-4dd1-bf43-9b015b44fc81.jpg"
     },
     {
      "name": "Kitsa, Otterball Elite",
+     "print": "c8ff751a-ec64-41d5-b22c-2a483ad9a9b2",
      "img": "https://cards.scryfall.io/normal/front/c/8/c8ff751a-ec64-41d5-b22c-2a483ad9a9b2.jpg"
     },
     {
      "name": "Lightshell Duo",
+     "print": "2f00c834-b4a9-45b8-bb3f-22c2a42314a0",
      "img": "https://cards.scryfall.io/normal/front/2/f/2f00c834-b4a9-45b8-bb3f-22c2a42314a0.jpg"
     },
     {
      "name": "Lutri, the Spellchaser",
+     "print": "fb1189c9-7842-466e-8238-1e02677d8494",
      "img": "https://cards.scryfall.io/normal/front/f/b/fb1189c9-7842-466e-8238-1e02677d8494.jpg"
     },
     {
      "name": "Muddle, the Ever-Changing",
+     "art": {
+      "kind": "pasted",
+      "artist": "Lius Lasahido",
+      "from": "Floodhound",
+      "set": "MH2",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/5/a5b1ac05-bd87-4605-8443-0469276e1e3a.jpg",
+      "link": "https://scryfall.com/card/a5b1ac05-bd87-4605-8443-0469276e1e3a",
+      "file": "/cards/otters/muddle-the-ever-changing.webp"
+     },
+     "print": "916d3e31-3243-47b3-b7d2-ce9a6dd47aba",
      "img": "https://cards.scryfall.io/normal/front/9/1/916d3e31-3243-47b3-b7d2-ce9a6dd47aba.jpg"
     },
     {
      "name": "Otter-Penguin",
+     "print": "480b6279-bb34-4b3f-a639-868b52af92b9",
      "img": "https://cards.scryfall.io/normal/front/4/8/480b6279-bb34-4b3f-a639-868b52af92b9.jpg"
     },
     {
      "name": "Rapid Augmenter",
+     "print": "c4643565-a462-45ce-b5ed-f19b796a64c5",
      "img": "https://cards.scryfall.io/normal/front/c/4/c4643565-a462-45ce-b5ed-f19b796a64c5.jpg"
     },
     {
      "name": "Stormcatch Mentor",
+     "print": "99754055-6d67-4fde-aff3-41f6af6ea764",
      "img": "https://cards.scryfall.io/normal/front/9/9/99754055-6d67-4fde-aff3-41f6af6ea764.jpg"
     },
     {
      "name": "Stormsplitter",
+     "print": "56f214d3-6b93-40db-a693-55e491c8a283",
      "img": "https://cards.scryfall.io/normal/front/5/6/56f214d3-6b93-40db-a693-55e491c8a283.jpg"
     },
     {
+     "name": "Talrand, Sky Summoner",
+     "art": {
+      "kind": "pasted",
+      "artist": "Alessandra Pisano",
+      "from": "Jackdaw Savior",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/2/121af600-6143-450a-9f87-12ce4833f1ec.jpg",
+      "link": "https://scryfall.com/card/121af600-6143-450a-9f87-12ce4833f1ec",
+      "file": "/cards/otters/talrand-sky-summoner.webp"
+     },
+     "print": "1be3ed47-072e-481a-b3d9-dc232ac4b24f",
+     "img": "https://cards.scryfall.io/normal/front/1/b/1be3ed47-072e-481a-b3d9-dc232ac4b24f.jpg"
+    },
+    {
      "name": "Tempest Angler",
+     "print": "850daae4-f0b7-4604-95e7-ad044ec165c3",
      "img": "https://cards.scryfall.io/normal/front/8/5/850daae4-f0b7-4604-95e7-ad044ec165c3.jpg"
     },
     {
      "name": "Thieving Otter",
+     "print": "52a258be-39e3-4689-b2d0-7c353ce7d574",
      "img": "https://cards.scryfall.io/normal/front/5/2/52a258be-39e3-4689-b2d0-7c353ce7d574.jpg"
     },
     {
@@ -97,18 +140,22 @@
       "link": "https://scryfall.com/card/c5a61619-f951-42ff-8246-c51ee5dc18c8",
       "file": "/cards/otters/third-path-iconoclast.webp"
      },
+     "print": "ad56d60b-985e-470f-935b-036084957d2b",
      "img": "https://cards.scryfall.io/normal/front/a/d/ad56d60b-985e-470f-935b-036084957d2b.jpg"
     },
     {
      "name": "Thundertrap Trainer",
+     "print": "9cf3af94-b7c8-415c-a5a1-d89967fd0bba",
      "img": "https://cards.scryfall.io/normal/front/9/c/9cf3af94-b7c8-415c-a5a1-d89967fd0bba.jpg"
     },
     {
      "name": "Tolabow, Loch Rascal",
+     "print": "f42c02c2-e3d8-4690-8a93-7c7a4c96bdd6",
      "img": "https://cards.scryfall.io/normal/front/f/4/f42c02c2-e3d8-4690-8a93-7c7a4c96bdd6.jpg"
     },
     {
      "name": "Valley Floodcaller",
+     "print": "90b12da0-f666-471d-95f5-15d8c9b31c92",
      "img": "https://cards.scryfall.io/normal/front/9/0/90b12da0-f666-471d-95f5-15d8c9b31c92.jpg"
     },
     {
@@ -122,17 +169,8 @@
       "link": "https://scryfall.com/card/fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4",
       "file": "/cards/otters/young-pyromancer.webp"
      },
+     "print": "8afb19df-b96a-4736-81ab-3561e2767d2d",
      "img": "https://cards.scryfall.io/normal/front/8/a/8afb19df-b96a-4736-81ab-3561e2767d2d.jpg"
-    }
-   ]
-  },
-  {
-   "name": "Planeswalkers",
-   "count": 1,
-   "cards": [
-    {
-     "name": "Ral, Crackling Wit",
-     "img": "https://cards.scryfall.io/normal/front/a/c/acfde780-899a-4c5b-a39b-f4a3ff129103.jpg"
     }
    ]
   },
@@ -142,6 +180,13 @@
    "cards": [
     {
      "name": "Abrade",
+     "art": {
+      "kind": "pasted",
+      "artist": "Bryon Wackwitz",
+      "from": "Shatter Strike, Sorcery: Contested Realm",
+      "file": "/cards/otters/abrade.webp"
+     },
+     "print": "c1466ae6-9dbc-4ead-844b-9b1ba7274baf",
      "img": "https://cards.scryfall.io/normal/front/c/1/c1466ae6-9dbc-4ead-844b-9b1ba7274baf.jpg"
     },
     {
@@ -155,6 +200,7 @@
       "link": "https://scryfall.com/card/da55c6a1-1f26-4254-ac62-fdbe94278de5",
       "file": "/cards/otters/an-offer-you-can-t-refuse.webp"
      },
+     "print": "b9ee82ee-4899-496e-80a6-e3403f6b364f",
      "img": "https://cards.scryfall.io/normal/front/b/9/b9ee82ee-4899-496e-80a6-e3403f6b364f.jpg"
     },
     {
@@ -168,6 +214,7 @@
       "link": "https://scryfall.com/card/5677cd48-de9f-4827-94d7-8a2301945742",
       "file": "/cards/otters/brainstorm.webp"
      },
+     "print": "ec7d6864-7b6b-4f74-8474-9b9ec96b1d33",
      "img": "https://cards.scryfall.io/normal/front/e/c/ec7d6864-7b6b-4f74-8474-9b9ec96b1d33.jpg"
     },
     {
@@ -181,10 +228,12 @@
       "link": "https://scryfall.com/card/4af611e3-45d6-4aee-bf48-56598b14a242",
       "file": "/cards/otters/consider.webp"
      },
+     "print": "a8b4ab5e-aa83-448e-94b3-a4a643968804",
      "img": "https://cards.scryfall.io/normal/front/a/8/a8b4ab5e-aa83-448e-94b3-a4a643968804.jpg"
     },
     {
      "name": "Dire Downdraft",
+     "print": "f1931f22-974c-43ad-911e-684bf3f9995d",
      "img": "https://cards.scryfall.io/normal/front/f/1/f1931f22-974c-43ad-911e-684bf3f9995d.jpg"
     },
     {
@@ -198,10 +247,21 @@
       "link": "https://scryfall.com/card/0002ab72-834b-4c81-82b1-0d2760ea96b0",
       "file": "/cards/otters/expedite.webp"
      },
+     "print": "b86c0628-0b61-44f2-91cc-1c3c309631ce",
      "img": "https://cards.scryfall.io/normal/front/b/8/b86c0628-0b61-44f2-91cc-1c3c309631ce.jpg"
     },
     {
      "name": "Flashback",
+     "art": {
+      "kind": "pasted",
+      "artist": "Chris Ostrowski",
+      "from": "Escape to the Wilds",
+      "set": "ELD",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/e/3e26c10b-179f-4a6e-bc8d-3ec1d6783fb9.jpg",
+      "link": "https://scryfall.com/card/3e26c10b-179f-4a6e-bc8d-3ec1d6783fb9",
+      "file": "/cards/otters/flashback.webp"
+     },
+     "print": "1b832fda-d7c4-4566-884c-2a8b6da15488",
      "img": "https://cards.scryfall.io/normal/front/1/b/1b832fda-d7c4-4566-884c-2a8b6da15488.jpg"
     },
     {
@@ -215,14 +275,35 @@
       "link": "https://scryfall.com/card/169afcaf-7ebf-4590-9e51-2a1a5eb3ac76",
       "file": "/cards/otters/frantic-search.webp"
      },
+     "print": "a34c89af-ad2c-4d2e-87d9-76df6ca5d73f",
      "img": "https://cards.scryfall.io/normal/front/a/3/a34c89af-ad2c-4d2e-87d9-76df6ca5d73f.jpg"
     },
     {
      "name": "Into the Flood Maw",
+     "art": {
+      "kind": "pasted",
+      "artist": "Victor Adame Minguez",
+      "from": "Swamp",
+      "set": "ELD",
+      "crop": "https://cards.scryfall.io/art_crop/front/4/1/41aa58c2-eaf2-4b17-b014-afbba7199d4a.jpg",
+      "link": "https://scryfall.com/card/41aa58c2-eaf2-4b17-b014-afbba7199d4a",
+      "file": "/cards/otters/into-the-flood-maw.webp"
+     },
+     "print": "50b9575a-53d9-4df7-b86c-cda021107d3f",
      "img": "https://cards.scryfall.io/normal/front/5/0/50b9575a-53d9-4df7-b86c-cda021107d3f.jpg"
     },
     {
      "name": "Lightning Bolt",
+     "art": {
+      "kind": "pasted",
+      "artist": "Carlos Palma Cruchaga",
+      "from": "Ambling Stormshell",
+      "set": "TDM",
+      "crop": "https://cards.scryfall.io/art_crop/front/c/7/c74d4a57-0f66-4965-9ed7-f88a08aa1d15.jpg",
+      "link": "https://scryfall.com/card/c74d4a57-0f66-4965-9ed7-f88a08aa1d15",
+      "file": "/cards/otters/lightning-bolt.webp"
+     },
+     "print": "0852f9f3-d7ef-4d31-93e3-93bc7c5a4ec9",
      "img": "https://cards.scryfall.io/normal/front/0/8/0852f9f3-d7ef-4d31-93e3-93bc7c5a4ec9.jpg"
     },
     {
@@ -236,14 +317,17 @@
       "link": "https://scryfall.com/card/b005b866-b83c-4413-9db7-465f614a4029",
       "file": "/cards/otters/opt.webp"
      },
+     "print": "cfbaff99-ac81-4386-9a7c-ab6d7b72eb3a",
      "img": "https://cards.scryfall.io/normal/front/0/1/015e9da6-c704-4b00-b717-8c07ba2b2ff7.jpg"
     },
     {
      "name": "Pongify",
+     "print": "cb504714-b034-4938-93ad-7cb2ae320829",
      "img": "https://cards.scryfall.io/normal/front/c/b/cb504714-b034-4938-93ad-7cb2ae320829.jpg"
     },
     {
      "name": "Rapid Hybridization",
+     "print": "213bdaac-8044-4af3-b568-2859e3087082",
      "img": "https://cards.scryfall.io/normal/front/2/1/213bdaac-8044-4af3-b568-2859e3087082.jpg"
     },
     {
@@ -257,31 +341,42 @@
       "link": "https://scryfall.com/card/edb8dc2a-ddce-48fa-b57e-0e57c87c6671",
       "file": "/cards/otters/reality-shift.webp"
      },
+     "print": "459f0dd1-3a52-4642-8c3e-11de9467507a",
      "img": "https://cards.scryfall.io/normal/front/4/5/459f0dd1-3a52-4642-8c3e-11de9467507a.jpg"
     },
     {
      "name": "Sazacap's Brew",
+     "art": {
+      "kind": "pasted",
+      "artist": "Uriah Voth",
+      "from": "Aquatic Alchemist // Bubble Up",
+      "set": "WOE",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/6/e6f03f21-aeb9-428b-9167-b2604919bdd8.jpg",
+      "link": "https://scryfall.com/card/e6f03f21-aeb9-428b-9167-b2604919bdd8",
+      "file": "/cards/otters/sazacap-s-brew.webp"
+     },
+     "print": "6d963080-b3ec-467d-82f7-39db6ecd6bbc",
      "img": "https://cards.scryfall.io/normal/front/6/d/6d963080-b3ec-467d-82f7-39db6ecd6bbc.jpg"
     },
     {
      "name": "Shore Up",
+     "print": "4dc3b49e-3674-494c-bdea-4374cefd10f4",
      "img": "https://cards.scryfall.io/normal/front/4/d/4dc3b49e-3674-494c-bdea-4374cefd10f4.jpg"
     },
     {
      "name": "Snap",
      "art": {
       "kind": "pasted",
-      "artist": "Jeff Easley",
-      "from": "Aquitect's Will",
-      "set": "LRW",
-      "crop": "https://cards.scryfall.io/art_crop/front/f/d/fd13d2c1-3db7-4fdc-9321-57c9d6e8c3ae.jpg",
-      "link": "https://scryfall.com/card/fd13d2c1-3db7-4fdc-9321-57c9d6e8c3ae",
+      "artist": "Vasiliy Ermolaev",
+      "from": "River Rapids, Sorcery: Contested Realm",
       "file": "/cards/otters/snap.webp"
      },
+     "print": "f21a70d2-53ec-4fee-b7bc-b459309fe657",
      "img": "https://cards.scryfall.io/normal/front/f/2/f21a70d2-53ec-4fee-b7bc-b459309fe657.jpg"
     },
     {
      "name": "Spellgyre",
+     "print": "f6f6620a-1d40-429d-9a0c-aaeb62adaa71",
      "img": "https://cards.scryfall.io/normal/front/f/6/f6f6620a-1d40-429d-9a0c-aaeb62adaa71.jpg"
     }
    ]
@@ -301,6 +396,7 @@
       "link": "https://scryfall.com/card/e6d45abe-4962-47d9-a54e-7e623ea8647c",
       "file": "/cards/otters/crash-through.webp"
      },
+     "print": "9eb16918-6363-4849-8d74-e26822a0ddf7",
      "img": "https://cards.scryfall.io/normal/front/9/e/9eb16918-6363-4849-8d74-e26822a0ddf7.jpg"
     },
     {
@@ -314,6 +410,7 @@
       "link": "https://scryfall.com/card/797f80be-019d-4e44-a48d-43c6e52d2ab5",
       "file": "/cards/otters/expressive-iteration.webp"
      },
+     "print": "db54cb6f-25e0-4d5f-876e-a6aa66042d63",
      "img": "https://cards.scryfall.io/normal/front/d/b/db54cb6f-25e0-4d5f-876e-a6aa66042d63.jpg"
     },
     {
@@ -327,31 +424,45 @@
       "link": "https://scryfall.com/card/cd9c0bd7-f8a9-4d13-9a06-acc8bfb3d68b",
       "file": "/cards/otters/faithless-looting.webp"
      },
+     "print": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c",
      "img": "https://cards.scryfall.io/normal/front/f/c/fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c.jpg"
     },
     {
      "name": "Otterball Antics",
+     "print": "3ff83ff7-e428-4ccc-8341-f223dab76bd1",
      "img": "https://cards.scryfall.io/normal/front/3/f/3ff83ff7-e428-4ccc-8341-f223dab76bd1.jpg"
     },
     {
      "name": "Pearl of Wisdom",
+     "print": "13cb9575-1138-4f99-8e90-0eaf00bdf4a1",
      "img": "https://cards.scryfall.io/normal/front/1/3/13cb9575-1138-4f99-8e90-0eaf00bdf4a1.jpg"
     },
     {
      "name": "Playful Shove",
+     "art": {
+      "kind": "pasted",
+      "artist": "Tomasz Jedruszek",
+      "from": "Aether Gust",
+      "set": "M20",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/8/783da808-6698-4e55-9fac-430a6effe2b1.jpg",
+      "link": "https://scryfall.com/card/783da808-6698-4e55-9fac-430a6effe2b1",
+      "file": "/cards/otters/playful-shove.webp"
+     },
+     "print": "07956edf-34c1-4218-9784-ddbca13e380c",
      "img": "https://cards.scryfall.io/normal/front/0/7/07956edf-34c1-4218-9784-ddbca13e380c.jpg"
     },
     {
      "name": "Preordain",
      "art": {
       "kind": "pasted",
-      "artist": "Iris Compiet",
-      "from": "March of Swirling Mist",
-      "set": "NEO",
-      "crop": "https://cards.scryfall.io/art_crop/front/1/0/100171d8-7436-44c8-b4cb-0101ffa05c25.jpg",
-      "link": "https://scryfall.com/card/100171d8-7436-44c8-b4cb-0101ffa05c25",
+      "artist": "Vincent Proce",
+      "from": "Explorer's Scope",
+      "set": "ZEN",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/a/ea3a9cdb-4842-44b3-8143-0fda31692600.jpg",
+      "link": "https://scryfall.com/card/ea3a9cdb-4842-44b3-8143-0fda31692600",
       "file": "/cards/otters/preordain.webp"
      },
+     "print": "122f2cc2-5f4d-497c-96b5-ed5698f28b51",
      "img": "https://cards.scryfall.io/normal/front/1/2/122f2cc2-5f4d-497c-96b5-ed5698f28b51.jpg"
     },
     {
@@ -365,6 +476,7 @@
       "link": "https://scryfall.com/card/61da9522-3844-4753-8122-d11ae2780a4c",
       "file": "/cards/otters/serum-visions.webp"
      },
+     "print": "5b75eb6b-d76c-4b92-b042-13493f9ef164",
      "img": "https://cards.scryfall.io/normal/front/5/b/5b75eb6b-d76c-4b92-b042-13493f9ef164.jpg"
     },
     {
@@ -378,6 +490,7 @@
       "link": "https://scryfall.com/card/d5bf8cf0-419a-4dc9-9342-aad55c1af05a",
       "file": "/cards/otters/sleight-of-hand.webp"
      },
+     "print": "80dea5c0-ada3-488a-9f2b-f895b92c762f",
      "img": "https://cards.scryfall.io/normal/front/8/0/80dea5c0-ada3-488a-9f2b-f895b92c762f.jpg"
     },
     {
@@ -391,6 +504,7 @@
       "link": "https://scryfall.com/card/b5883762-ca0a-4932-8d2a-41a45796a5f8",
       "file": "/cards/otters/vandalblast.webp"
      },
+     "print": "e781b55f-6388-4ab8-be74-7c56eaba1c4d",
      "img": "https://cards.scryfall.io/normal/front/e/7/e781b55f-6388-4ab8-be74-7c56eaba1c4d.jpg"
     }
    ]
@@ -401,10 +515,21 @@
    "cards": [
     {
      "name": "Arcane Signet",
+     "art": {
+      "kind": "pasted",
+      "artist": "Julie Dillon",
+      "from": "Chromatic Lantern",
+      "set": "DRC",
+      "crop": "https://cards.scryfall.io/art_crop/front/9/0/9099b12d-8c5b-4e76-b7c4-260599e5a3b3.jpg",
+      "link": "https://scryfall.com/card/9099b12d-8c5b-4e76-b7c4-260599e5a3b3",
+      "file": "/cards/otters/arcane-signet.webp"
+     },
+     "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
      "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
     },
     {
      "name": "Izzet Signet",
+     "print": "a39b4b15-cd3e-4d30-8de2-8e584524d018",
      "img": "https://cards.scryfall.io/normal/front/a/3/a39b4b15-cd3e-4d30-8de2-8e584524d018.jpg"
     },
     {
@@ -415,18 +540,31 @@
       "link": "https://drive.google.com/file/d/1urkCDcR5Qy1-LSNKknFbOFf_jdaJSliH/view",
       "file": "/cards/otters/resonating-lute.webp"
      },
+     "print": "6ef168d6-28f2-4c24-9bfa-82c35663b729",
      "img": "https://cards.scryfall.io/normal/front/6/e/6ef168d6-28f2-4c24-9bfa-82c35663b729.jpg"
     },
     {
      "name": "Sol Ring",
+     "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
      "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
     },
     {
      "name": "Swiftfoot Boots",
+     "art": {
+      "kind": "pasted",
+      "artist": "Kim Sokol",
+      "from": "Winged Boots",
+      "set": "AFC",
+      "crop": "https://cards.scryfall.io/art_crop/front/d/1/d1aa5f8a-e965-45db-8957-f5c3fe3f2ebb.jpg",
+      "link": "https://scryfall.com/card/d1aa5f8a-e965-45db-8957-f5c3fe3f2ebb",
+      "file": "/cards/otters/swiftfoot-boots.webp"
+     },
+     "print": "70161846-6582-49f0-a466-083f1283e85d",
      "img": "https://cards.scryfall.io/normal/front/7/0/70161846-6582-49f0-a466-083f1283e85d.jpg"
     },
     {
      "name": "Talisman of Creativity",
+     "print": "d4ba86c8-8052-4c9e-a0d0-ac6ad0b2679c",
      "img": "https://cards.scryfall.io/normal/front/d/4/d4ba86c8-8052-4c9e-a0d0-ac6ad0b2679c.jpg"
     },
     {
@@ -440,6 +578,7 @@
       "link": "https://scryfall.com/card/419fea28-3813-4e65-8b90-6d335fdf0a0b",
       "file": "/cards/otters/thought-vessel.webp"
      },
+     "print": "b7a24bfc-bae0-4b21-9054-68723a1adeae",
      "img": "https://cards.scryfall.io/normal/front/b/7/b7a24bfc-bae0-4b21-9054-68723a1adeae.jpg"
     }
    ]
@@ -450,18 +589,22 @@
    "cards": [
     {
      "name": "Artist's Talent",
+     "print": "8b9e51d9-189b-4dd6-87cb-628ea6373e81",
      "img": "https://cards.scryfall.io/normal/front/8/b/8b9e51d9-189b-4dd6-87cb-628ea6373e81.jpg"
     },
     {
      "name": "Sorcerer Class",
+     "print": "f754b385-a28d-48de-a91f-2b4f33cc47f7",
      "img": "https://cards.scryfall.io/normal/front/f/7/f754b385-a28d-48de-a91f-2b4f33cc47f7.jpg"
     },
     {
      "name": "Stormchaser's Talent",
+     "print": "a36e682d-b43d-4e08-bf5b-70d7e924dbe5",
      "img": "https://cards.scryfall.io/normal/front/a/3/a36e682d-b43d-4e08-bf5b-70d7e924dbe5.jpg"
     },
     {
      "name": "Sugar Coat",
+     "print": "fcacbe71-efb0-49e1-b2d0-3ee65ec6cf8b",
      "img": "https://cards.scryfall.io/normal/front/f/c/fcacbe71-efb0-49e1-b2d0-3ee65ec6cf8b.jpg"
     }
    ]
@@ -472,18 +615,22 @@
    "cards": [
     {
      "name": "Cascade Bluffs",
+     "print": "7acefadf-c856-455d-8647-7fa24c24b79b",
      "img": "https://cards.scryfall.io/normal/front/7/a/7acefadf-c856-455d-8647-7fa24c24b79b.jpg"
     },
     {
      "name": "Command Tower",
+     "print": "63a39996-48b7-42bb-9759-a42382ee0468",
      "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
     },
     {
      "name": "Exotic Orchard",
+     "print": "e6d8d98d-29b2-4ca2-bbda-4db2e8f6ae0b",
      "img": "https://cards.scryfall.io/normal/front/e/6/e6d8d98d-29b2-4ca2-bbda-4db2e8f6ae0b.jpg"
     },
     {
      "name": "Ferrous Lake",
+     "print": "eb7409f7-8fbd-49f4-8226-9013fef17ab3",
      "img": "https://cards.scryfall.io/normal/front/e/b/eb7409f7-8fbd-49f4-8226-9013fef17ab3.jpg"
     },
     {
@@ -497,12 +644,19 @@
       "link": "https://scryfall.com/card/52969d36-f392-4920-b998-589c8356b898",
       "file": "/cards/otters/frostboil-snarl.webp"
      },
+     "print": "3dbddf20-1b92-482e-bbd9-1597531913a8",
      "img": "https://cards.scryfall.io/normal/front/3/d/3dbddf20-1b92-482e-bbd9-1597531913a8.jpg"
     },
     {
      "name": "Island",
      "q": 11,
-     "img": "https://cards.scryfall.io/normal/front/1/0/10125dab-fe82-4796-b5db-3bd6ad389e1d.jpg"
+     "img": "https://cards.scryfall.io/normal/front/1/0/10125dab-fe82-4796-b5db-3bd6ad389e1d.jpg",
+     "lands": [
+      {
+       "print": "2a9db98e-9f1d-4139-95c5-49f9d17a2107",
+       "q": 11
+      }
+     ]
     },
     {
      "name": "Izzet Boilerworks",
@@ -515,43 +669,58 @@
       "link": "https://scryfall.com/card/89e43510-c444-4b2e-b2a0-528dcc09c899",
       "file": "/cards/otters/izzet-boilerworks.webp"
      },
+     "print": "af8535f9-463e-4963-94db-db0e22605275",
      "img": "https://cards.scryfall.io/normal/front/a/f/af8535f9-463e-4963-94db-db0e22605275.jpg"
     },
     {
      "name": "Lilypad Village",
+     "print": "7e95a7cc-ed77-4ca4-80db-61c0fc68bf50",
      "img": "https://cards.scryfall.io/normal/front/7/e/7e95a7cc-ed77-4ca4-80db-61c0fc68bf50.jpg"
     },
     {
      "name": "Mountain",
      "q": 8,
-     "img": "https://cards.scryfall.io/normal/front/6/2/62aaa129-69ff-4e22-861e-b2efd1cd5a10.jpg"
+     "img": "https://cards.scryfall.io/normal/front/6/2/62aaa129-69ff-4e22-861e-b2efd1cd5a10.jpg",
+     "lands": [
+      {
+       "print": "8a38bea4-2d1b-442b-aad5-ab1a0ae67aac",
+       "q": 8
+      }
+     ]
     },
     {
      "name": "Mystic Sanctuary",
+     "print": "4cd86997-d7b9-4b5b-9488-11f5c679e4d3",
      "img": "https://cards.scryfall.io/normal/front/1/7/170e792c-80d5-4775-ad95-37614574ab84.jpg"
     },
     {
      "name": "Reliquary Tower",
+     "print": "c4bb10b5-13ee-43b9-8d5f-4ef812373d20",
      "img": "https://cards.scryfall.io/normal/front/c/4/c4bb10b5-13ee-43b9-8d5f-4ef812373d20.jpg"
     },
     {
      "name": "Rockface Village",
+     "print": "62799d24-39a6-4e66-8ac3-7cafa99e6e6d",
      "img": "https://cards.scryfall.io/normal/front/6/2/62799d24-39a6-4e66-8ac3-7cafa99e6e6d.jpg"
     },
     {
      "name": "Shivan Reef",
+     "print": "59d5e76c-4961-4dbf-be38-a18a2c16d33f",
      "img": "https://cards.scryfall.io/normal/front/5/9/59d5e76c-4961-4dbf-be38-a18a2c16d33f.jpg"
     },
     {
      "name": "Steam Vents",
+     "print": "b66daa94-d367-4812-9f18-f35378c1febb",
      "img": "https://cards.scryfall.io/normal/front/b/6/b66daa94-d367-4812-9f18-f35378c1febb.jpg"
     },
     {
      "name": "Stormcarved Coast",
+     "print": "bd3ae4fa-4c97-410a-8c0a-bd203342595d",
      "img": "https://cards.scryfall.io/normal/front/b/d/bd3ae4fa-4c97-410a-8c0a-bd203342595d.jpg"
     },
     {
      "name": "Sulfur Falls",
+     "print": "1db63651-5241-4eee-982e-5fa19db87179",
      "img": "https://cards.scryfall.io/normal/front/1/d/1db63651-5241-4eee-982e-5fa19db87179.jpg"
     },
     {
@@ -565,6 +734,7 @@
       "link": "https://scryfall.com/card/0a8b9d37-e89c-44ad-bd1b-51cb06ec3e0b",
       "file": "/cards/otters/temple-of-epiphany.webp"
      },
+     "print": "5baa269f-dbd1-4920-a53d-d29f6b214d1e",
      "img": "https://cards.scryfall.io/normal/front/5/b/5baa269f-dbd1-4920-a53d-d29f6b214d1e.jpg"
     },
     {
@@ -578,6 +748,7 @@
       "link": "https://scryfall.com/card/658cfcb7-81b7-48c6-9dd2-1663d06108cf",
       "file": "/cards/otters/training-center.webp"
      },
+     "print": "78a39d22-5e3b-4ba0-b728-dbf16b61fc8f",
      "img": "https://cards.scryfall.io/normal/front/7/8/78a39d22-5e3b-4ba0-b728-dbf16b61fc8f.jpg"
     }
    ]
@@ -586,7 +757,22 @@
  "total": 100,
  "sideboard": [
   {
+   "name": "Ral, Crackling Wit",
+   "print": "acfde780-899a-4c5b-a39b-f4a3ff129103",
+   "img": "https://cards.scryfall.io/normal/front/a/c/acfde780-899a-4c5b-a39b-f4a3ff129103.jpg"
+  },
+  {
    "name": "Rhystic Study",
+   "art": {
+    "kind": "pasted",
+    "artist": "Victor Harmatiuk",
+    "from": "Arcane Encyclopedia",
+    "set": "CLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/0/0/00ff4cb8-a0e0-4527-a77d-03394065ffe0.jpg",
+    "link": "https://scryfall.com/card/00ff4cb8-a0e0-4527-a77d-03394065ffe0",
+    "file": "/cards/otters/rhystic-study.webp"
+   },
+   "print": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b",
    "img": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg"
   },
   {
@@ -600,6 +786,7 @@
     "link": "https://scryfall.com/card/fa10ffac-7cc2-41ef-b8a0-9431923c0542",
     "file": "/cards/otters/archmage-emeritus.webp"
    },
+   "print": "dd547601-d650-4a02-a3a4-890bcef03a7c",
    "img": "https://cards.scryfall.io/normal/front/d/d/dd547601-d650-4a02-a3a4-890bcef03a7c.jpg"
   },
   {
@@ -613,40 +800,40 @@
     "link": "https://scryfall.com/card/2f373dd6-2412-453c-85ba-10230dfe473a",
     "file": "/cards/otters/goblin-electromancer.webp"
    },
+   "print": "71808155-db49-4027-a2fc-76f53475ac05",
    "img": "https://cards.scryfall.io/normal/front/7/1/71808155-db49-4027-a2fc-76f53475ac05.jpg"
-  },
-  {
-   "name": "Talrand, Sky Summoner",
-   "art": {
-    "kind": "pasted",
-    "artist": "Alessandra Pisano",
-    "from": "Jackdaw Savior",
-    "set": "BLB",
-    "crop": "https://cards.scryfall.io/art_crop/front/1/2/121af600-6143-450a-9f87-12ce4833f1ec.jpg",
-    "link": "https://scryfall.com/card/121af600-6143-450a-9f87-12ce4833f1ec",
-    "file": "/cards/otters/talrand-sky-summoner.webp"
-   },
-   "img": "https://cards.scryfall.io/normal/front/1/b/1be3ed47-072e-481a-b3d9-dc232ac4b24f.jpg"
   },
   {
    "name": "Cyclonic Rift",
    "art": {
     "kind": "pasted",
-    "artist": "Samuele Bandini",
-    "from": "Calamitous Tide",
-    "set": "BLB",
-    "crop": "https://cards.scryfall.io/art_crop/front/1/7/178bc8b2-ffa0-4549-aead-aacb3db3cf19.jpg",
-    "link": "https://scryfall.com/card/178bc8b2-ffa0-4549-aead-aacb3db3cf19",
+    "artist": "Minttu Hynninen",
+    "from": "Fracturing Gust",
+    "set": "SLD",
+    "crop": "https://cards.scryfall.io/art_crop/front/e/f/ef7f3579-452d-4531-a00a-ee74c67a79e3.jpg",
+    "link": "https://scryfall.com/card/ef7f3579-452d-4531-a00a-ee74c67a79e3",
     "file": "/cards/otters/cyclonic-rift.webp"
    },
+   "print": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
    "img": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg"
   },
   {
    "name": "Blasphemous Act",
+   "print": "fb01696a-855c-45af-804c-d41acb6496e1",
    "img": "https://cards.scryfall.io/normal/front/f/b/fb01696a-855c-45af-804c-d41acb6496e1.jpg"
   },
   {
    "name": "Jeska's Will",
+   "art": {
+    "kind": "pasted",
+    "artist": "Edgar Sánchez Hidalgo",
+    "from": "Campfire",
+    "set": "CLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/a/ba581225-0966-4ff0-be04-1ad11f37937f.jpg",
+    "link": "https://scryfall.com/card/ba581225-0966-4ff0-be04-1ad11f37937f",
+    "file": "/cards/otters/jeska-s-will.webp"
+   },
+   "print": "99e0c371-1024-4432-9fd9-3bc29c8d38e4",
    "img": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg"
   },
   {
@@ -660,19 +847,21 @@
     "link": "https://scryfall.com/card/6afc67d1-1018-4a15-ab5f-377fd11dcd3d",
     "file": "/cards/otters/mizzix-s-mastery.webp"
    },
+   "print": "4fa2d7f2-05b3-468f-9f2c-a61b46bad88e",
    "img": "https://cards.scryfall.io/normal/front/4/f/4fa2d7f2-05b3-468f-9f2c-a61b46bad88e.jpg"
   },
   {
    "name": "Thousand-Year Storm",
    "art": {
     "kind": "pasted",
-    "artist": "Mark Tedin",
-    "from": "Aether Storm",
-    "set": "HML",
-    "crop": "https://cards.scryfall.io/art_crop/front/c/e/ce479e91-7b21-4312-a3c0-950d9f6dc029.jpg",
-    "link": "https://scryfall.com/card/ce479e91-7b21-4312-a3c0-950d9f6dc029",
+    "artist": "Ryan Pancoast",
+    "from": "Plains",
+    "set": "M11",
+    "crop": "https://cards.scryfall.io/art_crop/front/4/6/46198629-2099-463d-ad5a-c919ae64cded.jpg",
+    "link": "https://scryfall.com/card/46198629-2099-463d-ad5a-c919ae64cded",
     "file": "/cards/otters/thousand-year-storm.webp"
    },
+   "print": "76c48a67-1410-40f1-9b93-0172d85e4688",
    "img": "https://cards.scryfall.io/normal/front/7/6/76c48a67-1410-40f1-9b93-0172d85e4688.jpg"
   }
  ],
@@ -701,11 +890,11 @@
    "copies": 2,
    "art": {
     "kind": "pasted",
-    "artist": "Martin Wittfooth",
-    "from": "Sunspine Lynx",
-    "set": "BLB",
-    "crop": "https://cards.scryfall.io/art_crop/front/8/9/8995ceaf-b7e0-423c-8f3e-25212d522502.jpg",
-    "link": "https://scryfall.com/card/8995ceaf-b7e0-423c-8f3e-25212d522502",
+    "artist": "Deruchenko Alexander",
+    "from": "Fire Urchin",
+    "set": "GRN",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/3/b3a843ff-6bd0-42d5-9348-44b774d438b1.jpg",
+    "link": "https://scryfall.com/card/b3a843ff-6bd0-42d5-9348-44b774d438b1",
     "file": "/cards/otters/elemental-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/4/a/4ace3018-7d6e-4b77-9487-f280fd723d12.jpg"

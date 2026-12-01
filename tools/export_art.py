@@ -8,16 +8,18 @@ usage: python3 tools/export_art.py /path/to/workspace                      (cred
 --pictures needs Pillow. It empties static/cards/ and writes static/cards/<deck>/<slug>.webp, 488 x 680, from the
 print path's renders in site-art/<deck>/<slug>.jpg, and gives each such credit a `file`: the picture's address on
 the site. "wizards" keeps back the cards whose art is not from a Magic card (the fan-made cards, the ArtStation
-pictures, a fan-made token): this repo is public, and those artists were not asked.
+pictures, art from other card games, a fan-made token): this repo is public, and those artists were not asked.
 
 Reads, in the operator's workspace repo under tools/commander-print/: site-art/index.json (which cards and tokens,
-234 after the art pass of 28 November 2026), art_swaps.json (where each pasted picture came from), custom.json (the
+416 after the art work of 30 November 2026), art_swaps.json (where each pasted picture came from), custom.json (the
 fan-made cards) and art_round*.json (the page of each ArtStation picture).
 Writes src/lib/data/art.json: deck -> card name -> {kind, artist, from, set, crop, link}. A token's name ends in
 " token". kind is "pasted" (another picture set into the real card frame) or "fan card" (a whole card somebody
 else made). crop is the picture on Scryfall's image server, for art that comes from another Magic card; art from
 anywhere else has no crop. link is where the picture came from; one has none. file, when there, is the card as
-printed, stored here; the lists show it in place of the official printing.
+printed, stored here; the lists show it in place of the official printing. A token's credit also has `token`, the
+Scryfall id of the token printing the picture was set into: a deck can print several tokens of one name (the cats
+print three Cats) and only that one has the other art.
 
 Run tools/export_lists.py afterwards: it puts each credit on its card as `art`.
 """
@@ -52,6 +54,7 @@ if sys.argv[1] != "--none":
                 s = swaps[deck][name]
                 assert (s["artist"], s["from"]) == (a["artist"], a["art_from"]), (deck, name)
                 e["from"] = s["from"]
+                if name.endswith(" token"): e["token"] = re.search(r"/([0-9a-f-]{36})\.png", s["scan"]).group(1)
                 if s.get("set"): e["set"] = s["set"]
                 m = re.match(r"https://cards\.scryfall\.io/art_crop/front/./.(?:/)?([0-9a-f-]{36})\.jpg", s["art"])
                 if m:

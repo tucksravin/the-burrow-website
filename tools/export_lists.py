@@ -9,11 +9,18 @@ they were cut (tools/commander-sim/page/work/decks/final_page.json); their token
 
 Card types come from decks/scry.json in tools/commander-sim/page/work/. Each picture is the printing that
 tools/pick_printings.py chose for the deck (src/lib/data/printings.json), as an address on Scryfall's image server;
-a card with no pick falls back to hover/urls.json beside scry.json. Nothing is fetched from the network.
+a card with no pick shows the printing it is printed from, or failing that hover/urls.json beside scry.json. Nothing
+is fetched from the network.
+
+Each card of the eight decks also carries `print`: the Scryfall id of the printing in the sleeve
+(tools/commander-print/site-art/index.json `printings`), which the page of every card as it prints shows. A basic
+land carries `lands` instead, one entry for each different picture with its count: [{print, q}], from the sleeve
+list's own choice (the third item of pools()) looked up in tools/commander-print/printings.json.
 
 A card or token in src/lib/data/art.json (tools/export_art.py) is printed with art no official printing has. It keeps
 its official picture as `img` and carries the credit of the other art as `art`; when the credit has a `file`, that is
-the card as printed and the list shows it instead. Run export_art.py first.
+the card as printed and the list shows it instead. Run export_art.py first. A token's credit goes only to the token
+printing it names (`token`).
 
 A token's picture is the printing the print path chose for it (`print` in tokens.json), from Scryfall.
 """
@@ -36,6 +43,8 @@ C = json.load(open(os.path.join(WORK, "decks", "scry.json"), encoding="utf-8"))
 URLS = json.load(open(os.path.join(WORK, "hover", "urls.json"), encoding="utf-8"))
 PAGE = json.load(open(os.path.join(WORK, "decks", "final_page.json"), encoding="utf-8"))["decks"]
 TOKENS = json.load(open(os.path.join(PRINT, "tokens.json"), encoding="utf-8"))
+PRINTED = json.load(open(os.path.join(PRINT, "site-art", "index.json"), encoding="utf-8"))["printings"]   # deck -> card -> id, as printed
+LANDS = json.load(open(os.path.join(PRINT, "printings.json"), encoding="utf-8"))   # the print path's picks; a basic is "Forest (BLB) 279"
 POOLS = fetch.pools()
 _picks = os.path.join(os.path.dirname(OUT), "printings.json")
 PICKS = json.load(open(_picks, encoding="utf-8")) if os.path.exists(_picks) else {}
@@ -46,10 +55,10 @@ front = lambda n: n.split(" // ")[0]
 SCRY = "https://cards.scryfall.io/normal/front/%s/%s/%s.jpg"
 
 
-def ours(c, key):
+def ours(c, key, printing=None):
     """The credit of the art a card is printed with, if it is not an official printing's."""
     a = ART.get(DECK, {}).get(key)
-    if a: c["art"] = a
+    if a and a.get("token", printing) == printing: c["art"] = {k: v for k, v in a.items() if k != "token"}
 
 
 def card(name, q=1):
@@ -57,8 +66,11 @@ def card(name, q=1):
     if q > 1: c["q"] = q
     ours(c, name)
     pick = PICKS.get(DECK, {}).get(name)
+    printed = PRINTED.get(DECK, {}).get(name)
     url = URLS.get(name) or URLS.get(front(name))
+    if printed: c["print"] = printed
     if pick: c["img"] = SCRY % (pick["id"][0], pick["id"][1], pick["id"])
+    elif printed: c["img"] = SCRY % (printed[0], printed[1], printed)
     elif url: c["img"] = url.split("?")[0]
     return c
 
@@ -78,24 +90,31 @@ def grouped(cards):
 def deck(key):
     commanders = PAGE[key]["commander"]
     if key in fetch.DECKS:
-        cards = {}
-        for q, n, _ in POOLS[key]["sleeve"]:
+        cards, lands = {}, {}
+        for q, n, p in POOLS[key]["sleeve"]:
             if n not in commanders: cards[n] = cards.get(n, 0) + q
+            if p: lands.setdefault(n, []).append({"print": LANDS[key]["%s (%s) %s" % (n, p[0].upper(), p[1])]["id"], "q": q})
         side = [n for _, n, _ in POOLS[key]["side"]]
         tokens = []
         for t in TOKENS[key]:
             if not t["copies"] or t["marker"]: continue
             tok = {"name": t["name"], "what": t["what"], "copies": t["copies"]}
-            ours(tok, t["name"] + " token")
+            ours(tok, t["name"] + " token", (t.get("print") or {}).get("id"))
             if t.get("print"): tok["img"] = SCRY % (t["print"]["id"][0], t["print"]["id"][1], t["print"]["id"])
             tokens.append(tok)
     else:
         cards = dict(PAGE[key]["thematic"]["cards"])
         side = [n for n, _ in PAGE[key]["sideboard"] if n not in cards]   # its record lists theme cards the hundred already holds
-        tokens = None
+        tokens, lands = None, {}
     total = len(commanders) + sum(cards.values())
     assert total == 100, (key, total)
-    return {"commanders": [card(n) for n in commanders], "groups": grouped(cards), "total": total,
+    groups = grouped(cards)
+    for g in groups:
+        for c in g["cards"]:
+            if c["name"] in lands:
+                assert sum(l["q"] for l in lands[c["name"]]) == c["q"], (key, c["name"])
+                c["lands"] = lands[c["name"]]
+    return {"commanders": [card(n) for n in commanders], "groups": groups, "total": total,
             "sideboard": [card(n) for n in side], "tokens": tokens}
 
 
@@ -105,6 +124,9 @@ for key in fetch.DECKS + CUT:
     d = deck(key)
     json.dump(d, open(os.path.join(OUT, key + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     cards = d["commanders"] + [c for g in d["groups"] for c in g["cards"]] + d["sideboard"]
+    if key in fetch.DECKS:   # every card must be showable as printed: its stored picture, or the printing in the sleeve
+        bare = [c["name"] for c in cards if not (c.get("art", {}).get("file") or c.get("print") or c.get("lands"))]
+        assert not bare, (key, "no picture as printed", bare)
     print(f"{key}: {d['total']} cards, {len(d['sideboard'])} in the sideboard, "
           f"{'no token count' if d['tokens'] is None else str(sum(t['copies'] for t in d['tokens'])) + ' tokens'}, "
           f"{sum(1 for c in cards if 'img' not in c)} without a picture, "

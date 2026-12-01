@@ -183,6 +183,9 @@
 			{/if}
 			{#if CARD_PICTURES}Point at a name, or tap it, to see the card, or switch the whole list to pictures.{/if}
 		</p>
+		{#if CARD_PICTURES && !deck.cut}
+			<p class="listlink everylink"><a class="btn dark" href="/decks/{deck.slug}/printed">Every card as it prints</a></p>
+		{/if}
 		<DeckList {deck} list={data.list} pictures={CARD_PICTURES} />
 		{#if CARD_PICTURES}
 			<p class="picnote">

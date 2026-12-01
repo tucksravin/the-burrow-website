@@ -18,6 +18,8 @@ Found, not fixed, in the league-report entry below: the site's squirrels list st
   - The built `/decks/squirrels/printed` reads "100 in the sleeves, 21 in the sideboard and 17 token cards", with 54 pictures not an official printing's (55 before, less Squirrel Girl).
   - In Chromium at 1280, the Thornvault Forager tile loads from Scryfall. Squirrel Girl is on neither `/decks/squirrels` nor its `printed/` page, and there are no console errors.
 
+Merged to `main` at his word (AskUserQuestion, about 10:31am PT: "Merge now"; `decisions/2026-12-01-1829-burrow-website-squirrels-merge.md` in `workspace`), as a fast-forward of `main` at `8f2f910`. Check and build passed again before the push.
+
 Backlog: none (no item for this; found in the league-report work).
 
 Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a (`get_session` returned neither).

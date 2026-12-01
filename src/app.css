@@ -53,7 +53,10 @@ p { margin: 0 0 14px 0; }
 .lead { font-size: clamp(20px, 2.2vw, 24px); line-height: 1.4; max-width: 24em; margin: 24px 0 28px 0; color: #eadfc4; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
 /* Newsreader's line box has more room above its letters than below, so a pill's padding is heavier on top: that centres the capitals. */
-.btn { display: inline-block; font-family: var(--text); font-size: 18px; font-weight: 600; text-decoration: none; cursor: pointer; padding: 16px 22px 8px 22px; border-radius: 999px; border: 1.5px solid var(--gilt); background: var(--gilt); color: var(--night); transition: transform 0.15s ease, background 0.15s ease; }
+/* A pill's words sit on the middle of Newsreader's capitals and x-height together, measured from the served font in the
+   browser (2026-12-01): centred on the capitals alone, the mostly lowercase words read high; at 16px over 8px they read
+   low. The top padding is 0.28em more than the bottom; the pill's height does not change. */
+.btn { display: inline-block; font-family: var(--text); font-size: 18px; font-weight: 600; text-decoration: none; cursor: pointer; padding: calc(12px + 0.14em) 22px calc(12px - 0.14em) 22px; border-radius: 999px; border: 1.5px solid var(--gilt); background: var(--gilt); color: var(--night); transition: transform 0.15s ease, background 0.15s ease; }
 .btn:hover { background: var(--gilt-pale); transform: translateY(-1px); }
 .btn.quiet { background: transparent; color: var(--gilt-pale); }
 .btn.quiet:hover { background: rgba(216, 192, 122, 0.12); }
@@ -717,7 +720,7 @@ form.studded { background-color: var(--paper); }
 .mark { display: inline-block; margin-left: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap; color: var(--ember); border: 1px solid currentColor; border-radius: 3px; padding: 0 5px; vertical-align: 2px; }
 .listbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 0 0 22px 0; }
 .listbar .viewrow, .listbar .everylink { margin: 0; }
-.everylink .btn { padding: 12px 20px 6px 20px; font-size: 16px; }
+.everylink .btn { padding: calc(9px + 0.14em) 20px calc(9px - 0.14em) 20px; font-size: 16px; }
 @media (max-width: 860px) { .tiles { --across: 3; gap: 18px 14px; } }
 @media (max-width: 560px) { .printjump { font-size: 15px; gap: 4px 14px; } .tiles { --across: 2; gap: 14px 10px; } .tname { font-size: 14px; } .mark { margin-left: 6px; font-size: 10px; } }
 

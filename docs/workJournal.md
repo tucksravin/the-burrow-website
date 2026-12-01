@@ -2,6 +2,14 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 12:55pm PT: the pill buttons' words, from the font
+
+The operator: "pill buttons still have text off center, now it's low. You have to look at the actual font to get these right not just center the element", then "looks good in the nav but not the hero". On the branch `pill-text`.
+
+- **Measured in Chromium with Newsreader loaded** (canvas text metrics on the served font, checked against the pixels). The hero buttons at 16px over 8px had their capitals 0.6px low, but the middle of their capitals and x-height together 1.8px low; the words are mostly lowercase, so they read low. The nav pill on a phone measures 0.2px and 0.9px.
+- **The belief corrected.** The entry of 30 November, 7:06pm PT, centred the capitals by eye from pixels; centred on the capitals alone (my first try here, 0.2em more padding on top than below, from the font's own figures: baseline 0.735em down a 1em box, capitals 0.67em), the words read 1.6px high. The midpoint of capitals and x-height is the line the eye takes.
+- `.btn` now has 0.28em more padding on top than below (`calc(12px + 0.14em)` over `calc(12px - 0.14em)`), and `.everylink .btn` the same at its size; heights unchanged. The midpoint now sits 0.3px off, the capitals 0.9px high. The nav pill was not touched.
+- Only Chromium is on the cloud machine, so Safari was not measured.
 ## 1 December 2026, 12:40pm PT: the new eight
 
 The operator's eight of 11:09am PT ("push bears and cats to later and replace them with lizards and turtles"; `EIGHT` and `LATER_SET` in `fetch.py`), and the bats, birds and rats back as later adds (11:35am PT). He chose to switch the site now, before the laptop renders the new eight (`decisions/2026-12-01-2013-burrow-website-new-eight.md` in `workspace`). On the branch `new-eight`.

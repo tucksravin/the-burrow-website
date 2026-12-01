@@ -2,6 +2,19 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 10:55am PT: the later adds' lid drawings
+
+The operator: "draw for the later adds". The five lids were drawn on the bench (`workspace` `main`, `the-bench/projects/commander-deck-carousel/doc-src/brushkeisai.py`, journal in `the-bench/docs/workJournal.md`): the brush over Keisai, each with its commander's prop where blind readers named it. On the branch `later-lids`.
+
+- The five SVGs are copied as the others are, from `art/brush-keisai/<deck>.svg`, into `src/lib/data/lids/`. No code changed for them: `lid()` in `decks.js` finds a drawing and the bare-wood lid is gone.
+- The footer's lid credit now names the later adds: the rabbits and turtles follow Keisai's animals, and the wolves take his wolf's head, the lizards his dragon and the diggers his walking bear. The footer is on every page, so this is the one change the eight's pages show.
+- `README.md` and the comments in `decks.js` say the lids exist.
+- Checked: `npm run check` and `npm run build` are clean. In Chromium at 390 and 1280 wide the front page shows five drawn lids and no blank one, a later add's page shows its lid, there is no sideways scroll, and there are no console errors.
+
+Backlog: none (the operator's own ask, not a backlog item).
+
+Usage: rate limit `allowed_warning` (seven-day window); $10.68 and 82,367 output tokens for this session to 10:45am PT, from `get_session`.
+
 ## 1 December 2026, 10:30am PT: the squirrels' list re-exported (Thornvault Forager in, Squirrel Girl out)
 
 Found, not fixed, in the league-report entry below: the site's squirrels list still had The Unbeatable Squirrel Girl in its hundred and Thornvault Forager in the sideboard. The print path has had them the other way round since `c4bbe8c` in `workspace` (`squirrels-art2`, adopted in `adopted.json`; Squirrel Girl in `cut.json`, Thornvault Forager in `added.json`). On the branch `squirrels-thornvault`, from `main` at `8f2f910`.

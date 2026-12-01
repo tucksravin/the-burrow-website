@@ -9,8 +9,10 @@
 	import { openGallery } from '#lib/gallery.svelte.js';
 	import { curly } from '#lib/data/decks.js';
 
-	// `beside`: anything the page puts on the row with the Names / Pictures switch (the deck page's every-card link)
-	let { deck, list, pictures = true, beside } = $props();
+	// `beside`: anything the page puts on the row with the Names / Pictures switch (the deck page's every-card link).
+	// `marked`: names of cards to mark as put in (the second commander's package), in the hundred and in pictures.
+	let { deck, list, pictures = true, beside, marked = [] } = $props();
+	const isIn = (card) => !card.token && marked.includes(card.name);
 
 	let shown = $state(null); // { img, name, left, top, width }
 	let pinned = $state(null); // the card whose picture a tap is holding open
@@ -146,9 +148,10 @@
 {#snippet name(card)}
 	{@const n = card.q ?? (card.token && card.copies > 1 ? card.copies : 0)}
 	{#if view === 'cards' && pic(card)}
-		<button type="button" class="ci" onclick={zoom(card)} aria-label="{title(card)}, shown large">
+		<button type="button" class="ci" onclick={zoom(card)} aria-label="{title(card)}{isIn(card) ? ', put in by the package' : ''}, shown large">
 			<img src={pic(card)} alt={title(card)} width="488" height="680" loading="lazy" />
 			{#if n}<span class="count">× {n}</span>{/if}
+			{#if isIn(card)}<span class="putin">in</span>{/if}
 		</button>
 	{:else if view === 'cards'}
 		<span class="ci blank"><span>{pretty(card.name)}</span>{#if n}<span class="count">× {n}</span>{/if}</span>
@@ -181,7 +184,7 @@
 				<h3 class="slug">{group.name} · {group.count}</h3>
 				<ul>
 					{#each group.cards as card}
-						<li>{@render name(card)}{#if card.q && view === 'names'}{' '}<span class="q">× {card.q}</span>{/if}</li>
+						<li class:new={isIn(card)}>{@render name(card)}{#if card.q && view === 'names'}{' '}<span class="q">× {card.q}</span>{/if}{#if isIn(card) && view === 'names'}{' '}<span class="putin">in</span>{/if}</li>
 					{/each}
 				</ul>
 			</div>

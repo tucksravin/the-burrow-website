@@ -2,6 +2,22 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 12:35pm PT: all sixteen decks as they print, the new eight, and a commander switch
+
+From the brief `briefs/2026-12-01-2045-burrow-website-sixteen-decks.md` in `workspace` (his words: "are all these art decisions on the website? ... I would love to flip between commander options on the site to look through everything"). Verify line first: `art.json` held only the old eight, so the work stood. On the branch `sixteen-decks`, from `main` at `8171dd6`. Not merged: asked first.
+
+- **The exports, for all sixteen.** `export_art.py --pictures all` from `site-art/` at `a9163d3`: 809 cards as printed in `static/cards/`, 59.2 MB (was 423, 30.3 MB). 57 are other people's own work (27 Sorcery, 16 Armello, 3 WoW, 7 ArtStation, 4 fan cards); was 41. `export_art.py` now skips a render the print path marks `cut` (the rabbits' Make a Stand, the diggers' Ramunap Excavator). `export_lists.py` treats the sixteen alike (no more `pending`), takes the commander from `decklist.hundred()` checked against the how-to card, gives a card new to its sleeve Scryfall's default picture, and writes `second` for each deck from `decklist.second()`. `howto.json` copied again.
+- **How-to cards for all sixteen**, drawn here with `render.py howto eight later` (Chromium is in the container) and cut to the site's sizes as the README says. The frogs' new render matched the site's old one exactly. The lizards, turtles, wolves, rabbits and diggers had none; the bats', birds' and rats' were of their old lists. The renderer left some words off to fit, as it does for print (lizards: ward, haste; turtles: flash; and others).
+- **Groups.** `decks.js`: the eight (frogs, raccoons, mice, otters, squirrels, foxes, lizards, turtles), the eight later adds (bears, cats, wolves, rabbits, diggers, bats, birds, rats), and the circus as the one cut. The front page, the cut page's line, the form's "bring back" question (now later adds and the circus) and the history under "How the set was measured" say so. Dropped the circus's "no deck in the set is black and red" (the lizards are). The bats' line is new; the birds' and rats' kept.
+- **The every-card page and link** for all sixteen.
+- **The commander switch** on each of the sixteen deck pages ("Two ways to lead it"): the plan for each, "Takes out" and "Puts in" with counts, the cards new to the hundred marked "in" in names and pictures, the sideboard as the box holds it, `#second` in the address.
+- **Not done:** `export_sim.py` here dated every run to one moment, because this `workspace` clone is shallow and the tool orders runs by commit time; I put `sim.json` back. Run it on a full clone. The "in the sleeve" marks on run results still follow the old eight's lists. The new eight's league plays tonight. Share pictures (`static/og/`) exist for twelve decks; the lizards, turtles, wolves, rabbits and diggers use the site's own.
+- Checked: `npm run check` (0 errors), `npm run build`, `check_sim.py` (18 runs, 204 lists match). In Chromium at 1280 px and iPhone 13 width: every deck page loads with no script error or 404, all sixteen switches change the commander and mark the package, every how-to card shows, all sixteen every-card pages answer 200.
+
+Backlog: P1-7 not done: the site's lists match the print path's on `sixteen-decks`, waiting on his word to merge.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a (`get_session` returned none).
+
 ## 1 December 2026, 11:32am PT: the wolves' lid, running
 
 The operator had the wolf tried again from references he chose; he picked a running wolf on an 1890 natural-history card. Drawn on the bench (`brushkeisai.py`, journal in `the-bench/docs/workJournal.md` in `workspace`). Blind readers called it "fox, running" (7, 6) with wolf second, and he took it anyway. On the branch `running-wolf`: its lid drawing, and the footer's credit (the wolves no longer follow Keisai) and `README.md` to match. Checked: `npm run check` and `npm run build` clean. Merged to `main` at his word (AskUserQuestion, 11:36am PT; `decisions/2026-12-01-1927-burrow-running-wolf-merge.md` in `workspace`).

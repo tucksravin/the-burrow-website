@@ -99,7 +99,7 @@
 				<h3>One animal, one idea</h3>
 				<p>
 					Every deck is as full of its own animal as it can be, and it does one thing a newcomer can hold in their
-					head. The frogs hop in and out. The cats pounce. The raccoons’ furniture wakes up.
+					head. The frogs hop in and out. The lizards poke everyone. The raccoons’ furniture wakes up.
 				</p>
 			</li>
 			<li>
@@ -112,9 +112,9 @@
 			<li>
 				<h3>Towards an even table</h3>
 				<p>
-					Eight decks is two tables of four. A computer has played more than {played} games with nine of the twelve decks I began with. Four were cut: the
-					rats for losing, the circus for having no animal at its head, and the birds and bats, which both won far
-					more than their share, to make eight.
+					Eight decks is two tables of four. A computer has played more than {played} games with the decks I began with
+					and the ones since. Eight more wait beside the set as later adds, and one, the circus, was cut for having no
+					animal at its head.
 				</p>
 			</li>
 		</ul>
@@ -135,21 +135,19 @@
 		</div>
 		<Plays {decks} />
 		<div class="cutnote" id="later">
-			<h3>Later adds</h3>
+			<h3>The later adds</h3>
 			<p>
-				Five side decks, wired in after the eight. They are not part of the set yet. Each has a page with its plan and every
-				card in it; the pictures of the cards as they will print follow.
+				Eight more decks, printed beside the set but not part of it. Each has a page with its plan, its how-to card and
+				every card as it prints, and each can be led by either of two commanders.
 			</p>
 		</div>
 		<div class="decks later">
 			{#each laterDecks as d (d.key)}<Deck deck={d} />{/each}
 		</div>
 		<div class="cutnote" id="cut">
-			<h3>Four that were cut</h3>
+			<h3>One that was cut</h3>
 			<p>
-				The set started as twelve. These four came out to bring the table closer to even, and they might come back
-				some day. Each
-				has a page that says why it went and how it played.
+				The circus came out on 28 November and might come back some day. Its page says why it went and how it played.
 			</p>
 		</div>
 		<div class="decks cut">
@@ -295,16 +293,18 @@
 			</p>
 			<p>
 				Two decks, the birds and the bats, won far more than that. Almost nothing else in the set flies, so nobody
-				could block them. They came out to bring the set to eight, along with the rats, which kept losing, and the
-				circus, the one deck with no animal at its head. <a href="#cut">Each of the four has its own page.</a>
+				could block them. On 28 November they came out, along with the rats, which kept losing, and the circus, the
+				one deck with no animal at its head.
 			</p>
 			<p>
-				The eight that are left are not even yet. In the computer’s games their all-animal lists ran from about one
-				win in nine for the foxes to a little over one in four for the cats, and the frogs and otters have no result
-				at all. Since those games the bears have taken their stronger list, and five other decks have had one to four
-				cards changed, some for strength and some because a card’s picture did not belong. So most decks, as printed, are close
-				to a list that was measured, but are not one. For the mice, the squirrels and the bears, the cards for the stronger list that was measured ride in the
-				sideboard, so those decks can be played a little sharper once their owners know the ropes.
+				On 1 December the set changed again. The lizards and the turtles came into the eight, and the bears and the
+				cats became later adds. The bats, the birds and the rats came back as later adds too, with new lists. Only
+				the circus is still cut. <a href="#later">Each later add has its own page</a>, and so does <a href="#cut">the circus</a>.
+			</p>
+			<p>
+				The eight are not even yet. A league of the new eight, as they print, is set to play on the night of 1
+				December; until it has, the numbers on each deck’s page are for lists that were measured before, close to
+				what prints but not it.
 			</p>
 			</details>
 			<p class="listlink"><a class="btn dark" href="/data">All the data, with charts</a></p>

@@ -11,7 +11,7 @@ the site. "wizards" keeps back the cards whose art is not from a Magic card (the
 pictures, art from other card games, a fan-made token): this repo is public, and those artists were not asked.
 
 Reads, in the operator's workspace repo under tools/commander-print/: site-art/index.json (which cards and tokens,
-416 after the art work of 30 November 2026), art_swaps.json (where each pasted picture came from), custom.json (the
+809 across sixteen decks on 1 December 2026, less any it marks `cut`), art_swaps.json (where each pasted picture came from), custom.json (the
 fan-made cards) and art_round*.json (the page of each ArtStation picture).
 Writes src/lib/data/art.json: deck -> card name -> {kind, artist, from, set, crop, link}. A token's name ends in
 " token". kind is "pasted" (another picture set into the real card frame) or "fan card" (a whole card somebody
@@ -42,9 +42,11 @@ if sys.argv[1] != "--none":
     for f in glob.glob(os.path.join(SRC, "art_round*.json")):
         for v in json.load(open(f, encoding="utf-8")).values():
             if isinstance(v, dict) and v.get("page"): pages[(v["deck"], v["card"], v["entry"]["artist"])] = v["page"]
-    for deck, cards in sorted(load("site-art/index.json")["art"].items()):
+    index = load("site-art/index.json")
+    for deck, cards in sorted(index["art"].items()):
         art[deck] = {}
         for name, a in sorted(cards.items()):
+            if name in index["cut"].get(deck, []): continue   # printed nowhere: rendered, but in no list
             e = {"kind": a["kind"], "artist": a["artist"]}
             if a["kind"] == "fan card":
                 c = custom[deck][name]

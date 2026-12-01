@@ -1,7 +1,7 @@
 <script>
 	// A Netlify form. The prerendered markup below is what Netlify’s form detection reads at deploy time.
 	// With script it sends in place and says so; without script it posts the plain way.
-	import { decks, cutDecks } from '#lib/data/decks.js';
+	import { decks, laterDecks, cutDecks } from '#lib/data/decks.js';
 	import CommanderSearch from './CommanderSearch.svelte';
 	import Lid from './Lid.svelte';
 
@@ -61,10 +61,10 @@
 		{/key}
 	{/if}
 	<label>
-		Would you bring back one that was cut?
+		Would you bring a later add, or the cut circus, into the eight?
 		<select name="bring_back">
 			<option>No</option>
-			{#each cutDecks as deck}<option>{deck.name}</option>{/each}
+			{#each [...laterDecks, ...cutDecks] as deck}<option>{deck.name}</option>{/each}
 		</select>
 	</label>
 	<CommanderSearch />

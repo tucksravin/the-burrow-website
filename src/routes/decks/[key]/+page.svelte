@@ -1,5 +1,5 @@
 <script>
-	import { everyDeck, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
+	import { everyDeck, CARD_PICTURES, colourNames, curly, deck as find } from '#lib/data/decks.js';
 	import { about, day, inSleeve, label, pct, pEven, points, pText, resultsFor, se, sleeveMeasured } from '#lib/data/sim.js';
 	import Rule from '#lib/components/Rule.svelte';
 	import DeckList from '#lib/components/DeckList.svelte';
@@ -27,10 +27,37 @@
 	const otherArt = $derived(withArt.length);
 	// and how many of those the list shows as printed, from this site's own files
 	const asPrinted = $derived(withArt.filter((c) => c.art.file).length);
-	// a later add: how many of its cards and tokens will print with other art, whose pictures are still to come
-	const pending = $derived(
-		[...data.list.commanders, ...data.list.groups.flatMap((g) => g.cards), ...data.list.sideboard, ...(data.list.tokens ?? [])].filter((c) => c.pending).length
+	// The deck's two commanders: the first, on its how-to card, and the second with its package of swaps (alternates.json
+	// in the workspace). The switch shows either one's hundred; the cards the package puts in are marked.
+	const second = $derived(data.list.second ?? null);
+	let lead = $state(0); // 0: the first commander, 1: the second
+	$effect.pre(() => {
+		data.key;
+		lead = typeof location !== 'undefined' && location.hash === '#second' ? 1 : 0;
+	});
+	function setLead(i) {
+		lead = i;
+		history.replaceState(history.state, '', i ? '#second' : location.pathname + location.search);
+	}
+	const shownList = $derived(lead && second ? { ...second, tokens: data.list.tokens } : data.list);
+	const firstName = $derived(data.list.commanders[0].name);
+	const secondName = $derived(second?.commanders[0].name);
+	const names = (l) => [...l.commanders, ...l.groups.flatMap((g) => g.cards)].map((c) => c.name);
+	// whether the second commander was already in the hundred, and whether the first stays in the second's
+	const secondWasIn = $derived(second ? names(data.list).includes(secondName) : false);
+	const firstStays = $derived(second ? names(second).includes(firstName) : false);
+	// the package as the reader sees it: each name once, with its count (a basic land can move by several)
+	const tally = (list) => [...list.reduce((m, n) => m.set(n, (m.get(n) ?? 0) + 1), new Map())];
+	// the cards marked in the second hundred: those new to it, not a basic land whose count changed
+	const putIn = $derived(second ? second.in.filter((n) => !names(data.list).includes(n)) : []);
+	const ogImage = $derived(
+		OG.includes(deck.slug) ? `https://the-burrow.tuckerlemos.com/og/${deck.slug}.jpg` : 'https://the-burrow.tuckerlemos.com/og.jpg'
 	);
+</script>
+
+<script module>
+	// the decks with a picture of their own for a shared link, in static/og/
+	const OG = ['bats', 'bears', 'birds', 'cats', 'circus', 'fox', 'frogs', 'mice', 'otters', 'raccoons', 'rats', 'squirrels'];
 </script>
 
 <svelte:head>
@@ -38,7 +65,7 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
-	<meta property="og:image" content={deck.later ? 'https://the-burrow.tuckerlemos.com/og.jpg' : `https://the-burrow.tuckerlemos.com/og/${deck.slug}.jpg`} />
+	<meta property="og:image" content={ogImage} />
 </svelte:head>
 
 <header class="hero deckhero" class:cut={deck.cut} data-set-aside={deck.cut ? 'set aside 28 Nov' : undefined} style="--deck-a: var(--o{deck.colours[0]}); --deck-b: var(--o{deck.colours.at(-1)})">
@@ -48,7 +75,7 @@
 				<p class="eyebrow">{deck.cut ? 'Cut from the set' : deck.later ? 'A later add' : 'One of the eight'}</p>
 				<h1>{deck.name}</h1>
 				<p class="tagline">{deck.tagline}</p>
-				<p class="who">led by {deck.commander}</p>
+				<p class="who">led by {deck.commander}{#if second}, or by {curly(secondName)}{/if}</p>
 				<p class="meta">
 					<span class="orbs" role="img" aria-label={colours}>
 						{#each deck.colours as colour}<Orb {colour} />{/each}
@@ -59,7 +86,7 @@
 				{#if deck.cut}
 					<p class="status">Cut on 28 November 2026. Its list is kept, and it might come back some day.</p>
 				{:else if deck.later}
-					<p class="status">A side deck, wired in after the eight. It is not part of the set yet.</p>
+					<p class="status">Printed beside the eight, not part of the set.</p>
 				{/if}
 			</div>
 			<Lid {deck} />
@@ -72,7 +99,7 @@
 		<section class="wrap" id="why">
 			<p class="eyebrow">Why it was cut</p>
 			<h2>{deck.whyTitle}</h2>
-			<p class="sub">The set started as twelve decks, and eight stayed.</p>
+			<p class="sub">The set started as twelve decks. Eight are in it now, eight more are later adds, and only this one is out.</p>
 			<div class="prose">
 				{#each deck.why as reason}<p>{reason}</p>{/each}
 				<p class="aside">
@@ -171,7 +198,6 @@
 		<Rule />
 	{/if}
 
-	{#if !deck.later}
 	<section class="wrap" id="card">
 		<div class="split cardsplit">
 			<div>
@@ -190,7 +216,6 @@
 	</section>
 
 	<Rule />
-	{/if}
 
 	<section class="wrap" id="list">
 		<p class="eyebrow">Every card</p>
@@ -198,26 +223,53 @@
 		<p class="sub">
 			{#if deck.cut}
 				The hundred cards as they stood when the deck was cut.
-			{:else if deck.later}
-				The hundred cards that go in the sleeves.
 			{:else}
 				The hundred cards that go in the sleeves, as they will be printed.
 			{/if}
 			{#if CARD_PICTURES}Point at a name, or tap it, to see the card, or switch the whole list to pictures.{/if}
 		</p>
-		<DeckList {deck} list={data.list} pictures={CARD_PICTURES}>
+		{#if second}
+			<div class="leadbar" id="second">
+				<p class="slug">Two ways to lead it</p>
+				<p class="leadrow" role="group" aria-label="Lead the deck with">
+					<button type="button" class="lbtn" aria-pressed={lead === 0} onclick={() => setLead(0)}><span>First</span>{curly(firstName)}</button>
+					<button type="button" class="lbtn" aria-pressed={lead === 1} onclick={() => setLead(1)}><span>Second</span>{curly(secondName)}</button>
+				</p>
+				<p class="leadplan">{lead ? curly(second.plan) : deck.plan}</p>
+				{#if lead}
+					<div class="package">
+						{#if second.out.length}
+							<div>
+								<h3 class="slug">Takes out · {second.out.length}</h3>
+								<ul>{#each tally(second.out) as [name, n]}<li>{curly(name)}{#if n > 1}{' '}<span class="q">× {n}</span>{/if}</li>{/each}</ul>
+							</div>
+							<div>
+								<h3 class="slug">Puts in · {second.in.length}</h3>
+								<ul>{#each tally(second.in) as [name, n]}<li>{curly(name)}{#if n > 1}{' '}<span class="q">× {n}</span>{/if}{#if name === secondName}<span class="q"> · leads</span>{/if}</li>{/each}</ul>
+							</div>
+						{/if}
+						<p class="sub">
+							{#if !second.out.length}The same hundred, with no cards swapped.{/if}
+							{#if secondWasIn}{curly(secondName)} moves up from the ninety-nine to lead.{/if}
+							{firstStays ? `${curly(firstName)} plays in the ninety-nine instead.` : `${curly(firstName)} goes in the box.`}
+							{#if putIn.length}The cards new to the hundred are marked in the list; the ones taken out ride in the sideboard.{/if}
+						</p>
+					</div>
+				{:else}
+					<p class="sub leadhint">Switch to {curly(secondName)} to see the hundred it leads, with the cards it swaps marked.</p>
+				{/if}
+			</div>
+		{/if}
+		<DeckList {deck} list={shownList} pictures={CARD_PICTURES} marked={lead && second ? putIn : []}>
 			{#snippet beside()}
-				{#if CARD_PICTURES && !deck.cut && !deck.later}
+				{#if CARD_PICTURES && !deck.cut}
 					<p class="everylink"><a class="btn dark" href="/decks/{deck.slug}/printed">Every card as it prints</a></p>
 				{/if}
 			{/snippet}
 		</DeckList>
 		{#if CARD_PICTURES}
 			<p class="picnote">
-				{#if deck.later}
-					{#if pending}{pending} of this deck’s cards and tokens will print with other art, and those pictures follow.{/if}
-					Until then every picture is an official printing served by Scryfall: the printing chosen for the sleeve where one is chosen, otherwise the one whose art best suits the deck.
-				{:else if otherArt && asPrinted === otherArt}
+				{#if otherArt && asPrinted === otherArt}
 					{otherArt} of this deck’s cards and tokens print with other art. Those are shown as they print, and the table above names each one’s artist and source.
 					Every other picture is an official printing served by Scryfall, the one whose art best suits the deck, which is not always the printing in the sleeve.
 				{:else if asPrinted}

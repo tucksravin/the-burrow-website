@@ -2,6 +2,17 @@
 
 Newest first. Times in PT.
 
+## 30 November 2026, 5:27pm PT: five basic lands moved to another printing
+
+The Commander decks session sent word that five basic lands changed printing after the lists were exported, because their pictures duplicated other cards. Checked against `pools()` in the `workspace` repo, which agrees. On the branch `lands-refresh`.
+
+- Now: the frogs' Island is BLB 268, the mice's Mountain LRW 297, the otters' Mountain ELD 265, the raccoons' Mountain WOE 273, the bears' Forest WOE 275. Each deck's every-card page shows the new one; nothing else in the lists changed, and no stored picture changed.
+- The print path's `printings.json` does not have these five yet (the laptop rebuilds it), so `tools/export_lists.py` now asks Scryfall for a basic land it cannot find there, by set and number, and checks the name that comes back. It is the only thing the tool fetches.
+- Checked: `npm run check` and `npm run build` clean; the five new pictures answer on Scryfall's image server.
+- To come: that session is choosing more pasted pictures tonight and will rebuild `site-art/` once more. The lists and pictures here need exporting again after that, and any new picture from outside Magic is the operator's to allow.
+
+Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.
+
 ## 30 November 2026, 5:12pm PT: "How it plays" opens over the page, and pages through the decks
 
 The operator: "the how it plays text for the decks should be a modal, not a dropdown, and you should be able to page through them". On the branch `how-it-plays-modal`.

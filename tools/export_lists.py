@@ -10,7 +10,7 @@ they were cut (tools/commander-sim/page/work/decks/final_page.json); their token
 Card types come from decks/scry.json in tools/commander-sim/page/work/. Each picture is the printing that
 tools/pick_printings.py chose for the deck (src/lib/data/printings.json), as an address on Scryfall's image server;
 a card with no pick shows the printing it is printed from, or failing that hover/urls.json beside scry.json. Nothing
-is fetched from the network.
+is fetched from the network, but for a basic land whose chosen printing the print path's printings.json does not have yet.
 
 Each card of the eight decks also carries `print`: the Scryfall id of the printing in the sleeve
 (tools/commander-print/site-art/index.json `printings`), which the page of every card as it prints shows. A basic
@@ -75,6 +75,19 @@ def card(name, q=1):
     return c
 
 
+def land(key, name, p):
+    """The Scryfall id of a basic land's chosen printing (set, number). The print path's printings.json has it once
+    the laptop has rebuilt it; a land chosen since then is asked of Scryfall, the one thing this tool may fetch."""
+    known = LANDS.get(key, {}).get("%s (%s) %s" % (name, p[0].upper(), p[1]))
+    if known: return known["id"]
+    import urllib.request
+    req = urllib.request.Request("https://api.scryfall.com/cards/%s/%s" % p, headers={"User-Agent": "deck-list-export/1.0", "Accept": "application/json"})
+    got = json.load(urllib.request.urlopen(req, timeout=30))
+    assert got["name"] == name, (key, name, p, got["name"])
+    print(f"  {key}: {name} ({p[0].upper()}) {p[1]} asked of Scryfall")
+    return got["id"]
+
+
 def kind(name):
     t = (C.get(name) or C[front(name)])["type"].split(" // ")[0]
     return next(k for k in PICK if k in t)
@@ -93,7 +106,7 @@ def deck(key):
         cards, lands = {}, {}
         for q, n, p in POOLS[key]["sleeve"]:
             if n not in commanders: cards[n] = cards.get(n, 0) + q
-            if p: lands.setdefault(n, []).append({"print": LANDS[key]["%s (%s) %s" % (n, p[0].upper(), p[1])]["id"], "q": q})
+            if p: lands.setdefault(n, []).append({"print": land(key, n, p), "q": q})
         side = [n for _, n, _ in POOLS[key]["side"]]
         tokens = []
         for t in TOKENS[key]:

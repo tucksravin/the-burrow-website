@@ -1,11 +1,18 @@
 """Copy each deck's full list out of the operator's workspace repo into src/lib/data/lists/<deck>.json.
 
-usage: python3 tools/export_lists.py /path/to/workspace
+usage: python3 tools/export_lists.py /path/to/workspace [deck ...|later]   (default: every deck the site shows)
 
 For the eight decks in the set the list is the one the print path builds (tools/commander-print/fetch.py: pools()),
 so the site and the printer's order cannot disagree: the sleeve of a hundred, the sideboard, and the tokens to print
 (tools/commander-print/tokens.json). For the four cut decks it is the full-theme list and sideboard they had when
 they were cut (tools/commander-sim/page/work/decks/final_page.json); their tokens were never counted.
+
+The later adds (fetch.LATER: side decks wired into the print path after the eight, not part of the set) are the
+print path's too, from pools(later=True): the settled hundred, the sideboard and tokens.json. Their commander is the
+one on their how-to card. Their cards as printed are not in site-art/ yet, so each shows an official printing: the one
+the print path chose for its sleeve (choices.json) where it chose one, else the site's pick. A card that will print
+with other art (art_swaps.json) carries `pending`, and its picture follows once site-art/ is rebuilt with them. A card
+whose type is on no record here, or whose chosen printing is named by set and number, is asked of Scryfall.
 
 Card types come from decks/scry.json in tools/commander-sim/page/work/. Each picture is the printing that
 tools/pick_printings.py chose for the deck (src/lib/data/printings.json), as an address on Scryfall's image server;
@@ -45,7 +52,15 @@ PAGE = json.load(open(os.path.join(WORK, "decks", "final_page.json"), encoding="
 TOKENS = json.load(open(os.path.join(PRINT, "tokens.json"), encoding="utf-8"))
 PRINTED = json.load(open(os.path.join(PRINT, "site-art", "index.json"), encoding="utf-8"))["printings"]   # deck -> card -> id, as printed
 LANDS = json.load(open(os.path.join(PRINT, "printings.json"), encoding="utf-8"))   # the print path's picks; a basic is "Forest (BLB) 279"
-POOLS = fetch.pools()
+POOLS = fetch.pools(later=True)
+LATER = fetch.LATER
+HOWTO = json.load(open(os.path.join(PRINT, "howto", "howto.json"), encoding="utf-8"))
+CHOICES = json.load(open(os.path.join(PRINT, "choices.json"), encoding="utf-8"))   # deck -> card -> Scryfall id or "set/number"
+SWAPS = json.load(open(os.path.join(PRINT, "art_swaps.json"), encoding="utf-8"))   # deck -> card (or "<name> token") -> pasted art
+for _d in LATER:   # the later adds' own card records, from their settled league
+    _f = os.path.join(WS, "tools", "commander-sim", "measure", "side-%s1" % _d, "cards.json")
+    if os.path.exists(_f):
+        for _n, _c in json.load(open(_f, encoding="utf-8")).items(): C.setdefault(_n, {"type": _c["type"]})
 _picks = os.path.join(os.path.dirname(OUT), "printings.json")
 PICKS = json.load(open(_picks, encoding="utf-8")) if os.path.exists(_picks) else {}
 _art = os.path.join(os.path.dirname(OUT), "art.json")
@@ -61,12 +76,45 @@ def ours(c, key, printing=None):
     if a and a.get("token", printing) == printing: c["art"] = {k: v for k, v in a.items() if k != "token"}
 
 
+ASKED = {}   # Scryfall's answers this run: ("name", name) or ("print", set, number) -> card object
+
+
+def scryfall(keys):
+    """Ask Scryfall's collection endpoint for cards by exact name or by set and number, 75 at a time."""
+    import urllib.request
+    keys = [k for k in dict.fromkeys(keys) if k not in ASKED]
+    for i in range(0, len(keys), 75):
+        ids = [{"name": k[1]} if k[0] == "name" else {"set": k[1], "collector_number": k[2]} for k in keys[i:i + 75]]
+        req = urllib.request.Request("https://api.scryfall.com/cards/collection", data=json.dumps({"identifiers": ids}).encode(),
+                                     headers={"User-Agent": "deck-list-export/1.0", "Accept": "application/json", "Content-Type": "application/json"})
+        got = json.load(urllib.request.urlopen(req, timeout=60))
+        assert not got.get("not_found"), got["not_found"]
+        for c in got["data"]:
+            ASKED[("print", c["set"], c["collector_number"])] = c
+            for k in keys[i:i + 75]:
+                if k[0] == "name" and k[1] in (c["name"], front(c["name"])): ASKED[k] = c
+        import time; time.sleep(0.15)
+    for k in keys: assert k in ASKED, ("Scryfall did not answer", k)
+
+
+def chosen(name):
+    """A later add's printing for its sleeve, as the print path chose it: a Scryfall id, or None."""
+    v = CHOICES.get(DECK, {}).get(name) or CHOICES.get(DECK, {}).get(front(name))
+    if not v or "/" not in v: return v
+    s, n = v.split("/", 1)
+    return ASKED[("print", s, n)]["id"]
+
+
 def card(name, q=1):
     c = {"name": name}
     if q > 1: c["q"] = q
     ours(c, name)
     pick = PICKS.get(DECK, {}).get(name)
     printed = PRINTED.get(DECK, {}).get(name)
+    if DECK in LATER:
+        if name in SWAPS.get(DECK, {}) or front(name) in SWAPS.get(DECK, {}): c["pending"] = True
+        printed = chosen(name)
+        if printed: pick = None   # the printing in the sleeve, not the site's pick: what prints, until the printed picture follows
     url = URLS.get(name) or URLS.get(front(name))
     if printed: c["print"] = printed
     if pick: c["img"] = SCRY % (pick["id"][0], pick["id"][1], pick["id"])
@@ -89,7 +137,8 @@ def land(key, name, p):
 
 
 def kind(name):
-    t = (C.get(name) or C[front(name)])["type"].split(" // ")[0]
+    rec = C.get(name) or C.get(front(name)) or {"type": ASKED[("name", name)]["type_line"]}
+    t = rec["type"].split(" // ")[0]
     return next(k for k in PICK if k in t)
 
 
@@ -101,8 +150,15 @@ def grouped(cards):
 
 
 def deck(key):
-    commanders = PAGE[key]["commander"]
-    if key in fetch.DECKS:
+    if key in LATER:
+        commanders = [HOWTO[key]["commander"]]
+        assert any(n == commanders[0] for _, n, _ in POOLS[key]["sleeve"]), (key, "commander not in the sleeve")
+        names = {n for _, n, _ in POOLS[key]["sleeve"] + POOLS[key]["side"]}
+        scryfall([("name", n) for n in sorted(names) if not (C.get(n) or C.get(front(n)))]
+                 + [("print",) + tuple(v.split("/", 1)) for v in CHOICES.get(key, {}).values() if "/" in v])
+    else:
+        commanders = PAGE[key]["commander"]
+    if key in fetch.DECKS or key in LATER:
         cards, lands = {}, {}
         for q, n, p in POOLS[key]["sleeve"]:
             if n not in commanders: cards[n] = cards.get(n, 0) + q
@@ -113,6 +169,7 @@ def deck(key):
             if not t["copies"] or t["marker"]: continue
             tok = {"name": t["name"], "what": t["what"], "copies": t["copies"]}
             ours(tok, t["name"] + " token", (t.get("print") or {}).get("id"))
+            if key in LATER and t["name"] + " token" in SWAPS.get(key, {}): tok["pending"] = True
             if t.get("print"): tok["img"] = SCRY % (t["print"]["id"][0], t["print"]["id"][1], t["print"]["id"])
             tokens.append(tok)
     else:
@@ -132,7 +189,10 @@ def deck(key):
 
 
 os.makedirs(OUT, exist_ok=True)
-for key in fetch.DECKS + CUT:
+ALL = fetch.DECKS + LATER + CUT
+WANT = [k for a in sys.argv[2:] for k in (LATER if a == "later" else [a])] or ALL
+assert set(WANT) <= set(ALL), ("not a deck the site shows", sorted(set(WANT) - set(ALL)))
+for key in WANT:
     DECK = key
     d = deck(key)
     json.dump(d, open(os.path.join(OUT, key + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -143,4 +203,5 @@ for key in fetch.DECKS + CUT:
     print(f"{key}: {d['total']} cards, {len(d['sideboard'])} in the sideboard, "
           f"{'no token count' if d['tokens'] is None else str(sum(t['copies'] for t in d['tokens'])) + ' tokens'}, "
           f"{sum(1 for c in cards if 'img' not in c)} without a picture, "
-          f"{sum(1 for c in cards + (d['tokens'] or []) if 'art' in c)} of {len(ART.get(key, {}))} with other art")
+          f"{sum(1 for c in cards + (d['tokens'] or []) if 'art' in c)} of {len(ART.get(key, {}))} with other art"
+          + (f", {sum(1 for c in cards + d['tokens'] if c.get('pending'))} printing with other art, pictures to follow" if key in LATER else ""))

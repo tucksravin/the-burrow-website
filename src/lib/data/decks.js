@@ -1,4 +1,4 @@
-// The decks of the Burrow: the eight in the set and the four that were cut. What the site says about each,
+// The decks of the Burrow: the eight in the set, the later adds and the four that were cut. What the site says about each,
 // joined to its how-to text and its lid drawing. README.md says where howto.json and lids/ come from.
 import howto from './howto.json';
 
@@ -20,6 +20,19 @@ const IN_THE_SET = [
 	['squirrels', 'The squirrels', 'BG', 'Every token you make brings a squirrel with it.'],
 	['fox', 'The foxes', 'W', 'One fox wearing every enchantment in the deck.'],
 	['bears', 'The bears', 'G', "A forest’s worth of bears. Each new one makes another bigger, or picks a fight."]
+];
+
+// The later adds: side decks wired into the print path after the eight, not part of the set (the operator,
+// 30 November 2026: "the rabbits lizards and wolves should be listed as later adds, not part of the core 8 yet"; the
+// turtles and diggers joined them that evening). `LATER` in tools/commander-print/fetch.py in the workspace repo.
+// The bats, birds and rats have side lists too, but are not wired in, so they stay with the cut. No lid is drawn for
+// these yet. The lines are first drafts written for the site, from each deck's how-to card.
+const LATER = [
+	['wolves', 'The wolves', 'RGW', 'A pack of wolves led by Voja, drawing a card for every wolf each time he attacks.'],
+	['lizards', 'The lizards', 'BR', 'Lizards that poke every opponent, every turn, and grow from it.'],
+	['rabbits', 'The rabbits', 'GW', 'Rabbits that multiply, then grow together every time Finneas attacks.'],
+	['turtles', 'The turtles', 'GU', 'Turtles too tough to kill, and the toughest one hits hardest.'],
+	['diggers', 'The diggers', 'RG', 'Badgers and moles who play two lands a turn, and dig up more.']
 ];
 
 // The four that were cut on 28 November 2026, and why. The numbers are from the computer’s 2,199 games,
@@ -70,9 +83,10 @@ const CUT = [
 	]
 ];
 
-/** The lid drawing's viewBox and paths, with the black fill taken off so it takes the page's ink. */
-function lid(key) {
+/** The lid drawing's viewBox and paths, with the black fill taken off so it takes the page's ink. A later add has none yet. */
+function lid(key, later) {
 	const svg = svgs[`./lids/${key}.svg`];
+	if (!svg && later) return null;
 	if (!svg) throw new Error(`no lid drawing for ${key}`);
 	return {
 		viewBox: svg.match(/viewBox="([^"]+)"/)[1],
@@ -95,7 +109,7 @@ function mana(text) {
 }
 
 // A few words for each deck, under its name. The operator's own (28 November 2026): frogs, raccoons, mice, squirrels,
-// foxes and bears. The cats', the otters' and the four cut decks' are first drafts written for the site.
+// foxes and bears. The cats', the otters', the later adds' and the four cut decks' are first drafts written for the site.
 const TAGLINE = {
 	frogs: 'Plip plop, plip plop, plip plop.',
 	cats: 'Many paws, one pounce.',
@@ -109,6 +123,11 @@ const TAGLINE = {
 	bats: 'A little off the top, every bite.',
 	circus: 'The show must end.',
 	rats: 'There is always another.',
+	wolves: 'Never alone.',
+	lizards: 'A little scorch for everyone.',
+	rabbits: 'There are always more of them.',
+	turtles: 'Slow and steady wins.',
+	diggers: 'Always digging for more.'
 };
 
 // The heading over each cut deck's reasons. Drafts written for the site, in the taglines' voice.
@@ -131,7 +150,7 @@ export const curly = (text) =>
 		.replace(/(?<=[\p{L}\p{N}.,!?])"/gu, '”')
 		.replace(/"/g, '“');
 
-function build([key, name, colours, line, why], cut) {
+function build([key, name, colours, line, why], cut, later = false) {
 	const h = howto[key];
 	if (!h) throw new Error(`no how-to text for ${key}`);
 	return {
@@ -142,6 +161,7 @@ function build([key, name, colours, line, why], cut) {
 		whyTitle: WHY_TITLE[key] ?? null,
 		line,
 		cut,
+		later,
 		why: why ?? [],
 		colours: [...colours],
 		commander: curly(h.commander),
@@ -150,18 +170,23 @@ function build([key, name, colours, line, why], cut) {
 		lookFor: h.look_for.map(({ card, why }) => ({ card: curly(card), why: curly(mana(why)) })),
 		remember: h.remember.map((t) => curly(mana(t))),
 		words: h.words.map(({ word, means }) => ({ word, means: curly(mana(means)) })),
-		lid: lid(key)
+		lid: lid(key, later)
 	};
 }
 
 /** The eight decks in the set. */
 export const decks = IN_THE_SET.map((d) => build(d, false));
+/** The later adds: wired in after the eight, not part of the set yet. */
+export const laterDecks = LATER.map((d) => build(d, false, true));
 /** The four that were cut. They might come back some day. */
 export const cutDecks = CUT.map((d) => build(d, true));
+/** The eight and the four that were cut: every deck the computer's games and the data page know. */
 export const allDecks = [...decks, ...cutDecks];
+/** Every deck with a page on the site, in the front page's order: the eight, the later adds, the cut. */
+export const everyDeck = [...decks, ...laterDecks, ...cutDecks];
 
-if (allDecks.length !== Object.keys(howto).length) throw new Error("the site's decks must be the decks in howto.json");
+if (everyDeck.length !== Object.keys(howto).length) throw new Error("the site's decks must be the decks in howto.json");
 
 /** A deck by its address on the site, or by its key in the data. */
-export const deck = (id) => allDecks.find((d) => d.slug === id) ?? allDecks.find((d) => d.key === id);
+export const deck = (id) => everyDeck.find((d) => d.slug === id) ?? everyDeck.find((d) => d.key === id);
 export const colourNames = (d) => d.colours.map((c) => COLOURS[c]).join(' and ');

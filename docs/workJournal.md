@@ -2,6 +2,30 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 9:04am PT: a Later adds section after the eight
+
+The operator, 30 November, 6:50pm PT (`decisions/2026-12-01-0245-burrow-later-adds-wired.md` in `workspace`, question 4): "the website gets a Later adds section after the eight, on a branch, asked before merging". Brief: `briefs/2026-12-01-1633-P1-27-burrow-website-later-adds.md`, with `briefs/Burrow website later adds.md` as the job. On the branch `later-adds`.
+
+- **Verified first.** `grep -rli 'wolves\|voja' src` printed nothing on `main` (`7db81fb`), and no branch was ahead of `main`. The league-report job's branch did not exist, so this branch stays off `tools/export_sim.py` and `src/routes/data/` anyway. The eight-to-print ask (`decisions/2026-12-01-1545-burrow-eight-to-print.md`) is still open, so no later add has moved into the eight.
+- **The five.** The wolves, lizards, rabbits, turtles and diggers: `LATER` in `fetch.py` as it is now (the older brief named three). The bats, birds and rats are not wired in and are not shown.
+- **The front page.** "Later adds" comes after the eight and their "How it plays", before "Four that were cut", with one paragraph: side decks wired in after the eight, not part of the set yet, the printed pictures to follow. Each deck is a tile like the eight's, with a "later add" tag on a bare lid ("No lid drawn yet"); on a phone the tiles are small, like the cut decks'.
+- **Each deck's page.** Eyebrow "A later add", a status line saying it is not part of the set, the plan from its how-to card, and the hundred, the sideboard and the tokens. The page has no how-to card pictures (none are rendered), no computer's results (none in `sim.json`) and no every-card page. The prev/next links run eight, later adds, cut.
+- **The lists** come from the print path, as the eight's do: `export_lists.py` now takes the later adds from `pools(later=True)`, with the commander from their how-to card. Their printed pictures are not in `site-art/`, so each card shows an official printing from Scryfall: the sleeve's printing from `choices.json` where one is chosen, otherwise the site's pick (`pick_printings.py`, run for these five only; the other twelve decks' picks are byte-identical). Cards that will print with other art carry `pending`, and the page gives the count (wolves 48, lizards 37, rabbits 45, turtles 43, diggers 46). Card types missing from the workspace's records, and the rabbits' choices named by set and number, were asked of Scryfall. No picture is stored, and nothing was rendered.
+- **The tools** take deck names now: `export_lists.py` (or `later`), `fetch_printings.py` and `pick_printings.py`; with none, they do what they did. `howto.json` is copied whole again; the twelve old entries are unchanged.
+- **One fix on the way.** The diggers' first tagline was too long for its single line and widened the front page by 3px at 390; it is now "Always digging for more." The five taglines and lines are drafts written for the site.
+- Checked:
+  - `npm run check` and `npm run build` are clean.
+  - Every built page against a build of `main`, with scripts and build hashes stripped. The eight's and the cut decks' pages are the same except two prev/next links (the bears' Next is now the wolves, the birds' Previous the diggers). The front page adds only the new section.
+  - In Chromium at 390 and 1280: the eight's tiles are identical pixel for pixel to `main`, and so are the bears' and squirrels' pages with the prev/next row masked. Later adds come after the eight. There is no sideways scroll at 390, 768 or 1280, no tagline overflows, and there are no console errors. The wolves' 105 pictures all load.
+  - Every built page names no deck count but the existing "started as twelve".
+  - A script compares each later add with its sources, card for card: the hundred with `measure/side-<deck>1/lists/<deck>.txt`, the sideboard with `side/<deck>/sideboard.txt` plus `added.json` less `cut.json`, and the tokens with `tokens.json`. All five match, and every name is on its page.
+
+Merged to `main` at his word (AskUserQuestion, 9:08am PT: "Merge now"; `decisions/2026-12-01-1706-burrow-website-later-adds-merge.md` in `workspace`).
+
+Backlog: P1-27 done by the merge commit of `later-adds`.
+
+Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.
+
 ## 30 November 2026, 7:06pm PT: the button's words centred, and a design pass
 
 The operator: "center the text in the tell me what you think button. after that, go through screenshotting the site in a design pass". On the branch `button-and-design`.

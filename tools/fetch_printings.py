@@ -1,6 +1,6 @@
 """Fetch every printing of every card in the site's lists from Scryfall, into a cache folder, for pick_printings.py.
 
-usage: python3 tools/fetch_printings.py /path/to/cache
+usage: python3 tools/fetch_printings.py /path/to/cache [deck ...]   (default: every list; name decks to fetch only theirs)
 
 One request a card, at most ten a second, as Scryfall asks. A card already in the cache is not fetched again.
 Keeps only the fields the picking rule reads. The cache is not committed.
@@ -18,6 +18,7 @@ HEADERS = {"User-Agent": "deck-site-prep/1.0", "Accept": "application/json"}
 def names():
     out = set()
     for f in glob.glob(os.path.join(HERE, "src", "lib", "data", "lists", "*.json")):
+        if sys.argv[2:] and os.path.basename(f)[:-5] not in sys.argv[2:]: continue
         d = json.load(open(f, encoding="utf-8"))
         for c in d["commanders"] + [c for g in d["groups"] for c in g["cards"]] + d["sideboard"]:
             out.add(c["name"])

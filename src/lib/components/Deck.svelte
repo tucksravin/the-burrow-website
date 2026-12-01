@@ -4,7 +4,7 @@
 	import Lid from './Lid.svelte';
 	import Orb from './Orb.svelte';
 
-	// `at` is the deck's place among the eight, for "How it plays"; a cut deck has none.
+	// `at` is the deck's place among the eight, for "How it plays"; a later add or a cut deck has none.
 	let { deck, at = -1 } = $props();
 
 	// "How it plays" opens over the page (Plays.svelte). Without script the link goes to the plan on the deck's own page.
@@ -16,7 +16,7 @@
 </script>
 
 <article class="deck" id={deck.slug}>
-	<a class="lidlink" href="/decks/{deck.slug}" tabindex="-1" aria-hidden="true"><Lid {deck} />{#if deck.cut}<span class="tag">set aside</span>{/if}</a>
+	<a class="lidlink" href="/decks/{deck.slug}" tabindex="-1" aria-hidden="true"><Lid {deck} />{#if deck.cut}<span class="tag">set aside</span>{:else if deck.later}<span class="tag">later add</span>{/if}</a>
 	<div class="deck-text">
 		<h3><a href="/decks/{deck.slug}">{deck.name}</a></h3>
 		<p class="tagline">{deck.tagline}</p>
@@ -30,6 +30,8 @@
 		<p class="line">{deck.line}</p>
 		{#if deck.cut}
 			<p class="pairnote cutlink"><a href="/decks/{deck.slug}" aria-label="{deck.name}: why it was cut, and how it played">Why it was cut, and how it played</a></p>
+		{:else if deck.later}
+			<p class="pairnote cutlink"><a href="/decks/{deck.slug}" aria-label="{deck.name}: how it plays, and every card">How it plays, and every card</a></p>
 		{:else}
 			<p class="playslink"><a href="/decks/{deck.slug}#plays" aria-haspopup="dialog" aria-label="{deck.name}: how it plays" onclick={show}>How it plays</a></p>
 		{/if}

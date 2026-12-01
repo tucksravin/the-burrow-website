@@ -63,9 +63,12 @@
 		<div class="prose">
 			<h3>The open question</h3>
 			<p class="big">{SO_FAR.question}</p>
+			{#if SO_FAR.goal}
+				<p>What I want, in my words: “{SO_FAR.goal}”</p>
+			{/if}
 			{#if SO_FAR.answer}
 				<p><b>My answer:</b> {SO_FAR.answer}</p>
-			{:else}
+			{:else if SO_FAR.waiting}
 				<p>
 					It is mine to answer, and I have not yet. Nothing that prints has changed for it, and no eight below is
 					decided. Where it stands, in my words: “{SO_FAR.waiting}”
@@ -73,6 +76,21 @@
 			{/if}
 		</div>
 
+		{#if SO_FAR.plan?.length}
+			<h3 class="sofarhead">How it will be settled</h3>
+			<ol class="options">
+				{#each SO_FAR.plan as step, i}
+					<li>
+						<p class="opthead"><span class="optno">{i + 1}</span> <b>{step.title}</b></p>
+						<ul class="facts">
+							{#each step.points as point}<li>{point}</li>{/each}
+						</ul>
+					</li>
+				{/each}
+			</ol>
+		{/if}
+
+		{#if SO_FAR.options.length}
 		<h3 class="sofarhead">The options</h3>
 		<ol class="options">
 			{#each SO_FAR.options as option, i}
@@ -102,6 +120,7 @@
 				</li>
 			{/each}
 		</ol>
+		{/if}
 
 		<h3 class="sofarhead">The latest read of every deck</h3>
 		<p class="sub">
@@ -132,8 +151,9 @@
 			</table>
 		</div>
 		<p class="aside">
-			A dot means the deck did not play that league. The birds, bats and rats are not part of the set; they played the
-			first two leagues from their settled side lists. The figures here are the corrected standings of 1 December, so a
+			A dot means the deck did not play that league. These leagues came before the eight changed on 1 December, so
+			the deck’s label is what it is now, not what it was then. The birds, bats and rats played the first two leagues
+			from their settled side lists. The figures here are the corrected standings of 1 December, so a
 			few differ by a point from what was first reported that morning.
 		</p>
 

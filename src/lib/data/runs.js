@@ -11,44 +11,61 @@
 // question is the operator's to answer, and stays open here until he does. When he answers, put his answer in `answer`
 // (his words where he gave them); change nothing on the deck pages until the print path changes.
 export const SO_FAR = {
-	question: 'Which eight decks print first, and do the foxes’ toned-down list and the otters’ lifted list go into their sleeves?',
+	question: 'How close to even should the sixteen decks be, under either commander, and how do we get them there?',
 	asked: '1 December 2026',
-	// where it stands, in his words (parked on 1 December, 9:44am PT, in the decision file's Answer)
-	waiting: 'I’ll want to take a deeper look before I choose the first eight, will do once the data is up and art is settled.',
+	// his goal for it, in his words (1 December 2026, about 12:40pm PT). The [not] is read in: his message ended
+	// "perfect balance is the goal, experiencing magic from an easy baseline is".
+	goal: 'I want them to all be relatively balanced, but I’m ok if one alt is stronger than the other, and folks should have some flexibility in their decks. Perfect balance is [not] the goal; experiencing Magic from an easy baseline is.',
+	waiting: null,
 	answer: null,
-	// the three leagues of the night of 30 November, read side by side; the last column is pick1's second commanders
-	columns: ['sixteen1', 'pool1', 'pick1'],
-	options: [
+	// how it will be settled: the working plan, step by step. The band is a working target, not his number.
+	plan: [
 		{
-			title: 'The bears, raccoons, foxes, mice, otters, rabbits, squirrels and wolves',
-			pick: true,
-			eight: ['bears-art', 'mice-art', 'fox-down', 'squirrels-art', 'wolves-art', 'bello-art', 'otters-up', 'rabbits-art'],
+			title: 'A band, not a point',
 			points: [
-				'The foxes take their eight trades and the otters their fourteen; the other six print as they are now. The otters need twelve new pictures.',
-				'The rabbits did not play the last round, so their place comes from the round before, where they played these same seven lists and won 22%.',
-				'The frogs and the cats wait for balancing, with the birds, bats, lizards, rats, turtles and diggers.'
+				'At a table of four an even deck wins 25%. The working target is for every deck, as it prints, to sit roughly between 18% and 32%: about one game in five to one in three. That is as close as one rate from about 150 games can tell apart anyway (±7 points).',
+				'A deck inside the band is left alone, even if it is not at 25%. Its cards, its animal and its plan matter more than the last few points.'
 			]
 		},
 		{
-			title: 'The eight the last round played: the frogs instead of the rabbits',
-			eight: ['bears-art', 'mice-art', 'fox-down', 'squirrels-art', 'wolves-art', 'bello-art', 'otters-up', 'frogs-up'],
+			title: 'The eight first: tonight’s league',
 			points: [
-				'Keeps every deck of the core eight except the cats.',
-				'The frogs take their twelve trades and need six new pictures. They still finish last (12% measured, 16% predicted), so they would need a bigger lift before or after printing.'
+				'A league of the new eight as they print, about 413 games, is set to play on the laptop on the night of 1 December, with results about midnight PT. Beside them it plays the foxes toned down, the otters lifted and the frogs under Grolnok, each never at a table with its own deck.',
+				'Fitted from the three leagues of 30 November, the eight as they print are predicted to spread 26 points, from the foxes at 40% to the otters at 14%; with the foxes toned down and the otters lifted, 18 points. Tonight’s games test that.'
 			]
 		},
 		{
-			title: 'No change to what prints yet: one more night’s league of the first option’s eight',
+			title: 'Then the eight later adds, the same way',
 			points: [
-				'It would measure the rabbits among them directly, and could tone the bears down a little.',
-				'It costs a night.'
+				'The bears, cats, wolves, rabbits, diggers, bats, birds and rats get a league of their own as they print. Most have had only short reads so far, and the bats, birds and rats have new lists since they were cut.',
+				'The birds and bats were cut for being too strong in a set where almost nothing else flies. As later adds they are checked against the same band.'
+			]
+		},
+		{
+			title: 'Both commanders, within the band, not equal',
+			points: [
+				'Each deck’s second-commander list plays beside its own list, never at the same table. One may be stronger than the other; that is fine, so long as both sit in the band.',
+				'So far, on 30 November: Goreclaw ran away with the bears (41% against 36%), and Mabel, Valley Hero fell flat for the mice (16% against 31%). The foxes, wolves and squirrels played much the same under either commander.',
+				'Eight second commanders have not been played yet: the lizards’ Laughing Jasper Flint, the turtles’ Gretchen Titchwillow, and those of the cats, rabbits, diggers, bats, birds and rats. Tonight’s league plays none of them, so they need a league of their own.'
+			]
+		},
+		{
+			title: 'Small fixes, and room to play',
+			points: [
+				'A deck outside the band gets the fewest trades that bring it in: a few cards, not a rebuild, keeping its animal and its one easy idea.',
+				'The cards traded out ride in the sideboard, beside each second commander’s package, so every box still has choices in it for whoever wants them.',
+				'Real games with real people are the last word. The computer blocks rarely and picks on whoever is weakest.'
 			]
 		}
 	],
+	// the leagues of the night of 30 November, read side by side; the last column is pick1's second commanders
+	columns: ['sixteen1', 'pool1', 'pick1'],
+	options: [],
 	// what the runs before the night of 30 November settled, newest first
 	settled: [
 		{
 			list: [
+				'Which eight (1 December, 11:09am PT). The raccoons, foxes, frogs, mice, otters, squirrels, lizards and turtles, in my words: “push bears and cats to later and replace them with lizards and turtles. That gives every deck a range of ways to be played.” The bears and cats became later adds, and the bats, birds and rats came back as later adds that morning. Whether the foxes’ toned-down list and the otters’ lifted list go into their sleeves is still open, and tonight’s league plays both.',
 				'Which stronger lists work (lift1 and lift2, 27 and 28 November). The raccoons, foxes and bears gained most from theirs and played as those decks from then on; the squirrels’ lift held up on a second try; nothing helped the rats.',
 				'Which four were cut (28 November). The birds (40%, then 35%) and the bats (37%, then 31%) were too strong for a set where almost nothing else flies; the rats were weak and play like the squirrels; the circus was the least animal of the twelve, and the computer could not play it.',
 				'How the eight sit on their own (eight2 and eight3, 28 and 29 November). With the cut decks gone from the table, six of the eight sat between 25% and 31%; the frogs and otters trailed. The mice’s sleeve became the list with swords on 29 November.',

@@ -37,7 +37,9 @@ The operator, about 8:30am PT on 1 December: "get a full report with data up on 
   - The built data pages contain none of "laptop", "session", "Claude", "operator" or the workspace's file paths.
 - **Found, not fixed:** the site's squirrels list is stale. Its hundred still has The Unbeatable Squirrel Girl, with Thornvault Forager in the sideboard; the print path has had them the other way round since c4bbe8c. The fix is `export_lists.py` for the squirrels.
 
-Backlog: P1-30 not done: waiting on his word to merge `league-report`.
+Merged to `main` at his word (AskUserQuestion, about 10:10am PT: "Merge now"; `decisions/2026-12-01-1805-burrow-website-league-report-merge.md` in `workspace`), as `118f24c`. Before the push, check, build and `tools/check_sim.py` passed on the merge. Live at 10:15am PT: `/data`, `/data/pick1`, `/data/sixteen1`, `/data/pool1` and `/decks/wolves` answer 200.
+
+Backlog: P1-30 done by `118f24c`.
 
 Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a (`get_session` returned neither).
 

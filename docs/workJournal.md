@@ -2,6 +2,18 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 1:45pm PT: The Pride of Hull Clade prints a snapping turtle
+
+The operator: the Pride's art (the antlered crocodile-turtle in a doorway) is "a little too hardcore for this theming"; then "looking for a snapping turtle i think". From the unused Magic turtle paintings, checked by illustration against all 1,466 in use, he picked Ambling Stormshell's second painting (Tarkir: Dragonstorm, Carlos Palma Cruchaga): an alligator-snapper in a storm (`decisions/2026-12-01-2055-burrow-pride-painting.md` in `workspace`). On the branch `pride-stormshell`.
+
+- In `workspace`: the swap in `art_swaps.json` (standard 2015 box, default credit box, which covers the old artist line cleanly), and the card rendered here with `artswap.swap()` into `site-art/turtles/the-pride-of-hull-clade.jpg`, listed in `site-art/index.json`. `side/crosscheck.py` finds no new clash; its one clash is the rabbits' own (Valley Questcaller pastes Claim Jumper's painting, and Claim Jumper also prints).
+- Here: `export_art.py --pictures all` and `export_lists.py ... turtles`. One new picture; the other 809 came out byte for byte the same. 810 cards as printed; 753 with Magic art.
+- Not done here: the print file. `print_files.py turtles` on the laptop paints it from the same `art_swaps.json` entry.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 1 December 2026, 12:35pm PT: all sixteen decks as they print, the new eight, and a commander switch
 
 From the brief `briefs/2026-12-01-2045-burrow-website-sixteen-decks.md` in `workspace` (his words: "are all these art decisions on the website? ... I would love to flip between commander options on the site to look through everything"). Verify line first: `art.json` held only the old eight, so the work stood. First on the branch `sixteen-decks` from `main` at `8171dd6`; rebased onto `5e53742` as `sixteen-decks-2` (a force-push of the old name was refused; `sixteen-decks` is stale) once `new-eight` and `pill-text` were merged by another session (12:30pm PT). Where the two overlapped, the merged words and structure stayed (`LATER_STATUS`, `HOWTO_CARD`, `PRINTED`, `OG`, the front page, the bats' line); this branch widens `HOWTO_CARD` and `PRINTED` to every deck and adds the exports, the how-to cards and the switch. Lists exported again after the rebase, with that branch's `printings.json`. Not merged: asked first.

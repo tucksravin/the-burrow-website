@@ -6588,6 +6588,15 @@
    "link": "https://scryfall.com/card/545503f8-a8c6-4518-9ad6-76e4996397fc",
    "file": "/cards/turtles/talisman-of-curiosity.webp"
   },
+  "The Pride of Hull Clade": {
+   "kind": "pasted",
+   "artist": "Carlos Palma Cruchaga",
+   "from": "Ambling Stormshell",
+   "set": "TDM",
+   "crop": "https://cards.scryfall.io/art_crop/front/c/7/c74d4a57-0f66-4965-9ed7-f88a08aa1d15.jpg",
+   "link": "https://scryfall.com/card/c74d4a57-0f66-4965-9ed7-f88a08aa1d15",
+   "file": "/cards/turtles/the-pride-of-hull-clade.webp"
+  },
   "Thought Vessel": {
    "kind": "pasted",
    "artist": "Justine Mara Andersen",

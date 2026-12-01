@@ -2,6 +2,15 @@
  "commanders": [
   {
    "name": "The Pride of Hull Clade",
+   "art": {
+    "kind": "pasted",
+    "artist": "Carlos Palma Cruchaga",
+    "from": "Ambling Stormshell",
+    "set": "TDM",
+    "crop": "https://cards.scryfall.io/art_crop/front/c/7/c74d4a57-0f66-4965-9ed7-f88a08aa1d15.jpg",
+    "link": "https://scryfall.com/card/c74d4a57-0f66-4965-9ed7-f88a08aa1d15",
+    "file": "/cards/turtles/the-pride-of-hull-clade.webp"
+   },
    "print": "edb40ab9-e552-4eb5-9c35-09094136dd4f",
    "img": "https://cards.scryfall.io/normal/front/e/d/edb40ab9-e552-4eb5-9c35-09094136dd4f.jpg"
   }
@@ -1281,6 +1290,15 @@
      },
      {
       "name": "The Pride of Hull Clade",
+      "art": {
+       "kind": "pasted",
+       "artist": "Carlos Palma Cruchaga",
+       "from": "Ambling Stormshell",
+       "set": "TDM",
+       "crop": "https://cards.scryfall.io/art_crop/front/c/7/c74d4a57-0f66-4965-9ed7-f88a08aa1d15.jpg",
+       "link": "https://scryfall.com/card/c74d4a57-0f66-4965-9ed7-f88a08aa1d15",
+       "file": "/cards/turtles/the-pride-of-hull-clade.webp"
+      },
       "print": "edb40ab9-e552-4eb5-9c35-09094136dd4f",
       "img": "https://cards.scryfall.io/normal/front/e/d/edb40ab9-e552-4eb5-9c35-09094136dd4f.jpg"
      },

@@ -4,7 +4,7 @@
   "commander": "Zoraline, Cosmos Caller",
   "plan": "Your flying bats attack, and many cards drain opponents or reward gaining life. With Zoraline out, each attacking bat gains you 1 life.",
   "each_turn": [
-   "Cast bats; most cost three or less.",
+   "Cast bats, or cards that make bats; most cost three or less.",
    "Attack with your bats every turn.",
    "At your end step, check cards that ask if your life changed."
   ],
@@ -40,8 +40,8 @@
     "means": "Any damage it deals to a creature destroys that creature."
    },
    {
-    "word": "scry",
-    "means": "Look at the top cards; put any of them on the bottom."
+    "word": "offspring",
+    "means": "Pay the extra cost: a 1/1 copy arrives with it."
    },
    {
     "word": "sacrifice",
@@ -163,8 +163,8 @@
     "why": "Your other fliers get +1/+1."
    },
    {
-    "card": "Steel-Plume Marshal",
-    "why": "When it attacks, your other attacking fliers get +2/+2."
+    "card": "Murmuration",
+    "why": "Birds get +1/+1 and vigilance; a new bird for each spell you cast."
    },
    {
     "card": "Airborne Aid",
@@ -191,6 +191,10 @@
    {
     "word": "scry",
     "means": "Look at the top cards; put any of them on the bottom."
+   },
+   {
+    "word": "offspring",
+    "means": "Pay the extra cost: a 1/1 copy arrives with it."
    }
   ]
  },
@@ -497,7 +501,7 @@
   "look_for": [
    {
     "card": "Rat Colony",
-    "why": "You have thirteen; each gets +1/+0 per other rat."
+    "why": "You have sixteen; each gets +1/+0 per other rat."
    },
    {
     "card": "Marrow-Gnawer",
@@ -509,8 +513,8 @@
    }
   ],
   "remember": [
-   "Lord Skitter: when another rat of yours enters, you may exile a card from an opponent's graveyard.",
-   "His rat tokens can't block; keep other creatures home."
+   "His rat tokens can't block; keep other creatures home.",
+   "Past two rat tokens, put a die or bead down for each more."
   ],
   "words": [
    {
@@ -520,6 +524,10 @@
    {
     "word": "deathtouch",
     "means": "Any damage it deals to a creature destroys that creature."
+   },
+   {
+    "word": "fear",
+    "means": "Can be blocked only by black or artifact creatures."
    },
    {
     "word": "menace",

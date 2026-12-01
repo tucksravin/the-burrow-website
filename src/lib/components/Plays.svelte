@@ -74,8 +74,12 @@
 						<p class="pairnote"><a href="/decks/{deck.slug}#list" aria-label="{deck.name}: the full list of a hundred cards">The full list of a hundred cards</a></p>
 					</div>
 					<div class="plays-card">
-						<HowToCard {deck} />
-						<p class="pairnote">Its how-to card, front and back. Tap one to read it large.</p>
+						{#if deck.howtoCard}
+							<HowToCard {deck} />
+							<p class="pairnote">Its how-to card, front and back. Tap one to read it large.</p>
+						{:else}
+							<p class="pairnote">Its how-to card is written; the picture of it follows once it is printed.</p>
+						{/if}
 					</div>
 				</div>
 			{/key}

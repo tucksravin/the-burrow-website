@@ -2,6 +2,18 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 12:40pm PT: the new eight
+
+The operator's eight of 11:09am PT ("push bears and cats to later and replace them with lizards and turtles"; `EIGHT` and `LATER_SET` in `fetch.py`), and the bats, birds and rats back as later adds (11:35am PT). He chose to switch the site now, before the laptop renders the new eight (`decisions/2026-12-01-2013-burrow-website-new-eight.md` in `workspace`). On the branch `new-eight`.
+
+- **Groups.** The eight: frogs, raccoons, mice, otters, squirrels, foxes, lizards, turtles. The later adds: bears, cats, wolves, rabbits, diggers, bats, birds, rats. Cut: the circus.
+- **What only the laptop can make,** flagged per deck in `decks.js`: `HOWTO_CARD` (how-to card pictures that match the list) and `PRINTED` (cards as printed, and the every-card page). The lizards and turtles have neither yet, so "How it plays" shows their words with a line that the card's picture follows. The bears and cats keep both. The bats, birds and rats have neither: their old how-to pictures are of their old lists. `OG` names the decks with a share picture of their own.
+- **The bats, birds and rats** are exported from their side decks (`export_lists.py bats birds rats`, their printings picked for them alone; no other deck's picks changed). `howto.json` is copied whole again; only those three entries changed.
+- **Words.** The front page's history (started as twelve, four cut), the "Later adds" and "cut" notes, and the measuring section say what is true now. A line that the computer could not play the frogs or otters went: later leagues played all sixteen live decks (`sixteen1`). The circus lost "With it gone, no deck in the set is black and red": the lizards are black and red.
+- Checked: `npm run check` and `npm run build` clean. In Chromium at 390 and 1280 wide every group's pages render, with no broken picture, sideways scroll or console error, and the front page shows the decks in the new order.
+
+Usage: rate limit `allowed_warning` (seven-day window); cost n/a.
+
 ## 1 December 2026, 11:32am PT: the wolves' lid, running
 
 The operator had the wolf tried again from references he chose; he picked a running wolf on an 1890 natural-history card. Drawn on the bench (`brushkeisai.py`, journal in `the-bench/docs/workJournal.md` in `workspace`). Blind readers called it "fox, running" (7, 6) with wolf second, and he took it anyway. On the branch `running-wolf`: its lid drawing, and the footer's credit (the wolves no longer follow Keisai) and `README.md` to match. Checked: `npm run check` and `npm run build` clean. Merged to `main` at his word (AskUserQuestion, 11:36am PT; `decisions/2026-12-01-1927-burrow-running-wolf-merge.md` in `workspace`).

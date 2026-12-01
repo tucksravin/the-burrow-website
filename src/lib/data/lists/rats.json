@@ -2,284 +2,338 @@
  "commanders": [
   {
    "name": "Lord Skitter, Sewer King",
+   "print": "729877be-4894-4ef5-9e60-de8a8fb2bdc0",
    "img": "https://cards.scryfall.io/normal/front/7/2/729877be-4894-4ef5-9e60-de8a8fb2bdc0.jpg"
   }
  ],
  "groups": [
   {
    "name": "Creatures",
-   "count": 42,
+   "count": 46,
    "cards": [
     {
      "name": "Ashcoat of the Shadow Swarm",
+     "print": "2fce5989-a2a0-4825-b90a-a1f78659b6e0",
      "img": "https://cards.scryfall.io/normal/front/2/f/2fce5989-a2a0-4825-b90a-a1f78659b6e0.jpg"
     },
     {
      "name": "Ayara, First of Locthwain",
-     "img": "https://cards.scryfall.io/normal/front/e/d/ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1.jpg"
-    },
-    {
-     "name": "Burglar Rat",
-     "img": "https://cards.scryfall.io/normal/front/d/e/de1c8758-ce3d-49cf-8173-c0eb46f5e7bc.jpg"
+     "print": "31d8b740-007d-40c5-a176-2e10ef246db7",
+     "img": "https://cards.scryfall.io/normal/front/3/1/31d8b740-007d-40c5-a176-2e10ef246db7.jpg"
     },
     {
      "name": "Chittering Witch",
+     "print": "8c298940-4277-4145-9f2f-a284fd2e1a9d",
      "img": "https://cards.scryfall.io/normal/front/8/c/8c298940-4277-4145-9f2f-a284fd2e1a9d.jpg"
     },
     {
-     "name": "Crypt Rats",
-     "img": "https://cards.scryfall.io/normal/front/6/d/6dccdaba-7504-4df6-a079-d7fe450934ab.jpg"
-    },
-    {
      "name": "Engine Rat",
+     "pending": true,
+     "print": "949d6137-98d3-4f46-ab1e-08d7492af307",
      "img": "https://cards.scryfall.io/normal/front/9/4/949d6137-98d3-4f46-ab1e-08d7492af307.jpg"
     },
     {
-     "name": "Gnat Miser",
-     "img": "https://cards.scryfall.io/normal/front/f/1/f1c51ee1-d6f6-42d7-9be6-fe3f982984ba.jpg"
-    },
-    {
      "name": "Ink-Eyes, Servant of Oni",
+     "print": "2e8a6a7e-7628-4cd8-ac5b-f3be93caaf81",
      "img": "https://cards.scryfall.io/normal/front/2/e/2e8a6a7e-7628-4cd8-ac5b-f3be93caaf81.jpg"
     },
     {
      "name": "Lord Skitter's Butcher",
+     "print": "21b31d2b-ef66-4e16-a75e-4e27eb5ebfe9",
      "img": "https://cards.scryfall.io/normal/front/2/1/21b31d2b-ef66-4e16-a75e-4e27eb5ebfe9.jpg"
     },
     {
      "name": "Marrow-Gnawer",
-     "img": "https://cards.scryfall.io/normal/front/0/7/073a04e9-7c18-469d-ac3b-941eb50a6f01.jpg"
+     "print": "72e4548b-c171-4f10-b896-af37543dcf0f",
+     "img": "https://cards.scryfall.io/normal/front/7/2/72e4548b-c171-4f10-b896-af37543dcf0f.jpg"
     },
     {
-     "name": "Nashi, Moon Sage's Scion",
-     "img": "https://cards.scryfall.io/normal/front/1/e/1e62de3b-6a41-43e3-93ad-9a1e3894be3b.jpg"
+     "name": "Nezumi Cutthroat",
+     "print": "166af8cd-9690-4741-ade3-5d5f9723c431",
+     "img": "https://cards.scryfall.io/normal/front/1/6/166af8cd-9690-4741-ade3-5d5f9723c431.jpg"
     },
     {
      "name": "Nezumi Informant",
+     "pending": true,
+     "print": "e36fbff8-471e-4cf8-8946-e1e5cdf598af",
      "img": "https://cards.scryfall.io/normal/front/e/3/e36fbff8-471e-4cf8-8946-e1e5cdf598af.jpg"
     },
     {
      "name": "Nezumi Prowler",
+     "pending": true,
+     "print": "ca911e9a-bd04-4531-a81e-3485e9cbe89e",
      "img": "https://cards.scryfall.io/normal/front/c/a/ca911e9a-bd04-4531-a81e-3485e9cbe89e.jpg"
     },
     {
      "name": "Ogre Slumlord",
-     "img": "https://cards.scryfall.io/normal/front/b/7/b70293ae-d50d-44bf-aaa3-689727056ec5.jpg"
+     "pending": true,
+     "print": "29727bd1-9415-408a-99de-dd992e26e767",
+     "img": "https://cards.scryfall.io/normal/front/2/9/29727bd1-9415-408a-99de-dd992e26e767.jpg"
+    },
+    {
+     "name": "Okiba-Gang Shinobi",
+     "print": "5cd9297e-301e-4e70-af9b-3218eacacf8d",
+     "img": "https://cards.scryfall.io/normal/front/5/c/5cd9297e-301e-4e70-af9b-3218eacacf8d.jpg"
     },
     {
      "name": "Old Flitterfang",
+     "print": "67c77d6f-de14-423c-bf55-0fb289171004",
      "img": "https://cards.scryfall.io/normal/front/6/7/67c77d6f-de14-423c-bf55-0fb289171004.jpg"
     },
     {
      "name": "Pack Rat",
-     "img": "https://cards.scryfall.io/normal/front/d/5/d58013ef-d277-4104-a7c4-772d953f59a5.jpg"
+     "print": "f3864bc8-f86e-4c41-b454-e19d1939147b",
+     "img": "https://cards.scryfall.io/normal/front/f/3/f3864bc8-f86e-4c41-b454-e19d1939147b.jpg"
     },
     {
      "name": "Persistent Marshstalker",
+     "print": "8b900c71-713b-4b7e-b4be-ad9f4aa0c139",
      "img": "https://cards.scryfall.io/normal/front/8/b/8b900c71-713b-4b7e-b4be-ad9f4aa0c139.jpg"
     },
     {
      "name": "Pestilence Rats",
+     "print": "bff7f6a6-0e90-4eb4-b76e-d98454975fb6",
      "img": "https://cards.scryfall.io/normal/front/b/f/bff7f6a6-0e90-4eb4-b76e-d98454975fb6.jpg"
     },
     {
      "name": "Piper of the Swarm",
-     "img": "https://cards.scryfall.io/normal/front/0/a/0a7962fe-b715-4981-86c3-223bad9b1899.jpg"
+     "print": "1e3dee73-b220-4da9-82ef-e3f551dccb17",
+     "img": "https://cards.scryfall.io/normal/front/1/e/1e3dee73-b220-4da9-82ef-e3f551dccb17.jpg"
     },
     {
      "name": "Rancid Rats",
+     "pending": true,
+     "print": "336e0a75-8104-4e88-aad0-af7ac3efc115",
      "img": "https://cards.scryfall.io/normal/front/3/3/336e0a75-8104-4e88-aad0-af7ac3efc115.jpg"
     },
     {
      "name": "Rat Colony",
-     "q": 13,
-     "img": "https://cards.scryfall.io/normal/front/4/f/4f618e07-f06f-45d2-8512-e6cef88c0434.jpg"
+     "q": 16,
+     "print": "a4227afa-780b-4755-9b61-46255717c6be",
+     "img": "https://cards.scryfall.io/normal/front/a/4/a4227afa-780b-4755-9b61-46255717c6be.jpg"
     },
     {
-     "name": "Rat King, Verminister",
-     "img": "https://cards.scryfall.io/normal/front/b/e/be464d88-8933-46e8-97b0-3be05f1976a3.jpg"
+     "name": "Ravenous Rats",
+     "print": "8899244b-737a-43a9-9241-15a650b47bed",
+     "img": "https://cards.scryfall.io/normal/front/8/8/8899244b-737a-43a9-9241-15a650b47bed.jpg"
+    },
+    {
+     "name": "Ruin Rat",
+     "print": "91652fe0-2064-4996-b484-a1f88e0023f7",
+     "img": "https://cards.scryfall.io/normal/front/9/1/91652fe0-2064-4996-b484-a1f88e0023f7.jpg"
     },
     {
      "name": "Skullsnatcher",
-     "img": "https://cards.scryfall.io/normal/front/0/7/07a48566-47cd-4214-879d-13bc76d2c1d2.jpg"
+     "pending": true,
+     "print": "6cb76fa1-a930-468d-bfd4-dd06c2a9fe9e",
+     "img": "https://cards.scryfall.io/normal/front/6/c/6cb76fa1-a930-468d-bfd4-dd06c2a9fe9e.jpg"
     },
     {
      "name": "Tangled Colony",
-     "img": "https://cards.scryfall.io/normal/front/7/7/77111ce8-6469-4bf7-882a-4ded1e5d7cad.jpg"
+     "print": "45ba866b-eda5-45c0-8878-235abadc0a3c",
+     "img": "https://cards.scryfall.io/normal/front/4/5/45ba866b-eda5-45c0-8878-235abadc0a3c.jpg"
+    },
+    {
+     "name": "Thornplate Intimidator",
+     "print": "42f66c4a-feaa-4ba6-aa56-955b43329a9e",
+     "img": "https://cards.scryfall.io/normal/front/4/2/42f66c4a-feaa-4ba6-aa56-955b43329a9e.jpg"
     },
     {
      "name": "Throat Slitter",
-     "img": "https://cards.scryfall.io/normal/front/8/7/87126165-2cba-4a24-a3fc-3b5487e89d13.jpg"
+     "pending": true,
+     "print": "c4dcfdb4-c2ff-4fc5-aa2a-0c6e311d2910",
+     "img": "https://cards.scryfall.io/normal/front/c/4/c4dcfdb4-c2ff-4fc5-aa2a-0c6e311d2910.jpg"
     },
     {
      "name": "Twisted Sewer-Witch",
+     "print": "d6e3ddf7-582d-4923-be30-8428e52237e4",
      "img": "https://cards.scryfall.io/normal/front/d/6/d6e3ddf7-582d-4923-be30-8428e52237e4.jpg"
     },
     {
      "name": "Typhoid Rats",
-     "img": "https://cards.scryfall.io/normal/front/6/c/6c37f680-770b-4d0e-8bf7-44ba3449d419.jpg"
-    },
-    {
-     "name": "Undercity Dire Rat",
-     "img": "https://cards.scryfall.io/normal/front/2/7/274788f4-fbf3-4a15-bdc0-f513a2fde30d.jpg"
+     "print": "4490ce65-c73a-4809-abd1-ccc3175bd2a4",
+     "img": "https://cards.scryfall.io/normal/front/4/4/4490ce65-c73a-4809-abd1-ccc3175bd2a4.jpg"
     },
     {
      "name": "Valley Rotcaller",
-     "img": "https://cards.scryfall.io/normal/front/4/d/4da80a9a-b1d5-4fc5-92f7-36946195d0c7.jpg"
+     "print": "4278a127-5f3c-4948-88bd-2af4f6834a03",
+     "img": "https://cards.scryfall.io/normal/front/4/2/4278a127-5f3c-4948-88bd-2af4f6834a03.jpg"
     },
     {
      "name": "Voracious Vermin",
+     "print": "8059be65-3c73-49bb-a3b6-c346ce2f9fa4",
      "img": "https://cards.scryfall.io/normal/front/8/0/8059be65-3c73-49bb-a3b6-c346ce2f9fa4.jpg"
+    },
+    {
+     "name": "Wave of Rats",
+     "print": "154dc126-67ca-4759-a424-37f0eb52e1fa",
+     "img": "https://cards.scryfall.io/normal/front/1/5/154dc126-67ca-4759-a424-37f0eb52e1fa.jpg"
+    },
+    {
+     "name": "Wick's Patrol",
+     "print": "5fa0c53d-fe7b-4b8b-ad81-7967ca318ff7",
+     "img": "https://cards.scryfall.io/normal/front/5/f/5fa0c53d-fe7b-4b8b-ad81-7967ca318ff7.jpg"
     }
    ]
   },
   {
    "name": "Instants",
-   "count": 7,
+   "count": 6,
    "cards": [
     {
-     "name": "Corrupted Conviction",
-     "img": "https://cards.scryfall.io/normal/front/8/0/8046f892-3317-4ef7-9cf7-97b9060540c8.jpg"
+     "name": "Bake into a Pie",
+     "print": "42a4d090-1bb7-4334-ab22-e2527391e79b",
+     "img": "https://cards.scryfall.io/normal/front/4/2/42a4d090-1bb7-4334-ab22-e2527391e79b.jpg"
     },
     {
      "name": "Deadly Dispute",
-     "img": "https://cards.scryfall.io/normal/front/6/1/61f2155e-c3b2-4c8e-b5b0-25dd5e29228c.jpg"
+     "pending": true,
+     "print": "a788df2d-75e7-4a3b-a046-7e264e40cbfa",
+     "img": "https://cards.scryfall.io/normal/front/a/7/a788df2d-75e7-4a3b-a046-7e264e40cbfa.jpg"
     },
     {
      "name": "Go for the Throat",
-     "img": "https://cards.scryfall.io/normal/front/2/3/239015f1-02ba-49d0-b11e-1d9729e9d57e.jpg"
-    },
-    {
-     "name": "Murder",
-     "img": "https://cards.scryfall.io/normal/front/1/f/1f29d9e4-3100-43cb-9723-7d5c23f89b12.jpg"
+     "pending": true,
+     "print": "3c6cb231-41df-409c-923e-100319f27ee3",
+     "img": "https://cards.scryfall.io/normal/front/3/c/3c6cb231-41df-409c-923e-100319f27ee3.jpg"
     },
     {
      "name": "Rat Out",
+     "print": "f2c42755-bf91-4c75-95c6-d2a60ba3492a",
      "img": "https://cards.scryfall.io/normal/front/f/2/f2c42755-bf91-4c75-95c6-d2a60ba3492a.jpg"
     },
     {
      "name": "Village Rites",
-     "img": "https://cards.scryfall.io/normal/front/4/2/42ed35e9-51cd-468a-86a9-9412553cf50d.jpg"
+     "pending": true,
+     "print": "9c0f60a6-b5c8-4704-8b61-94e8fc463e5d",
+     "img": "https://cards.scryfall.io/normal/front/9/c/9c0f60a6-b5c8-4704-8b61-94e8fc463e5d.jpg"
     },
     {
      "name": "Withering Torment",
-     "img": "https://cards.scryfall.io/normal/front/0/8/0868f94e-235d-4f65-a7af-8aacd58dd61e.jpg"
+     "pending": true,
+     "print": "38048d14-3463-4157-951f-1d68ec78a64e",
+     "img": "https://cards.scryfall.io/normal/front/3/8/38048d14-3463-4157-951f-1d68ec78a64e.jpg"
     }
    ]
   },
   {
    "name": "Sorceries",
-   "count": 5,
+   "count": 6,
    "cards": [
     {
      "name": "Crippling Fear",
-     "img": "https://cards.scryfall.io/normal/front/7/1/713a28c0-0d12-4c62-bc91-59c2ddfc9ef8.jpg"
+     "pending": true,
+     "print": "7d9bd181-b99f-477e-bcfb-9b78cbf51224",
+     "img": "https://cards.scryfall.io/normal/front/7/d/7d9bd181-b99f-477e-bcfb-9b78cbf51224.jpg"
     },
     {
      "name": "Echoing Return",
+     "pending": true,
+     "print": "39eb0e67-f989-4430-b2d6-b8b647f0b7ca",
      "img": "https://cards.scryfall.io/normal/front/3/9/39eb0e67-f989-4430-b2d6-b8b647f0b7ca.jpg"
     },
     {
      "name": "Feed the Swarm",
-     "img": "https://cards.scryfall.io/normal/front/e/6/e66d4541-160c-4137-98e7-0eaa692c7d7a.jpg"
+     "pending": true,
+     "print": "f6b2eba7-862a-4efd-9f65-065fb2070855",
+     "img": "https://cards.scryfall.io/normal/front/f/6/f6b2eba7-862a-4efd-9f65-065fb2070855.jpg"
+    },
+    {
+     "name": "Foreboding Fruit",
+     "print": "c5f79ec4-3722-4fda-824b-e80dc7608d01",
+     "img": "https://cards.scryfall.io/normal/front/c/5/c5f79ec4-3722-4fda-824b-e80dc7608d01.jpg"
     },
     {
      "name": "Revenge of the Rats",
+     "print": "1f463c55-39a0-4f2f-aae3-0c5540bde5b7",
      "img": "https://cards.scryfall.io/normal/front/1/f/1f463c55-39a0-4f2f-aae3-0c5540bde5b7.jpg"
     },
     {
      "name": "Swarmyard Massacre",
+     "pending": true,
+     "print": "8486f472-afad-4fdd-a57a-d20d8871b543",
      "img": "https://cards.scryfall.io/normal/front/8/4/8486f472-afad-4fdd-a57a-d20d8871b543.jpg"
     }
    ]
   },
   {
    "name": "Artifacts",
-   "count": 6,
+   "count": 5,
    "cards": [
     {
-     "name": "Arcane Signet",
-     "img": "https://cards.scryfall.io/normal/front/1/8/18c14a74-dbf6-4224-8bd0-22cf75295924.jpg"
-    },
-    {
      "name": "Banner of Kinship",
-     "img": "https://cards.scryfall.io/normal/front/a/1/a14c16c0-4053-46b0-8fa6-be8b4a7a1c8a.jpg"
+     "pending": true,
+     "print": "19a9b8b0-c1ba-48c3-8f90-6af6948274ee",
+     "img": "https://cards.scryfall.io/normal/front/1/9/19a9b8b0-c1ba-48c3-8f90-6af6948274ee.jpg"
     },
     {
      "name": "Bontu's Monument",
-     "img": "https://cards.scryfall.io/normal/front/b/4/b4d4daca-34ef-4a5a-97e6-21f7f6a2f481.jpg"
-    },
-    {
-     "name": "Patchwork Banner",
-     "img": "https://cards.scryfall.io/normal/front/a/8/a8a982c8-bc08-44ba-b3ed-9e4b124615d6.jpg"
+     "pending": true,
+     "print": "e9b00377-9acc-47c4-ae2f-b396d7050a15",
+     "img": "https://cards.scryfall.io/normal/front/e/9/e9b00377-9acc-47c4-ae2f-b396d7050a15.jpg"
     },
     {
      "name": "Sol Ring",
-     "img": "https://cards.scryfall.io/normal/front/1/6/16fbbd8d-bb18-4a8b-95a4-30ad6d548f72.jpg"
+     "print": "0d38ff41-a60c-4d70-92e4-4d3d3ab073a3",
+     "img": "https://cards.scryfall.io/normal/front/0/d/0d38ff41-a60c-4d70-92e4-4d3d3ab073a3.jpg"
+    },
+    {
+     "name": "Three Bowls of Porridge",
+     "print": "a508e040-d1e5-46aa-8404-1adc18f0f8bd",
+     "img": "https://cards.scryfall.io/normal/front/a/5/a508e040-d1e5-46aa-8404-1adc18f0f8bd.jpg"
     },
     {
      "name": "Vanquisher's Banner",
-     "img": "https://cards.scryfall.io/normal/front/8/e/8eae5f95-909e-4de7-b767-8a16bdba5ede.jpg"
+     "pending": true,
+     "print": "60b7a85f-3a30-4ece-9bbb-61f3c4b796b8",
+     "img": "https://cards.scryfall.io/normal/front/6/0/60b7a85f-3a30-4ece-9bbb-61f3c4b796b8.jpg"
     }
    ]
   },
   {
    "name": "Enchantments",
-   "count": 4,
+   "count": 2,
    "cards": [
     {
-     "name": "Black Market",
-     "img": "https://cards.scryfall.io/normal/front/7/8/78c80c6d-f3ae-48d3-ba6a-b9b738e1affb.jpg"
-    },
-    {
      "name": "Cover of Darkness",
+     "pending": true,
+     "print": "0d6d7d88-d82b-40f4-bf57-ec5d7c480689",
      "img": "https://cards.scryfall.io/normal/front/0/d/0d6d7d88-d82b-40f4-bf57-ec5d7c480689.jpg"
     },
     {
      "name": "Lord Skitter's Blessing",
+     "print": "84f343a9-883f-4532-ae66-be6470d67d38",
      "img": "https://cards.scryfall.io/normal/front/8/4/84f343a9-883f-4532-ae66-be6470d67d38.jpg"
-    },
-    {
-     "name": "Vampiric Rites",
-     "img": "https://cards.scryfall.io/normal/front/9/a/9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd.jpg"
     }
    ]
   },
   {
    "name": "Lands",
-   "count": 35,
+   "count": 34,
    "cards": [
     {
-     "name": "Bojuka Bog",
-     "img": "https://cards.scryfall.io/normal/front/2/1/21988208-9030-4959-8613-0cf52661282e.jpg"
-    },
-    {
      "name": "Cabal Coffers",
-     "img": "https://cards.scryfall.io/normal/front/e/1/e1efb0d3-2c72-46ff-bdc1-1069967365a0.jpg"
-    },
-    {
-     "name": "Mudflat Village",
-     "img": "https://cards.scryfall.io/normal/front/5/3/53ec4ad3-9cf0-4f1b-a9db-d63feee594ab.jpg"
-    },
-    {
-     "name": "Nykthos, Shrine to Nyx",
-     "img": "https://cards.scryfall.io/normal/front/8/3/834b27a0-dfd7-4f96-8cde-cacac4b24acc.jpg"
-    },
-    {
-     "name": "Path of Ancestry",
-     "img": "https://cards.scryfall.io/normal/front/d/e/de0f23f6-3720-4d91-9484-7962e1c295c9.jpg"
+     "print": "2b934c78-258e-4b1e-9783-ec9f734e8776",
+     "img": "https://cards.scryfall.io/normal/front/2/b/2b934c78-258e-4b1e-9783-ec9f734e8776.jpg"
     },
     {
      "name": "Swamp",
-     "q": 28,
-     "img": "https://cards.scryfall.io/normal/front/f/0/f0de4ea5-77e6-474e-99f9-36192bbd37d5.jpg"
-    },
-    {
-     "name": "Swarmyard",
-     "img": "https://cards.scryfall.io/normal/front/5/d/5dd51c2a-99ad-4866-9e0c-162746cb04d3.jpg"
+     "q": 32,
+     "img": "https://cards.scryfall.io/normal/front/f/0/f0de4ea5-77e6-474e-99f9-36192bbd37d5.jpg",
+     "lands": [
+      {
+       "print": "2f8705f4-c569-4d5f-bfd5-f076fbc78440",
+       "q": 16
+      },
+      {
+       "print": "d0a801ba-ebf7-4b9e-98c2-db50448845b7",
+       "q": 16
+      }
+     ]
     },
     {
      "name": "Witch's Cottage",
+     "print": "b87891cd-b457-4dff-8d18-a7eaf6748fc6",
      "img": "https://cards.scryfall.io/normal/front/b/8/b87891cd-b457-4dff-8d18-a7eaf6748fc6.jpg"
     }
    ]
@@ -288,13 +342,90 @@
  "total": 100,
  "sideboard": [
   {
-   "name": "Blightbelly Rat",
-   "img": "https://cards.scryfall.io/normal/front/9/2/9255cd01-a611-4fec-b9ec-b271687740ba.jpg"
+   "name": "Lab Rats",
+   "print": "3132c128-e0bd-4524-9526-914b3c7181fc",
+   "img": "https://cards.scryfall.io/normal/front/3/1/3132c128-e0bd-4524-9526-914b3c7181fc.jpg"
   },
   {
-   "name": "Ichor Rats",
-   "img": "https://cards.scryfall.io/normal/front/3/8/387e4be7-7e3d-4623-afe6-229f8a9bacd4.jpg"
+   "name": "Chittering Rats",
+   "print": "980135d5-dfaa-4beb-b4b3-1e256bb46e61",
+   "img": "https://cards.scryfall.io/normal/front/9/8/980135d5-dfaa-4beb-b4b3-1e256bb46e61.jpg"
+  },
+  {
+   "name": "Insatiable Frugivore",
+   "print": "2ef58a8f-ce72-40c2-b032-818cc16267ce",
+   "img": "https://cards.scryfall.io/normal/front/2/e/2ef58a8f-ce72-40c2-b032-818cc16267ce.jpg"
+  },
+  {
+   "name": "Ossuary Rats",
+   "print": "c93dc52c-6f62-45cc-a5e2-95f794e04b94",
+   "img": "https://cards.scryfall.io/normal/front/c/9/c93dc52c-6f62-45cc-a5e2-95f794e04b94.jpg"
+  },
+  {
+   "name": "Crypt Rats",
+   "print": "f9b2f697-01cc-4610-b4aa-cae83b38647a",
+   "img": "https://cards.scryfall.io/normal/front/f/9/f9b2f697-01cc-4610-b4aa-cae83b38647a.jpg"
+  },
+  {
+   "name": "Gnawing Vermin",
+   "print": "2fa2fa48-ddb7-45f0-b183-4186df98f7cc",
+   "img": "https://cards.scryfall.io/normal/front/2/f/2fa2fa48-ddb7-45f0-b183-4186df98f7cc.jpg"
+  },
+  {
+   "name": "Nezumi Bone-Reader",
+   "print": "c0f27ff7-c7e4-4099-b3ac-6560c6ccba41",
+   "img": "https://cards.scryfall.io/normal/front/c/0/c0f27ff7-c7e4-4099-b3ac-6560c6ccba41.jpg"
   }
  ],
- "tokens": null
+ "tokens": [
+  {
+   "name": "Rat",
+   "what": "1/1 black Creature — Rat: This token can't block.",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/1/e/1e0205f2-25c1-403b-b408-56e3f2d63b4d.jpg"
+  },
+  {
+   "name": "Rat 1/1",
+   "what": "1/1 black Creature — Rat",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/e/4/e43a205e-43ea-4b3e-92ab-c2ee2172a50a.jpg"
+  },
+  {
+   "name": "Pack Rat",
+   "what": "token copy of Pack Rat",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/0/5/05245679-e337-4119-b350-e61e0520f264.jpg"
+  },
+  {
+   "name": "Squirrel",
+   "what": "1/1 green Creature — Squirrel",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/5/a/5a6ec62e-0e9b-4312-bfe8-cc85d76fd9e0.jpg"
+  },
+  {
+   "name": "Wicked Role",
+   "what": "Aura token — Role: enchanted creature gets +1/+1; when this goes to a graveyard, each opponent loses 1 life.",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/a/9/a9b7040e-cd24-42cc-b043-9af8c557da6a.jpg"
+  },
+  {
+   "name": "Thornplate Intimidator",
+   "what": "1/1 black Creature — Rat Rogue: token copy of Thornplate Intimidator (offspring)",
+   "copies": 1,
+   "pending": true,
+   "img": "https://cards.scryfall.io/normal/front/5/3/53fd3dd0-81b6-4f4a-86e6-920170017c92.jpg"
+  },
+  {
+   "name": "Food",
+   "what": "colourless Artifact — Food: {2}, {T}, Sacrifice this token: You gain 3 life.",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/b/f/bf36408d-ed85-497f-8e68-d3a922c388a0.jpg"
+  },
+  {
+   "name": "Treasure",
+   "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/f/f/ff0357fb-d90c-49c7-b16a-8b52ac686c3b.jpg"
+  }
+ ]
 }

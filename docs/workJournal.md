@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 11:32am PT: the wolves' lid, running
+
+The operator had the wolf tried again from references he chose; he picked a running wolf on an 1890 natural-history card. Drawn on the bench (`brushkeisai.py`, journal in `the-bench/docs/workJournal.md` in `workspace`). Blind readers called it "fox, running" (7, 6) with wolf second, and he took it anyway. On the branch `running-wolf`: its lid drawing, and the footer's credit (the wolves no longer follow Keisai) and `README.md` to match. Checked: `npm run check` and `npm run build` clean. Merged to `main` at his word (AskUserQuestion, 11:36am PT; `decisions/2026-12-01-1927-burrow-running-wolf-merge.md` in `workspace`).
+
+Usage: rate limit `allowed_warning` (seven-day window); cost n/a.
+
 ## 1 December 2026, 11:12am PT: Squirrel Girl's fan card taken down; the bears' Food token credit repointed
 
 The operator, after the squirrels' re-export below: "repoint the bears' Food token id the same way, remove squirrel girl". On the branch `art-tidy`, from `main` at `7afea7d`.

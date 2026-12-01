@@ -119,7 +119,7 @@ It is a courtesy, not a lock, and the operator said so: every page is still sent
 
 ## The lid credits
 
-The birds, bats, cats, foxes, otters and Bello follow Keisai's drawings, and of the later adds the rabbits and turtles do too; the wolves take his wolf's head on a body of their own, the lizards are his dragon cut down and the diggers his walking bear made a badger. The bears, mice, squirrels and frogs follow no one plate (`OWN` in the bench's `doc-src/lids.py`), and the circus and rats are from the freehand brush set. The footer and the boxes caption say so. If a lid is redrawn, check them.
+The birds, bats, cats, foxes, otters and Bello follow Keisai's drawings, and of the later adds the rabbits and turtles do too; the lizards are his dragon cut down and the diggers his walking bear made a badger; the wolves follow a running wolf on an 1890 natural-history card (the Met, open access), the operator's pick. The bears, mice, squirrels and frogs follow no one plate (`OWN` in the bench's `doc-src/lids.py`), and the circus and rats are from the freehand brush set. The footer and the boxes caption say so. If a lid is redrawn, check them.
 
 ## The form
 

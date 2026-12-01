@@ -76,6 +76,7 @@ p { margin: 0 0 14px 0; }
 .lid { aspect-ratio: 148 / 86; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='340'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.42' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.42  0 0 0 0 0.27  0 0 0 0 0.12  0.9 0 0 0 -0.34'/%3E%3C/filter%3E%3Crect width='600' height='340' filter='url(%23g)'/%3E%3C/svg%3E") center / cover, var(--wood);
   border: 9px solid var(--walnut); border-radius: 5px; box-shadow: inset 0 0 0 1px var(--walnut-deep), 0 1px 0 rgba(255, 255, 255, 0.4), 0 10px 22px rgba(42, 18, 6, 0.18); display: grid; place-items: center; padding: 6% 9%; color: #3a2416; }
 .lid svg { width: 100%; height: 100%; }
+.lid.blank p { margin: 0; font-family: var(--display); font-style: italic; font-size: 17px; color: rgba(58, 36, 22, 0.6); text-align: center; }
 
 .decks { display: grid; grid-template-columns: repeat(auto-fill, minmax(228px, 1fr)); gap: 40px 24px; }
 .deck { min-width: 0; }
@@ -153,7 +154,7 @@ footer .sign { font-family: var(--display); font-size: 30px; color: #f6e9c9; mar
 /* links from the front page to each deck's own page */
 .deck h3 a { color: inherit; text-decoration: none; display: inline-block; padding-block: 4px; }
 .deck h3 a:hover { color: var(--ember); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
-.lidlink { display: block; position: relative; border-radius: 5px; transition: transform 0.15s ease; }
+.lidlink { display: block; position: relative; border-radius: 5px; transition: transform 0.15s ease; text-decoration: none; }
 .lidlink:hover { transform: translateY(-2px); }
 .btn.dark { background: var(--walnut); border-color: var(--walnut); color: var(--paper); }
 .btn.dark:hover { background: var(--walnut-deep); }
@@ -373,15 +374,16 @@ p, li, dd, figcaption { text-wrap: pretty; }
 summary::marker { color: var(--gilt); }
 summary .when-open, details[open] > summary .when-shut { display: none; }
 details[open] > summary .when-open { display: inline; }
-/* the four that were cut, on a phone: a small lid beside the name, tagline and link, so four fit in little more than a screen */
+/* the later adds and the four that were cut, on a phone: a small lid beside the name, tagline and link, so each group fits in little more than a screen */
 @media (max-width: 600px) {
-  .decks.cut { gap: 22px; }
-  .decks.cut .deck { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; align-items: center; }
-  .decks.cut .deck-text { padding: 0; display: block; }
-  .decks.cut .who, .decks.cut .line, .decks.cut .meta { display: none; }
-  .decks.cut h3 { font-size: 21px; }
-  .decks.cut .lid { border-width: 6px; }
-  .decks.cut .cutlink { margin-top: 4px; }
+  .decks.cut, .decks.later { gap: 22px; }
+  .decks.cut .deck, .decks.later .deck { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; align-items: center; }
+  .decks.cut .deck-text, .decks.later .deck-text { padding: 0; display: block; }
+  .decks.cut .who, .decks.cut .line, .decks.cut .meta, .decks.later .who, .decks.later .line, .decks.later .meta { display: none; }
+  .decks.cut h3, .decks.later h3 { font-size: 21px; }
+  .decks.cut .lid, .decks.later .lid { border-width: 6px; padding: 4%; }
+  .decks.cut .cutlink, .decks.later .cutlink { margin-top: 4px; }
+  .decks.later .lid.blank p { display: none; }
 }
 
 /* a deck's page: its hero glows in its own colours; the lid is not a wall of wood on a tablet */
@@ -620,7 +622,7 @@ div.plans-md { padding-block: 0; max-width: 40em; }
 form.studded { background-color: var(--paper); }
 .dwgwrap.studded { background-color: var(--paper-lift); }
 
-/* a cut deck is set aside, and says so on a paper tag hung from its lid */
+/* a cut deck is set aside, and a later add waits its turn; each says so on a paper tag hung from its lid */
 .tag, .deckhero.cut[data-set-aside]::after { font-family: var(--text); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); background: var(--paper-hi); padding: 4px 10px 4px 16px; border-radius: 2px 6px 6px 2px; box-shadow: 0 2px 5px rgba(21, 16, 10, 0.3); rotate: 6deg; }
 .tag { position: absolute; right: -6px; top: 10px; }
 .tag::before, .deckhero.cut[data-set-aside]::after { background-image: radial-gradient(circle at 8px 50%, var(--walnut) 0 2px, transparent 2.5px); background-color: var(--paper-hi); }
@@ -628,7 +630,7 @@ form.studded { background-color: var(--paper); }
 .decks.cut .tag { filter: none; }
 .deckhero { position: relative; }
 .deckhero.cut[data-set-aside]::after { content: attr(data-set-aside); position: absolute; right: max(20px, calc(50% - 540px + 20px)); top: 30px; }
-@media (max-width: 600px) { .decks.cut .tag { font-size: 10px; right: -4px; top: 4px; padding: 3px 7px 3px 13px; } }
+@media (max-width: 600px) { .decks.cut .tag, .decks.later .tag { font-size: 10px; right: -4px; top: 4px; padding: 3px 7px 3px 13px; } }
 
 /* on a phone the bar's second row tucks away on the way down the page. The bar keeps its height in the page
    (changing it would move the page under the reader's thumb); its lower part is clipped from view instead. */

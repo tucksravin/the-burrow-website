@@ -1,5 +1,5 @@
 <script>
-	import { decks, cutDecks, deck } from '#lib/data/decks.js';
+	import { decks, laterDecks, cutDecks, deck } from '#lib/data/decks.js';
 	import { runs } from '#lib/data/sim.js';
 	import Carousel from '#lib/components/Carousel.svelte';
 	import Deck from '#lib/components/Deck.svelte';
@@ -134,6 +134,16 @@
 			{#each decks as d, i (d.key)}<Deck deck={d} at={i} />{/each}
 		</div>
 		<Plays {decks} />
+		<div class="cutnote" id="later">
+			<h3>Later adds</h3>
+			<p>
+				Five side decks, wired in after the eight. They are not part of the set yet. Each has a page with its plan and every
+				card in it; the pictures of the cards as they will print follow.
+			</p>
+		</div>
+		<div class="decks later">
+			{#each laterDecks as d (d.key)}<Deck deck={d} />{/each}
+		</div>
 		<div class="cutnote" id="cut">
 			<h3>Four that were cut</h3>
 			<p>

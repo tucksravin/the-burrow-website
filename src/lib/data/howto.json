@@ -580,5 +580,255 @@
     "means": "Can block creatures with flying."
    }
   ]
+ },
+ "wolves": {
+  "title": "The Wolves",
+  "commander": "Voja, Jaws of the Conclave",
+  "plan": "Run as a pack. Each time Voja attacks you draw a card for every wolf you have, and every creature grows a +1/+1 counter for each elf.",
+  "each_turn": [
+   "Cast a wolf or two; tokens count as wolves.",
+   "Attack with Voja: draw one card per wolf.",
+   "Keep flash cards for another player's turn."
+  ],
+  "look_for": [
+   {
+    "card": "Nightpack Ambusher",
+    "why": "Your other wolves get +1/+1."
+   },
+   {
+    "card": "Hollowhenge Overlord",
+    "why": "Each upkeep, a new wolf for each wolf."
+   },
+   {
+    "card": "Howlpack Resurgence",
+    "why": "Wolves get +1/+1 and trample."
+   }
+  ],
+  "remember": [
+   "The elves are the rangers who run with the pack: Llanowar Elves, Elvish Mystic, Fyndhorn Elves, Elvish Visionary, Elturgard Ranger, Turntimber Ranger and both Tolsimirs.",
+   "Voja is red, green and white: lands that make two or three colours come first."
+  ],
+  "words": [
+   {
+    "word": "flash",
+    "means": "You may cast it any time, even on another player's turn."
+   },
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "ward",
+    "means": "A spell or ability that targets it is countered unless its owner pays the cost."
+   },
+   {
+    "word": "fight",
+    "means": "Each creature deals damage equal to its power to the other."
+   },
+   {
+    "word": "undying",
+    "means": "If it dies with no +1/+1 counter, it comes back with one."
+   }
+  ]
+ },
+ "lizards": {
+  "title": "The Lizards",
+  "commander": "Gev, Scaled Scorch",
+  "plan": "Poke every opponent, every turn, then grow. With Gev out, each lizard you cast deals 1 damage to an opponent, and your other creatures arrive with a +1/+1 counter for each opponent who lost life this turn.",
+  "each_turn": [
+   "Poke first: a lizard spell, a tap ability or an attack.",
+   "Then cast your bigger creatures: they arrive with counters.",
+   "Attack where their blockers are small."
+  ],
+  "look_for": [
+   {
+    "card": "Hired Claw",
+    "why": "Attack with lizards: 1 damage to an opponent."
+   },
+   {
+    "card": "Impact Tremors",
+    "why": "Each creature you play: 1 damage to each opponent."
+   },
+   {
+    "card": "Valley Flamecaller",
+    "why": "Your lizards deal 1 more damage each time."
+   }
+  ],
+  "remember": [
+   "Lost life this turn: any damage or life loss since the turn began. Put a bead on that player's life counter; clear them at end of turn.",
+   "Gev's 1 damage happens as you cast a lizard, before it arrives, so that lizard gets the counter too."
+  ],
+  "words": [
+   {
+    "word": "menace",
+    "means": "Can be blocked only by two or more creatures."
+   },
+   {
+    "word": "offspring",
+    "means": "Pay the extra cost: a 1/1 copy arrives with it."
+   },
+   {
+    "word": "landfall",
+    "means": "Each time a land enters under your control."
+   },
+   {
+    "word": "haste",
+    "means": "It can attack and tap the turn it arrives."
+   },
+   {
+    "word": "ward",
+    "means": "To target it, an opponent must also pay the ward cost."
+   }
+  ]
+ },
+ "rabbits": {
+  "title": "The Rabbits",
+  "commander": "Finneas, Ace Archer",
+  "plan": "Rabbits multiply. Fill the board with rabbits and tokens, then attack with Finneas: every rabbit and every token you control gets a +1/+1 counter, and you draw a card if your creatures have 10 or more power between them.",
+  "each_turn": [
+   "Cast rabbits and token makers, cheap ones first.",
+   "Attack with Finneas; he has vigilance, so he can still block.",
+   "Attack with rabbits bigger than their blockers; keep a few home."
+  ],
+  "look_for": [
+   {
+    "card": "Hare Apparent",
+    "why": "Brings a 1/1 rabbit for each other Hare Apparent you have."
+   },
+   {
+    "card": "Doubling Season",
+    "why": "Twice the tokens, and twice Finneas's counters."
+   },
+   {
+    "card": "Warren Warleader",
+    "why": "Each attack: a new attacking rabbit, or +1/+1 to attackers."
+   }
+  ],
+  "remember": [
+   "Offspring: pay the extra cost as you cast it to get a 1/1 token copy too.",
+   "Token doublers stack: with two out, each token you make becomes four."
+  ],
+  "words": [
+   {
+    "word": "offspring",
+    "means": "Pay extra to also make a 1/1 token copy."
+   },
+   {
+    "word": "vigilance",
+    "means": "Attacking doesn't cause it to tap."
+   },
+   {
+    "word": "reach",
+    "means": "Can block creatures with flying."
+   },
+   {
+    "word": "trample",
+    "means": "Extra combat damage past its blockers goes to the player."
+   },
+   {
+    "word": "indestructible",
+    "means": "Damage and \"destroy\" effects don't destroy it."
+   }
+  ]
+ },
+ "turtles": {
+  "title": "The Turtles",
+  "commander": "The Pride of Hull Clade",
+  "plan": "Your turtles are hard to kill and hit softly. Every point of toughness you have out makes the Pride cheaper. Then pay four to send one in: if it hits a player, draw cards equal to its toughness.",
+  "each_turn": [
+   "Cast turtles, crabs and walls: the most toughness first.",
+   "Cast the Pride when it costs four or less.",
+   "Pay {2}{U}{U}: one creature may attack, even a wall."
+  ],
+  "look_for": [
+   {
+    "card": "Bedrock Tortoise",
+    "why": "Toughness deals the damage; hexproof on your turn."
+   },
+   {
+    "card": "Assault Formation",
+    "why": "Toughness deals the damage; walls may attack."
+   },
+   {
+    "card": "Whispersilk Cloak",
+    "why": "The creature you send can't be blocked."
+   }
+  ],
+  "remember": [
+   "Send a creature that can't be blocked: Whispersilk Cloak, Aqueous Form, Rogue's Passage or Mistford River Turtle.",
+   "The Pride can send itself and draw fifteen. Drawing from an empty library loses."
+  ],
+  "words": [
+   {
+    "word": "defender",
+    "means": "It can't attack (the Pride lets one)."
+   },
+   {
+    "word": "toughness",
+    "means": "The second number: damage it takes before it dies."
+   },
+   {
+    "word": "hexproof",
+    "means": "Opponents' spells and abilities can't target it."
+   },
+   {
+    "word": "ward",
+    "means": "Targeting it is countered unless its owner pays the cost."
+   },
+   {
+    "word": "flash",
+    "means": "Cast it any time you could cast an instant."
+   }
+  ]
+ },
+ "diggers": {
+  "title": "The Diggers",
+  "commander": "Hugs, Grisly Guardian",
+  "plan": "You play two lands a turn. Your moles dig lands back out of the graveyard, and each land that arrives makes something. Hugs turns spare mana into extra cards.",
+  "each_turn": [
+   "Play two lands if you can: Hugs lets you.",
+   "Every land you play wakes your landfall cards.",
+   "Spend what is left on creatures, then attack."
+  ],
+  "look_for": [
+   {
+    "card": "Greensleeves, Maro-Sorcerer",
+    "why": "Each land you play makes a 3/3 badger."
+   },
+   {
+    "card": "Rampaging Baloths",
+    "why": "Each land you play makes a 4/4 beast."
+   },
+   {
+    "card": "Icetill Explorer",
+    "why": "Play lands from your graveyard too."
+   }
+  ],
+  "remember": [
+   "Hugs costs X plus four. Pay X of 2 or 3 the first time: you may play those cards until the end of your next turn.",
+   "Extra land plays add up: Hugs, Exploration, Dryad, Loot and Icetill Explorer each give one more."
+  ],
+  "words": [
+   {
+    "word": "landfall",
+    "means": "Happens each time a land enters under your control."
+   },
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "mill",
+    "means": "Put cards from the top of your library into your graveyard."
+   },
+   {
+    "word": "reach",
+    "means": "Can block creatures with flying."
+   },
+   {
+    "word": "fight",
+    "means": "Each creature deals damage equal to its power to the other."
+   }
+  ]
  }
 }

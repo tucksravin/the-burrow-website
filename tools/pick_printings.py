@@ -1,6 +1,8 @@
 """Pick the printing whose art best suits each deck, for every card in the site's lists.
 
-usage: python3 tools/pick_printings.py /path/to/cache      (the cache fetch_printings.py made)
+usage: python3 tools/pick_printings.py /path/to/cache [deck ...]     (the cache fetch_printings.py made)
+
+Name decks to pick only theirs: every other deck keeps the picks printings.json already has.
 
 Writes src/lib/data/printings.json: deck -> card name -> {id, set, set_name}. export_lists.py reads it for the
 picture addresses. The rule, in order:
@@ -20,7 +22,8 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = sys.argv[1]
 HOME = dict(birds=["blb", "blc"], otters=["blb", "blc"], cats=["blb", "blc"], mice=["blb", "blc"], frogs=["blb", "blc"],
             squirrels=["blb", "blc"], bello=["blb", "blc"], bats=["blb", "blc", "thb"], fox=["neo", "nec", "chk", "bok", "sok"],
-            rats=["woe", "woc", "eld"], bears=["woe", "woc", "eld"], circus=["snc", "ncc"])
+            rats=["woe", "woc", "eld"], bears=["woe", "woc", "eld"], circus=["snc", "ncc"],
+            wolves=["soi", "vow", "mid", "isd", "emn"], lizards=["blb", "blc"], rabbits=["blb", "blc"], diggers=["blb", "blc"])
 STORYBOOK = ("eld", "woe", "woc", "wot", "ecl", "ecc", "lrw", "mor", "shm", "eve")
 
 
@@ -31,7 +34,8 @@ def crossover(p):
 
 def score(p, deck):
     s = 0
-    if p["set"] in HOME[deck]: s += 100 - 5 * HOME[deck].index(p["set"])
+    home = HOME.get(deck, [])   # the turtles have no home world in the print path
+    if p["set"] in home: s += 100 - 5 * home.index(p["set"])
     elif p["set"] in ("blb", "blc"): s += 60
     elif p["set"] in STORYBOOK: s += 40
     if crossover(p): s -= 250
@@ -53,9 +57,13 @@ prints = {}
 for f in glob.glob(os.path.join(CACHE, "*.json")):
     d = json.load(open(f, encoding="utf-8")); prints[d["name"]] = d["prints"]
 
-out = {}; stuck = []
+ONLY = sys.argv[2:]
+OUTFILE = os.path.join(HERE, "src", "lib", "data", "printings.json")
+out = json.load(open(OUTFILE, encoding="utf-8")) if ONLY else {}; stuck = []
 for f in sorted(glob.glob(os.path.join(HERE, "src", "lib", "data", "lists", "*.json"))):
-    deck = os.path.basename(f)[:-5]; d = json.load(open(f, encoding="utf-8")); out[deck] = {}
+    deck = os.path.basename(f)[:-5]
+    if ONLY and deck not in ONLY: continue
+    d = json.load(open(f, encoding="utf-8")); out[deck] = {}
     for c in d["commanders"] + [c for g in d["groups"] for c in g["cards"]] + d["sideboard"]:
         ps = prints.get(c["name"]) or []
         if not ps: continue
@@ -63,6 +71,6 @@ for f in sorted(glob.glob(os.path.join(HERE, "src", "lib", "data", "lists", "*.j
         best = max(ps, key=lambda p: score(p, deck))
         out[deck][c["name"]] = {"id": best["id"], "set": best["set"], "set_name": best["set_name"]}
         if crossover(best): stuck.append((deck, c["name"], best["set_name"]))
-json.dump(out, open(os.path.join(HERE, "src", "lib", "data", "printings.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+json.dump(out, open(OUTFILE, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
 print(sum(len(v) for v in out.values()), "picks;", len(stuck), "cards have only a crossover printing:")
 for s in stuck: print("  %s: %s (%s)" % s)

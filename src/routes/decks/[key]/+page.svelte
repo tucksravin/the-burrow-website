@@ -1,5 +1,5 @@
 <script>
-	import { allDecks, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
+	import { everyDeck, CARD_PICTURES, colourNames, deck as find } from '#lib/data/decks.js';
 	import { inSleeve, label, pct, pEven, points, pText, resultsFor, runs, se, sleeveMeasured } from '#lib/data/sim.js';
 	import Rule from '#lib/components/Rule.svelte';
 	import DeckList from '#lib/components/DeckList.svelte';
@@ -13,9 +13,9 @@
 	const colours = $derived(colourNames(deck));
 	const results = $derived(resultsFor(deck.key));
 	const lit = $derived(deck.colours.join(''));
-	const at = $derived(allDecks.indexOf(deck));
-	const before = $derived(allDecks[(at + allDecks.length - 1) % allDecks.length]);
-	const after = $derived(allDecks[(at + 1) % allDecks.length]);
+	const at = $derived(everyDeck.indexOf(deck));
+	const before = $derived(everyDeck[(at + everyDeck.length - 1) % everyDeck.length]);
+	const after = $derived(everyDeck[(at + 1) % everyDeck.length]);
 	const title = $derived(`${deck.name} · The Burrow`);
 	const description = $derived(`${deck.name}, led by ${deck.commander}. ${deck.line}`);
 	// how many of the deck's cards and tokens are printed with art no official printing has
@@ -25,6 +25,10 @@
 	const otherArt = $derived(withArt.length);
 	// and how many of those the list shows as printed, from this site's own files
 	const asPrinted = $derived(withArt.filter((c) => c.art.file).length);
+	// a later add: how many of its cards and tokens will print with other art, whose pictures are still to come
+	const pending = $derived(
+		[...data.list.commanders, ...data.list.groups.flatMap((g) => g.cards), ...data.list.sideboard, ...(data.list.tokens ?? [])].filter((c) => c.pending).length
+	);
 </script>
 
 <svelte:head>
@@ -32,14 +36,14 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
-	<meta property="og:image" content="https://the-burrow.tuckerlemos.com/og/{deck.slug}.jpg" />
+	<meta property="og:image" content={deck.later ? 'https://the-burrow.tuckerlemos.com/og.jpg' : `https://the-burrow.tuckerlemos.com/og/${deck.slug}.jpg`} />
 </svelte:head>
 
 <header class="hero deckhero" class:cut={deck.cut} data-set-aside={deck.cut ? 'set aside 28 Nov' : undefined} style="--deck-a: var(--o{deck.colours[0]}); --deck-b: var(--o{deck.colours.at(-1)})">
 	<div class="wrap">
 		<div class="hero-grid">
 			<div class="hero-text">
-				<p class="eyebrow">{deck.cut ? 'Cut from the set' : 'One of the eight'}</p>
+				<p class="eyebrow">{deck.cut ? 'Cut from the set' : deck.later ? 'A later add' : 'One of the eight'}</p>
 				<h1>{deck.name}</h1>
 				<p class="tagline">{deck.tagline}</p>
 				<p class="who">led by {deck.commander}</p>
@@ -52,6 +56,8 @@
 				<p class="lead">{deck.line}</p>
 				{#if deck.cut}
 					<p class="status">Cut on 28 November 2026. Its list is kept, and it might come back some day.</p>
+				{:else if deck.later}
+					<p class="status">A side deck, wired in after the eight. It is not part of the set yet.</p>
 				{/if}
 			</div>
 			<Lid {deck} />
@@ -112,7 +118,7 @@
 
 	<Rule />
 
-	{#if !deck.cut || results.length}
+	{#if (!deck.cut && !deck.later) || results.length}
 		<section class="wrap" id="result">
 			<p class="eyebrow">Keeping it even</p>
 			<h2>How it did against the computer</h2>
@@ -153,6 +159,7 @@
 		<Rule />
 	{/if}
 
+	{#if !deck.later}
 	<section class="wrap" id="card">
 		<div class="split cardsplit">
 			<div>
@@ -171,6 +178,7 @@
 	</section>
 
 	<Rule />
+	{/if}
 
 	<section class="wrap" id="list">
 		<p class="eyebrow">Every card</p>
@@ -178,6 +186,8 @@
 		<p class="sub">
 			{#if deck.cut}
 				The hundred cards as they stood when the deck was cut.
+			{:else if deck.later}
+				The hundred cards that go in the sleeves.
 			{:else}
 				The hundred cards that go in the sleeves, as they will be printed.
 			{/if}
@@ -185,14 +195,17 @@
 		</p>
 		<DeckList {deck} list={data.list} pictures={CARD_PICTURES}>
 			{#snippet beside()}
-				{#if CARD_PICTURES && !deck.cut}
+				{#if CARD_PICTURES && !deck.cut && !deck.later}
 					<p class="everylink"><a class="btn dark" href="/decks/{deck.slug}/printed">Every card as it prints</a></p>
 				{/if}
 			{/snippet}
 		</DeckList>
 		{#if CARD_PICTURES}
 			<p class="picnote">
-				{#if otherArt && asPrinted === otherArt}
+				{#if deck.later}
+					{#if pending}{pending} of this deck’s cards and tokens will print with other art, and those pictures follow.{/if}
+					Until then every picture is an official printing served by Scryfall: the printing chosen for the sleeve where one is chosen, otherwise the one whose art best suits the deck.
+				{:else if otherArt && asPrinted === otherArt}
 					{otherArt} of this deck’s cards and tokens print with other art. Those are shown as they print, and the table above names each one’s artist and source.
 					Every other picture is an official printing served by Scryfall, the one whose art best suits the deck, which is not always the printing in the sleeve.
 				{:else if asPrinted}

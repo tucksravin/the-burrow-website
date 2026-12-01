@@ -1940,7 +1940,7 @@
     "img": "https://cards.scryfall.io/normal/front/2/3/23fcd6a8-be83-4304-ae32-d3dfc855f596.jpg"
    }
   ],
-  "plan": "You start at 40 life, so Rune-Tail turns over as soon as it is out, and then no damage can be dealt to your creatures. Keep your life at 30 or more and attack and block freely.",
+  "plan": "You start at 40 life, so Rune-Tail turns over as soon as it is out, and then no damage can be dealt to your creatures. It stays turned over; if it leaves play, cast it again while you have 30 or more life. Attack and block freely.",
   "why": "Life above 30: the damage-preventing foxes Rune-Tail makes needless out, lifegain and Aura carriers in.",
   "out": [
    "Kitsune Palliator",

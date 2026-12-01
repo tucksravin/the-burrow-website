@@ -2,6 +2,16 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 3:05pm PT: the foxes' one-line plan, copied again
+
+The operator asked for the foxes' one-liner in `alternates.json` to be fixed: it said "keep your life at 30 or more", but Rune-Tail stays turned over once it has turned. Fixed in `workspace`, then `export_lists.py ... fox` here; the only change is `second.plan` in `lists/fox.json`. No page shows that line for the eight since the commander bar (they show the full plan), so nothing visible changes.
+
+Checked: `npm run check` and `npm run build`.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 1 December 2026, 2:35pm PT: a floating commander bar, and the second commanders' plans
 
 The operator: "write a plan for both versions of the deck for each of the 8 and put the toggle and commander at the top of the page, and have it float along with you to toggle whenever" (brief `briefs/2026-12-01-2350-burrow-site-two-commander-pages.md` in `workspace`). Its Verify held: the switch sat only above the full list, and "How it plays" showed only the first plan.

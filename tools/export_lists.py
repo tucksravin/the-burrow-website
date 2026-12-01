@@ -44,7 +44,7 @@ ORDER = ["Creature", "Planeswalker", "Instant", "Sorcery", "Artifact", "Enchantm
 PLURAL = dict(Creature="Creatures", Planeswalker="Planeswalkers", Instant="Instants", Sorcery="Sorceries",
               Artifact="Artifacts", Enchantment="Enchantments", Battle="Battles", Land="Lands")
 PICK = ["Land", "Creature", "Planeswalker", "Instant", "Sorcery", "Artifact", "Enchantment", "Battle"]   # a land creature is a land
-CUT = ["birds", "bats", "circus", "rats"]
+CUT = ["circus"]   # the bats, birds and rats came back as later adds on 1 December 2026 (fetch.LATER); only the circus is cut
 
 C = json.load(open(os.path.join(WORK, "decks", "scry.json"), encoding="utf-8"))
 URLS = json.load(open(os.path.join(WORK, "hover", "urls.json"), encoding="utf-8"))

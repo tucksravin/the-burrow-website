@@ -38,7 +38,7 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
-	<meta property="og:image" content={deck.later ? 'https://the-burrow.tuckerlemos.com/og.jpg' : `https://the-burrow.tuckerlemos.com/og/${deck.slug}.jpg`} />
+	<meta property="og:image" content={deck.og ? `https://the-burrow.tuckerlemos.com/og/${deck.slug}.jpg` : 'https://the-burrow.tuckerlemos.com/og.jpg'} />
 </svelte:head>
 
 <header class="hero deckhero" class:cut={deck.cut} data-set-aside={deck.cut ? 'set aside 28 Nov' : undefined} style="--deck-a: var(--o{deck.colours[0]}); --deck-b: var(--o{deck.colours.at(-1)})">
@@ -59,7 +59,7 @@
 				{#if deck.cut}
 					<p class="status">Cut on 28 November 2026. Its list is kept, and it might come back some day.</p>
 				{:else if deck.later}
-					<p class="status">A side deck, wired in after the eight. It is not part of the set yet.</p>
+					<p class="status">{deck.status}</p>
 				{/if}
 			</div>
 			<Lid {deck} />
@@ -171,7 +171,7 @@
 		<Rule />
 	{/if}
 
-	{#if !deck.later}
+	{#if deck.howtoCard}
 	<section class="wrap" id="card">
 		<div class="split cardsplit">
 			<div>
@@ -207,14 +207,14 @@
 		</p>
 		<DeckList {deck} list={data.list} pictures={CARD_PICTURES}>
 			{#snippet beside()}
-				{#if CARD_PICTURES && !deck.cut && !deck.later}
+				{#if CARD_PICTURES && deck.printed}
 					<p class="everylink"><a class="btn dark" href="/decks/{deck.slug}/printed">Every card as it prints</a></p>
 				{/if}
 			{/snippet}
 		</DeckList>
 		{#if CARD_PICTURES}
 			<p class="picnote">
-				{#if deck.later}
+				{#if !deck.printed && !deck.cut}
 					{#if pending}{pending} of this deck’s cards and tokens will print with other art, and those pictures follow.{/if}
 					Until then every picture is an official printing served by Scryfall: the printing chosen for the sleeve where one is chosen, otherwise the one whose art best suits the deck.
 				{:else if otherArt && asPrinted === otherArt}

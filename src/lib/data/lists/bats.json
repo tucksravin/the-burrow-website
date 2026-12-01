@@ -2,278 +2,343 @@
  "commanders": [
   {
    "name": "Zoraline, Cosmos Caller",
+   "print": "b7f99fd5-5298-4b27-923d-9d31203c931a",
    "img": "https://cards.scryfall.io/normal/front/b/7/b7f99fd5-5298-4b27-923d-9d31203c931a.jpg"
   }
  ],
  "groups": [
   {
    "name": "Creatures",
-   "count": 42,
+   "count": 45,
    "cards": [
     {
+     "name": "Bartizan Bats",
+     "print": "445e41d8-317d-46ce-b858-54df716e0214",
+     "img": "https://cards.scryfall.io/normal/front/4/4/445e41d8-317d-46ce-b858-54df716e0214.jpg"
+    },
+    {
      "name": "Basilica Screecher",
+     "print": "5b28ac31-7ac0-458d-937c-75ff8ecd92cb",
      "img": "https://cards.scryfall.io/normal/front/5/b/5b28ac31-7ac0-458d-937c-75ff8ecd92cb.jpg"
     },
     {
+     "name": "Bat Whisperer",
+     "pending": true,
+     "print": "4412c901-0ec8-437a-9d1e-ce318bbe2b03",
+     "img": "https://cards.scryfall.io/normal/front/4/4/4412c901-0ec8-437a-9d1e-ce318bbe2b03.jpg"
+    },
+    {
+     "name": "Belfry Spirit",
+     "pending": true,
+     "print": "f2d2a19b-169a-456f-9fbc-7820aa2ada20",
+     "img": "https://cards.scryfall.io/normal/front/f/2/f2d2a19b-169a-456f-9fbc-7820aa2ada20.jpg"
+    },
+    {
      "name": "Blight Keeper",
+     "print": "8458f030-f333-486e-8b52-b7422c1ff059",
      "img": "https://cards.scryfall.io/normal/front/8/4/8458f030-f333-486e-8b52-b7422c1ff059.jpg"
     },
     {
      "name": "Blighted Bat",
+     "print": "6c0cc3d9-85f1-49ed-bf8a-81fc6c60bd2a",
      "img": "https://cards.scryfall.io/normal/front/6/c/6c0cc3d9-85f1-49ed-bf8a-81fc6c60bd2a.jpg"
     },
     {
      "name": "Blind Hunter",
+     "print": "814a5348-988d-480f-806d-9c958f1a10b9",
      "img": "https://cards.scryfall.io/normal/front/8/1/814a5348-988d-480f-806d-9c958f1a10b9.jpg"
     },
     {
      "name": "Bloodhunter Bat",
+     "print": "99a14228-3716-4448-a8c3-93928b9b85d6",
      "img": "https://cards.scryfall.io/normal/front/9/9/99a14228-3716-4448-a8c3-93928b9b85d6.jpg"
     },
     {
      "name": "Courier Bat",
+     "print": "4d9a8dc7-1ee9-4731-bd72-3d02f4e7c6c4",
      "img": "https://cards.scryfall.io/normal/front/4/d/4d9a8dc7-1ee9-4731-bd72-3d02f4e7c6c4.jpg"
     },
     {
+     "name": "Dakmor Bat",
+     "print": "f45994db-776d-420e-9241-99bf3b71fa59",
+     "img": "https://cards.scryfall.io/normal/front/f/4/f45994db-776d-420e-9241-99bf3b71fa59.jpg"
+    },
+    {
      "name": "Darkstar Augur",
+     "print": "1c603751-1e2b-4c8e-a8d2-5c0876e7254f",
      "img": "https://cards.scryfall.io/normal/front/1/c/1c603751-1e2b-4c8e-a8d2-5c0876e7254f.jpg"
     },
     {
      "name": "Deep-Cavern Bat",
-     "img": "https://cards.scryfall.io/normal/front/6/9/69c68c95-b788-43b1-9f22-1b22c5a00b25.jpg"
+     "print": "2feace11-77aa-4cde-a7ae-8310f2192b0d",
+     "img": "https://cards.scryfall.io/normal/front/2/f/2feace11-77aa-4cde-a7ae-8310f2192b0d.jpg"
+    },
+    {
+     "name": "Dementia Bat",
+     "pending": true,
+     "print": "72ae22c3-2dea-463e-894a-188657849909",
+     "img": "https://cards.scryfall.io/normal/front/7/2/72ae22c3-2dea-463e-894a-188657849909.jpg"
     },
     {
      "name": "Dirge Bat",
+     "print": "59677c76-8148-4b6f-95b0-0e3ccf137a3f",
      "img": "https://cards.scryfall.io/normal/front/5/9/59677c76-8148-4b6f-95b0-0e3ccf137a3f.jpg"
     },
     {
-     "name": "Dreaded Bat-Cloud",
-     "img": "https://cards.scryfall.io/normal/front/6/7/67d52db5-597e-46d5-af39-c3a2de107d30.jpg"
+     "name": "Downwind Ambusher",
+     "print": "55cfd628-933a-4d3d-b2e5-70bc86960d1c",
+     "img": "https://cards.scryfall.io/normal/front/5/5/55cfd628-933a-4d3d-b2e5-70bc86960d1c.jpg"
     },
     {
      "name": "Duskhunter Bat",
+     "print": "6723d783-e2c5-4c01-8adc-fade22e4936e",
      "img": "https://cards.scryfall.io/normal/front/6/7/6723d783-e2c5-4c01-8adc-fade22e4936e.jpg"
     },
     {
      "name": "Essence Channeler",
+     "print": "5aaf7e4c-4d5d-4acc-a834-e6c4a7629408",
      "img": "https://cards.scryfall.io/normal/front/5/a/5aaf7e4c-4d5d-4acc-a834-e6c4a7629408.jpg"
     },
     {
      "name": "Eyetwitch",
+     "pending": true,
+     "print": "1f4d1bb6-cb8f-4d01-9879-0b3a0585cbf4",
      "img": "https://cards.scryfall.io/normal/front/1/f/1f4d1bb6-cb8f-4d01-9879-0b3a0585cbf4.jpg"
     },
     {
+     "name": "Foundry Screecher",
+     "print": "4313802f-b969-47d0-b4aa-b049df0755c0",
+     "img": "https://cards.scryfall.io/normal/front/4/3/4313802f-b969-47d0-b4aa-b049df0755c0.jpg"
+    },
+    {
      "name": "Ghastly Gloomhunter",
+     "print": "f272ac54-fea8-4044-83e2-f8fdc10f467d",
      "img": "https://cards.scryfall.io/normal/front/f/2/f272ac54-fea8-4044-83e2-f8fdc10f467d.jpg"
     },
     {
      "name": "Glidedive Duo",
+     "print": "4831e7ae-54e3-4bd9-b5af-52dc29f81715",
      "img": "https://cards.scryfall.io/normal/front/4/8/4831e7ae-54e3-4bd9-b5af-52dc29f81715.jpg"
     },
     {
+     "name": "Gloomhunter",
+     "print": "98db4317-9850-44c1-884b-d8d3abe1afeb",
+     "img": "https://cards.scryfall.io/normal/front/9/8/98db4317-9850-44c1-884b-d8d3abe1afeb.jpg"
+    },
+    {
      "name": "Grimclaw Bats",
+     "print": "132d6ed5-0bbc-465e-bc30-3174c910b435",
      "img": "https://cards.scryfall.io/normal/front/1/3/132d6ed5-0bbc-465e-bc30-3174c910b435.jpg"
     },
     {
      "name": "Gurmag Swiftwing",
+     "print": "6e068e80-ab5d-41b8-add9-bd49905e4992",
      "img": "https://cards.scryfall.io/normal/front/6/e/6e068e80-ab5d-41b8-add9-bd49905e4992.jpg"
     },
     {
+     "name": "Kelinore Bat",
+     "print": "542b3ec9-7800-4dea-bf39-b51a11b58339",
+     "img": "https://cards.scryfall.io/normal/front/5/4/542b3ec9-7800-4dea-bf39-b51a11b58339.jpg"
+    },
+    {
+     "name": "Leering Onlooker",
+     "pending": true,
+     "print": "dc687588-9c57-411d-b666-b9699949d48f",
+     "img": "https://cards.scryfall.io/normal/front/d/c/dc687588-9c57-411d-b666-b9699949d48f.jpg"
+    },
+    {
      "name": "Lifecreed Duo",
+     "print": "ca543405-5e12-48a0-9a77-082ac9bcb2f2",
      "img": "https://cards.scryfall.io/normal/front/c/a/ca543405-5e12-48a0-9a77-082ac9bcb2f2.jpg"
     },
     {
      "name": "Malakir Familiar",
+     "print": "24fe5c92-7da2-47b5-ad13-f95590e93ac2",
      "img": "https://cards.scryfall.io/normal/front/2/4/24fe5c92-7da2-47b5-ad13-f95590e93ac2.jpg"
     },
     {
      "name": "Marrow Bats",
+     "pending": true,
+     "print": "a469e9a9-2498-4651-89fb-a86729d8c978",
      "img": "https://cards.scryfall.io/normal/front/a/4/a469e9a9-2498-4651-89fb-a86729d8c978.jpg"
     },
     {
-     "name": "Mirkwood Bats",
-     "img": "https://cards.scryfall.io/normal/front/1/5/15f035df-784a-4dc8-b7f5-77139a4e6e99.jpg"
-    },
-    {
-     "name": "Momo, Friendly Flier",
-     "img": "https://cards.scryfall.io/normal/front/c/4/c472ef84-a632-4ad7-853c-60588a7a4b12.jpg"
-    },
-    {
-     "name": "Momo, Playful Pet",
-     "img": "https://cards.scryfall.io/normal/front/9/3/9350bf4a-fa12-4867-b31f-1f1394d99571.jpg"
-    },
-    {
-     "name": "Momo, Rambunctious Rascal",
-     "img": "https://cards.scryfall.io/normal/front/6/e/6eebedac-4b53-4b4f-a96b-a5a804b90a83.jpg"
-    },
-    {
      "name": "Moonrise Cleric",
+     "print": "35f2a71f-31e8-4b51-9dd4-51a5336b3b86",
      "img": "https://cards.scryfall.io/normal/front/3/5/35f2a71f-31e8-4b51-9dd4-51a5336b3b86.jpg"
     },
     {
      "name": "Moonstone Eulogist",
+     "pending": true,
+     "print": "13158f3b-9d85-4689-9afa-7d9a8a2d1b09",
      "img": "https://cards.scryfall.io/normal/front/1/3/13158f3b-9d85-4689-9afa-7d9a8a2d1b09.jpg"
     },
     {
      "name": "Moonstone Harbinger",
+     "print": "59e4aa8d-1d06-48db-b205-aa2f1392bbcb",
      "img": "https://cards.scryfall.io/normal/front/5/9/59e4aa8d-1d06-48db-b205-aa2f1392bbcb.jpg"
     },
     {
-     "name": "Ruin-Lurker Bat",
-     "img": "https://cards.scryfall.io/normal/front/d/6/d6bedf13-c2bc-4e5d-aba3-3c0d5495a9bb.jpg"
+     "name": "Regal Bloodlord",
+     "pending": true,
+     "print": "65a75d3a-58cb-4ee0-88d3-52099cb57ac3",
+     "img": "https://cards.scryfall.io/normal/front/6/5/65a75d3a-58cb-4ee0-88d3-52099cb57ac3.jpg"
     },
     {
      "name": "Sanguine Evangelist",
+     "pending": true,
+     "print": "269ddd84-fdc4-4c94-b183-32ecec56967c",
      "img": "https://cards.scryfall.io/normal/front/2/6/269ddd84-fdc4-4c94-b183-32ecec56967c.jpg"
     },
     {
      "name": "Screeching Bat",
+     "print": "88db324f-11f1-43d3-a897-f4e3caf8d642",
      "img": "https://cards.scryfall.io/normal/front/8/8/88db324f-11f1-43d3-a897-f4e3caf8d642.jpg"
     },
     {
-     "name": "Screeching Scorchbeast",
-     "img": "https://cards.scryfall.io/normal/front/1/b/1b9e5e6b-ebde-4133-9379-a4c882304651.jpg"
+     "name": "Sengir Bats",
+     "print": "3c745c2c-4311-412d-a137-02bf6d106e46",
+     "img": "https://cards.scryfall.io/normal/front/3/c/3c745c2c-4311-412d-a137-02bf6d106e46.jpg"
+    },
+    {
+     "name": "Skeletal Vampire",
+     "pending": true,
+     "print": "ae4c16a5-993d-4f4f-a702-7c71923abae2",
+     "img": "https://cards.scryfall.io/normal/front/a/e/ae4c16a5-993d-4f4f-a702-7c71923abae2.jpg"
     },
     {
      "name": "Soul Warden",
+     "pending": true,
+     "print": "d96266b3-a7cb-40ce-a328-ac13719fe5f0",
      "img": "https://cards.scryfall.io/normal/front/d/9/d96266b3-a7cb-40ce-a328-ac13719fe5f0.jpg"
     },
     {
      "name": "Star Charter",
+     "print": "0e209237-00f7-4bf0-8287-ccde02ce8e8d",
      "img": "https://cards.scryfall.io/normal/front/0/e/0e209237-00f7-4bf0-8287-ccde02ce8e8d.jpg"
     },
     {
      "name": "Starlit Soothsayer",
+     "print": "184c1eca-2991-438f-b5d2-cd2529b9c9b4",
      "img": "https://cards.scryfall.io/normal/front/1/8/184c1eca-2991-438f-b5d2-cd2529b9c9b4.jpg"
     },
     {
      "name": "Starscape Cleric",
+     "print": "53a938a7-0154-4350-87cb-00da24ec3824",
      "img": "https://cards.scryfall.io/normal/front/5/3/53a938a7-0154-4350-87cb-00da24ec3824.jpg"
     },
     {
-     "name": "Starseer Mentor",
-     "img": "https://cards.scryfall.io/normal/front/6/b/6b2f6dc5-9fe8-49c1-b24c-1d99ce1da619.jpg"
-    },
-    {
      "name": "Stirge",
+     "pending": true,
+     "print": "4b1d59fb-c3ff-4995-a695-51f2a4dae404",
      "img": "https://cards.scryfall.io/normal/front/4/b/4b1d59fb-c3ff-4995-a695-51f2a4dae404.jpg"
     },
     {
      "name": "Valley Questcaller",
+     "print": "ba629ca8-a368-4282-8a61-9bf6a5c217f0",
      "img": "https://cards.scryfall.io/normal/front/b/a/ba629ca8-a368-4282-8a61-9bf6a5c217f0.jpg"
     },
     {
-     "name": "Valley Rotcaller",
-     "img": "https://cards.scryfall.io/normal/front/4/d/4da80a9a-b1d5-4fc5-92f7-36946195d0c7.jpg"
-    },
-    {
      "name": "Vampire Bats",
+     "print": "573c35a4-543b-47fe-80b4-d6462abfb82f",
      "img": "https://cards.scryfall.io/normal/front/5/7/573c35a4-543b-47fe-80b4-d6462abfb82f.jpg"
     },
     {
      "name": "Wax-Wane Witness",
+     "print": "d90ea719-5320-46c6-a347-161853a14776",
      "img": "https://cards.scryfall.io/normal/front/d/9/d90ea719-5320-46c6-a347-161853a14776.jpg"
-    },
-    {
-     "name": "Wolfbat",
-     "img": "https://cards.scryfall.io/normal/front/2/a/2ae83b4e-e5a4-4c98-8d16-eef3c71b8ff2.jpg"
     }
    ]
   },
   {
    "name": "Instants",
-   "count": 8,
+   "count": 6,
    "cards": [
     {
-     "name": "Anguished Unmaking",
-     "img": "https://cards.scryfall.io/normal/front/4/0/407183c6-c962-4f8c-867e-abc309b6c573.jpg"
-    },
-    {
      "name": "Batwing Brume",
-     "img": "https://cards.scryfall.io/normal/front/1/6/165960f2-b26a-4204-8234-9c00a98a8b34.jpg"
+     "pending": true,
+     "print": "279450ca-29df-430d-b803-7ce18196260e",
+     "img": "https://cards.scryfall.io/normal/front/2/7/279450ca-29df-430d-b803-7ce18196260e.jpg"
     },
     {
      "name": "Dawn's Truce",
+     "print": "8f72bfa0-efef-48ce-aff8-d5818ed71ba6",
      "img": "https://cards.scryfall.io/normal/front/8/f/8f72bfa0-efef-48ce-aff8-d5818ed71ba6.jpg"
     },
     {
-     "name": "Get Lost",
-     "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
-    },
-    {
-     "name": "Hazel's Nocturne",
-     "img": "https://cards.scryfall.io/normal/front/2/3/239363df-4de8-4b64-80fc-a1f4b5c36027.jpg"
-    },
-    {
      "name": "Mortify",
+     "pending": true,
+     "print": "88e85619-3a7d-48c2-b9b0-20718c913696",
      "img": "https://cards.scryfall.io/normal/front/8/8/88e85619-3a7d-48c2-b9b0-20718c913696.jpg"
     },
     {
+     "name": "Savor",
+     "print": "1397f689-dca1-4d35-864b-92c5606afb9a",
+     "img": "https://cards.scryfall.io/normal/front/1/3/1397f689-dca1-4d35-864b-92c5606afb9a.jpg"
+    },
+    {
      "name": "Sonar Strike",
+     "print": "a50da179-751f-47a8-a547-8c4a291ed381",
      "img": "https://cards.scryfall.io/normal/front/a/5/a50da179-751f-47a8-a547-8c4a291ed381.jpg"
     },
     {
      "name": "Swords to Plowshares",
+     "print": "948cdb9d-adae-4161-a233-7f7d28b3e1a7",
      "img": "https://cards.scryfall.io/normal/front/9/4/948cdb9d-adae-4161-a233-7f7d28b3e1a7.jpg"
     }
    ]
   },
   {
    "name": "Sorceries",
-   "count": 6,
+   "count": 4,
    "cards": [
     {
-     "name": "Damn",
-     "img": "https://cards.scryfall.io/normal/front/1/b/1b25c224-4531-4fdc-9845-6663eaf60540.jpg"
-    },
-    {
      "name": "Diresight",
+     "print": "fada29c0-5293-40a4-b36d-d073ee99e650",
      "img": "https://cards.scryfall.io/normal/front/f/a/fada29c0-5293-40a4-b36d-d073ee99e650.jpg"
     },
     {
      "name": "Fell",
+     "print": "c96ac326-de44-470b-a592-a4c2a052c091",
      "img": "https://cards.scryfall.io/normal/front/c/9/c96ac326-de44-470b-a592-a4c2a052c091.jpg"
     },
     {
-     "name": "Sign in Blood",
-     "img": "https://cards.scryfall.io/normal/front/0/1/0111bf5d-7132-4cf2-b27d-efba3ad9477a.jpg"
-    },
-    {
      "name": "Starfall Invocation",
-     "img": "https://cards.scryfall.io/normal/front/2/a/2aea38e6-ec58-4091-b27c-2761bdd12b13.jpg"
+     "print": "29fe9b09-383a-4cf6-9e2c-bd00499e5eb0",
+     "img": "https://cards.scryfall.io/normal/front/2/9/29fe9b09-383a-4cf6-9e2c-bd00499e5eb0.jpg"
     },
     {
      "name": "Stargaze",
+     "pending": true,
+     "print": "777fc599-8de7-44d2-8fdd-9bddf5948a0c",
      "img": "https://cards.scryfall.io/normal/front/7/7/777fc599-8de7-44d2-8fdd-9bddf5948a0c.jpg"
     }
    ]
   },
   {
    "name": "Artifacts",
-   "count": 6,
+   "count": 4,
    "cards": [
     {
-     "name": "Arcane Signet",
-     "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
+     "name": "Cloak of the Bat",
+     "pending": true,
+     "print": "2f508a65-ff32-480a-b9c6-075074d0c3c3",
+     "img": "https://cards.scryfall.io/normal/front/2/f/2f508a65-ff32-480a-b9c6-075074d0c3c3.jpg"
     },
     {
      "name": "Desecrated Tomb",
+     "print": "458ce930-c100-4ef5-b75a-a18051282f8c",
      "img": "https://cards.scryfall.io/normal/front/4/5/458ce930-c100-4ef5-b75a-a18051282f8c.jpg"
     },
     {
      "name": "Orzhov Signet",
+     "print": "ca0d3984-fbb3-4661-a424-f79d2253e057",
      "img": "https://cards.scryfall.io/normal/front/c/a/ca0d3984-fbb3-4661-a424-f79d2253e057.jpg"
     },
     {
-     "name": "Patchwork Banner",
-     "img": "https://cards.scryfall.io/normal/front/a/8/a8a982c8-bc08-44ba-b3ed-9e4b124615d6.jpg"
-    },
-    {
-     "name": "Sol Ring",
-     "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
-    },
-    {
      "name": "Talisman of Hierarchy",
+     "pending": true,
+     "print": "0c959368-2f58-48de-b7a5-2bab408652b5",
      "img": "https://cards.scryfall.io/normal/front/0/c/0c959368-2f58-48de-b7a5-2bab408652b5.jpg"
     }
    ]
@@ -283,100 +348,89 @@
    "count": 2,
    "cards": [
     {
-     "name": "Blind Obedience",
-     "img": "https://cards.scryfall.io/normal/front/d/8/d859e1f9-feb3-497a-af0b-f74fee46861f.jpg"
+     "name": "Banishing Light",
+     "print": "25a06f82-ebdb-4dd6-bfe8-958018ce557c",
+     "img": "https://cards.scryfall.io/normal/front/2/5/25a06f82-ebdb-4dd6-bfe8-958018ce557c.jpg"
     },
     {
      "name": "Lunar Convocation",
+     "print": "a9ee50d4-c878-457b-964d-29c039ce9852",
      "img": "https://cards.scryfall.io/normal/front/a/9/a9ee50d4-c878-457b-964d-29c039ce9852.jpg"
     }
    ]
   },
   {
    "name": "Lands",
-   "count": 35,
+   "count": 38,
    "cards": [
     {
-     "name": "Bojuka Bog",
-     "img": "https://cards.scryfall.io/normal/front/7/5/7519b793-8fcb-40ea-bed9-285c390ded64.jpg"
-    },
-    {
      "name": "Caves of Koilos",
-     "img": "https://cards.scryfall.io/normal/front/c/a/ca814c7c-9908-4727-b556-3f85bfd653ca.jpg"
+     "print": "18e5a0d3-d132-40e2-85ae-a1b743dfdd33",
+     "img": "https://cards.scryfall.io/normal/front/1/8/18e5a0d3-d132-40e2-85ae-a1b743dfdd33.jpg"
     },
     {
      "name": "Command Tower",
+     "print": "63a39996-48b7-42bb-9759-a42382ee0468",
      "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
     },
     {
-     "name": "Fetid Heath",
-     "img": "https://cards.scryfall.io/normal/front/0/f/0fbb9790-3744-4dcb-881a-452573298822.jpg"
-    },
-    {
-     "name": "Godless Shrine",
-     "img": "https://cards.scryfall.io/normal/front/8/c/8c542ea4-98c3-4c2d-9066-205ab7aa697a.jpg"
-    },
-    {
      "name": "Isolated Chapel",
+     "print": "b3169b9a-f5e3-402e-883a-08274d0c7b12",
      "img": "https://cards.scryfall.io/normal/front/b/3/b3169b9a-f5e3-402e-883a-08274d0c7b12.jpg"
     },
     {
-     "name": "Lupinflower Village",
-     "img": "https://cards.scryfall.io/normal/front/8/a/8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d.jpg"
-    },
-    {
      "name": "Mudflat Village",
+     "print": "53ec4ad3-9cf0-4f1b-a9db-d63feee594ab",
      "img": "https://cards.scryfall.io/normal/front/5/3/53ec4ad3-9cf0-4f1b-a9db-d63feee594ab.jpg"
     },
     {
-     "name": "Nesting Grounds",
-     "img": "https://cards.scryfall.io/normal/front/c/2/c25ad164-4076-496d-833c-d607391b1ac8.jpg"
-    },
-    {
-     "name": "Orzhov Basilica",
-     "img": "https://cards.scryfall.io/normal/front/c/c/cc8f8ede-9620-4f7f-8326-a75031ef6ec1.jpg"
-    },
-    {
      "name": "Path of Ancestry",
-     "img": "https://cards.scryfall.io/normal/front/8/2/821cb722-146d-447e-907d-dc97baa5bc4f.jpg"
+     "print": "c047dedc-43bc-4a7c-bca4-182283c89069",
+     "img": "https://cards.scryfall.io/normal/front/c/0/c047dedc-43bc-4a7c-bca4-182283c89069.jpg"
     },
     {
      "name": "Plains",
-     "q": 8,
-     "img": "https://cards.scryfall.io/normal/front/0/3/031b61a1-db66-416d-8187-edc32123131f.jpg"
+     "q": 13,
+     "img": "https://cards.scryfall.io/normal/front/0/3/031b61a1-db66-416d-8187-edc32123131f.jpg",
+     "lands": [
+      {
+       "print": "40aca5ca-a37b-4919-aef6-2510b4779161",
+       "q": 7
+      },
+      {
+       "print": "db68b6a3-10e5-42d1-9325-94a4a821782a",
+       "q": 6
+      }
+     ]
     },
     {
      "name": "Scoured Barrens",
-     "img": "https://cards.scryfall.io/normal/front/a/c/ac52be0c-49f4-4956-820e-bdd7d2744d2f.jpg"
-    },
-    {
-     "name": "Shattered Sanctum",
-     "img": "https://cards.scryfall.io/normal/front/5/a/5aa0c810-3b7d-4661-979e-e84fb327742d.jpg"
-    },
-    {
-     "name": "Shineshadow Snarl",
-     "img": "https://cards.scryfall.io/normal/front/7/a/7a198106-4d31-4e10-884a-bdf2316f8088.jpg"
+     "print": "00538414-90f3-41da-b67e-d81cfa643de3",
+     "img": "https://cards.scryfall.io/normal/front/0/0/00538414-90f3-41da-b67e-d81cfa643de3.jpg"
     },
     {
      "name": "Swamp",
-     "q": 9,
-     "img": "https://cards.scryfall.io/normal/front/4/d/4dbfdbdd-6322-4ea6-9680-d4e480d78437.jpg"
+     "q": 18,
+     "img": "https://cards.scryfall.io/normal/front/4/d/4dbfdbdd-6322-4ea6-9680-d4e480d78437.jpg",
+     "lands": [
+      {
+       "print": "66bb5192-58bc-4efe-a145-2e804fd3483d",
+       "q": 6
+      },
+      {
+       "print": "e54a44f2-70bf-4782-bd13-9d03e109d60d",
+       "q": 6
+      },
+      {
+       "print": "02cb5cfd-018e-4c5e-bef1-166262aa5f1d",
+       "q": 6
+      }
+     ]
     },
     {
      "name": "Tainted Field",
+     "print": "c6eeab6f-a738-4005-91c2-a5f81df5c569",
      "img": "https://cards.scryfall.io/normal/front/c/6/c6eeab6f-a738-4005-91c2-a5f81df5c569.jpg"
-    },
-    {
-     "name": "Temple of Silence",
-     "img": "https://cards.scryfall.io/normal/front/f/7/f7d3770f-cde6-4e29-8cbf-fe841634a5d7.jpg"
-    },
-    {
-     "name": "Vault of Champions",
-     "img": "https://cards.scryfall.io/normal/front/c/a/cafd7db6-b04e-4fa2-bccd-981211132a93.jpg"
-    },
-    {
-     "name": "Vault of the Archangel",
-     "img": "https://cards.scryfall.io/normal/front/3/f/3fb781da-2b8b-44c6-999f-5038e79a7d57.jpg"
     }
    ]
   }
@@ -384,101 +438,75 @@
  "total": 100,
  "sideboard": [
   {
-   "name": "Smothering Tithe",
-   "img": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg"
-  },
-  {
-   "name": "Teferi's Protection",
-   "img": "https://cards.scryfall.io/normal/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg"
-  },
-  {
-   "name": "Bolas's Citadel",
-   "img": "https://cards.scryfall.io/normal/front/d/2/d2124603-d20e-40eb-97f0-a66323397ac2.jpg"
-  },
-  {
-   "name": "Bloodletter of Aclazotz",
-   "img": "https://cards.scryfall.io/normal/front/d/4/d4f6027a-003a-4f9d-929a-0b6da1fa42c9.jpg"
-  },
-  {
-   "name": "Exsanguinate",
-   "img": "https://cards.scryfall.io/normal/front/9/0/909a52bc-53f6-4654-9db7-e8f48333d765.jpg"
-  },
-  {
-   "name": "Kindred Dominance",
-   "img": "https://cards.scryfall.io/normal/front/b/9/b9851cef-baa9-481c-9f22-0355b1c6500e.jpg"
-  },
-  {
-   "name": "Well of Lost Dreams",
-   "img": "https://cards.scryfall.io/normal/front/a/8/a8c10535-c77e-4a40-b19f-23f7cb691230.jpg"
-  },
-  {
-   "name": "Blood Artist",
-   "img": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg"
-  },
-  {
-   "name": "Toxic Deluge",
-   "img": "https://cards.scryfall.io/normal/front/a/1/a1c2a8da-56b0-4cab-b07b-10cac92c72c5.jpg"
-  },
-  {
-   "name": "Phyrexian Arena",
-   "img": "https://cards.scryfall.io/normal/front/e/6/e6db1ad2-ed85-4084-976e-da1933f4d008.jpg"
-  },
-  {
-   "name": "Black Market Connections",
-   "img": "https://cards.scryfall.io/normal/front/b/8/b8c66fab-7494-42b1-bc4e-dae85a48fa41.jpg"
-  },
-  {
-   "name": "Sanguine Bond",
-   "img": "https://cards.scryfall.io/normal/front/a/d/ad4de9f1-7a39-45af-828e-c59234d9e9b9.jpg"
-  },
-  {
-   "name": "Vito, Thorn of the Dusk Rose",
-   "img": "https://cards.scryfall.io/normal/front/5/d/5deb74ff-15df-4894-b074-9a98731bd2c0.jpg"
-  },
-  {
-   "name": "Skullclamp",
-   "img": "https://cards.scryfall.io/normal/front/9/7/97b729d3-5965-4e16-a50a-1e9bf51a9f13.jpg"
-  },
-  {
-   "name": "Authority of the Consuls",
-   "img": "https://cards.scryfall.io/normal/front/4/2/42ce2d7f-5924-47c0-b5ed-dacf9f9617a0.jpg"
-  },
-  {
-   "name": "Enduring Tenacity",
-   "img": "https://cards.scryfall.io/normal/front/d/5/d5756d4b-3068-412c-8643-880d3459151e.jpg"
-  },
-  {
-   "name": "Marauding Blight-Priest",
-   "img": "https://cards.scryfall.io/normal/front/5/f/5f70dafc-c638-4ec0-ab5b-62998f752720.jpg"
-  },
-  {
    "name": "Elas il-Kor, Sadistic Pilgrim",
+   "pending": true,
+   "print": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019",
    "img": "https://cards.scryfall.io/normal/front/1/c/1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019.jpg"
   },
   {
+   "name": "Marauding Blight-Priest",
+   "pending": true,
+   "print": "5f70dafc-c638-4ec0-ab5b-62998f752720",
+   "img": "https://cards.scryfall.io/normal/front/5/f/5f70dafc-c638-4ec0-ab5b-62998f752720.jpg"
+  },
+  {
    "name": "Aclazotz, Deepest Betrayal",
+   "print": "627c392c-4d18-4eb2-a4e8-c668f61f5487",
    "img": "https://cards.scryfall.io/normal/front/6/2/627c392c-4d18-4eb2-a4e8-c668f61f5487.jpg"
   },
   {
-   "name": "Regal Bloodlord",
-   "img": "https://cards.scryfall.io/normal/front/6/5/65a75d3a-58cb-4ee0-88d3-52099cb57ac3.jpg"
+   "name": "Bloodletter of Aclazotz",
+   "print": "d4f6027a-003a-4f9d-929a-0b6da1fa42c9",
+   "img": "https://cards.scryfall.io/normal/front/d/4/d4f6027a-003a-4f9d-929a-0b6da1fa42c9.jpg"
   },
   {
-   "name": "Cleric Class",
-   "img": "https://cards.scryfall.io/normal/front/4/7/47ce8b7e-d8e1-489a-a69e-99089eeb8739.jpg"
+   "name": "Valley Rotcaller",
+   "print": "4da80a9a-b1d5-4fc5-92f7-36946195d0c7",
+   "img": "https://cards.scryfall.io/normal/front/4/d/4da80a9a-b1d5-4fc5-92f7-36946195d0c7.jpg"
   },
   {
-   "name": "Etchings of the Chosen",
-   "img": "https://cards.scryfall.io/normal/front/4/9/496e4759-9d6b-42fa-833c-1fff2c9d03f2.jpg"
+   "name": "Vito, Thorn of the Dusk Rose",
+   "pending": true,
+   "print": "5deb74ff-15df-4894-b074-9a98731bd2c0",
+   "img": "https://cards.scryfall.io/normal/front/5/d/5deb74ff-15df-4894-b074-9a98731bd2c0.jpg"
   },
   {
-   "name": "Bontu's Monument",
-   "img": "https://cards.scryfall.io/normal/front/b/4/b4d4daca-34ef-4a5a-97e6-21f7f6a2f481.jpg"
-  },
-  {
-   "name": "Sinister Monolith",
-   "img": "https://cards.scryfall.io/normal/front/2/a/2a15e06c-2608-4e7a-a16c-d35417669d86.jpg"
+   "name": "Exsanguinate",
+   "pending": true,
+   "print": "0a5352af-e275-4186-a265-2fd3c2c47c6a",
+   "img": "https://cards.scryfall.io/normal/front/0/a/0a5352af-e275-4186-a265-2fd3c2c47c6a.jpg"
   }
  ],
- "tokens": null
+ "tokens": [
+  {
+   "name": "Bat",
+   "what": "1/1 black Creature — Bat: Flying",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/1/0/100c0127-49dd-4a78-9c88-1881e7923674.jpg"
+  },
+  {
+   "name": "Darkstar Augur",
+   "what": "1/1 black Creature — Bat Warlock: token copy of Darkstar Augur (offspring)",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/0/1/01b55966-0910-484d-9b2b-0a59233c44c4.jpg"
+  },
+  {
+   "name": "Starscape Cleric",
+   "what": "1/1 black Creature — Bat Cleric: token copy of Starscape Cleric (offspring)",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/5/3/5379a77e-4b98-4abc-b967-fbc76bb85fc6.jpg"
+  },
+  {
+   "name": "Blood",
+   "what": "colourless Artifact — Blood: {1}, {T}, Discard a card, Sacrifice this token: Draw a card.",
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/a/6/a6f374bc-cd29-469f-808a-6a6c004ee8aa.jpg"
+  },
+  {
+   "name": "Food",
+   "what": "colourless Artifact — Food: {2}, {T}, Sacrifice this token: You gain 3 life.",
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/1/3/13e8f518-1c0d-4c01-a397-71481839d02b.jpg"
+  }
+ ]
 }

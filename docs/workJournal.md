@@ -2,6 +2,18 @@
 
 Newest first. Times in PT.
 
+## 30 November 2026, 6:10pm PT: the art rebuild of 1 December, 424 cards as printed
+
+The Commander decks session sent word that `tools/commander-print/site-art/` was rebuilt on `workspace` `main` (2931d88) from the operator's art picks of the day. On the branch `art-1-dec`.
+
+- Checked against the repo before exporting: `index.json` lists, tokens, printings and cut are unchanged; `art` goes from 416 to 424. 8 are new (the foxes' Karametra's Blessing and Samurai of the Pale Curtain, the frogs' Copy token, the mice's Raging Battle Mouse, the otters' Rapid Hybridization and Ral's emblem, the squirrels' Shamanic Revelation and Maelstrom Pulse) and 13 redrawn.
+- **Outside Magic: 42, was 45.** Five fan-made cards and the fan-made Shapeshifter token now use Magic art, or Sorcery's. Three pictures are newly from Sorcery: Contested Realm (the frogs' Copy token, the foxes' Swords to Plowshares, the otters' Resonating Lute), so Sorcery goes from 14 to 17. Armello 9, the World of Warcraft card game 3 and ArtStation 7 are unchanged; fan-made cards go from 11 to 6. None is from Hearthstone, though that session's note named it. Several new Magic sources are digital-only Magic cards (Alchemy); they are Wizards' art and link to Scryfall like the rest.
+- `tools/export_art.py --pictures all` then `tools/export_lists.py`: 424 pictures, 30.4 MB (8 new, 20 redrawn). The five basic lands of earlier tonight still come from Scryfall by set and number.
+- `CLAUDE.md` and `README.md` give the new numbers.
+- Checked: `npm run check` and `npm run build` clean. In Chromium at 1280 and 390 wide, each every-card page: 100 in the sleeves, sideboard and tokens as in `index.json`, as many marked tiles as the index has changed pictures for that deck (52, 59, 69, 53, 42, 48, 46, 55), every picture loaded, no errors; the door and the "How it plays" sheet unchanged.
+
+Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.
+
 ## 30 November 2026, 5:27pm PT: five basic lands moved to another printing
 
 The Commander decks session sent word that five basic lands changed printing after the lists were exported, because their pictures duplicated other cards. Checked against `pools()` in the `workspace` repo, which agrees. On the branch `lands-refresh`.

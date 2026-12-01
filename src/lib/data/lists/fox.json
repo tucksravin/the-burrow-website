@@ -148,6 +148,15 @@
     },
     {
      "name": "Samurai of the Pale Curtain",
+     "art": {
+      "kind": "pasted",
+      "artist": "ELK64",
+      "from": "Snow-Covered Forest",
+      "set": "SLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/9/3995734f-5fa2-4039-af64-0bca88741089.jpg",
+      "link": "https://scryfall.com/card/3995734f-5fa2-4039-af64-0bca88741089",
+      "file": "/cards/fox/samurai-of-the-pale-curtain.webp"
+     },
      "print": "ead15cf8-f692-4cb9-ac86-0dff00236145",
      "img": "https://cards.scryfall.io/normal/front/e/a/ead15cf8-f692-4cb9-ac86-0dff00236145.jpg"
     },
@@ -242,6 +251,15 @@
     },
     {
      "name": "Karametra's Blessing",
+     "art": {
+      "kind": "pasted",
+      "artist": "Ryan Yee",
+      "from": "Paradox Zone",
+      "set": "PRM",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/e/0e46c64c-3e58-48ce-bf92-79c5361d0d48.jpg",
+      "link": "https://scryfall.com/card/0e46c64c-3e58-48ce-bf92-79c5361d0d48",
+      "file": "/cards/fox/karametra-s-blessing.webp"
+     },
      "print": "88c8e4dc-5378-48d6-85b2-f5ea9ec7cf36",
      "img": "https://cards.scryfall.io/normal/front/8/8/88c8e4dc-5378-48d6-85b2-f5ea9ec7cf36.jpg"
     },
@@ -276,9 +294,9 @@
     {
      "name": "Swords to Plowshares",
      "art": {
-      "kind": "fan card",
-      "artist": "WillieTanner",
-      "link": "https://drive.google.com/file/d/1WCsmK0Plx3FW4ViG7W8X6X6400XXiINt/view",
+      "kind": "pasted",
+      "artist": "Liz Danforth",
+      "from": "Sly Fox, Sorcery: Contested Realm",
       "file": "/cards/fox/swords-to-plowshares.webp"
      },
      "print": "80f46b80-0728-49bf-9d54-801eaa10b9b2",

@@ -89,6 +89,15 @@
     },
     {
      "name": "Raging Battle Mouse",
+     "art": {
+      "kind": "pasted",
+      "artist": "Omar Rayyan",
+      "from": "Recruit Instructor",
+      "set": "YBLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/d/7/d7310222-755a-4fd4-9ad3-37ebea1c9725.jpg",
+      "link": "https://scryfall.com/card/d7310222-755a-4fd4-9ad3-37ebea1c9725",
+      "file": "/cards/mice/raging-battle-mouse.webp"
+     },
      "print": "4d0ab162-540e-4999-902c-9dacd6687aca",
      "img": "https://cards.scryfall.io/normal/front/4/d/4d0ab162-540e-4999-902c-9dacd6687aca.jpg"
     },

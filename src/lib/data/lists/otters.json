@@ -327,6 +327,15 @@
     },
     {
      "name": "Rapid Hybridization",
+     "art": {
+      "kind": "pasted",
+      "artist": "Alexander Mokhov",
+      "from": "Accident-Prone Apprentice // Amphibian Accident",
+      "set": "YWOE",
+      "crop": "https://cards.scryfall.io/art_crop/front/b/9/b94347fe-deaa-4bb3-a398-c5aca1a85188.jpg",
+      "link": "https://scryfall.com/card/b94347fe-deaa-4bb3-a398-c5aca1a85188",
+      "file": "/cards/otters/rapid-hybridization.webp"
+     },
      "print": "213bdaac-8044-4af3-b568-2859e3087082",
      "img": "https://cards.scryfall.io/normal/front/2/1/213bdaac-8044-4af3-b568-2859e3087082.jpg"
     },
@@ -535,9 +544,9 @@
     {
      "name": "Resonating Lute",
      "art": {
-      "kind": "fan card",
-      "artist": "Zukus",
-      "link": "https://drive.google.com/file/d/1urkCDcR5Qy1-LSNKknFbOFf_jdaJSliH/view",
+      "kind": "pasted",
+      "artist": "Séverine Pineaux",
+      "from": "Golden Harp, Sorcery: Contested Realm",
       "file": "/cards/otters/resonating-lute.webp"
      },
      "print": "6ef168d6-28f2-4c24-9bfa-82c35663b729",
@@ -951,6 +960,15 @@
    "name": "Ral, Crackling Wit Emblem",
    "what": "colourless Emblem: Instant and sorcery spells you cast have storm.",
    "copies": 1,
+   "art": {
+    "kind": "pasted",
+    "artist": "Steven Belledin",
+    "from": "Charged Conjuration",
+    "set": "YBLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/5/3/532e5458-7cd9-4abe-a5cf-c39ef850399f.jpg",
+    "link": "https://scryfall.com/card/532e5458-7cd9-4abe-a5cf-c39ef850399f",
+    "file": "/cards/otters/ral-crackling-wit-emblem-token.webp"
+   },
    "img": "https://cards.scryfall.io/normal/front/2/c/2c4c9934-fe82-4560-b0bf-0ebc863ff0d1.jpg"
   },
   {

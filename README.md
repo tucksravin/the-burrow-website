@@ -37,7 +37,7 @@ Node 22.17 or newer (`.nvmrc` says 24).
 | `tools/export_lists.py` | Copies each deck's full list out of the `workspace` repo into `src/lib/data/lists/` |
 | `src/app.css` | The whole look |
 | `static/img/` | The pictures of the cards that are ours |
-| `static/cards/` | The 416 cards and tokens printed with other art, as printed. Written by `tools/export_art.py --pictures all` |
+| `static/cards/` | The 424 cards and tokens printed with other art, as printed. Written by `tools/export_art.py --pictures all` |
 | `vite.config.js` | SvelteKit 3 is configured here; there is no `svelte.config.js` |
 | `netlify.toml` | Build `npm run build`, publish `build` |
 
@@ -79,14 +79,14 @@ Every deck's page carries its full list. The only Magic card art stored in this 
 
 ## Cards printed with other art
 
-The art work up to 30 November 2026 (on record in the `workspace` repo's `decisions/`) left 416 cards and tokens across the eight decks printing with a picture no official printing has: 405 with another picture set into the real card frame, the artist named at the card's foot, and 11 whole cards made by fans. It was 234 on 29 November.
+The art work up to 30 November 2026 (on record in the `workspace` repo's `decisions/`) left 424 cards and tokens across the eight decks printing with a picture no official printing has (the rebuild of 1 December): 418 with another picture set into the real card frame, the artist named at the card's foot, and 6 whole cards made by fans. It was 234 on 29 November and 416 on 30 November.
 
 The operator's ruling (29 November 2026, `decisions/2026-11-29-2103-burrow-site-cards-as-printed.md` in `workspace`): **show the cards as they print, all 234, and keep a table of the swaps at the bottom.** It replaces his ruling of that morning, to store nothing and serve the art from its source. On 30 November he chose all 416 the same way (`decisions/2026-12-01-0059-burrow-site-every-card.md`), with the whole site behind a shared word.
 
-- `python3 tools/export_art.py /path/to/workspace --pictures all` (needs Pillow) writes each card as printed to `static/cards/<deck>/<slug>.webp`, 488 x 680, from the print path's renders in `tools/commander-print/site-art/`, 29.9 MB in all, and gives its credit in `art.json` a `file`. It empties `static/cards/` first. Run `export_lists.py` after it.
+- `python3 tools/export_art.py /path/to/workspace --pictures all` (needs Pillow) writes each card as printed to `static/cards/<deck>/<slug>.webp`, 488 x 680, from the print path's renders in `tools/commander-print/site-art/`, 30.4 MB in all, and gives its credit in `art.json` a `file`. It empties `static/cards/` first. Run `export_lists.py` after it.
 - A card whose credit has a `file` shows that picture wherever the list shows a card: on pointing or tapping, in the grid, in the gallery (captioned "as printed", with the artist and source). Its official picture stays in the data as `img`. Tokens are names to point at too, and show in the grid and the gallery; a token with no other art shows the printing the print path chose, from Scryfall.
-- `DeckList` ends each list with "Printed with other art", a table with one row for each swap: a small official printing (from Scryfall, to compare), the card, the art's artist, the card or source the art came from, its set, and a link. 371 use art from another Magic card and link to that card on Scryfall. 45 are other people's own work: 11 fan-made cards (Google Drive), 7 ArtStation pictures, 14 pictures from Sorcery: Contested Realm, 9 from Armello, 3 from the World of Warcraft card game, and one fan-made token. The last 27 have no link on record, and the table says so. On a phone each row is a small block.
-- `--pictures wizards` stores only the 371 and the table marks the other 45 "not shown"; with no `--pictures` nothing is stored and every list shows official printings. `python3 tools/export_art.py --none`, then `export_lists.py`, takes the section away. Each of these empties `static/cards/`; the pictures stay in git history.
+- `DeckList` ends each list with "Printed with other art", a table with one row for each swap: a small official printing (from Scryfall, to compare), the card, the art's artist, the card or source the art came from, its set, and a link. 382 use art from another Magic card, digital-only Magic among them, and link to that card on Scryfall. 42 are other people's own work: 6 fan-made cards (Google Drive), 7 ArtStation pictures, 17 pictures from Sorcery: Contested Realm, 9 from Armello and 3 from the World of Warcraft card game. The 29 from the three other games have no link on record, and the table says so. On a phone each row is a small block.
+- `--pictures wizards` stores only the 382 and the table marks the other 42 "not shown"; with no `--pictures` nothing is stored and every list shows official printings. `python3 tools/export_art.py --none`, then `export_lists.py`, takes the section away. Each of these empties `static/cards/`; the pictures stay in git history.
 
 A printed card is one file at one size, so in the gallery it is 488 x 680 where an official printing is Scryfall's 672 x 936.
 

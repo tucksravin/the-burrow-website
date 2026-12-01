@@ -410,6 +410,15 @@
     },
     {
      "name": "Maelstrom Pulse",
+     "art": {
+      "kind": "pasted",
+      "artist": "Titus Lunter",
+      "from": "Roiling Canopy",
+      "set": "FRA",
+      "crop": "https://cards.scryfall.io/art_crop/front/d/b/db61361b-bd12-453e-abc2-bbe09b66e3d9.jpg",
+      "link": "https://scryfall.com/card/db61361b-bd12-453e-abc2-bbe09b66e3d9",
+      "file": "/cards/squirrels/maelstrom-pulse.webp"
+     },
      "print": "d8f4d07b-2fc1-4d86-865b-b35526850c8e",
      "img": "https://cards.scryfall.io/normal/front/d/8/d8f4d07b-2fc1-4d86-865b-b35526850c8e.jpg"
     },
@@ -491,9 +500,12 @@
     {
      "name": "Animal Friend",
      "art": {
-      "kind": "fan card",
-      "artist": "Krisys",
-      "link": "https://drive.google.com/file/d/1Sa3UN-AzwRHmjxMCIAxdZ5_Zrc7WRhrf/view",
+      "kind": "pasted",
+      "artist": "Jakub Kasper",
+      "from": "Cottontail Caretaker",
+      "set": "YBLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/c/7cdc2fb2-e6f1-44c1-8d35-14df611ca15c.jpg",
+      "link": "https://scryfall.com/card/7cdc2fb2-e6f1-44c1-8d35-14df611ca15c",
       "file": "/cards/squirrels/animal-friend.webp"
      },
      "print": "f6a34ff7-4e2e-4773-a0c4-10526e7369eb",
@@ -823,11 +835,11 @@
    "name": "Bastion of Remembrance",
    "art": {
     "kind": "pasted",
-    "artist": "Cory Godbey",
-    "from": "Valley Questcaller",
-    "set": "BLB",
-    "crop": "https://cards.scryfall.io/art_crop/front/d/9/d9f25130-678d-4338-8eb4-b20d2da5bc74.jpg",
-    "link": "https://scryfall.com/card/d9f25130-678d-4338-8eb4-b20d2da5bc74",
+    "artist": "Dave Allsop",
+    "from": "Tasteful Offering",
+    "set": "YBLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/f/bf6d5001-a84e-48b7-8167-b94aa92690ac.jpg",
+    "link": "https://scryfall.com/card/bf6d5001-a84e-48b7-8167-b94aa92690ac",
     "file": "/cards/squirrels/bastion-of-remembrance.webp"
    },
    "print": "3be363dc-70f0-4de3-b7de-5e4db2264883",
@@ -903,11 +915,11 @@
    "name": "Nadier's Nightblade",
    "art": {
     "kind": "pasted",
-    "artist": "Valera Lutfullina",
-    "from": "Nightwhorl Hermit",
-    "set": "BLB",
-    "crop": "https://cards.scryfall.io/art_crop/front/0/9/0928e04f-2568-41e8-b603-7a25cf5f94d0.jpg",
-    "link": "https://scryfall.com/card/0928e04f-2568-41e8-b603-7a25cf5f94d0",
+    "artist": "Christina Kraus",
+    "from": "Chittering Skullspeaker",
+    "set": "YBLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/5/a/5ac04d21-2610-4974-a2b3-087707bb3ccc.jpg",
+    "link": "https://scryfall.com/card/5ac04d21-2610-4974-a2b3-087707bb3ccc",
     "file": "/cards/squirrels/nadier-s-nightblade.webp"
    },
    "print": "b533e358-3b30-4719-a2a3-13fb9ea817c6",
@@ -954,6 +966,15 @@
   },
   {
    "name": "Shamanic Revelation",
+   "art": {
+    "kind": "pasted",
+    "artist": "Aurore Folny",
+    "from": "Chittering Illuminator",
+    "set": "YDSK",
+    "crop": "https://cards.scryfall.io/art_crop/front/4/6/461a7f23-ad51-4706-80b5-60d2bb40881f.jpg",
+    "link": "https://scryfall.com/card/461a7f23-ad51-4706-80b5-60d2bb40881f",
+    "file": "/cards/squirrels/shamanic-revelation.webp"
+   },
    "print": "b4e193e8-1127-475b-9af6-d0d0c44adf49",
    "img": "https://cards.scryfall.io/normal/front/b/4/b4e193e8-1127-475b-9af6-d0d0c44adf49.jpg"
   },
@@ -1042,8 +1063,11 @@
    "copies": 2,
    "art": {
     "kind": "pasted",
-    "artist": "Malcressa",
-    "from": "a fan-made Shapeshifter token",
+    "artist": "Jehan Choo",
+    "from": "Helica Glider",
+    "set": "IKO",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/f/8fc88fe0-2424-49a7-9abf-4773a547d010.jpg",
+    "link": "https://scryfall.com/card/8fc88fe0-2424-49a7-9abf-4773a547d010",
     "file": "/cards/squirrels/shapeshifter-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/c/4/c4846f1d-d9ff-454b-8408-2809012d28b3.jpg"

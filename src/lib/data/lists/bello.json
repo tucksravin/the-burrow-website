@@ -83,11 +83,11 @@
      "name": "Fyndhorn Elves",
      "art": {
       "kind": "pasted",
-      "artist": "Josiah \"Jo\" Cameron",
-      "from": "Sylvan Scavenging",
-      "set": "FDN",
-      "crop": "https://cards.scryfall.io/art_crop/front/c/3/c35b683c-d3b2-46a1-876a-81b34e8ba2fc.jpg",
-      "link": "https://scryfall.com/card/c35b683c-d3b2-46a1-876a-81b34e8ba2fc",
+      "artist": "Raluca Marinescu",
+      "from": "Resourceful Collector",
+      "set": "YBLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/b/7b22000c-1ee3-431b-9fd7-804ae5721370.jpg",
+      "link": "https://scryfall.com/card/7b22000c-1ee3-431b-9fd7-804ae5721370",
       "file": "/cards/bello/fyndhorn-elves.webp"
      },
      "print": "f9f617e9-4142-4c49-ad6e-aaaeee91d59c",
@@ -247,11 +247,11 @@
      "name": "Abrade",
      "art": {
       "kind": "pasted",
-      "artist": "Slawomir Maniak",
-      "from": "Agate Assault",
-      "set": "BLB",
-      "crop": "https://cards.scryfall.io/art_crop/front/7/d/7dd9946b-515e-4e0d-9da2-711e126e9fa6.jpg",
-      "link": "https://scryfall.com/card/7dd9946b-515e-4e0d-9da2-711e126e9fa6",
+      "artist": "Nereida",
+      "from": "Cindercone Smite",
+      "set": "YBLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/9/5/9589e070-c4ca-41cf-997c-481811d5410d.jpg",
+      "link": "https://scryfall.com/card/9589e070-c4ca-41cf-997c-481811d5410d",
       "file": "/cards/bello/abrade.webp"
      },
      "print": "c1466ae6-9dbc-4ead-844b-9b1ba7274baf",
@@ -285,9 +285,12 @@
     {
      "name": "Heroic Intervention",
      "art": {
-      "kind": "fan card",
-      "artist": "TorchProxies",
-      "link": "https://drive.google.com/file/d/1GRLxelVcHGQhSEdZsnPFX_Y87dUjtGfn/view",
+      "kind": "pasted",
+      "artist": "Jakob Eirich",
+      "from": "Bramblearmor Brawler",
+      "set": "YBLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/6/d/6da02edc-340d-4d24-aab7-1e3f30da824f.jpg",
+      "link": "https://scryfall.com/card/6da02edc-340d-4d24-aab7-1e3f30da824f",
       "file": "/cards/bello/heroic-intervention.webp"
      },
      "print": "e32c67d1-187f-40df-b3b3-6036f5c92834",
@@ -837,9 +840,12 @@
   {
    "name": "Akroma's Memorial",
    "art": {
-    "kind": "fan card",
-    "artist": "TorchProxies",
-    "link": "https://drive.google.com/file/d/1CdPjtNknlKd3wvdG6adXkSoOrPLvca8U/view",
+    "kind": "pasted",
+    "artist": "Irina Nordsol",
+    "from": "Eager Flameguide",
+    "set": "YDSK",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/f/8f34e050-5549-4088-ae81-b8f33bb0c6fd.jpg",
+    "link": "https://scryfall.com/card/8f34e050-5549-4088-ae81-b8f33bb0c6fd",
     "file": "/cards/bello/akroma-s-memorial.webp"
    },
    "print": "950ee61d-0bc1-4d7b-ba68-157061aa98eb",

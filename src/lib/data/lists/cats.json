@@ -537,11 +537,11 @@
      "name": "Skyknight Squire",
      "art": {
       "kind": "pasted",
-      "artist": "Steve Prescott",
-      "from": "Felidar Cub",
-      "set": "BFZ",
-      "crop": "https://cards.scryfall.io/art_crop/front/e/a/ea76a183-e15c-4968-b29d-91c074aa8681.jpg",
-      "link": "https://scryfall.com/card/ea76a183-e15c-4968-b29d-91c074aa8681",
+      "artist": "Leesha Hannigan",
+      "from": "Cat Bird",
+      "set": "TIKO",
+      "crop": "https://cards.scryfall.io/art_crop/front/8/1/816da759-e224-4960-b2b6-453cadc2faf1.jpg",
+      "link": "https://scryfall.com/card/816da759-e224-4960-b2b6-453cadc2faf1",
       "file": "/cards/cats/skyknight-squire.webp"
      },
      "print": "fcfe4e62-c153-47b8-8e09-cedaf91f53d8",
@@ -618,11 +618,11 @@
      "name": "Heroic Intervention",
      "art": {
       "kind": "pasted",
-      "artist": "Edgar Sánchez Hidalgo",
-      "from": "Season of the Burrow",
-      "set": "BLB",
-      "crop": "https://cards.scryfall.io/art_crop/front/b/a/ba10fbc2-193a-4516-a8dd-8b5f8b33a9de.jpg",
-      "link": "https://scryfall.com/card/ba10fbc2-193a-4516-a8dd-8b5f8b33a9de",
+      "artist": "Chris Rahn",
+      "from": "Charmed Stray",
+      "set": "WAR",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/5/357513b9-0505-4b67-9a29-36a705a175b1.jpg",
+      "link": "https://scryfall.com/card/357513b9-0505-4b67-9a29-36a705a175b1",
       "file": "/cards/cats/heroic-intervention.webp"
      },
      "print": "e32c67d1-187f-40df-b3b3-6036f5c92834",

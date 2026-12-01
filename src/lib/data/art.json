@@ -56,11 +56,11 @@
   },
   "Beast Within": {
    "kind": "pasted",
-   "artist": "John Thacker",
-   "from": "Rabid Bite",
-   "set": "BLB",
-   "crop": "https://cards.scryfall.io/art_crop/front/5/3/53a73200-b798-4bfd-a431-8b94e17b70be.jpg",
-   "link": "https://scryfall.com/card/53a73200-b798-4bfd-a431-8b94e17b70be",
+   "artist": "Wisnu Tan",
+   "from": "Lukamina, Bear Form",
+   "set": "HBG",
+   "crop": "https://cards.scryfall.io/art_crop/front/2/f/2fec673f-3dc6-4626-916d-f2a959791295.jpg",
+   "link": "https://scryfall.com/card/2fec673f-3dc6-4626-916d-f2a959791295",
    "file": "/cards/bears/beast-within.webp"
   },
   "Beast token": {
@@ -462,11 +462,11 @@
  "bello": {
   "Abrade": {
    "kind": "pasted",
-   "artist": "Slawomir Maniak",
-   "from": "Agate Assault",
-   "set": "BLB",
-   "crop": "https://cards.scryfall.io/art_crop/front/7/d/7dd9946b-515e-4e0d-9da2-711e126e9fa6.jpg",
-   "link": "https://scryfall.com/card/7dd9946b-515e-4e0d-9da2-711e126e9fa6",
+   "artist": "Nereida",
+   "from": "Cindercone Smite",
+   "set": "YBLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/9/5/9589e070-c4ca-41cf-997c-481811d5410d.jpg",
+   "link": "https://scryfall.com/card/9589e070-c4ca-41cf-997c-481811d5410d",
    "file": "/cards/bello/abrade.webp"
   },
   "Adaptive Automaton": {
@@ -479,9 +479,12 @@
    "file": "/cards/bello/adaptive-automaton.webp"
   },
   "Akroma's Memorial": {
-   "kind": "fan card",
-   "artist": "TorchProxies",
-   "link": "https://drive.google.com/file/d/1CdPjtNknlKd3wvdG6adXkSoOrPLvca8U/view",
+   "kind": "pasted",
+   "artist": "Irina Nordsol",
+   "from": "Eager Flameguide",
+   "set": "YDSK",
+   "crop": "https://cards.scryfall.io/art_crop/front/8/f/8f34e050-5549-4088-ae81-b8f33bb0c6fd.jpg",
+   "link": "https://scryfall.com/card/8f34e050-5549-4088-ae81-b8f33bb0c6fd",
    "file": "/cards/bello/akroma-s-memorial.webp"
   },
   "Arcane Signet": {
@@ -620,11 +623,11 @@
   },
   "Fyndhorn Elves": {
    "kind": "pasted",
-   "artist": "Josiah \"Jo\" Cameron",
-   "from": "Sylvan Scavenging",
-   "set": "FDN",
-   "crop": "https://cards.scryfall.io/art_crop/front/c/3/c35b683c-d3b2-46a1-876a-81b34e8ba2fc.jpg",
-   "link": "https://scryfall.com/card/c35b683c-d3b2-46a1-876a-81b34e8ba2fc",
+   "artist": "Raluca Marinescu",
+   "from": "Resourceful Collector",
+   "set": "YBLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/7/b/7b22000c-1ee3-431b-9fd7-804ae5721370.jpg",
+   "link": "https://scryfall.com/card/7b22000c-1ee3-431b-9fd7-804ae5721370",
    "file": "/cards/bello/fyndhorn-elves.webp"
   },
   "Game Trail": {
@@ -691,9 +694,12 @@
    "file": "/cards/bello/hedron-archive.webp"
   },
   "Heroic Intervention": {
-   "kind": "fan card",
-   "artist": "TorchProxies",
-   "link": "https://drive.google.com/file/d/1GRLxelVcHGQhSEdZsnPFX_Y87dUjtGfn/view",
+   "kind": "pasted",
+   "artist": "Jakob Eirich",
+   "from": "Bramblearmor Brawler",
+   "set": "YBLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/6/d/6da02edc-340d-4d24-aab7-1e3f30da824f.jpg",
+   "link": "https://scryfall.com/card/6da02edc-340d-4d24-aab7-1e3f30da824f",
    "file": "/cards/bello/heroic-intervention.webp"
   },
   "Jeska's Will": {
@@ -1222,11 +1228,11 @@
   },
   "Heroic Intervention": {
    "kind": "pasted",
-   "artist": "Edgar Sánchez Hidalgo",
-   "from": "Season of the Burrow",
-   "set": "BLB",
-   "crop": "https://cards.scryfall.io/art_crop/front/b/a/ba10fbc2-193a-4516-a8dd-8b5f8b33a9de.jpg",
-   "link": "https://scryfall.com/card/ba10fbc2-193a-4516-a8dd-8b5f8b33a9de",
+   "artist": "Chris Rahn",
+   "from": "Charmed Stray",
+   "set": "WAR",
+   "crop": "https://cards.scryfall.io/art_crop/front/3/5/357513b9-0505-4b67-9a29-36a705a175b1.jpg",
+   "link": "https://scryfall.com/card/357513b9-0505-4b67-9a29-36a705a175b1",
    "file": "/cards/cats/heroic-intervention.webp"
   },
   "Jareth, Leonine Titan": {
@@ -1484,11 +1490,11 @@
   },
   "Skyknight Squire": {
    "kind": "pasted",
-   "artist": "Steve Prescott",
-   "from": "Felidar Cub",
-   "set": "BFZ",
-   "crop": "https://cards.scryfall.io/art_crop/front/e/a/ea76a183-e15c-4968-b29d-91c074aa8681.jpg",
-   "link": "https://scryfall.com/card/ea76a183-e15c-4968-b29d-91c074aa8681",
+   "artist": "Leesha Hannigan",
+   "from": "Cat Bird",
+   "set": "TIKO",
+   "crop": "https://cards.scryfall.io/art_crop/front/8/1/816da759-e224-4960-b2b6-453cadc2faf1.jpg",
+   "link": "https://scryfall.com/card/816da759-e224-4960-b2b6-453cadc2faf1",
    "file": "/cards/cats/skyknight-squire.webp"
   },
   "Sol Ring": {
@@ -1759,6 +1765,15 @@
    "link": "https://scryfall.com/card/672f94ad-65d6-4c7d-925d-165ef264626f",
    "file": "/cards/fox/hyena-umbra.webp"
   },
+  "Karametra's Blessing": {
+   "kind": "pasted",
+   "artist": "Ryan Yee",
+   "from": "Paradox Zone",
+   "set": "PRM",
+   "crop": "https://cards.scryfall.io/art_crop/front/0/e/0e46c64c-3e58-48ce-bf92-79c5361d0d48.jpg",
+   "link": "https://scryfall.com/card/0e46c64c-3e58-48ce-bf92-79c5361d0d48",
+   "file": "/cards/fox/karametra-s-blessing.webp"
+  },
   "Kitsune Healer": {
    "kind": "pasted",
    "artist": "League of Geeks",
@@ -1889,6 +1904,15 @@
    "from": "Book of Blessings, Sorcery: Contested Realm",
    "file": "/cards/fox/sage-s-reverie.webp"
   },
+  "Samurai of the Pale Curtain": {
+   "kind": "pasted",
+   "artist": "ELK64",
+   "from": "Snow-Covered Forest",
+   "set": "SLD",
+   "crop": "https://cards.scryfall.io/art_crop/front/3/9/3995734f-5fa2-4039-af64-0bca88741089.jpg",
+   "link": "https://scryfall.com/card/3995734f-5fa2-4039-af64-0bca88741089",
+   "file": "/cards/fox/samurai-of-the-pale-curtain.webp"
+  },
   "Sentinel's Eyes": {
    "kind": "pasted",
    "artist": "John Avon",
@@ -1989,9 +2013,9 @@
    "file": "/cards/fox/swiftfoot-boots.webp"
   },
   "Swords to Plowshares": {
-   "kind": "fan card",
-   "artist": "WillieTanner",
-   "link": "https://drive.google.com/file/d/1WCsmK0Plx3FW4ViG7W8X6X6400XXiINt/view",
+   "kind": "pasted",
+   "artist": "Liz Danforth",
+   "from": "Sly Fox, Sorcery: Contested Realm",
    "file": "/cards/fox/swords-to-plowshares.webp"
   },
   "Teferi's Protection": {
@@ -2140,6 +2164,13 @@
    "crop": "https://cards.scryfall.io/art_crop/front/4/0/40339715-22d0-4f99-822b-a00d9824f27a.jpg",
    "link": "https://scryfall.com/card/40339715-22d0-4f99-822b-a00d9824f27a",
    "file": "/cards/frogs/coiling-oracle.webp"
+  },
+  "Copy token": {
+   "kind": "pasted",
+   "artist": "Elvira Shakirova",
+   "from": "Four Fat Frogs, Sorcery: Contested Realm",
+   "token": "db388be3-ff31-4415-bc4b-de62f7223b1f",
+   "file": "/cards/frogs/copy-token.webp"
   },
   "Counterspell": {
    "kind": "pasted",
@@ -2653,6 +2684,15 @@
    "from": "Granary Rats, Sorcery: Contested Realm",
    "file": "/cards/mice/rabid-gnaw.webp"
   },
+  "Raging Battle Mouse": {
+   "kind": "pasted",
+   "artist": "Omar Rayyan",
+   "from": "Recruit Instructor",
+   "set": "YBLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/d/7/d7310222-755a-4fd4-9ad3-37ebea1c9725.jpg",
+   "link": "https://scryfall.com/card/d7310222-755a-4fd4-9ad3-37ebea1c9725",
+   "file": "/cards/mice/raging-battle-mouse.webp"
+  },
   "Rally the Ranks": {
    "kind": "pasted",
    "artist": "Ben Wootten",
@@ -3034,6 +3074,25 @@
    "link": "https://scryfall.com/card/ea3a9cdb-4842-44b3-8143-0fda31692600",
    "file": "/cards/otters/preordain.webp"
   },
+  "Ral, Crackling Wit Emblem token": {
+   "kind": "pasted",
+   "artist": "Steven Belledin",
+   "from": "Charged Conjuration",
+   "token": "2c4c9934-fe82-4560-b0bf-0ebc863ff0d1",
+   "set": "YBLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/5/3/532e5458-7cd9-4abe-a5cf-c39ef850399f.jpg",
+   "link": "https://scryfall.com/card/532e5458-7cd9-4abe-a5cf-c39ef850399f",
+   "file": "/cards/otters/ral-crackling-wit-emblem-token.webp"
+  },
+  "Rapid Hybridization": {
+   "kind": "pasted",
+   "artist": "Alexander Mokhov",
+   "from": "Accident-Prone Apprentice // Amphibian Accident",
+   "set": "YWOE",
+   "crop": "https://cards.scryfall.io/art_crop/front/b/9/b94347fe-deaa-4bb3-a398-c5aca1a85188.jpg",
+   "link": "https://scryfall.com/card/b94347fe-deaa-4bb3-a398-c5aca1a85188",
+   "file": "/cards/otters/rapid-hybridization.webp"
+  },
   "Reality Shift": {
    "kind": "pasted",
    "artist": "Loïc Canavaggia",
@@ -3044,9 +3103,9 @@
    "file": "/cards/otters/reality-shift.webp"
   },
   "Resonating Lute": {
-   "kind": "fan card",
-   "artist": "Zukus",
-   "link": "https://drive.google.com/file/d/1urkCDcR5Qy1-LSNKknFbOFf_jdaJSliH/view",
+   "kind": "pasted",
+   "artist": "Séverine Pineaux",
+   "from": "Golden Harp, Sorcery: Contested Realm",
    "file": "/cards/otters/resonating-lute.webp"
   },
   "Rhystic Study": {
@@ -3218,9 +3277,12 @@
    "file": "/cards/squirrels/adaptive-automaton.webp"
   },
   "Animal Friend": {
-   "kind": "fan card",
-   "artist": "Krisys",
-   "link": "https://drive.google.com/file/d/1Sa3UN-AzwRHmjxMCIAxdZ5_Zrc7WRhrf/view",
+   "kind": "pasted",
+   "artist": "Jakub Kasper",
+   "from": "Cottontail Caretaker",
+   "set": "YBLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/7/c/7cdc2fb2-e6f1-44c1-8d35-14df611ca15c.jpg",
+   "link": "https://scryfall.com/card/7cdc2fb2-e6f1-44c1-8d35-14df611ca15c",
    "file": "/cards/squirrels/animal-friend.webp"
   },
   "Arcane Signet": {
@@ -3234,11 +3296,11 @@
   },
   "Bastion of Remembrance": {
    "kind": "pasted",
-   "artist": "Cory Godbey",
-   "from": "Valley Questcaller",
-   "set": "BLB",
-   "crop": "https://cards.scryfall.io/art_crop/front/d/9/d9f25130-678d-4338-8eb4-b20d2da5bc74.jpg",
-   "link": "https://scryfall.com/card/d9f25130-678d-4338-8eb4-b20d2da5bc74",
+   "artist": "Dave Allsop",
+   "from": "Tasteful Offering",
+   "set": "YBLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/b/f/bf6d5001-a84e-48b7-8167-b94aa92690ac.jpg",
+   "link": "https://scryfall.com/card/bf6d5001-a84e-48b7-8167-b94aa92690ac",
    "file": "/cards/squirrels/bastion-of-remembrance.webp"
   },
   "Beastmaster Ascension": {
@@ -3446,6 +3508,15 @@
    "link": "https://scryfall.com/card/89891685-d4cf-4aaf-8179-210ed135f171",
    "file": "/cards/squirrels/llanowar-wastes.webp"
   },
+  "Maelstrom Pulse": {
+   "kind": "pasted",
+   "artist": "Titus Lunter",
+   "from": "Roiling Canopy",
+   "set": "FRA",
+   "crop": "https://cards.scryfall.io/art_crop/front/d/b/db61361b-bd12-453e-abc2-bbe09b66e3d9.jpg",
+   "link": "https://scryfall.com/card/db61361b-bd12-453e-abc2-bbe09b66e3d9",
+   "file": "/cards/squirrels/maelstrom-pulse.webp"
+  },
   "Metallic Mimic": {
    "kind": "pasted",
    "artist": "Carl Critchlow",
@@ -3475,11 +3546,11 @@
   },
   "Nadier's Nightblade": {
    "kind": "pasted",
-   "artist": "Valera Lutfullina",
-   "from": "Nightwhorl Hermit",
-   "set": "BLB",
-   "crop": "https://cards.scryfall.io/art_crop/front/0/9/0928e04f-2568-41e8-b603-7a25cf5f94d0.jpg",
-   "link": "https://scryfall.com/card/0928e04f-2568-41e8-b603-7a25cf5f94d0",
+   "artist": "Christina Kraus",
+   "from": "Chittering Skullspeaker",
+   "set": "YBLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/5/a/5ac04d21-2610-4974-a2b3-087707bb3ccc.jpg",
+   "link": "https://scryfall.com/card/5ac04d21-2610-4974-a2b3-087707bb3ccc",
    "file": "/cards/squirrels/nadier-s-nightblade.webp"
   },
   "Necroblossom Snarl": {
@@ -3545,11 +3616,23 @@
    "link": "https://scryfall.com/card/59038868-6278-4d8c-a107-35aa85b5648f",
    "file": "/cards/squirrels/seedborn-muse.webp"
   },
+  "Shamanic Revelation": {
+   "kind": "pasted",
+   "artist": "Aurore Folny",
+   "from": "Chittering Illuminator",
+   "set": "YDSK",
+   "crop": "https://cards.scryfall.io/art_crop/front/4/6/461a7f23-ad51-4706-80b5-60d2bb40881f.jpg",
+   "link": "https://scryfall.com/card/461a7f23-ad51-4706-80b5-60d2bb40881f",
+   "file": "/cards/squirrels/shamanic-revelation.webp"
+  },
   "Shapeshifter token": {
    "kind": "pasted",
-   "artist": "Malcressa",
-   "from": "a fan-made Shapeshifter token",
+   "artist": "Jehan Choo",
+   "from": "Helica Glider",
    "token": "c4846f1d-d9ff-454b-8408-2809012d28b3",
+   "set": "IKO",
+   "crop": "https://cards.scryfall.io/art_crop/front/8/f/8fc88fe0-2424-49a7-9abf-4773a547d010.jpg",
+   "link": "https://scryfall.com/card/8fc88fe0-2424-49a7-9abf-4773a547d010",
    "file": "/cards/squirrels/shapeshifter-token.webp"
   },
   "Skullclamp": {

@@ -2,6 +2,22 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 3:55pm PT: the lizards' Jasper Flint package, eight cards
+
+The operator: the lizards "don't actually have an alt deck yet, all it does is switch to jasper flint, which doesn't really play with the deck as written". He chose an eight-card package (`decisions/2026-12-01-2143-burrow-lizards-jasper-package.md` in `workspace`):
+- Out: Pygmy Pyrosaur, Bellows Lizard, Lagac Lizard, Lathnu Sailback, Thresher Lizard, Thorned Moloch, Sigiled Skink and Grotag Thrasher.
+- In: Laughing Jasper Flint and every black-red outlaw lizard the deck didn't have: Rampart Crawler, Riveteers Requisitioner, Pyrotechnic Performer, Viashino Racketeer, Hellspur Posse Boss, Graywater's Fixer and Mezzio Mugger.
+
+That gives 21 outlaws under Jasper, up from 14. The package isn't measured yet.
+
+On the branch `lizards-jasper-package`: `export_lists.py ... lizards` only. The second hundred and the sideboard now carry the package (16 in the sideboard). The new cards show official printings; six of those paintings show people and are in the repainting brief. The foxes keep Rune-Tail, at his word.
+
+Checked: `npm run check` and `npm run build`.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 1 December 2026, 1:45pm PT: The Pride of Hull Clade prints a snapping turtle
 
 The operator: the Pride's art (the antlered crocodile-turtle in a doorway) is "a little too hardcore for this theming"; then "looking for a snapping turtle i think". From the unused Magic turtle paintings, checked by illustration against all 1,466 in use, he picked Ambling Stormshell's second painting (Tarkir: Dragonstorm, Carlos Palma Cruchaga): an alligator-snapper in a storm (`decisions/2026-12-01-2055-burrow-pride-painting.md` in `workspace`). On the branch `pride-stormshell`.

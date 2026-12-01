@@ -846,6 +846,34 @@
     "file": "/cards/lizards/laughing-jasper-flint.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/a/f/af0b3a41-ba99-41e8-bcfb-5796500c17c7.jpg"
+  },
+  {
+   "name": "Rampart Crawler",
+   "img": "https://cards.scryfall.io/normal/front/8/b/8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4.jpg"
+  },
+  {
+   "name": "Riveteers Requisitioner",
+   "img": "https://cards.scryfall.io/normal/front/8/a/8ab5152d-767a-47d5-acfc-f439810aaeea.jpg"
+  },
+  {
+   "name": "Pyrotechnic Performer",
+   "img": "https://cards.scryfall.io/normal/front/0/f/0fa5671b-2651-4944-a50a-c768ec70229e.jpg"
+  },
+  {
+   "name": "Viashino Racketeer",
+   "img": "https://cards.scryfall.io/normal/front/b/f/bf4c2d22-9c36-42cc-854d-f96410bb5cf1.jpg"
+  },
+  {
+   "name": "Hellspur Posse Boss",
+   "img": "https://cards.scryfall.io/normal/front/5/f/5f348c7e-7d72-40f1-a65f-ee7ff4b09412.jpg"
+  },
+  {
+   "name": "Graywater's Fixer",
+   "img": "https://cards.scryfall.io/normal/front/9/5/958cef68-8417-40c1-8943-c816a3c8a2fd.jpg"
+  },
+  {
+   "name": "Mezzio Mugger",
+   "img": "https://cards.scryfall.io/normal/front/7/6/768e84a3-41b9-4f54-ae29-e5c7ae109e9a.jpg"
   }
  ],
  "tokens": [
@@ -925,10 +953,6 @@
       "img": "https://cards.scryfall.io/normal/front/3/9/39ebb84a-1c52-4b07-9bd0-b360523b3a5b.jpg"
      },
      {
-      "name": "Bellows Lizard",
-      "img": "https://cards.scryfall.io/normal/front/2/8/285d2e99-13f1-4ce8-9a54-139de193c1b3.jpg"
-     },
-     {
       "name": "Bloodscale Prowler",
       "art": {
        "kind": "pasted",
@@ -997,22 +1021,16 @@
       "img": "https://cards.scryfall.io/normal/front/4/8/4831e7ae-54e3-4bd9-b5af-52dc29f81715.jpg"
      },
      {
-      "name": "Grotag Thrasher",
-      "art": {
-       "kind": "pasted",
-       "artist": "Tomasz Jedruszek",
-       "from": "Adaptive Snapjaw",
-       "set": "GTC",
-       "crop": "https://cards.scryfall.io/art_crop/front/0/d/0d3c0c43-2d6d-49b8-a112-07611a23ae69.jpg",
-       "link": "https://scryfall.com/card/0d3c0c43-2d6d-49b8-a112-07611a23ae69",
-       "file": "/cards/lizards/grotag-thrasher.webp"
-      },
-      "print": "9275cb0a-e777-40f8-934a-a3f6e6071ec6",
-      "img": "https://cards.scryfall.io/normal/front/9/2/9275cb0a-e777-40f8-934a-a3f6e6071ec6.jpg"
+      "name": "Graywater's Fixer",
+      "img": "https://cards.scryfall.io/normal/front/9/5/958cef68-8417-40c1-8943-c816a3c8a2fd.jpg"
      },
      {
       "name": "Hearthborn Battler",
       "img": "https://cards.scryfall.io/normal/front/b/e/bef1cf5c-9738-4062-8cb1-87a372d36687.jpg"
+     },
+     {
+      "name": "Hellspur Posse Boss",
+      "img": "https://cards.scryfall.io/normal/front/5/f/5f348c7e-7d72-40f1-a65f-ee7ff4b09412.jpg"
      },
      {
       "name": "Hired Claw",
@@ -1033,18 +1051,20 @@
       "img": "https://cards.scryfall.io/normal/front/a/8/a839fba3-1b66-4dd1-bf43-9b015b44fc81.jpg"
      },
      {
-      "name": "Lagac Lizard",
-      "print": "b47e9cfa-5547-4ef3-9e36-8d0f36dfa59a",
-      "img": "https://cards.scryfall.io/normal/front/b/4/b47e9cfa-5547-4ef3-9e36-8d0f36dfa59a.jpg"
-     },
-     {
-      "name": "Lathnu Sailback",
-      "print": "33998799-f31b-4522-93b2-0c34c570ebf7",
-      "img": "https://cards.scryfall.io/normal/front/3/3/33998799-f31b-4522-93b2-0c34c570ebf7.jpg"
-     },
-     {
       "name": "Magebane Lizard",
       "img": "https://cards.scryfall.io/normal/front/6/2/62e12566-375f-4f31-aa91-1b13a96d9ece.jpg"
+     },
+     {
+      "name": "Mezzio Mugger",
+      "img": "https://cards.scryfall.io/normal/front/7/6/768e84a3-41b9-4f54-ae29-e5c7ae109e9a.jpg"
+     },
+     {
+      "name": "Pyrotechnic Performer",
+      "img": "https://cards.scryfall.io/normal/front/0/f/0fa5671b-2651-4944-a50a-c768ec70229e.jpg"
+     },
+     {
+      "name": "Rampart Crawler",
+      "img": "https://cards.scryfall.io/normal/front/8/b/8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4.jpg"
      },
      {
       "name": "Ravine Raider",
@@ -1055,12 +1075,12 @@
       "img": "https://cards.scryfall.io/normal/front/8/1/81dec453-c9d7-42cb-980a-c82f82bede76.jpg"
      },
      {
-      "name": "Scorch Spitter",
-      "img": "https://cards.scryfall.io/normal/front/b/b/bb701a84-24bd-41ed-9f06-25c8338902a5.jpg"
+      "name": "Riveteers Requisitioner",
+      "img": "https://cards.scryfall.io/normal/front/8/a/8ab5152d-767a-47d5-acfc-f439810aaeea.jpg"
      },
      {
-      "name": "Sigiled Skink",
-      "img": "https://cards.scryfall.io/normal/front/3/7/37f84b4d-82db-4e3a-a099-2e438c0a6418.jpg"
+      "name": "Scorch Spitter",
+      "img": "https://cards.scryfall.io/normal/front/b/b/bb701a84-24bd-41ed-9f06-25c8338902a5.jpg"
      },
      {
       "name": "Skitter of Lizards",
@@ -1076,17 +1096,8 @@
       "img": "https://cards.scryfall.io/normal/front/0/3/03bf1296-e347-4070-8c6f-5c362c2f9364.jpg"
      },
      {
-      "name": "Thorned Moloch",
-      "img": "https://cards.scryfall.io/normal/front/0/1/01ab2615-5a02-4b59-b8bd-577b91a1a0e3.jpg"
-     },
-     {
       "name": "Thought-Stalker Warlock",
       "img": "https://cards.scryfall.io/normal/front/4/2/42e80284-d489-493b-ae92-95b742d07cb3.jpg"
-     },
-     {
-      "name": "Thresher Lizard",
-      "print": "9642c5f4-4229-47c4-ac44-7feb5ee9cf9e",
-      "img": "https://cards.scryfall.io/normal/front/b/f/bff0d9ba-100a-4f4a-b04b-1382ed912eaa.jpg"
      },
      {
       "name": "Valley Flamecaller",
@@ -1129,6 +1140,10 @@
       },
       "print": "9f52ada2-cabc-46a3-99df-271833a86909",
       "img": "https://cards.scryfall.io/normal/front/9/f/9f52ada2-cabc-46a3-99df-271833a86909.jpg"
+     },
+     {
+      "name": "Viashino Racketeer",
+      "img": "https://cards.scryfall.io/normal/front/b/f/bf4c2d22-9c36-42cc-854d-f96410bb5cf1.jpg"
      }
     ]
    },
@@ -1743,15 +1758,70 @@
     },
     "print": "96136626-4777-4e58-865b-c4d3f6ceb59d",
     "img": "https://cards.scryfall.io/normal/front/7/5/750d62f6-8fc4-4e61-b9d2-b85a4eb7cc61.jpg"
+   },
+   {
+    "name": "Bellows Lizard",
+    "img": "https://cards.scryfall.io/normal/front/2/8/285d2e99-13f1-4ce8-9a54-139de193c1b3.jpg"
+   },
+   {
+    "name": "Lagac Lizard",
+    "print": "b47e9cfa-5547-4ef3-9e36-8d0f36dfa59a",
+    "img": "https://cards.scryfall.io/normal/front/b/4/b47e9cfa-5547-4ef3-9e36-8d0f36dfa59a.jpg"
+   },
+   {
+    "name": "Lathnu Sailback",
+    "print": "33998799-f31b-4522-93b2-0c34c570ebf7",
+    "img": "https://cards.scryfall.io/normal/front/3/3/33998799-f31b-4522-93b2-0c34c570ebf7.jpg"
+   },
+   {
+    "name": "Thresher Lizard",
+    "print": "9642c5f4-4229-47c4-ac44-7feb5ee9cf9e",
+    "img": "https://cards.scryfall.io/normal/front/b/f/bff0d9ba-100a-4f4a-b04b-1382ed912eaa.jpg"
+   },
+   {
+    "name": "Thorned Moloch",
+    "img": "https://cards.scryfall.io/normal/front/0/1/01ab2615-5a02-4b59-b8bd-577b91a1a0e3.jpg"
+   },
+   {
+    "name": "Sigiled Skink",
+    "img": "https://cards.scryfall.io/normal/front/3/7/37f84b4d-82db-4e3a-a099-2e438c0a6418.jpg"
+   },
+   {
+    "name": "Grotag Thrasher",
+    "art": {
+     "kind": "pasted",
+     "artist": "Tomasz Jedruszek",
+     "from": "Adaptive Snapjaw",
+     "set": "GTC",
+     "crop": "https://cards.scryfall.io/art_crop/front/0/d/0d3c0c43-2d6d-49b8-a112-07611a23ae69.jpg",
+     "link": "https://scryfall.com/card/0d3c0c43-2d6d-49b8-a112-07611a23ae69",
+     "file": "/cards/lizards/grotag-thrasher.webp"
+    },
+    "print": "9275cb0a-e777-40f8-934a-a3f6e6071ec6",
+    "img": "https://cards.scryfall.io/normal/front/9/2/9275cb0a-e777-40f8-934a-a3f6e6071ec6.jpg"
    }
   ],
   "plan": "Each upkeep, exile cards from the top of an opponent's library, one for each outlaw you control (your Lizard Rogues, Warlocks, Assassins and Mercenaries). You may cast them this turn with mana of any type.",
-  "why": "The one black-red lizard legend that needs no recolouring; the deck is already full of outlaws. Fiddlier than Gev.",
+  "why": "The one black-red lizard legend that needs no recolouring. The first package swapped one card, and only 14 of 35 creatures were outlaws; the operator (1 December 2026, 3:45pm PT): 'doesn't really play with the deck as written', and he chose this eight-card package: every black-red outlaw lizard not yet in the deck, for seven lizards that do little for either commander. 21 outlaws under Jasper. Not measured yet.",
   "out": [
-   "Pygmy Pyrosaur"
+   "Pygmy Pyrosaur",
+   "Bellows Lizard",
+   "Lagac Lizard",
+   "Lathnu Sailback",
+   "Thresher Lizard",
+   "Thorned Moloch",
+   "Sigiled Skink",
+   "Grotag Thrasher"
   ],
   "in": [
-   "Laughing Jasper Flint"
+   "Laughing Jasper Flint",
+   "Rampart Crawler",
+   "Riveteers Requisitioner",
+   "Pyrotechnic Performer",
+   "Viashino Racketeer",
+   "Hellspur Posse Boss",
+   "Graywater's Fixer",
+   "Mezzio Mugger"
   ]
  }
 }

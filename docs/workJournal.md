@@ -2,11 +2,26 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 3:40pm PT: the deck page in a new order, and the numbers per commander
+
+The operator: "numbers should go last on the deck pages", "the how to card also", "plan > deck > numbers > how to card. and the numbers should be per commander after tonights run".
+
+On the branch `deck-page-order`:
+- The deck page now runs: how it plays, the full list, the numbers, the how-to card, then the way to the other decks. The cut deck keeps "why it was cut" first.
+- "How it did against the computer" follows the commander bar. It shows only the lists that commander led (a second commander's list carries `trades.second` in `sim.json`), says who leads, and says so when that commander has no games yet. The "hundred in the sleeve is none of these" note is the first commander's only. A run that played only one commander's lists drops out of the other's numbers.
+- Today the second commanders' numbers are one run each, `pick1`, for the raccoons, foxes, frogs, mice, otters, squirrels, bears and wolves; the rest have none. Tonight's `theeight1` plays no second-commander list (`measure/theeight1/README.md` in `workspace`), so it adds only first-commander numbers. When a run with second-commander lists lands, `export_sim.py` brings them in and the page splits them with no other change.
+
+Checked: `npm run check` and `npm run build`. In Chromium, all seventeen deck pages: the sections are in the new order, and the numbers change with the switch. The commander-bar checks pass again on all sixteen printed decks at 1280 px and iPhone width, twice. One snag, in the test only: a jump to `#list` sent within a third of a second of switching was cancelled while the page settled, so the test now waits a second after switching. A reader can't move that fast.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 1 December 2026, 3:05pm PT: the foxes' one-line plan, copied again
 
 The operator asked for the foxes' one-liner in `alternates.json` to be fixed: it said "keep your life at 30 or more", but Rune-Tail stays turned over once it has turned. Fixed in `workspace`, then `export_lists.py ... fox` here; the only change is `second.plan` in `lists/fox.json`. No page shows that line for the eight since the commander bar (they show the full plan), so nothing visible changes.
 
-Checked: `npm run check` and `npm run build`.
+Checked: `npm run check` and `npm run build`. Merged at his word (`decisions/2026-12-01-2319-burrow-site-fox-plan-line.md` in `workspace`), about 3:20pm PT.
 
 Backlog: none.
 

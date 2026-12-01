@@ -114,7 +114,10 @@ A bar under the site's own (`.cmdbar`) carries the commander's name and the swit
 
 - the hero's "led by" line;
 - "How it plays": the plan, each turn, cards to look for, remember and words. For the eight that is the second commander's own plan, `second.json`. A later add has no full plan for its second: it shows `plan` from `alternates.json` (or `side/<deck>/alternate.json`) and keeps the first commander's other parts, labelled as the first's;
-- the full list: with the second chosen, the package is shown as "Takes out" and "Puts in" above the list, the cards new to the hundred are marked "in" in the list and in pictures, and the sideboard is the box's cards beside that hundred (the cards taken out go in, the cards put in come out). A basic land whose count the package changes is in the lists, but not marked.
+- the full list: with the second chosen, the package is shown as "Takes out" and "Puts in" above the list, the cards new to the hundred are marked "in" in the list and in pictures, and the sideboard is the box's cards beside that hundred (the cards taken out go in, the cards put in come out). A basic land whose count the package changes is in the lists, but not marked;
+- the numbers against the computer: only the lists that commander led. A list led by the second carries `trades.second` in `sim.json`; every other list is the first's. A commander with no games yet says so.
+
+The page runs in this order (the operator, 1 December 2026: "plan > deck > numbers > how to card"): how it plays, the full list, the numbers, the how-to card, then the way to the other decks.
 
 The how-to card pictures stay the first commander's, one card per deck, and say so while the second leads. The address ends `#second` while the second leads, so a link opens on it; a jump to any other place on the page leaves the commander as it is.
 

@@ -11,7 +11,9 @@
 	let { data } = $props();
 	const deck = $derived(find(data.key));
 	const colours = $derived(colourNames(deck));
-	const results = $derived(resultsFor(deck.key));
+	// every run that played this deck; the section shows the runs of the commander leading the page (a list led by the
+	// second commander carries `trades.second`; every other list is the first commander's)
+	const allResults = $derived(resultsFor(deck.key));
 	// the newest runs in full; the rest fold away
 	const RECENT = 3;
 	const lit = $derived(deck.colours.join(''));
@@ -63,6 +65,9 @@
 	const how = $derived(leading && deck.secondPlan ? deck.secondPlan : deck);
 	const onlyLine = $derived(leading && !deck.secondPlan);
 	const leader = $derived(curly(leading ? secondName : firstName));
+	const results = $derived(
+		allResults.map(({ run, rows }) => ({ run, rows: rows.filter((r) => !!r.trades?.second === !!leading) })).filter((x) => x.rows.length)
+	);
 	// a commander's name up to its comma, for the switch's buttons: "Muerra", "Bello"
 	const short = (name) => curly(name.split(',')[0]);
 	// The bar sits just under the site's bar, whose height changes (two rows on a phone, fonts arriving), so it is measured.
@@ -183,79 +188,6 @@
 
 	<Rule />
 
-	{#if (!deck.cut && !deck.later) || results.length}
-		<section class="wrap" id="result">
-			<p class="eyebrow">Keeping it even</p>
-			<h2>How it did against the computer</h2>
-			<div class="prose">
-				{#if results.length}
-					<p>
-						Played in {results.length} {results.length === 1 ? 'run' : 'runs'} of the computer’s games, newest first.
-						An even table of four wins 25%.
-					</p>
-					{#snippet played({ run, rows })}
-						<h3 class="runhead"><a href="/data/{run.name}">{about(run.name).title ?? run.name}</a> <span class="q">· {about(run.name).when ?? day(run.date)} · {run.games.toLocaleString('en-GB')} games</span></h3>
-						<ul class="numbers results">
-							{#each rows as row}
-								<li class:prints={inSleeve(row)}>
-									<b>{pct(row.rate)}</b>
-									<span>{label(row, run.name).variant}{inSleeve(row) ? ', the hundred in the sleeve today' : ''}<br />± {points(se(row))} points, likely {pct(row.lo)}–{pct(row.hi)}<br />{pText(pEven(row))} against even</span>
-								</li>
-							{/each}
-						</ul>
-					{/snippet}
-					{#each results.slice(0, RECENT) as result}{@render played(result)}{/each}
-					{#if results.length > RECENT}
-						<details class="more">
-							<summary>{results.length - RECENT} earlier {results.length - RECENT === 1 ? 'run' : 'runs'}</summary>
-							{#each results.slice(RECENT) as result}{@render played(result)}{/each}
-						</details>
-					{/if}
-					{#if !deck.cut && !sleeveMeasured(deck.key)}
-						<p>
-							<b>The hundred in the sleeve is none of these.</b> Cards have been swapped since these games, so read the
-							nearest list as a guide.
-						</p>
-					{/if}
-					<p class="aside">
-						Games played by a computer, which blocks rarely and picks on whoever is weakest. Each run had other lists in
-						it, so compare a deck with itself, not one run with another.
-						<a href="/data#read">How to read these numbers</a>, and <a href="/data">all the data, with where things stand.</a>
-					</p>
-				{:else}
-					<p class="big">No numbers yet. The computer could not play this deck in its first two runs.</p>
-					<p class="aside">
-						A league that includes it is being set up, and real games with real people are the real test. <a href="/data">How the rest of the set did.</a>
-					</p>
-				{/if}
-			</div>
-		</section>
-
-		<Rule />
-	{/if}
-
-	{#if deck.howtoCard}
-	<section class="wrap" id="card">
-		<div class="split cardsplit">
-			<div>
-		<p class="eyebrow">Help in the box</p>
-		<h2>Its how-to card</h2>
-		<p class="sub">
-			{#if deck.cut}
-				The card that would have gone in the box, front and back. Tap one to read it large.
-			{:else}
-				The card that goes in the box with the deck, front and back. Tap one to read it large.
-				{#if leading}There is one card for each deck, and it is {curly(firstName)}’s, the first commander’s.{/if}
-			{/if}
-		</p>
-			</div>
-			<div class="cardpair"><HowToCard {deck} /></div>
-		</div>
-	</section>
-
-	<Rule />
-	{/if}
-
 	<section class="wrap" id="list">
 		<p class="eyebrow">Every card</p>
 		<h2>{deck.cut ? 'The list it had' : 'The full list'}</h2>
@@ -320,6 +252,84 @@
 			</p>
 		{/if}
 	</section>
+
+	<Rule />
+
+	{#if (!deck.cut && !deck.later) || allResults.length}
+		<section class="wrap" id="result">
+			<p class="eyebrow">Keeping it even</p>
+			<h2>How it did against the computer</h2>
+			{#if second}<p class="sub">With {leader} leading.</p>{/if}
+			<div class="prose">
+				{#if results.length}
+					<p>
+						Played in {results.length} {results.length === 1 ? 'run' : 'runs'} of the computer’s games, newest first.
+						An even table of four wins 25%.
+					</p>
+					{#snippet played({ run, rows })}
+						<h3 class="runhead"><a href="/data/{run.name}">{about(run.name).title ?? run.name}</a> <span class="q">· {about(run.name).when ?? day(run.date)} · {run.games.toLocaleString('en-GB')} games</span></h3>
+						<ul class="numbers results">
+							{#each rows as row}
+								<li class:prints={inSleeve(row)}>
+									<b>{pct(row.rate)}</b>
+									<span>{label(row, run.name).variant}{inSleeve(row) ? ', the hundred in the sleeve today' : ''}<br />± {points(se(row))} points, likely {pct(row.lo)}–{pct(row.hi)}<br />{pText(pEven(row))} against even</span>
+								</li>
+							{/each}
+						</ul>
+					{/snippet}
+					{#each results.slice(0, RECENT) as result}{@render played(result)}{/each}
+					{#if results.length > RECENT}
+						<details class="more">
+							<summary>{results.length - RECENT} earlier {results.length - RECENT === 1 ? 'run' : 'runs'}</summary>
+							{#each results.slice(RECENT) as result}{@render played(result)}{/each}
+						</details>
+					{/if}
+					{#if !deck.cut && !leading && !sleeveMeasured(deck.key)}
+						<p>
+							<b>The hundred in the sleeve is none of these.</b> Cards have been swapped since these games, so read the
+							nearest list as a guide.
+						</p>
+					{/if}
+					<p class="aside">
+						Games played by a computer, which blocks rarely and picks on whoever is weakest. Each run had other lists in
+						it, so compare a deck with itself, not one run with another.
+						<a href="/data#read">How to read these numbers</a>, and <a href="/data">all the data, with where things stand.</a>
+					</p>
+				{:else if leading}
+					<p class="big">No games yet with {leader} leading.</p>
+					<p class="aside">The computer has played this deck only under {curly(firstName)}. Switch to {short(firstName)} in the bar at the top for those numbers, or see <a href="/data">all the data</a>.</p>
+				{:else}
+					<p class="big">No numbers yet. The computer could not play this deck in its first two runs.</p>
+					<p class="aside">
+						A league that includes it is being set up, and real games with real people are the real test. <a href="/data">How the rest of the set did.</a>
+					</p>
+				{/if}
+			</div>
+		</section>
+
+		<Rule />
+	{/if}
+
+	{#if deck.howtoCard}
+	<section class="wrap" id="card">
+		<div class="split cardsplit">
+			<div>
+		<p class="eyebrow">Help in the box</p>
+		<h2>Its how-to card</h2>
+		<p class="sub">
+			{#if deck.cut}
+				The card that would have gone in the box, front and back. Tap one to read it large.
+			{:else}
+				The card that goes in the box with the deck, front and back. Tap one to read it large.
+				{#if leading}There is one card for each deck, and it is {curly(firstName)}’s, the first commander’s.{/if}
+			{/if}
+		</p>
+			</div>
+			<div class="cardpair"><HowToCard {deck} /></div>
+		</div>
+	</section>
+
+	{/if}
 
 	<nav class="wrap turn" aria-label="Other decks">
 		<a href="/decks/{before.slug}"><span>Previous</span>{before.name}</a>

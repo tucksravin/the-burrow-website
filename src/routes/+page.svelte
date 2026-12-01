@@ -126,9 +126,9 @@
 		<p class="eyebrow">The decks</p>
 		<h2>Eight animals</h2>
 		<p class="sub">
-			The drawing on each is the one that goes on its box lid. The dots are the deck’s colours. Open one to see how it
-			plays and the how-to card that comes with it, or follow its name to its own page, where every card in the deck is
-			listed.
+			The drawing on each is the one that goes on its box lid. The dots are the deck’s colours. “How it plays” opens its
+			plan and the how-to card that comes with it, and steps on through the eight; its name leads to its own page, where
+			every card in the deck is listed.
 		</p>
 		<div class="decks">
 			{#each decks as d, i (d.key)}<Deck deck={d} at={i} />{/each}

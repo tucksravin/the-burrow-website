@@ -82,7 +82,7 @@
 			<button type="button" class="vbtn" aria-pressed={!only} onclick={() => (only = false)}>Every card</button>
 			<button type="button" class="vbtn" aria-pressed={only} onclick={() => (only = true)}>Other art only · {changed}</button>
 		</p>
-		<p class="jump">
+		<p class="printjump">
 			{#each sections as s}{#if s.all.length}<a href="#{s.id}">{s.name}</a>{/if}{/each}
 		</p>
 	</div>

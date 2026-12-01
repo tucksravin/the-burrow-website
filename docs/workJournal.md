@@ -2,6 +2,24 @@
 
 Newest first. Times in PT.
 
+## 30 November 2026, 7:06pm PT: the button's words centred, and a design pass
+
+The operator: "center the text in the tell me what you think button. after that, go through screenshotting the site in a design pass". On the branch `button-and-design`.
+
+- **The button.** Measured from the pixels, the words sat high in every pill button: Newsreader's line box has more room above its letters than below. In the bar's "Tell me what you think" there was about 5px less above the capitals than below the baseline (in 2× screenshot pixels: 23 against 34), in the big gold and brown buttons 8px (34 against 50). The padding now carries that space on top (`.btn` 16px over 8px, the bar's pill 8px over 2px, and on a phone 6px over 0), so each button keeps its size and the capitals sit in the middle: 29 against 28, 20 against 20, 42 against 42.
+- **The design pass.** Every kind of page screenshotted whole at 1280 and 390 wide (front page, a deck, every card as it prints, a cut deck, the box, the full plans, the data, a wrong address, the door) and read through. Fixed:
+  - "How the set was measured" on the front page showed both its labels at once ("How the set was measuredHow the set was measured · close"). My "How it plays" change took out the two rules that show one at a time; they are back.
+  - The every-card page's jump links reused the plans page's class name `jump`, so they came out as pills that stacked three high on a phone, and its rule changed the plans page's spacing too. They are now `printjump`, plain links on one line; the plans page is as it was.
+  - On a deck's page, "Every card as it prints" sat on its own above the Names / Pictures switch, two pills stacked; they now share a row (`DeckList` takes a `beside` snippet).
+  - On the box page, the button to the full plans came between the heading and its paragraph; it now follows the four numbers it sums up.
+  - On the plans page the status line ran into the two buttons; there is room between them now.
+  - The door's card had a heavy empty band at its foot; its bottom padding is smaller (the room for "That is not the word" stays, so nothing jumps).
+  - The front page's words over the decks still said "Open one to see how it plays", written for the fold-outs; they now say "How it plays" opens the plan and steps through the eight.
+- Looked at and left: the data page's charts, the tables, the 404, the footer, the cut decks. Two things that are facts, not looks, left for the operator: the front page says "In the making, November 2026", and both runs on the data page are dated 28 November.
+- Checked: `npm run check` and `npm run build` clean; the every-card pages against `index.json`, the door and the "How it plays" sheet pass as before; no sideways scroll at either width.
+
+Usage: rate limit `allowed` (seven-day window); cost and tokens n/a.
+
 ## 30 November 2026, 6:10pm PT: the art rebuild of 1 December, 424 cards as printed
 
 The Commander decks session sent word that `tools/commander-print/site-art/` was rebuilt on `workspace` `main` (2931d88) from the operator's art picks of the day. On the branch `art-1-dec`.

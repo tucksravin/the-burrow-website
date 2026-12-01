@@ -47,7 +47,6 @@
 	<section class="wrap" id="idea">
 		<p class="eyebrow">What it is</p>
 		<h2>Three layers, three bays, no hinges</h2>
-		<p class="listlink planlink"><a class="btn dark" href="/box/plans">The full plans: every part, and how to build it</a></p>
 		<div class="prose">
 			<p>
 				Every wall is three sheets thick: a pale liner, a pale middle layer and a dark shell. The pale layers stop at
@@ -61,6 +60,7 @@
 			<li><b>{facts.sheet} mm sheet</b><span>an eighth of an inch, three layers a side</span></li>
 			<li><b>3 bays</b><span>the deck, sideboard and tokens, dice</span></li>
 		</ul>
+		<p class="listlink planlink"><a class="btn dark" href="/box/plans">The full plans: every part, and how to build it</a></p>
 	</section>
 
 	<OrbRow />

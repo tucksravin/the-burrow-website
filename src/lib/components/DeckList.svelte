@@ -9,7 +9,8 @@
 	import { openGallery } from '#lib/gallery.svelte.js';
 	import { curly } from '#lib/data/decks.js';
 
-	let { deck, list, pictures = true } = $props();
+	// `beside`: anything the page puts on the row with the Names / Pictures switch (the deck page's every-card link)
+	let { deck, list, pictures = true, beside } = $props();
 
 	let shown = $state(null); // { img, name, left, top, width }
 	let pinned = $state(null); // the card whose picture a tap is holding open
@@ -159,11 +160,16 @@
 {/snippet}
 
 <div class="list" class:cards={view === 'cards'}>
-	{#if pictures}
-		<p class="viewrow" role="group" aria-label="Show the list as">
-			<button type="button" class="vbtn" aria-pressed={view === 'names'} onclick={() => setView('names')}>Names</button>
-			<button type="button" class="vbtn" aria-pressed={view === 'cards'} onclick={() => setView('cards')}>Pictures</button>
-		</p>
+	{#if pictures || beside}
+		<div class="listbar">
+			{#if pictures}
+				<p class="viewrow" role="group" aria-label="Show the list as">
+					<button type="button" class="vbtn" aria-pressed={view === 'names'} onclick={() => setView('names')}>Names</button>
+					<button type="button" class="vbtn" aria-pressed={view === 'cards'} onclick={() => setView('cards')}>Pictures</button>
+				</p>
+			{/if}
+			{@render beside?.()}
+		</div>
 	{/if}
 	<p class="commander">
 		<span class="slug">{list.commanders.length > 1 ? 'Commanders' : 'Commander'}</span>

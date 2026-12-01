@@ -2,6 +2,17 @@
 
 Newest first. Times in PT.
 
+## 1 December 2026, 12:55pm PT: the pill buttons' words, from the font
+
+The operator: "pill buttons still have text off center, now it's low. You have to look at the actual font to get these right not just center the element", then "looks good in the nav but not the hero". On the branch `pill-text`.
+
+- **Measured in Chromium with Newsreader loaded** (canvas text metrics on the served font, checked against the pixels). The hero buttons at 16px over 8px had their capitals 0.6px low, but the middle of their capitals and x-height together 1.8px low; the words are mostly lowercase, so they read low. The nav pill on a phone measures 0.2px and 0.9px.
+- **The belief corrected.** The entry of 30 November, 7:06pm PT, centred the capitals by eye from pixels; centred on the capitals alone (my first try here, 0.2em more padding on top than below, from the font's own figures: baseline 0.735em down a 1em box, capitals 0.67em), the words read 1.6px high. The midpoint of capitals and x-height is the line the eye takes.
+- `.btn` now has 0.28em more padding on top than below (`calc(12px + 0.14em)` over `calc(12px - 0.14em)`), and `.everylink .btn` the same at its size; heights unchanged. The midpoint now sits 0.3px off, the capitals 0.9px high. The nav pill was not touched.
+- Only Chromium is on the cloud machine, so Safari was not measured.
+
+Usage: rate limit `allowed_warning` (seven-day window); cost n/a.
+
 ## 1 December 2026, 11:32am PT: the wolves' lid, running
 
 The operator had the wolf tried again from references he chose; he picked a running wolf on an 1890 natural-history card. Drawn on the bench (`brushkeisai.py`, journal in `the-bench/docs/workJournal.md` in `workspace`). Blind readers called it "fox, running" (7, 6) with wolf second, and he took it anyway. On the branch `running-wolf`: its lid drawing, and the footer's credit (the wolves no longer follow Keisai) and `README.md` to match. Checked: `npm run check` and `npm run build` clean. Merged to `main` at his word (AskUserQuestion, 11:36am PT; `decisions/2026-12-01-1927-burrow-running-wolf-merge.md` in `workspace`).

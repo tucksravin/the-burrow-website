@@ -96,14 +96,17 @@
 	any other place on the page leaves the commander as it is -->
 <svelte:window onhashchange={() => { if (location.hash === '#second' || !location.hash) lead = fromHash(); }} />
 
-{#if second}
-	<div class="cmdbar" style={navH ? `--nav-h: ${navH}px` : undefined}>
+<!-- every deck has the bar, so the previous and next are always there (the operator, 2 December 2026: from the circus,
+	which has no second commander, he could go back but not on); the switch is only for a deck with a second -->
+<div class="cmdbar" class:single={!second} style={navH ? `--nav-h: ${navH}px` : undefined}>
 		<div class="wrap">
 			<p class="cmdname"><span class="slug">Led by</span> <b>{leader}</b></p>
+			{#if second}
 			<p class="cmdswitch" role="group" aria-label="Lead the deck with">
 				<button type="button" aria-pressed={leading === 0} onclick={() => setLead(0)}><span>First</span>{buttonNames[0]}</button>
 				<button type="button" aria-pressed={leading === 1} onclick={() => setLead(1)}><span>Second</span>{buttonNames[1]}</button>
 			</p>
+			{/if}
 			<!-- the bottom of the page's previous and next, here too (the operator, 2 December 2026) -->
 			<nav class="cmdturn" aria-label="Other decks">
 				<a href="/decks/{before.slug}" aria-label="Previous deck: {before.name}"><span>Previous</span>{before.name}</a>
@@ -111,7 +114,6 @@
 			</nav>
 		</div>
 	</div>
-{/if}
 
 <header class="hero deckhero" class:cut={deck.cut} data-set-aside={deck.cut ? 'set aside 28 Nov' : undefined} style="--deck-a: var(--o{deck.colours[0]}); --deck-b: var(--o{deck.colours.at(-1)})">
 	<div class="wrap">

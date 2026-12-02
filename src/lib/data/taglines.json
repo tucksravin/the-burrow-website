@@ -1,0 +1,70 @@
+{
+ "_note": "Each printed deck's two taglines, the first commander's and the second's: a few words under the deck's name. The operator's own words where he gave them (28 November and 2 December 2026); the rest are drafts he approved for the site on 1 December. decklist.py prints them on side b; the website copies this file to src/lib/data/taglines.json.",
+ "frogs": {
+  "first": "Plip plop, plip plop, plip plop.",
+  "second": "Ribbitamorphosis."
+ },
+ "bello": {
+  "first": "Trash attack!",
+  "second": "Enter, the Garbage Economy."
+ },
+ "mice": {
+  "first": "Tiny but fierce. With swords!",
+  "second": "A minute murine revolution."
+ },
+ "otters": {
+  "first": "Sorcerous slaps!",
+  "second": "Again! Again! Again!"
+ },
+ "squirrels": {
+  "first": "Numerous. Expendable.",
+  "second": "Many hands. Dark work."
+ },
+ "fox": {
+  "first": "Dress for success.",
+  "second": "Craft over courage."
+ },
+ "lizards": {
+  "first": "A little singe always hurts somebody.",
+  "second": "Lilting larcenous lacerta."
+ },
+ "turtles": {
+  "first": "Slow. Steady. Humongous.",
+  "second": "We will be giants."
+ },
+ "bears": {
+  "first": "There’s always a bigger bear.",
+  "second": "Bigger bears, sooner."
+ },
+ "cats": {
+  "first": "Many paws, one pounce.",
+  "second": "Every pounce leaves its mark."
+ },
+ "wolves": {
+  "first": "Never alone.",
+  "second": "A friend in every fight."
+ },
+ "rabbits": {
+  "first": "There are always more of them.",
+  "second": "Twice as big every hop."
+ },
+ "diggers": {
+  "first": "Always digging for more.",
+  "second": "Go on, block him."
+ },
+ "bats": {
+  "first": "A little off the top, every bite.",
+  "second": "Every loss is their loss."
+ },
+ "birds": {
+  "first": "The sky is theirs.",
+  "second": "Wings up, every turn."
+ },
+ "rats": {
+  "first": "There is always another.",
+  "second": "Lose one, gain a swarm."
+ },
+ "circus": {
+  "first": "The show must end."
+ }
+}

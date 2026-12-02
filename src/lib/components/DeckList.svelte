@@ -20,6 +20,8 @@
 	let clearing;
 	let text = $state();
 	let view = $state('names'); // 'names' (the default) or 'cards'
+	let flippedCards = $state([]); // flip cards turned over in the pictures view, by name
+	const turn = (card) => () => (flippedCards = flippedCards.includes(card.name) ? flippedCards.filter((n) => n !== card.name) : [...flippedCards, card.name]);
 
 	onMount(() => {
 		try {
@@ -45,6 +47,7 @@
 		pictured.map((c) => ({
 			src: c.art?.file ?? c.img.replace('/normal/', '/large/'),
 			alt: title(c),
+			flip: !!c.flip,
 			caption: !c.art ? title(c) : c.art.file ? `${title(c)}, as printed. ${credit(c.art)}` : `${title(c)}. Printed with other art: ${credit(c.art).toLowerCase()}`
 		}))
 	);
@@ -149,10 +152,11 @@
 	{@const n = card.q ?? (card.token && card.copies > 1 ? card.copies : 0)}
 	{#if view === 'cards' && pic(card)}
 		<button type="button" class="ci" onclick={zoom(card)} aria-label="{title(card)}{isIn(card) ? ', put in by the package' : ''}, shown large">
-			<img src={pic(card)} alt={title(card)} width="488" height="680" loading="lazy" />
+			<img src={pic(card)} alt={title(card)} width="488" height="680" loading="lazy" class:flipped={flippedCards.includes(card.name)} />
 			{#if n}<span class="count">× {n}</span>{/if}
 			{#if isIn(card)}<span class="putin">in</span>{/if}
 		</button>
+		{#if card.flip}<button type="button" class="cflip" aria-pressed={flippedCards.includes(card.name)} aria-label="Flip {title(card)}" onclick={turn(card)}>Flip</button>{/if}
 	{:else if view === 'cards'}
 		<span class="ci blank"><span>{pretty(card.name)}</span>{#if n}<span class="count">× {n}</span>{/if}</span>
 	{:else if pictures && pic(card)}

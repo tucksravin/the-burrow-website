@@ -34,7 +34,7 @@ printing it names (`token`).
 
 A token's picture is the printing the print path chose for it (`print` in tokens.json), from Scryfall.
 """
-import json, os, sys
+import json, os, re, sys
 
 WS = os.path.abspath(sys.argv[1])
 PRINT = os.path.join(WS, "tools", "commander-print")
@@ -106,6 +106,9 @@ def card(name, q=1):
     printed = PRINTED.get(DECK, {}).get(name)
     url = URLS.get(name) or URLS.get(front(name))
     if printed: c["print"] = printed
+    rec = C.get(name) or C.get(front(name))
+    # a flip card (Kamigawa's, like Rune-Tail): the site offers to turn its picture over (the operator, 2 December 2026)
+    if rec and " // " in rec["type"] and re.search(r"\bflip (?!a coin)", rec.get("text", ""), re.I): c["flip"] = True
     if pick: c["img"] = SCRY % (pick["id"][0], pick["id"][1], pick["id"])
     elif printed: c["img"] = SCRY % (printed[0], printed[1], printed)
     elif url: c["img"] = url.split("?")[0]

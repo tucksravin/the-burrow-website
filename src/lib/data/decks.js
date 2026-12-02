@@ -5,6 +5,9 @@ import howto from './howto.json';
 // card prints it (tools/commander-print/howto/second.json in the workspace repo). A deck added later without one shows
 // the one-line plan in its list's `second` instead.
 import secondPlans from './second.json';
+// Each deck's two taglines, the first commander's and the second's (tools/commander-print/howto/taglines.json in the
+// workspace repo, which the decklist cards print too). Copy it again after a change there.
+import taglines from './taglines.json';
 
 const svgs = import.meta.glob('./lids/*.svg', { query: '?raw', import: 'default', eager: true });
 
@@ -102,49 +105,11 @@ function mana(text) {
 	});
 }
 
-// A few words for each deck, under its name. The operator's own (28 November 2026): frogs, raccoons, mice, squirrels,
-// foxes and bears. The cats', the otters', the later adds' and the four cut decks' are first drafts written for the site.
-const TAGLINE = {
-	frogs: 'Plip plop, plip plop, plip plop.',
-	cats: 'Many paws, one pounce.',
-	bello: 'Trash attack!',
-	mice: 'Tiny but fierce. With swords!',
-	otters: 'Every spell makes a splash.',
-	squirrels: 'There’s never only one.',
-	fox: 'Dress for success.',
-	bears: 'There’s always a bigger bear.',
-	birds: 'The sky is theirs.',
-	bats: 'A little off the top, every bite.',
-	circus: 'The show must end.',
-	rats: 'There is always another.',
-	wolves: 'Never alone.',
-	lizards: 'A little scorch for everyone.',
-	rabbits: 'There are always more of them.',
-	turtles: 'Slow and steady wins.',
-	diggers: 'Always digging for more.'
-};
-
-// The second commander's few words, shown under the deck's name while the second leads its page (the operator, 1 December
-// 2026: "there need to be different taglines for the different commanders also"). First drafts written for the site from
-// each commander's plan, for him to approve. Every deck with a second commander has one.
-const SECOND_TAGLINE = {
-	bello: 'More raccoons, more mana.',
-	fox: 'Nothing gets through the fur.',
-	frogs: 'Bigger spells, bigger frog.',
-	mice: 'Strength in numbers.',
-	otters: 'Twice the splash.',
-	squirrels: 'One becomes two.',
-	lizards: 'What’s yours is ours.',
-	turtles: 'Put down roots.',
-	bears: 'Bigger bears, sooner.',
-	cats: 'Every pounce leaves its mark.',
-	wolves: 'A friend in every fight.',
-	rabbits: 'Twice as big every hop.',
-	diggers: 'Go on, block him.',
-	bats: 'Every loss is their loss.',
-	birds: 'Wings up, every turn.',
-	rats: 'Lose one, gain a swarm.'
-};
+// A few words for each deck, under its name, and the second commander's, shown while the second leads its page: from
+// taglines.json. The operator's own words where he gave them (28 November and 2 December 2026); the rest are drafts he
+// approved on 1 December. Every deck with a second commander has both.
+const TAGLINE = Object.fromEntries(Object.entries(taglines).filter(([k]) => !k.startsWith('_')).map(([k, v]) => [k, v.first]));
+const SECOND_TAGLINE = Object.fromEntries(Object.entries(taglines).filter(([k, v]) => !k.startsWith('_') && v.second).map(([k, v]) => [k, v.second]));
 
 // The second commander's one line, shown under the deck's name in place of the deck's own line while the second leads its
 // page (the operator, 2 December 2026: "the hero description has to also change when you switch the commander"). First

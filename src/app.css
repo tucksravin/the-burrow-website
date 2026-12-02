@@ -339,6 +339,15 @@ dialog.gallery::backdrop { background: rgba(21, 16, 10, 0.92); }
 .gcap .count { display: inline-block; margin-right: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gilt-pale); }
 .gbtn { position: absolute; width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid var(--gilt); background: rgba(21, 16, 10, 0.7); color: var(--gilt-pale); font-size: 30px; line-height: 1; cursor: pointer; display: grid; place-items: center; padding: 0 0 4px 0; }
 .gbtn:hover { background: rgba(216, 192, 122, 0.18); }
+/* a flip card turned over (Kamigawa's flip cards, like Rune-Tail): a button under it in the pictures view and in the large view */
+.ci img { transition: transform 0.35s ease; }
+.gallery .stage img { transition: opacity 0.15s ease, transform 0.35s ease; }
+img.flipped { transform: rotate(180deg); }
+.cflip { display: block; margin: 6px auto 0 auto; font: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; padding: 4px 14px; border: 1.5px solid var(--walnut); border-radius: 999px; background: transparent; color: var(--walnut); cursor: pointer; }
+.cflip[aria-pressed="true"], .gflip[aria-pressed="true"] { background: var(--walnut); color: var(--paper); }
+.gflip { position: absolute; left: 10px; top: calc(10px + env(safe-area-inset-top, 0px)); font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; padding: 10px 18px; border-radius: 999px; border: 1.5px solid var(--gilt); background: rgba(21, 16, 10, 0.7); color: var(--gilt-pale); cursor: pointer; }
+.gflip[aria-pressed="true"] { background: var(--gilt); color: var(--night); }
+@media (prefers-reduced-motion: reduce) { .ci img, .gallery .stage img { transition: none; } }
 .gbtn.close { right: 10px; top: calc(10px + env(safe-area-inset-top, 0px)); font-size: 26px; }
 @media (max-width: 600px) { .gallery .stage { padding: 64px 8px 0 8px; } .gallery .stage img { max-width: calc(100vw - 16px); max-height: calc(100dvh - 190px); } .gcap { font-size: 15px; } }
 
@@ -738,7 +747,8 @@ form.studded { background-color: var(--paper); }
 .cmdswitch :focus-visible { outline-offset: 1px; border-radius: 999px; }
 /* a jump to a place on the page stops below both bars */
 /* the previous and next deck, at the bar's end, as at the foot of the page (the operator, 2 December 2026) */
-.cmdbar .cmdswitch { margin-left: auto; }
+.cmdbar .cmdswitch, .cmdbar.single .cmdturn { margin-left: auto; }
+@media (max-width: 560px) { .cmdbar.single .cmdname b { display: inline; overflow: hidden; text-overflow: ellipsis; } .cmdbar.single .cmdname { flex: 1 1 auto; min-width: 0; } }
 .cmdturn { display: flex; flex: none; gap: 6px; }
 .cmdturn a { display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 600; line-height: 1.2; white-space: nowrap; padding: 7px 14px; border: 1.5px solid var(--walnut); border-radius: 999px; color: var(--walnut); text-decoration: none; }
 .cmdturn a:hover { background: rgba(92, 63, 44, 0.1); color: var(--ember); }

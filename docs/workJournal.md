@@ -2,6 +2,13 @@
 
 Newest first. Times in PT.
 
+## 3 December 2026: his taglines, a Flip button for flip cards, the bar on every deck (branch `taglines-flip-circus`)
+
+- **Taglines:** his new words for twelve commanders, among them "Sorcerous slaps!" and "Again! Again! Again!" (2 December). `decks.js` now reads every tagline from `src/lib/data/taglines.json`, a copy of the workspace's `tools/commander-print/howto/taglines.json`, so the decklist cards and the site carry the same words.
+- **Flip cards:** at his word ("for flip cards on the site, they should have a flip button"). `export_lists.py` marks a Kamigawa flip card with `flip` (a two-part type line, and rules text that flips it). The foxes' Rune-Tail and Kitsune Mystic are the only two. In the pictures view a Flip button sits under each; the large view has one at its top left. Each turns the card a half-turn.
+- **The bar on every deck:** at his word ("I should also be able to still click forward from the circus"). The bar now shows on a deck with no second commander, with the leader's name and the previous and next decks.
+- **Checked:** `npm run check` and `npm run build` pass. In Chromium: the circus's links go to the rats and the frogs; the otters' taglines switch with the commander; Rune-Tail turns over in both views.
+
 ## 2 December 2026, about 11:00pm PT: the hero line follows the switch; previous and next in the commander bar (branch `deck-switch-polish`)
 
 - At the operator's word ("the hero description has to also change when you switch the commander"), the line under the deck's name now changes with the switch. `SECOND_LINE` in `decks.js` holds one line per printed deck for the second commander: first drafts from second.json, in the lines' voice, for him to approve. A build-time check requires one for every printed deck.

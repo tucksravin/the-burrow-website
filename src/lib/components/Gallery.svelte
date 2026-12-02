@@ -9,6 +9,12 @@
 
 	const open = $derived(gallery.index >= 0);
 	const item = $derived(open ? gallery.items[gallery.index] : null);
+	// a flip card (Kamigawa's) can be turned over to read its other half; each new card starts the right way up
+	let flipped = $state(false);
+	$effect(() => {
+		item;
+		flipped = false;
+	});
 	const many = $derived(gallery.items.length > 1);
 
 	// The picture on show. It changes only once the next one has loaded, so the stage is never an empty box;
@@ -68,8 +74,9 @@
 	{#if item && shown}
 		<button type="button" class="gbtn close" aria-label="Close" onclick={closeGallery}>×</button>
 		<div class="stage">
-			<img src={shown.src} alt={shown.alt} class:waiting={shown !== item} />
+			<img src={shown.src} alt={shown.alt} class:waiting={shown !== item} class:flipped={flipped && item.flip} />
 		</div>
+		{#if item.flip}<button type="button" class="gflip" aria-pressed={flipped} onclick={() => (flipped = !flipped)}>Flip</button>{/if}
 		<div class="gfoot">
 			{#if many}<button type="button" class="gbtn prev" aria-label="The one before" onclick={() => step(-1)}>‹</button>{/if}
 			<p class="gcap">

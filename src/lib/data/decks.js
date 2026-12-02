@@ -146,6 +146,28 @@ const SECOND_TAGLINE = {
 	rats: 'Lose one, gain a swarm.'
 };
 
+// The second commander's one line, shown under the deck's name in place of the deck's own line while the second leads its
+// page (the operator, 2 December 2026: "the hero description has to also change when you switch the commander"). First
+// drafts written for the site from each second commander's plan (second.json), in the lines' voice, for him to approve.
+const SECOND_LINE = {
+	bello: 'Every raccoon is mana for Muerra, and big turns pay you back.',
+	fox: 'Foxes start at 40 life, and nothing hurts them once Rune-Tail flips.',
+	frogs: 'Big spells grow Berta, and she turns the spare mana into Fractals.',
+	mice: 'A crowd of mice arriving at once, and Mabel grows each one.',
+	otters: 'The first spell of each kind is cast twice, if an opponent draws for it.',
+	squirrels: 'Tokens become mana, and Hazel copies one every turn.',
+	lizards: 'Outlaw lizards that cast spells from an opponent’s own deck.',
+	turtles: 'A wall of turtles, and a card and a land each time Gretchen is paid.',
+	bears: 'Big bears that cost less, and charge together.',
+	cats: 'Cats pumped before combat keep the growth for good.',
+	wolves: 'Every wolf that arrives picks a fight, and Voja comes first.',
+	rabbits: 'Counters on rabbits, and they double every time one attacks.',
+	diggers: 'An 8/4 mole that gets another combat every time he is blocked.',
+	bats: 'Small bats that hurt every opponent when they die.',
+	birds: 'Every bird attacks, and Kangee makes them hit harder.',
+	rats: 'Rats that only black creatures can block, and more of them every turn.'
+};
+
 // The heading over the cut deck's reasons. A draft written for the site, in the taglines' voice.
 const WHY_TITLE = {
 	circus: 'Not an animal in the ring'
@@ -193,6 +215,7 @@ function build([key, name, colours, line, why], cut, later = false) {
 		name,
 		tagline: TAGLINE[key],
 		secondTagline: SECOND_TAGLINE[key] ?? null,
+		secondLine: SECOND_LINE[key] ?? null,
 		whyTitle: WHY_TITLE[key] ?? null,
 		line,
 		cut,
@@ -225,6 +248,7 @@ export const everyDeck = [...decks, ...laterDecks, ...cutDecks];
 
 if (everyDeck.length !== Object.keys(howto).length) throw new Error("the site's decks must be the decks in howto.json");
 for (const d of printedDecks) if (!d.secondTagline) throw new Error(`no second commander's tagline for ${d.key}`);
+for (const d of printedDecks) if (!d.secondLine) throw new Error(`no second commander's line for ${d.key}`);
 for (const d of printedDecks) if (!d.secondPlan) throw new Error(`no second commander's plan for ${d.key} in second.json`);
 for (const key of Object.keys(secondPlans).filter((k) => !k.startsWith('_')))
 	if (!everyDeck.some((d) => d.key === key)) throw new Error(`second.json has a plan for ${key}, which the site does not show`);

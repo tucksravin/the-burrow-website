@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 2 December 2026, about 11:00pm PT: the hero line follows the switch; previous and next in the commander bar (branch `deck-switch-polish`)
+
+- At the operator's word ("the hero description has to also change when you switch the commander"), the line under the deck's name now changes with the switch. `SECOND_LINE` in `decks.js` holds one line per printed deck for the second commander: first drafts from second.json, in the lines' voice, for him to approve. A build-time check requires one for every printed deck.
+- At his word ("on the led by toggle under the nav for the deck pages, add next and previous deck buttons like we have at the bottom of the page"), the commander bar now has previous and next deck links at its end. They show deck names on a wide screen and arrows below 1100px. The bar shows only on decks with a second commander, which is every printed deck.
+- Checked: `npm run check` and `npm run build` pass. In Chromium at 1280 and 390 wide, on the foxes, the line switches to Rune-Tail's and back, the links go to the squirrels and the lizards, and nothing wraps.
+
 ## 2 December 2026, about 6:45pm PT: people and kitsune out of the eight decks' art (branch `people-out-of-the-art`)
 
 - At the operator's word (the workspace brief `briefs/2026-12-01-2110-burrow-people-out-of-the-art.md`), every card in the eight decks whose art showed people, and the foxes' kitsune, was repainted with his pick, deck by deck, on the review page. The rounds are in the workspace's `decisions/` (2026-12-01-2145 to 2026-12-02-0229).

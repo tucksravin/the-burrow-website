@@ -104,6 +104,11 @@
 				<button type="button" aria-pressed={leading === 0} onclick={() => setLead(0)}><span>First</span>{buttonNames[0]}</button>
 				<button type="button" aria-pressed={leading === 1} onclick={() => setLead(1)}><span>Second</span>{buttonNames[1]}</button>
 			</p>
+			<!-- the bottom of the page's previous and next, here too (the operator, 2 December 2026) -->
+			<nav class="cmdturn" aria-label="Other decks">
+				<a href="/decks/{before.slug}" aria-label="Previous deck: {before.name}"><span>Previous</span>{before.name}</a>
+				<a href="/decks/{after.slug}" aria-label="Next deck: {after.name}"><span>Next</span>{after.name}</a>
+			</nav>
 		</div>
 	</div>
 {/if}
@@ -122,7 +127,7 @@
 					</span>
 					<span class="colours">{colours}</span>
 				</p>
-				<p class="lead">{deck.line}</p>
+				<p class="lead">{leading && deck.secondLine ? deck.secondLine : deck.line}</p>
 				{#if deck.cut}
 					<p class="status">Cut on 28 November 2026. Its list is kept, and it might come back some day.</p>
 				{:else if deck.later}

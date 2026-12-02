@@ -39,7 +39,10 @@
 	const second = $derived(data.list.second ?? null);
 	let lead = $state(0); // 0: the first commander, 1: the second
 	const fromHash = () => (typeof location !== 'undefined' && location.hash === '#second' ? 1 : 0);
-	$effect.pre(() => {
+	// Read after the page has hydrated, not before: the prerendered page is the first commander's, and Svelte does not
+	// correct a picture's src that differs at hydration, so reading #second earlier left the second's page with the
+	// first commander's how-to card pictures (found 2 December 2026).
+	$effect(() => {
 		data.key;
 		lead = fromHash();
 	});

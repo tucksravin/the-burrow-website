@@ -2,6 +2,16 @@
 
 Newest first. Times in PT.
 
+## 2 December 2026: a #second link showed the first commander's how-to card pictures
+
+Found on the live site after `second-howto-cards` merged: `/decks/bears#second` showed Goreclaw's plan but Ayula's how-to card pictures. The page read `#second` in `$effect.pre`, which runs during hydration. The prerendered page is the first commander's, and Svelte does not correct an `<img src>` that differs at hydration (text and links it does correct), so the pictures stayed the first card's. My earlier test switched by clicking, after hydration, so it never saw this. The page now reads the address in `$effect`, after hydration, so the second commander arrives as an ordinary update.
+
+On the branch `hash-second-card`. Checked: `npm run check` and `npm run build`; in Chromium, every one of the sixteen pages opened at `#second` shows the second card's pictures and links with the switch pressed; the commander-bar suite passes.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 2 December 2026: a second how-to card for every deck
 
 The operator: "yes, make second how-to cards for all sixteen". In `workspace`, `howto/second.json` now holds a full plan for all sixteen second commanders, and `render.py howto2` draws each as a second how-to card.

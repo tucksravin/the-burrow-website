@@ -2,6 +2,18 @@
 
 Newest first. Times in PT.
 
+## 2 December 2026: the commander switch on the front page's "How it plays" sheet
+
+The operator: "add the switch to the front page sheet too". On the branch `sheet-switch`: the sheet has the deck page's pill switch under the deck's name. Choosing the second shows that commander's tagline, "led by" line, plan and turns. The choice stays as Before and Next page through the eight, so all eight seconds can be read in a row. The link to the deck's page carries `#second`. The how-to card says it is the first commander's.
+
+Both switches now name the mice's commanders in full ("Mabel, Heir to Cragflame" and "Mabel, Valley Hero"), where they had read "Mabel" and "Mabel" (`switchNames()` in `decks.js`).
+
+Checked: `npm run check` and `npm run build`. In Chromium at 1280 px and iPhone width: the switch by keyboard, then Next through all eight, keeping the second, with no sideways scroll and no script errors. The commander-bar suite passes on all sixteen printed decks.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 1 December 2026, 3:55pm PT: a tagline for each second commander
 
 The operator: "there need to be different taglines for the different commanders also". On the branch `commander-taglines`: `SECOND_TAGLINE` in `decks.js`, sixteen first drafts written from each second commander's plan, and the hero shows the leading commander's. The build stops if a printed deck has none. The first commanders' taglines are unchanged.

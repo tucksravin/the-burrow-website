@@ -3,7 +3,7 @@
 	// Before and Next (or the arrow keys, or a swipe) page through the decks, round and round;
 	// Escape, the close button or a click outside closes it. The controls are the carousel's.
 	import { plays } from '#lib/plays.svelte.js';
-	import { colourNames } from '#lib/data/decks.js';
+	import { colourNames, switchNames } from '#lib/data/decks.js';
 	import HowToCard from './HowToCard.svelte';
 	import Orb from './Orb.svelte';
 
@@ -14,6 +14,12 @@
 
 	const open = $derived(plays.index >= 0);
 	const deck = $derived(open ? decks[plays.index] : null);
+	// The deck's two commanders, as on its own page: a deck with a second commander's plan has the switch, and the
+	// second shows that plan, its tagline and its name. The how-to card stays the first commander's.
+	const second = $derived(deck?.secondPlan ?? null);
+	const leading = $derived(second && plays.lead ? 1 : 0);
+	const how = $derived(leading ? second : deck);
+	const names = $derived(second ? switchNames(deck.commander, second.commander) : []);
 
 	$effect(() => {
 		if (!dialog) return;
@@ -58,25 +64,31 @@
 					<div class="plays-text">
 						<p class="eyebrow">How it plays</p>
 						<h2 id="plays-name">{deck.name}</h2>
-						<p class="tagline">{deck.tagline}</p>
+						<p class="tagline">{leading && deck.secondTagline ? deck.secondTagline : deck.tagline}</p>
 						<p class="meta">
 							<span class="orbs" role="img" aria-label={colourNames(deck)}>
 								{#each deck.colours as colour}<Orb {colour} />{/each}
 							</span>
-							<span class="who">led by {deck.commander}</span>
+							<span class="who">led by {how.commander}{#if second}, or by {leading ? deck.commander : second.commander}{/if}</span>
 						</p>
-						<p class="plan">{deck.plan}</p>
+						{#if second}
+							<p class="cmdswitch" role="group" aria-label="Lead the deck with">
+								<button type="button" aria-pressed={leading === 0} onclick={() => (plays.lead = 0)}><span>First</span>{names[0]}</button>
+								<button type="button" aria-pressed={leading === 1} onclick={() => (plays.lead = 1)}><span>Second</span>{names[1]}</button>
+							</p>
+						{/if}
+						<p class="plan">{how.plan}</p>
 						<h3 class="slug">Each turn</h3>
 						<ol>
-							{#each deck.eachTurn as turn}<li>{turn}</li>{/each}
+							{#each how.eachTurn as turn}<li>{turn}</li>{/each}
 						</ol>
-						<p class="pairnote"><a href="/decks/{deck.slug}" aria-label="{deck.name}: its own page">The deck’s own page</a></p>
+						<p class="pairnote"><a href="/decks/{deck.slug}{leading ? '#second' : ''}" aria-label="{deck.name}: its own page">The deck’s own page</a></p>
 						<p class="pairnote"><a href="/decks/{deck.slug}#list" aria-label="{deck.name}: the full list of a hundred cards">The full list of a hundred cards</a></p>
 					</div>
 					<div class="plays-card">
 						{#if deck.howtoCard}
 							<HowToCard {deck} />
-							<p class="pairnote">Its how-to card, front and back. Tap one to read it large.</p>
+							<p class="pairnote">Its how-to card, front and back. Tap one to read it large.{#if leading} It is {deck.commander}’s, the first commander’s: there is one card for each deck.{/if}</p>
 						{:else}
 							<p class="pairnote">Its how-to card is written; the picture of it follows once it is printed.</p>
 						{/if}

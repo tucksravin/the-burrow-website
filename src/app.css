@@ -804,5 +804,8 @@ dialog.plays::backdrop { background: rgba(21, 16, 10, 0.86); }
   .plays-card { margin-top: 20px; }
   .plays .ccontrols { position: sticky; bottom: -14px; margin-inline: -20px; padding: 12px 20px 14px 20px; background: var(--paper-lift); }
 }
+/* the sheet's commander switch is the deck page bar's, sitting at its own width under the name */
+.plays .cmdswitch { width: fit-content; max-width: 100%; margin: 0 0 16px 0; }
+@media (max-width: 560px) { .plays .cmdswitch { width: 100%; } }
 @media (prefers-reduced-motion: reduce) { dialog.plays { transition: none; } }
 @media print { dialog.plays { display: none; } }

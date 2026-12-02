@@ -174,6 +174,15 @@ function plays(h) {
 	};
 }
 
+/**
+ * The two commanders' names for a switch's buttons: each up to its comma ("Muerra", "Bello"), or both whole where
+ * that would read the same ("Mabel, Heir to Cragflame" and "Mabel, Valley Hero").
+ */
+export function switchNames(first, second) {
+	const cut = (n) => n.split(',')[0];
+	return cut(first) === cut(second) ? [curly(first), curly(second)] : [curly(cut(first)), curly(cut(second))];
+}
+
 function build([key, name, colours, line, why], cut, later = false) {
 	const h = howto[key];
 	if (!h) throw new Error(`no how-to text for ${key}`);

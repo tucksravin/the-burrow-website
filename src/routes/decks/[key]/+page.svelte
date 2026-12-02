@@ -1,5 +1,5 @@
 <script>
-	import { everyDeck, CARD_PICTURES, colourNames, curly, deck as find } from '#lib/data/decks.js';
+	import { everyDeck, CARD_PICTURES, colourNames, curly, deck as find, switchNames } from '#lib/data/decks.js';
 	import { about, day, inSleeve, label, pct, pEven, points, pText, resultsFor, se, sleeveMeasured } from '#lib/data/sim.js';
 	import Rule from '#lib/components/Rule.svelte';
 	import DeckList from '#lib/components/DeckList.svelte';
@@ -68,8 +68,8 @@
 	const results = $derived(
 		allResults.map(({ run, rows }) => ({ run, rows: rows.filter((r) => !!r.trades?.second === !!leading) })).filter((x) => x.rows.length)
 	);
-	// a commander's name up to its comma, for the switch's buttons: "Muerra", "Bello"
-	const short = (name) => curly(name.split(',')[0]);
+	// the names on the switch's buttons
+	const buttonNames = $derived(second ? switchNames(firstName, secondName) : []);
 	// The bar sits just under the site's bar, whose height changes (two rows on a phone, fonts arriving), so it is measured.
 	let navH = $state(0);
 	$effect(() => {
@@ -98,8 +98,8 @@
 		<div class="wrap">
 			<p class="cmdname"><span class="slug">Led by</span> <b>{leader}</b></p>
 			<p class="cmdswitch" role="group" aria-label="Lead the deck with">
-				<button type="button" aria-pressed={leading === 0} onclick={() => setLead(0)}><span>First</span>{short(firstName)}</button>
-				<button type="button" aria-pressed={leading === 1} onclick={() => setLead(1)}><span>Second</span>{short(secondName)}</button>
+				<button type="button" aria-pressed={leading === 0} onclick={() => setLead(0)}><span>First</span>{buttonNames[0]}</button>
+				<button type="button" aria-pressed={leading === 1} onclick={() => setLead(1)}><span>Second</span>{buttonNames[1]}</button>
 			</p>
 		</div>
 	</div>
@@ -297,7 +297,7 @@
 					</p>
 				{:else if leading}
 					<p class="big">No games yet with {leader} leading.</p>
-					<p class="aside">The computer has played this deck only under {curly(firstName)}. Switch to {short(firstName)} in the bar at the top for those numbers, or see <a href="/data">all the data</a>.</p>
+					<p class="aside">The computer has played this deck only under {curly(firstName)}. Switch to {buttonNames[0]} in the bar at the top for those numbers, or see <a href="/data">all the data</a>.</p>
 				{:else}
 					<p class="big">No numbers yet. The computer could not play this deck in its first two runs.</p>
 					<p class="aside">

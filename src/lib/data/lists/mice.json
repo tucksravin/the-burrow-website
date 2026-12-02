@@ -241,6 +241,15 @@
     },
     {
      "name": "Swords to Plowshares",
+     "art": {
+      "kind": "pasted",
+      "artist": "Joe Slucher",
+      "from": "Colossal Plow",
+      "set": "KHM",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/b/fba3fe29-067f-4c7e-8b3b-779f3b37712a.jpg",
+      "link": "https://scryfall.com/card/fba3fe29-067f-4c7e-8b3b-779f3b37712a",
+      "file": "/cards/mice/swords-to-plowshares.webp?v=0ef6b34f97"
+     },
      "print": "948cdb9d-adae-4161-a233-7f7d28b3e1a7",
      "img": "https://cards.scryfall.io/normal/front/9/4/948cdb9d-adae-4161-a233-7f7d28b3e1a7.jpg"
     },
@@ -521,6 +530,15 @@
     },
     {
      "name": "Blacksmith's Talent",
+     "art": {
+      "kind": "pasted",
+      "artist": "Greg Hildebrandt",
+      "from": "Steelshaper's Gift",
+      "set": "5DN",
+      "crop": "https://cards.scryfall.io/art_crop/front/d/b/db75b77f-a230-4bad-b697-a40687671842.jpg",
+      "link": "https://scryfall.com/card/db75b77f-a230-4bad-b697-a40687671842",
+      "file": "/cards/mice/blacksmith-s-talent.webp?v=7f4db7d347"
+     },
      "print": "4bb318fa-481d-40a7-978e-f01b49101ae0",
      "img": "https://cards.scryfall.io/normal/front/4/b/4bb318fa-481d-40a7-978e-f01b49101ae0.jpg"
     },
@@ -1553,6 +1571,15 @@
      },
      {
       "name": "Swords to Plowshares",
+      "art": {
+       "kind": "pasted",
+       "artist": "Joe Slucher",
+       "from": "Colossal Plow",
+       "set": "KHM",
+       "crop": "https://cards.scryfall.io/art_crop/front/f/b/fba3fe29-067f-4c7e-8b3b-779f3b37712a.jpg",
+       "link": "https://scryfall.com/card/fba3fe29-067f-4c7e-8b3b-779f3b37712a",
+       "file": "/cards/mice/swords-to-plowshares.webp?v=0ef6b34f97"
+      },
       "print": "948cdb9d-adae-4161-a233-7f7d28b3e1a7",
       "img": "https://cards.scryfall.io/normal/front/9/4/948cdb9d-adae-4161-a233-7f7d28b3e1a7.jpg"
      },
@@ -2408,6 +2435,15 @@
    },
    {
     "name": "Blacksmith's Talent",
+    "art": {
+     "kind": "pasted",
+     "artist": "Greg Hildebrandt",
+     "from": "Steelshaper's Gift",
+     "set": "5DN",
+     "crop": "https://cards.scryfall.io/art_crop/front/d/b/db75b77f-a230-4bad-b697-a40687671842.jpg",
+     "link": "https://scryfall.com/card/db75b77f-a230-4bad-b697-a40687671842",
+     "file": "/cards/mice/blacksmith-s-talent.webp?v=7f4db7d347"
+    },
     "print": "4bb318fa-481d-40a7-978e-f01b49101ae0",
     "img": "https://cards.scryfall.io/normal/front/4/b/4bb318fa-481d-40a7-978e-f01b49101ae0.jpg"
    },

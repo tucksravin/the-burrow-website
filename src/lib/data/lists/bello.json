@@ -69,9 +69,12 @@
      "name": "Elvish Mystic",
      "art": {
       "kind": "pasted",
-      "artist": "League of Geeks (Armello)",
-      "from": "Wall of Thorns, Armello",
-      "file": "/cards/bello/elvish-mystic.webp?v=45c4c357a1"
+      "artist": "Mariah Tekulve",
+      "from": "Keen-Eyed Curator",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/0/004a67ce-60ef-4cc2-9f4d-f30e3029d80a.jpg",
+      "link": "https://scryfall.com/card/004a67ce-60ef-4cc2-9f4d-f30e3029d80a",
+      "file": "/cards/bello/elvish-mystic.webp?v=0ec5e8d491"
      },
      "print": "4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0",
      "img": "https://cards.scryfall.io/normal/front/4/b/4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0.jpg"
@@ -356,12 +359,12 @@
      "name": "Arcane Signet",
      "art": {
       "kind": "pasted",
-      "artist": "Rhonda Libbey",
-      "from": "Ruthless Negotiation",
-      "set": "BLB",
-      "crop": "https://cards.scryfall.io/art_crop/front/c/7/c7f4360c-8d68-4058-b9ec-da9948cb060d.jpg",
-      "link": "https://scryfall.com/card/c7f4360c-8d68-4058-b9ec-da9948cb060d",
-      "file": "/cards/bello/arcane-signet.webp?v=fa83e343a2"
+      "artist": "Greg Hildebrandt",
+      "from": "Golgari Signet",
+      "set": "RAV",
+      "crop": "https://cards.scryfall.io/art_crop/front/b/e/be03b002-1a3e-4b21-bc23-7f5a9cedb74f.jpg",
+      "link": "https://scryfall.com/card/be03b002-1a3e-4b21-bc23-7f5a9cedb74f",
+      "file": "/cards/bello/arcane-signet.webp?v=9fdd9b9820"
      },
      "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
      "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
@@ -1312,9 +1315,12 @@
       "name": "Elvish Mystic",
       "art": {
        "kind": "pasted",
-       "artist": "League of Geeks (Armello)",
-       "from": "Wall of Thorns, Armello",
-       "file": "/cards/bello/elvish-mystic.webp?v=45c4c357a1"
+       "artist": "Mariah Tekulve",
+       "from": "Keen-Eyed Curator",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/0/0/004a67ce-60ef-4cc2-9f4d-f30e3029d80a.jpg",
+       "link": "https://scryfall.com/card/004a67ce-60ef-4cc2-9f4d-f30e3029d80a",
+       "file": "/cards/bello/elvish-mystic.webp?v=0ec5e8d491"
       },
       "print": "4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0",
       "img": "https://cards.scryfall.io/normal/front/4/b/4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0.jpg"
@@ -1638,12 +1644,12 @@
       "name": "Arcane Signet",
       "art": {
        "kind": "pasted",
-       "artist": "Rhonda Libbey",
-       "from": "Ruthless Negotiation",
-       "set": "BLB",
-       "crop": "https://cards.scryfall.io/art_crop/front/c/7/c7f4360c-8d68-4058-b9ec-da9948cb060d.jpg",
-       "link": "https://scryfall.com/card/c7f4360c-8d68-4058-b9ec-da9948cb060d",
-       "file": "/cards/bello/arcane-signet.webp?v=fa83e343a2"
+       "artist": "Greg Hildebrandt",
+       "from": "Golgari Signet",
+       "set": "RAV",
+       "crop": "https://cards.scryfall.io/art_crop/front/b/e/be03b002-1a3e-4b21-bc23-7f5a9cedb74f.jpg",
+       "link": "https://scryfall.com/card/be03b002-1a3e-4b21-bc23-7f5a9cedb74f",
+       "file": "/cards/bello/arcane-signet.webp?v=9fdd9b9820"
       },
       "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
       "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"

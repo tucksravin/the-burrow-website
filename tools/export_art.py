@@ -32,6 +32,7 @@ PICTURES = sys.argv[sys.argv.index("--pictures") + 1] if "--pictures" in sys.arg
 assert PICTURES in (None, "all", "wizards"), "--pictures all or --pictures wizards"
 # Pictures saved into the workspace by hand; their pages are in decisions/2026-11-29-0533-burrow-art-third-round.md.
 BY_HAND = {("frogs", "Eternal Witness"): "https://www.artstation.com/artwork/2Q6lg",
+           ("turtles", "Rapid Hybridization"): "https://www.biodiversitylibrary.org/page/2948321",
            # the people pass, 2 December 2026 (workspace: tools/commander-print/side/people-audit/pass/outside/SOURCES.md)
            ("fox", "Kitsune Palliator"): "https://www.artstation.com/artwork/Leme6K",
            ("fox", "Split-Tail Miko"): "https://commons.wikimedia.org/wiki/File:Arctic_Fox_(Vulpes_lagopus)_from_the_viviparous_quadrupeds_of_North_America_(1845)_illustrated_by_John_Woodhouse_Audubon_(1812-1862).jpg",

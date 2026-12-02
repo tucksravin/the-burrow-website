@@ -628,6 +628,15 @@
     },
     {
      "name": "Sugar Coat",
+     "art": {
+      "kind": "pasted",
+      "artist": "Alix Branwyn",
+      "from": "Candy Trail",
+      "set": "WOE",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/a/1a860925-d912-49e5-9ddc-41ab26916bb3.jpg",
+      "link": "https://scryfall.com/card/1a860925-d912-49e5-9ddc-41ab26916bb3",
+      "file": "/cards/otters/sugar-coat.webp?v=fffe1b322d"
+     },
      "print": "fcacbe71-efb0-49e1-b2d0-3ee65ec6cf8b",
      "img": "https://cards.scryfall.io/normal/front/f/c/fcacbe71-efb0-49e1-b2d0-3ee65ec6cf8b.jpg"
     }
@@ -1707,6 +1716,15 @@
      },
      {
       "name": "Sugar Coat",
+      "art": {
+       "kind": "pasted",
+       "artist": "Alix Branwyn",
+       "from": "Candy Trail",
+       "set": "WOE",
+       "crop": "https://cards.scryfall.io/art_crop/front/1/a/1a860925-d912-49e5-9ddc-41ab26916bb3.jpg",
+       "link": "https://scryfall.com/card/1a860925-d912-49e5-9ddc-41ab26916bb3",
+       "file": "/cards/otters/sugar-coat.webp?v=fffe1b322d"
+      },
       "print": "fcacbe71-efb0-49e1-b2d0-3ee65ec6cf8b",
       "img": "https://cards.scryfall.io/normal/front/f/c/fcacbe71-efb0-49e1-b2d0-3ee65ec6cf8b.jpg"
      }

@@ -349,12 +349,12 @@
      "name": "Beast Within",
      "art": {
       "kind": "pasted",
-      "artist": "Steve Prescott",
-      "from": "Baloth Pup",
-      "set": "OGW",
-      "crop": "https://cards.scryfall.io/art_crop/front/3/f/3f9c87f4-4fa5-4c97-9654-c4acd250f850.jpg",
-      "link": "https://scryfall.com/card/3f9c87f4-4fa5-4c97-9654-c4acd250f850",
-      "file": "/cards/frogs/beast-within.webp?v=cda541c92d"
+      "artist": "Michele Giorgi",
+      "from": "Pool Resources",
+      "set": "YBLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/f/0fb016bd-8933-4f78-9ea0-5b9f08021556.jpg",
+      "link": "https://scryfall.com/card/0fb016bd-8933-4f78-9ea0-5b9f08021556",
+      "file": "/cards/frogs/beast-within.webp?v=ce63dd1528"
      },
      "print": "15d24a9b-05a0-4759-80eb-22743ed5c228",
      "img": "https://cards.scryfall.io/normal/front/6/0/601c59cf-f3df-4003-9ae9-613a1d4a620b.jpg"
@@ -740,12 +740,12 @@
      "name": "Reliquary Tower",
      "art": {
       "kind": "pasted",
-      "artist": "Mark Poole",
-      "from": "Reliquary Tower",
-      "set": "CMM",
-      "crop": "https://cards.scryfall.io/art_crop/front/d/f/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b.jpg",
-      "link": "https://scryfall.com/card/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b",
-      "file": "/cards/frogs/reliquary-tower.webp?v=223d93afd1"
+      "artist": "Svetlin Velinov",
+      "from": "Watery Grave",
+      "set": "RVR",
+      "crop": "https://cards.scryfall.io/art_crop/front/8/d/8dcc3080-966d-497e-82c9-a7311630abd2.jpg",
+      "link": "https://scryfall.com/card/8dcc3080-966d-497e-82c9-a7311630abd2",
+      "file": "/cards/frogs/reliquary-tower.webp?v=41e4663a9a"
      },
      "print": "c4bb10b5-13ee-43b9-8d5f-4ef812373d20",
      "img": "https://cards.scryfall.io/normal/front/c/4/c4bb10b5-13ee-43b9-8d5f-4ef812373d20.jpg"
@@ -1419,12 +1419,12 @@
       "name": "Beast Within",
       "art": {
        "kind": "pasted",
-       "artist": "Steve Prescott",
-       "from": "Baloth Pup",
-       "set": "OGW",
-       "crop": "https://cards.scryfall.io/art_crop/front/3/f/3f9c87f4-4fa5-4c97-9654-c4acd250f850.jpg",
-       "link": "https://scryfall.com/card/3f9c87f4-4fa5-4c97-9654-c4acd250f850",
-       "file": "/cards/frogs/beast-within.webp?v=cda541c92d"
+       "artist": "Michele Giorgi",
+       "from": "Pool Resources",
+       "set": "YBLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/0/f/0fb016bd-8933-4f78-9ea0-5b9f08021556.jpg",
+       "link": "https://scryfall.com/card/0fb016bd-8933-4f78-9ea0-5b9f08021556",
+       "file": "/cards/frogs/beast-within.webp?v=ce63dd1528"
       },
       "print": "15d24a9b-05a0-4759-80eb-22743ed5c228",
       "img": "https://cards.scryfall.io/normal/front/6/0/601c59cf-f3df-4003-9ae9-613a1d4a620b.jpg"
@@ -1805,12 +1805,12 @@
       "name": "Reliquary Tower",
       "art": {
        "kind": "pasted",
-       "artist": "Mark Poole",
-       "from": "Reliquary Tower",
-       "set": "CMM",
-       "crop": "https://cards.scryfall.io/art_crop/front/d/f/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b.jpg",
-       "link": "https://scryfall.com/card/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b",
-       "file": "/cards/frogs/reliquary-tower.webp?v=223d93afd1"
+       "artist": "Svetlin Velinov",
+       "from": "Watery Grave",
+       "set": "RVR",
+       "crop": "https://cards.scryfall.io/art_crop/front/8/d/8dcc3080-966d-497e-82c9-a7311630abd2.jpg",
+       "link": "https://scryfall.com/card/8dcc3080-966d-497e-82c9-a7311630abd2",
+       "file": "/cards/frogs/reliquary-tower.webp?v=41e4663a9a"
       },
       "print": "c4bb10b5-13ee-43b9-8d5f-4ef812373d20",
       "img": "https://cards.scryfall.io/normal/front/c/4/c4bb10b5-13ee-43b9-8d5f-4ef812373d20.jpg"

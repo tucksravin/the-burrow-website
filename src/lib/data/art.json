@@ -695,12 +695,12 @@
   },
   "Arcane Signet": {
    "kind": "pasted",
-   "artist": "Rhonda Libbey",
-   "from": "Ruthless Negotiation",
-   "set": "BLB",
-   "crop": "https://cards.scryfall.io/art_crop/front/c/7/c7f4360c-8d68-4058-b9ec-da9948cb060d.jpg",
-   "link": "https://scryfall.com/card/c7f4360c-8d68-4058-b9ec-da9948cb060d",
-   "file": "/cards/bello/arcane-signet.webp?v=fa83e343a2"
+   "artist": "Greg Hildebrandt",
+   "from": "Golgari Signet",
+   "set": "RAV",
+   "crop": "https://cards.scryfall.io/art_crop/front/b/e/be03b002-1a3e-4b21-bc23-7f5a9cedb74f.jpg",
+   "link": "https://scryfall.com/card/be03b002-1a3e-4b21-bc23-7f5a9cedb74f",
+   "file": "/cards/bello/arcane-signet.webp?v=9fdd9b9820"
   },
   "Asceticism": {
    "kind": "pasted",
@@ -829,9 +829,12 @@
   },
   "Elvish Mystic": {
    "kind": "pasted",
-   "artist": "League of Geeks (Armello)",
-   "from": "Wall of Thorns, Armello",
-   "file": "/cards/bello/elvish-mystic.webp?v=45c4c357a1"
+   "artist": "Mariah Tekulve",
+   "from": "Keen-Eyed Curator",
+   "set": "BLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/0/0/004a67ce-60ef-4cc2-9f4d-f30e3029d80a.jpg",
+   "link": "https://scryfall.com/card/004a67ce-60ef-4cc2-9f4d-f30e3029d80a",
+   "file": "/cards/bello/elvish-mystic.webp?v=0ec5e8d491"
   },
   "Fellwar Stone": {
    "kind": "pasted",
@@ -3288,12 +3291,12 @@
   },
   "Beast Within": {
    "kind": "pasted",
-   "artist": "Steve Prescott",
-   "from": "Baloth Pup",
-   "set": "OGW",
-   "crop": "https://cards.scryfall.io/art_crop/front/3/f/3f9c87f4-4fa5-4c97-9654-c4acd250f850.jpg",
-   "link": "https://scryfall.com/card/3f9c87f4-4fa5-4c97-9654-c4acd250f850",
-   "file": "/cards/frogs/beast-within.webp?v=cda541c92d"
+   "artist": "Michele Giorgi",
+   "from": "Pool Resources",
+   "set": "YBLB",
+   "crop": "https://cards.scryfall.io/art_crop/front/0/f/0fb016bd-8933-4f78-9ea0-5b9f08021556.jpg",
+   "link": "https://scryfall.com/card/0fb016bd-8933-4f78-9ea0-5b9f08021556",
+   "file": "/cards/frogs/beast-within.webp?v=ce63dd1528"
   },
   "Beast token": {
    "kind": "pasted",
@@ -3619,12 +3622,12 @@
   },
   "Reliquary Tower": {
    "kind": "pasted",
-   "artist": "Mark Poole",
-   "from": "Reliquary Tower",
-   "set": "CMM",
-   "crop": "https://cards.scryfall.io/art_crop/front/d/f/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b.jpg",
-   "link": "https://scryfall.com/card/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b",
-   "file": "/cards/frogs/reliquary-tower.webp?v=223d93afd1"
+   "artist": "Svetlin Velinov",
+   "from": "Watery Grave",
+   "set": "RVR",
+   "crop": "https://cards.scryfall.io/art_crop/front/8/d/8dcc3080-966d-497e-82c9-a7311630abd2.jpg",
+   "link": "https://scryfall.com/card/8dcc3080-966d-497e-82c9-a7311630abd2",
+   "file": "/cards/frogs/reliquary-tower.webp?v=41e4663a9a"
   },
   "Rhystic Study": {
    "kind": "pasted",
@@ -3874,12 +3877,12 @@
   },
   "Impact Tremors": {
    "kind": "pasted",
-   "artist": "Andrew Mar",
-   "from": "Quaketusk Boar",
-   "set": "BLB",
-   "crop": "https://cards.scryfall.io/art_crop/front/2/f/2f2b7fd3-a139-49ea-8a89-b64261e868ef.jpg",
-   "link": "https://scryfall.com/card/2f2b7fd3-a139-49ea-8a89-b64261e868ef",
-   "file": "/cards/lizards/impact-tremors.webp?v=4594576bf2"
+   "artist": "Eytan Zana",
+   "from": "Tectonic Edge",
+   "set": "F12",
+   "crop": "https://cards.scryfall.io/art_crop/front/f/8/f8442521-57b8-4353-b6d0-61f1837567e1.jpg",
+   "link": "https://scryfall.com/card/f8442521-57b8-4353-b6d0-61f1837567e1",
+   "file": "/cards/lizards/impact-tremors.webp?v=75c12b6e19"
   },
   "Laughing Jasper Flint": {
    "kind": "pasted",
@@ -4215,6 +4218,15 @@
    "artist": "Séverine Pineaux",
    "from": "Amulet of Niniane, Sorcery: Contested Realm",
    "file": "/cards/mice/basilisk-collar.webp?v=45184b9468"
+  },
+  "Blacksmith's Talent": {
+   "kind": "pasted",
+   "artist": "Greg Hildebrandt",
+   "from": "Steelshaper's Gift",
+   "set": "5DN",
+   "crop": "https://cards.scryfall.io/art_crop/front/d/b/db75b77f-a230-4bad-b697-a40687671842.jpg",
+   "link": "https://scryfall.com/card/db75b77f-a230-4bad-b697-a40687671842",
+   "file": "/cards/mice/blacksmith-s-talent.webp?v=7f4db7d347"
   },
   "Bloodforged Battle-Axe": {
    "kind": "pasted",
@@ -4684,6 +4696,15 @@
    "link": "https://scryfall.com/card/efd6f04e-e83d-4580-ae3f-583ada848868",
    "file": "/cards/mice/sword-of-war-and-peace.webp?v=805d90cf5e"
   },
+  "Swords to Plowshares": {
+   "kind": "pasted",
+   "artist": "Joe Slucher",
+   "from": "Colossal Plow",
+   "set": "KHM",
+   "crop": "https://cards.scryfall.io/art_crop/front/f/b/fba3fe29-067f-4c7e-8b3b-779f3b37712a.jpg",
+   "link": "https://scryfall.com/card/fba3fe29-067f-4c7e-8b3b-779f3b37712a",
+   "file": "/cards/mice/swords-to-plowshares.webp?v=0ef6b34f97"
+  },
   "Teferi's Protection": {
    "kind": "pasted",
    "artist": "League of Geeks",
@@ -5152,6 +5173,15 @@
    "crop": "https://cards.scryfall.io/art_crop/front/f/9/f9dc7b8e-d381-49a0-a7f8-c8cd9acadc54.jpg",
    "link": "https://scryfall.com/card/f9dc7b8e-d381-49a0-a7f8-c8cd9acadc54",
    "file": "/cards/otters/sorcerer-class.webp?v=1345e64294"
+  },
+  "Sugar Coat": {
+   "kind": "pasted",
+   "artist": "Alix Branwyn",
+   "from": "Candy Trail",
+   "set": "WOE",
+   "crop": "https://cards.scryfall.io/art_crop/front/1/a/1a860925-d912-49e5-9ddc-41ab26916bb3.jpg",
+   "link": "https://scryfall.com/card/1a860925-d912-49e5-9ddc-41ab26916bb3",
+   "file": "/cards/otters/sugar-coat.webp?v=fffe1b322d"
   },
   "Swiftfoot Boots": {
    "kind": "pasted",
@@ -5967,12 +5997,12 @@
   },
   "Beastmaster Ascension": {
    "kind": "pasted",
-   "artist": "Dave Kendall",
-   "from": "Euru, Acorn Scrounger",
-   "set": "MBC",
-   "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc63c971-458a-4be9-aaa0-18df47547d59.jpg",
-   "link": "https://scryfall.com/card/dc63c971-458a-4be9-aaa0-18df47547d59",
-   "file": "/cards/squirrels/beastmaster-ascension.webp?v=16b52a0f47"
+   "artist": "Milivoj Ćeran",
+   "from": "Chatterfang, Squirrel General",
+   "set": "MH2",
+   "crop": "https://cards.scryfall.io/art_crop/front/5/7/57b819b7-c193-446d-b7cf-75a09e1d58a4.jpg",
+   "link": "https://scryfall.com/card/57b819b7-c193-446d-b7cf-75a09e1d58a4",
+   "file": "/cards/squirrels/beastmaster-ascension.webp?v=05543bc26b"
   },
   "Black Market Connections": {
    "kind": "pasted",
@@ -6504,23 +6534,23 @@
   },
   "Zulaport Cutthroat": {
    "kind": "pasted",
-   "artist": "Christina Kraus",
-   "from": "The Infamous Cruelclaw",
-   "set": "BLB",
-   "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc6c9196-6d28-4cc2-9748-60e9632a502b.jpg",
-   "link": "https://scryfall.com/card/dc6c9196-6d28-4cc2-9748-60e9632a502b",
-   "file": "/cards/squirrels/zulaport-cutthroat.webp?v=62863f23f5"
+   "artist": "Carl Critchlow",
+   "from": "Squirrel Mob",
+   "set": "ODY",
+   "crop": "https://cards.scryfall.io/art_crop/front/1/8/181254ce-259a-4b31-8937-728564f2baf3.jpg",
+   "link": "https://scryfall.com/card/181254ce-259a-4b31-8937-728564f2baf3",
+   "file": "/cards/squirrels/zulaport-cutthroat.webp?v=3fc0dbd521"
   }
  },
  "turtles": {
   "Abzan Beastmaster": {
    "kind": "pasted",
-   "artist": "Samuel Perin",
-   "from": "Faithful Watchdog",
-   "set": "MH3",
-   "crop": "https://cards.scryfall.io/art_crop/front/b/9/b9afac99-a094-41a8-8323-90dec29691c4.jpg",
-   "link": "https://scryfall.com/card/b9afac99-a094-41a8-8323-90dec29691c4",
-   "file": "/cards/turtles/abzan-beastmaster.webp?v=78f3f7c80a"
+   "artist": "Inkognit",
+   "from": "Daring Thunder-Thief",
+   "set": "OTJ",
+   "crop": "https://cards.scryfall.io/art_crop/front/b/4/b41a2bf7-248c-4f8b-92ec-3010d276cb59.jpg",
+   "link": "https://scryfall.com/card/b41a2bf7-248c-4f8b-92ec-3010d276cb59",
+   "file": "/cards/turtles/abzan-beastmaster.webp?v=64d9ed6cd9"
   },
   "Aetherize": {
    "kind": "pasted",
@@ -6530,6 +6560,15 @@
    "crop": "https://cards.scryfall.io/art_crop/front/f/5/f52b325b-3ea9-4a99-ae99-9d158560e45b.jpg",
    "link": "https://scryfall.com/card/f52b325b-3ea9-4a99-ae99-9d158560e45b",
    "file": "/cards/turtles/aetherize.webp?v=6f5799433d"
+  },
+  "Ancient Crab": {
+   "kind": "pasted",
+   "artist": "Kevin Glint",
+   "from": "Ancient Adamantoise",
+   "set": "FIN",
+   "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff.jpg",
+   "link": "https://scryfall.com/card/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff",
+   "file": "/cards/turtles/ancient-crab.webp?v=2a81b12622"
   },
   "Ape token": {
    "kind": "pasted",
@@ -6552,12 +6591,12 @@
   },
   "Arbor Adherent": {
    "kind": "pasted",
-   "artist": "Steven Russell Black",
-   "from": "Snail",
-   "set": "TBLB",
-   "crop": "https://cards.scryfall.io/art_crop/front/d/9/d9bb0a91-b73e-465b-8c0e-50fc28e66fda.jpg",
-   "link": "https://scryfall.com/card/d9bb0a91-b73e-465b-8c0e-50fc28e66fda",
-   "file": "/cards/turtles/arbor-adherent.webp?v=38c5ae84be"
+   "artist": "Amayagido",
+   "from": "Shelldock Isle",
+   "set": "SLD",
+   "crop": "https://cards.scryfall.io/art_crop/front/1/c/1ce8a4de-02ea-4efd-873d-8d936d5b6893.jpg",
+   "link": "https://scryfall.com/card/1ce8a4de-02ea-4efd-873d-8d936d5b6893",
+   "file": "/cards/turtles/arbor-adherent.webp?v=2ac9a20c92"
   },
   "Arcane Signet": {
    "kind": "pasted",
@@ -6650,6 +6689,15 @@
    "link": "https://scryfall.com/card/790dcf48-ab51-4b10-9933-6b7e3baf0f52",
    "file": "/cards/turtles/command-tower.webp?v=11f5e44b40"
   },
+  "Crystacean": {
+   "kind": "pasted",
+   "artist": "Daniel Ljunggren",
+   "from": "Phantasmal Shieldback",
+   "set": "J25",
+   "crop": "https://cards.scryfall.io/art_crop/front/3/c/3c28ae5c-e773-43bd-a328-c3d6046d24be.jpg",
+   "link": "https://scryfall.com/card/3c28ae5c-e773-43bd-a328-c3d6046d24be",
+   "file": "/cards/turtles/crystacean.webp?v=fb3a90bf80"
+  },
   "Dive Down": {
    "kind": "pasted",
    "artist": "Shahab Alizadeh",
@@ -6679,12 +6727,12 @@
   },
   "Fortress Crab": {
    "kind": "pasted",
-   "artist": "Jason Kang",
-   "from": "Hightide Hermit",
-   "set": "KLD",
-   "crop": "https://cards.scryfall.io/art_crop/front/6/9/69c871fa-d333-4c73-9d5c-f5cfec5954da.jpg",
-   "link": "https://scryfall.com/card/69c871fa-d333-4c73-9d5c-f5cfec5954da",
-   "file": "/cards/turtles/fortress-crab.webp?v=8c7e57f1ef"
+   "artist": "Camille Alquier",
+   "from": "Snapping Voidcraw",
+   "set": "MH3",
+   "crop": "https://cards.scryfall.io/art_crop/front/9/1/9185371c-2dde-48ad-ab27-08be04b3c522.jpg",
+   "link": "https://scryfall.com/card/9185371c-2dde-48ad-ab27-08be04b3c522",
+   "file": "/cards/turtles/fortress-crab.webp?v=6d6a63178e"
   },
   "Frog Lizard token": {
    "kind": "pasted",
@@ -6695,6 +6743,15 @@
    "crop": "https://cards.scryfall.io/art_crop/front/0/9/096f7ac8-c639-4347-9767-7305eaf490ba.jpg",
    "link": "https://scryfall.com/card/096f7ac8-c639-4347-9767-7305eaf490ba",
    "file": "/cards/turtles/frog-lizard-token.webp?v=7fbda0a244"
+  },
+  "Giant Crab": {
+   "kind": "pasted",
+   "artist": "Dan Murayama Scott",
+   "from": "Dragon Turtle",
+   "set": "AFR",
+   "crop": "https://cards.scryfall.io/art_crop/front/d/4/d436ba80-386f-40ad-b0ca-a98cc50de964.jpg",
+   "link": "https://scryfall.com/card/d436ba80-386f-40ad-b0ca-a98cc50de964",
+   "file": "/cards/turtles/giant-crab.webp?v=e3c3f3efe3"
   },
   "Giant Turtle": {
    "kind": "pasted",
@@ -6734,12 +6791,12 @@
   },
   "Kenrith's Transformation": {
    "kind": "pasted",
-   "artist": "Lucas Graciano",
-   "from": "Bellowing Elk",
-   "set": "MH1",
-   "crop": "https://cards.scryfall.io/art_crop/front/c/e/cec6cf54-79ff-44e8-af83-786fd72867dd.jpg",
-   "link": "https://scryfall.com/card/cec6cf54-79ff-44e8-af83-786fd72867dd",
-   "file": "/cards/turtles/kenrith-s-transformation.webp?v=296b1f67dc"
+   "artist": "Filip Burburan",
+   "from": "The Lion-Turtle",
+   "set": "TLA",
+   "crop": "https://cards.scryfall.io/art_crop/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg",
+   "link": "https://scryfall.com/card/8da5dab3-4505-40d9-8d81-f653cd77e491",
+   "file": "/cards/turtles/kenrith-s-transformation.webp?v=b45d91c720"
   },
   "King Crab": {
    "kind": "pasted",
@@ -6749,6 +6806,15 @@
    "crop": "https://cards.scryfall.io/art_crop/front/7/3/738ce273-c938-42d2-83b2-c4f5f4000b0b.jpg",
    "link": "https://scryfall.com/card/738ce273-c938-42d2-83b2-c4f5f4000b0b",
    "file": "/cards/turtles/king-crab.webp?v=e546fec82b"
+  },
+  "Kraken Hatchling": {
+   "kind": "pasted",
+   "artist": "Sylvain Sarrailh",
+   "from": "Turtle-Duck",
+   "set": "TLA",
+   "crop": "https://cards.scryfall.io/art_crop/front/a/e/aefcd734-3916-4c77-9d98-3ea2c2795658.jpg",
+   "link": "https://scryfall.com/card/aefcd734-3916-4c77-9d98-3ea2c2795658",
+   "file": "/cards/turtles/kraken-hatchling.webp?v=af5b1a2138"
   },
   "Lightning Greaves": {
    "kind": "pasted",
@@ -6788,12 +6854,10 @@
   },
   "Rapid Hybridization": {
    "kind": "pasted",
-   "artist": "Scott Kirschner",
-   "from": "Horseshoe Crab",
-   "set": "USG",
-   "crop": "https://cards.scryfall.io/art_crop/front/9/b/9b33646b-a0e3-4344-873e-6711743bc85c.jpg",
-   "link": "https://scryfall.com/card/9b33646b-a0e3-4344-873e-6711743bc85c",
-   "file": "/cards/turtles/rapid-hybridization.webp?v=e775a4d046"
+   "artist": "Sowerby and Lear",
+   "from": "Emys spinosa (1872)",
+   "link": "https://www.biodiversitylibrary.org/page/2948321",
+   "file": "/cards/turtles/rapid-hybridization.webp?v=4b273255ec"
   },
   "Redwood Treefolk": {
    "kind": "pasted",
@@ -7001,6 +7065,15 @@
    "crop": "https://cards.scryfall.io/art_crop/front/9/8/98d84005-faac-4e02-9fea-40757b43cf03.jpg",
    "link": "https://scryfall.com/card/98d84005-faac-4e02-9fea-40757b43cf03",
    "file": "/cards/turtles/willowrush-verge.webp?v=54a0491625"
+  },
+  "Wishcoin Crab": {
+   "kind": "pasted",
+   "artist": "Justine Mara Andersen",
+   "from": "Dragon Turtle",
+   "set": "AFR",
+   "crop": "https://cards.scryfall.io/art_crop/front/f/9/f9f70431-12c9-4530-b51b-d85c38746989.jpg",
+   "link": "https://scryfall.com/card/f9f70431-12c9-4530-b51b-d85c38746989",
+   "file": "/cards/turtles/wishcoin-crab.webp?v=1a71bff51d"
   }
  },
  "wolves": {

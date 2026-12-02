@@ -24,12 +24,12 @@
      "name": "Abzan Beastmaster",
      "art": {
       "kind": "pasted",
-      "artist": "Samuel Perin",
-      "from": "Faithful Watchdog",
-      "set": "MH3",
-      "crop": "https://cards.scryfall.io/art_crop/front/b/9/b9afac99-a094-41a8-8323-90dec29691c4.jpg",
-      "link": "https://scryfall.com/card/b9afac99-a094-41a8-8323-90dec29691c4",
-      "file": "/cards/turtles/abzan-beastmaster.webp?v=78f3f7c80a"
+      "artist": "Inkognit",
+      "from": "Daring Thunder-Thief",
+      "set": "OTJ",
+      "crop": "https://cards.scryfall.io/art_crop/front/b/4/b41a2bf7-248c-4f8b-92ec-3010d276cb59.jpg",
+      "link": "https://scryfall.com/card/b41a2bf7-248c-4f8b-92ec-3010d276cb59",
+      "file": "/cards/turtles/abzan-beastmaster.webp?v=64d9ed6cd9"
      },
      "print": "219c4ab2-1f7c-469b-a72a-d435213f130c",
      "img": "https://cards.scryfall.io/normal/front/2/1/219c4ab2-1f7c-469b-a72a-d435213f130c.jpg"
@@ -46,6 +46,15 @@
     },
     {
      "name": "Ancient Crab",
+     "art": {
+      "kind": "pasted",
+      "artist": "Kevin Glint",
+      "from": "Ancient Adamantoise",
+      "set": "FIN",
+      "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff.jpg",
+      "link": "https://scryfall.com/card/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff",
+      "file": "/cards/turtles/ancient-crab.webp?v=2a81b12622"
+     },
      "print": "7c2ca68b-15fb-4691-b549-268df92ca413",
      "img": "https://cards.scryfall.io/normal/front/7/c/7c2ca68b-15fb-4691-b549-268df92ca413.jpg"
     },
@@ -58,12 +67,12 @@
      "name": "Arbor Adherent",
      "art": {
       "kind": "pasted",
-      "artist": "Steven Russell Black",
-      "from": "Snail",
-      "set": "TBLB",
-      "crop": "https://cards.scryfall.io/art_crop/front/d/9/d9bb0a91-b73e-465b-8c0e-50fc28e66fda.jpg",
-      "link": "https://scryfall.com/card/d9bb0a91-b73e-465b-8c0e-50fc28e66fda",
-      "file": "/cards/turtles/arbor-adherent.webp?v=38c5ae84be"
+      "artist": "Amayagido",
+      "from": "Shelldock Isle",
+      "set": "SLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/1/c/1ce8a4de-02ea-4efd-873d-8d936d5b6893.jpg",
+      "link": "https://scryfall.com/card/1ce8a4de-02ea-4efd-873d-8d936d5b6893",
+      "file": "/cards/turtles/arbor-adherent.webp?v=2ac9a20c92"
      },
      "print": "57d0502f-5ae8-40b6-9f2b-cd4418016219",
      "img": "https://cards.scryfall.io/normal/front/5/7/57d0502f-5ae8-40b6-9f2b-cd4418016219.jpg"
@@ -132,6 +141,15 @@
     },
     {
      "name": "Crystacean",
+     "art": {
+      "kind": "pasted",
+      "artist": "Daniel Ljunggren",
+      "from": "Phantasmal Shieldback",
+      "set": "J25",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/c/3c28ae5c-e773-43bd-a328-c3d6046d24be.jpg",
+      "link": "https://scryfall.com/card/3c28ae5c-e773-43bd-a328-c3d6046d24be",
+      "file": "/cards/turtles/crystacean.webp?v=fb3a90bf80"
+     },
      "print": "ae28d812-aa1e-4580-afdc-2359c31fece0",
      "img": "https://cards.scryfall.io/normal/front/a/e/ae28d812-aa1e-4580-afdc-2359c31fece0.jpg"
     },
@@ -167,12 +185,12 @@
      "name": "Fortress Crab",
      "art": {
       "kind": "pasted",
-      "artist": "Jason Kang",
-      "from": "Hightide Hermit",
-      "set": "KLD",
-      "crop": "https://cards.scryfall.io/art_crop/front/6/9/69c871fa-d333-4c73-9d5c-f5cfec5954da.jpg",
-      "link": "https://scryfall.com/card/69c871fa-d333-4c73-9d5c-f5cfec5954da",
-      "file": "/cards/turtles/fortress-crab.webp?v=8c7e57f1ef"
+      "artist": "Camille Alquier",
+      "from": "Snapping Voidcraw",
+      "set": "MH3",
+      "crop": "https://cards.scryfall.io/art_crop/front/9/1/9185371c-2dde-48ad-ab27-08be04b3c522.jpg",
+      "link": "https://scryfall.com/card/9185371c-2dde-48ad-ab27-08be04b3c522",
+      "file": "/cards/turtles/fortress-crab.webp?v=6d6a63178e"
      },
      "print": "324681da-a28e-47ec-9810-5678de53e494",
      "img": "https://cards.scryfall.io/normal/front/3/2/324681da-a28e-47ec-9810-5678de53e494.jpg"
@@ -213,6 +231,15 @@
     },
     {
      "name": "Kraken Hatchling",
+     "art": {
+      "kind": "pasted",
+      "artist": "Sylvain Sarrailh",
+      "from": "Turtle-Duck",
+      "set": "TLA",
+      "crop": "https://cards.scryfall.io/art_crop/front/a/e/aefcd734-3916-4c77-9d98-3ea2c2795658.jpg",
+      "link": "https://scryfall.com/card/aefcd734-3916-4c77-9d98-3ea2c2795658",
+      "file": "/cards/turtles/kraken-hatchling.webp?v=af5b1a2138"
+     },
      "print": "cc1f65c8-4941-41ac-9340-f741725ec71c",
      "img": "https://cards.scryfall.io/normal/front/c/c/cc1f65c8-4941-41ac-9340-f741725ec71c.jpg"
     },
@@ -351,6 +378,15 @@
     },
     {
      "name": "Wishcoin Crab",
+     "art": {
+      "kind": "pasted",
+      "artist": "Justine Mara Andersen",
+      "from": "Dragon Turtle",
+      "set": "AFR",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/9/f9f70431-12c9-4530-b51b-d85c38746989.jpg",
+      "link": "https://scryfall.com/card/f9f70431-12c9-4530-b51b-d85c38746989",
+      "file": "/cards/turtles/wishcoin-crab.webp?v=1a71bff51d"
+     },
      "print": "348955a0-e988-48d7-a6a0-a8045fcffd25",
      "img": "https://cards.scryfall.io/normal/front/3/4/348955a0-e988-48d7-a6a0-a8045fcffd25.jpg"
     }
@@ -434,12 +470,10 @@
      "name": "Rapid Hybridization",
      "art": {
       "kind": "pasted",
-      "artist": "Scott Kirschner",
-      "from": "Horseshoe Crab",
-      "set": "USG",
-      "crop": "https://cards.scryfall.io/art_crop/front/9/b/9b33646b-a0e3-4344-873e-6711743bc85c.jpg",
-      "link": "https://scryfall.com/card/9b33646b-a0e3-4344-873e-6711743bc85c",
-      "file": "/cards/turtles/rapid-hybridization.webp?v=e775a4d046"
+      "artist": "Sowerby and Lear",
+      "from": "Emys spinosa (1872)",
+      "link": "https://www.biodiversitylibrary.org/page/2948321",
+      "file": "/cards/turtles/rapid-hybridization.webp?v=4b273255ec"
      },
      "print": "213bdaac-8044-4af3-b568-2859e3087082",
      "img": "https://cards.scryfall.io/normal/front/2/1/213bdaac-8044-4af3-b568-2859e3087082.jpg"
@@ -658,12 +692,12 @@
      "name": "Kenrith's Transformation",
      "art": {
       "kind": "pasted",
-      "artist": "Lucas Graciano",
-      "from": "Bellowing Elk",
-      "set": "MH1",
-      "crop": "https://cards.scryfall.io/art_crop/front/c/e/cec6cf54-79ff-44e8-af83-786fd72867dd.jpg",
-      "link": "https://scryfall.com/card/cec6cf54-79ff-44e8-af83-786fd72867dd",
-      "file": "/cards/turtles/kenrith-s-transformation.webp?v=296b1f67dc"
+      "artist": "Filip Burburan",
+      "from": "The Lion-Turtle",
+      "set": "TLA",
+      "crop": "https://cards.scryfall.io/art_crop/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg",
+      "link": "https://scryfall.com/card/8da5dab3-4505-40d9-8d81-f653cd77e491",
+      "file": "/cards/turtles/kenrith-s-transformation.webp?v=b45d91c720"
      },
      "print": "f265caeb-d1d2-4d95-ba38-9425482746e7",
      "img": "https://cards.scryfall.io/normal/front/a/3/a34add4e-5d5e-489c-a3b4-daef05a2bb0f.jpg"
@@ -919,6 +953,15 @@
   },
   {
    "name": "Giant Crab",
+   "art": {
+    "kind": "pasted",
+    "artist": "Dan Murayama Scott",
+    "from": "Dragon Turtle",
+    "set": "AFR",
+    "crop": "https://cards.scryfall.io/art_crop/front/d/4/d436ba80-386f-40ad-b0ca-a98cc50de964.jpg",
+    "link": "https://scryfall.com/card/d436ba80-386f-40ad-b0ca-a98cc50de964",
+    "file": "/cards/turtles/giant-crab.webp?v=e3c3f3efe3"
+   },
    "print": "11c65a35-e219-4b60-ab95-ce7eff67d646",
    "img": "https://cards.scryfall.io/normal/front/1/1/11c65a35-e219-4b60-ab95-ce7eff67d646.jpg"
   },
@@ -1042,12 +1085,12 @@
       "name": "Abzan Beastmaster",
       "art": {
        "kind": "pasted",
-       "artist": "Samuel Perin",
-       "from": "Faithful Watchdog",
-       "set": "MH3",
-       "crop": "https://cards.scryfall.io/art_crop/front/b/9/b9afac99-a094-41a8-8323-90dec29691c4.jpg",
-       "link": "https://scryfall.com/card/b9afac99-a094-41a8-8323-90dec29691c4",
-       "file": "/cards/turtles/abzan-beastmaster.webp?v=78f3f7c80a"
+       "artist": "Inkognit",
+       "from": "Daring Thunder-Thief",
+       "set": "OTJ",
+       "crop": "https://cards.scryfall.io/art_crop/front/b/4/b41a2bf7-248c-4f8b-92ec-3010d276cb59.jpg",
+       "link": "https://scryfall.com/card/b41a2bf7-248c-4f8b-92ec-3010d276cb59",
+       "file": "/cards/turtles/abzan-beastmaster.webp?v=64d9ed6cd9"
       },
       "print": "219c4ab2-1f7c-469b-a72a-d435213f130c",
       "img": "https://cards.scryfall.io/normal/front/2/1/219c4ab2-1f7c-469b-a72a-d435213f130c.jpg"
@@ -1064,6 +1107,15 @@
      },
      {
       "name": "Ancient Crab",
+      "art": {
+       "kind": "pasted",
+       "artist": "Kevin Glint",
+       "from": "Ancient Adamantoise",
+       "set": "FIN",
+       "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff.jpg",
+       "link": "https://scryfall.com/card/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff",
+       "file": "/cards/turtles/ancient-crab.webp?v=2a81b12622"
+      },
       "print": "7c2ca68b-15fb-4691-b549-268df92ca413",
       "img": "https://cards.scryfall.io/normal/front/7/c/7c2ca68b-15fb-4691-b549-268df92ca413.jpg"
      },
@@ -1076,12 +1128,12 @@
       "name": "Arbor Adherent",
       "art": {
        "kind": "pasted",
-       "artist": "Steven Russell Black",
-       "from": "Snail",
-       "set": "TBLB",
-       "crop": "https://cards.scryfall.io/art_crop/front/d/9/d9bb0a91-b73e-465b-8c0e-50fc28e66fda.jpg",
-       "link": "https://scryfall.com/card/d9bb0a91-b73e-465b-8c0e-50fc28e66fda",
-       "file": "/cards/turtles/arbor-adherent.webp?v=38c5ae84be"
+       "artist": "Amayagido",
+       "from": "Shelldock Isle",
+       "set": "SLD",
+       "crop": "https://cards.scryfall.io/art_crop/front/1/c/1ce8a4de-02ea-4efd-873d-8d936d5b6893.jpg",
+       "link": "https://scryfall.com/card/1ce8a4de-02ea-4efd-873d-8d936d5b6893",
+       "file": "/cards/turtles/arbor-adherent.webp?v=2ac9a20c92"
       },
       "print": "57d0502f-5ae8-40b6-9f2b-cd4418016219",
       "img": "https://cards.scryfall.io/normal/front/5/7/57d0502f-5ae8-40b6-9f2b-cd4418016219.jpg"
@@ -1145,6 +1197,15 @@
      },
      {
       "name": "Crystacean",
+      "art": {
+       "kind": "pasted",
+       "artist": "Daniel Ljunggren",
+       "from": "Phantasmal Shieldback",
+       "set": "J25",
+       "crop": "https://cards.scryfall.io/art_crop/front/3/c/3c28ae5c-e773-43bd-a328-c3d6046d24be.jpg",
+       "link": "https://scryfall.com/card/3c28ae5c-e773-43bd-a328-c3d6046d24be",
+       "file": "/cards/turtles/crystacean.webp?v=fb3a90bf80"
+      },
       "print": "ae28d812-aa1e-4580-afdc-2359c31fece0",
       "img": "https://cards.scryfall.io/normal/front/a/e/ae28d812-aa1e-4580-afdc-2359c31fece0.jpg"
      },
@@ -1180,12 +1241,12 @@
       "name": "Fortress Crab",
       "art": {
        "kind": "pasted",
-       "artist": "Jason Kang",
-       "from": "Hightide Hermit",
-       "set": "KLD",
-       "crop": "https://cards.scryfall.io/art_crop/front/6/9/69c871fa-d333-4c73-9d5c-f5cfec5954da.jpg",
-       "link": "https://scryfall.com/card/69c871fa-d333-4c73-9d5c-f5cfec5954da",
-       "file": "/cards/turtles/fortress-crab.webp?v=8c7e57f1ef"
+       "artist": "Camille Alquier",
+       "from": "Snapping Voidcraw",
+       "set": "MH3",
+       "crop": "https://cards.scryfall.io/art_crop/front/9/1/9185371c-2dde-48ad-ab27-08be04b3c522.jpg",
+       "link": "https://scryfall.com/card/9185371c-2dde-48ad-ab27-08be04b3c522",
+       "file": "/cards/turtles/fortress-crab.webp?v=6d6a63178e"
       },
       "print": "324681da-a28e-47ec-9810-5678de53e494",
       "img": "https://cards.scryfall.io/normal/front/3/2/324681da-a28e-47ec-9810-5678de53e494.jpg"
@@ -1383,6 +1444,15 @@
      },
      {
       "name": "Wishcoin Crab",
+      "art": {
+       "kind": "pasted",
+       "artist": "Justine Mara Andersen",
+       "from": "Dragon Turtle",
+       "set": "AFR",
+       "crop": "https://cards.scryfall.io/art_crop/front/f/9/f9f70431-12c9-4530-b51b-d85c38746989.jpg",
+       "link": "https://scryfall.com/card/f9f70431-12c9-4530-b51b-d85c38746989",
+       "file": "/cards/turtles/wishcoin-crab.webp?v=1a71bff51d"
+      },
       "print": "348955a0-e988-48d7-a6a0-a8045fcffd25",
       "img": "https://cards.scryfall.io/normal/front/3/4/348955a0-e988-48d7-a6a0-a8045fcffd25.jpg"
      }
@@ -1466,12 +1536,10 @@
       "name": "Rapid Hybridization",
       "art": {
        "kind": "pasted",
-       "artist": "Scott Kirschner",
-       "from": "Horseshoe Crab",
-       "set": "USG",
-       "crop": "https://cards.scryfall.io/art_crop/front/9/b/9b33646b-a0e3-4344-873e-6711743bc85c.jpg",
-       "link": "https://scryfall.com/card/9b33646b-a0e3-4344-873e-6711743bc85c",
-       "file": "/cards/turtles/rapid-hybridization.webp?v=e775a4d046"
+       "artist": "Sowerby and Lear",
+       "from": "Emys spinosa (1872)",
+       "link": "https://www.biodiversitylibrary.org/page/2948321",
+       "file": "/cards/turtles/rapid-hybridization.webp?v=4b273255ec"
       },
       "print": "213bdaac-8044-4af3-b568-2859e3087082",
       "img": "https://cards.scryfall.io/normal/front/2/1/213bdaac-8044-4af3-b568-2859e3087082.jpg"
@@ -1676,12 +1744,12 @@
       "name": "Kenrith's Transformation",
       "art": {
        "kind": "pasted",
-       "artist": "Lucas Graciano",
-       "from": "Bellowing Elk",
-       "set": "MH1",
-       "crop": "https://cards.scryfall.io/art_crop/front/c/e/cec6cf54-79ff-44e8-af83-786fd72867dd.jpg",
-       "link": "https://scryfall.com/card/cec6cf54-79ff-44e8-af83-786fd72867dd",
-       "file": "/cards/turtles/kenrith-s-transformation.webp?v=296b1f67dc"
+       "artist": "Filip Burburan",
+       "from": "The Lion-Turtle",
+       "set": "TLA",
+       "crop": "https://cards.scryfall.io/art_crop/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg",
+       "link": "https://scryfall.com/card/8da5dab3-4505-40d9-8d81-f653cd77e491",
+       "file": "/cards/turtles/kenrith-s-transformation.webp?v=b45d91c720"
       },
       "print": "f265caeb-d1d2-4d95-ba38-9425482746e7",
       "img": "https://cards.scryfall.io/normal/front/a/3/a34add4e-5d5e-489c-a3b4-daef05a2bb0f.jpg"
@@ -1937,6 +2005,15 @@
    },
    {
     "name": "Giant Crab",
+    "art": {
+     "kind": "pasted",
+     "artist": "Dan Murayama Scott",
+     "from": "Dragon Turtle",
+     "set": "AFR",
+     "crop": "https://cards.scryfall.io/art_crop/front/d/4/d436ba80-386f-40ad-b0ca-a98cc50de964.jpg",
+     "link": "https://scryfall.com/card/d436ba80-386f-40ad-b0ca-a98cc50de964",
+     "file": "/cards/turtles/giant-crab.webp?v=e3c3f3efe3"
+    },
     "print": "11c65a35-e219-4b60-ab95-ce7eff67d646",
     "img": "https://cards.scryfall.io/normal/front/1/1/11c65a35-e219-4b60-ab95-ce7eff67d646.jpg"
    },
@@ -1985,6 +2062,15 @@
    },
    {
     "name": "Kraken Hatchling",
+    "art": {
+     "kind": "pasted",
+     "artist": "Sylvain Sarrailh",
+     "from": "Turtle-Duck",
+     "set": "TLA",
+     "crop": "https://cards.scryfall.io/art_crop/front/a/e/aefcd734-3916-4c77-9d98-3ea2c2795658.jpg",
+     "link": "https://scryfall.com/card/aefcd734-3916-4c77-9d98-3ea2c2795658",
+     "file": "/cards/turtles/kraken-hatchling.webp?v=af5b1a2138"
+    },
     "print": "cc1f65c8-4941-41ac-9340-f741725ec71c",
     "img": "https://cards.scryfall.io/normal/front/c/c/cc1f65c8-4941-41ac-9340-f741725ec71c.jpg"
    }

@@ -527,12 +527,12 @@
      "name": "Beastmaster Ascension",
      "art": {
       "kind": "pasted",
-      "artist": "Dave Kendall",
-      "from": "Euru, Acorn Scrounger",
-      "set": "MBC",
-      "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc63c971-458a-4be9-aaa0-18df47547d59.jpg",
-      "link": "https://scryfall.com/card/dc63c971-458a-4be9-aaa0-18df47547d59",
-      "file": "/cards/squirrels/beastmaster-ascension.webp?v=16b52a0f47"
+      "artist": "Milivoj Ćeran",
+      "from": "Chatterfang, Squirrel General",
+      "set": "MH2",
+      "crop": "https://cards.scryfall.io/art_crop/front/5/7/57b819b7-c193-446d-b7cf-75a09e1d58a4.jpg",
+      "link": "https://scryfall.com/card/57b819b7-c193-446d-b7cf-75a09e1d58a4",
+      "file": "/cards/squirrels/beastmaster-ascension.webp?v=05543bc26b"
      },
      "print": "1bccf8a9-d135-431e-bcc0-15ab29f8f8cb",
      "img": "https://cards.scryfall.io/normal/front/1/b/1bccf8a9-d135-431e-bcc0-15ab29f8f8cb.jpg"
@@ -884,12 +884,12 @@
    "name": "Zulaport Cutthroat",
    "art": {
     "kind": "pasted",
-    "artist": "Christina Kraus",
-    "from": "The Infamous Cruelclaw",
-    "set": "BLB",
-    "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc6c9196-6d28-4cc2-9748-60e9632a502b.jpg",
-    "link": "https://scryfall.com/card/dc6c9196-6d28-4cc2-9748-60e9632a502b",
-    "file": "/cards/squirrels/zulaport-cutthroat.webp?v=62863f23f5"
+    "artist": "Carl Critchlow",
+    "from": "Squirrel Mob",
+    "set": "ODY",
+    "crop": "https://cards.scryfall.io/art_crop/front/1/8/181254ce-259a-4b31-8937-728564f2baf3.jpg",
+    "link": "https://scryfall.com/card/181254ce-259a-4b31-8937-728564f2baf3",
+    "file": "/cards/squirrels/zulaport-cutthroat.webp?v=3fc0dbd521"
    },
    "print": "340efd40-6e1d-440e-b209-9b4993884e1d",
    "img": "https://cards.scryfall.io/normal/front/3/4/340efd40-6e1d-440e-b209-9b4993884e1d.jpg"
@@ -1783,12 +1783,12 @@
       "name": "Beastmaster Ascension",
       "art": {
        "kind": "pasted",
-       "artist": "Dave Kendall",
-       "from": "Euru, Acorn Scrounger",
-       "set": "MBC",
-       "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc63c971-458a-4be9-aaa0-18df47547d59.jpg",
-       "link": "https://scryfall.com/card/dc63c971-458a-4be9-aaa0-18df47547d59",
-       "file": "/cards/squirrels/beastmaster-ascension.webp?v=16b52a0f47"
+       "artist": "Milivoj Ćeran",
+       "from": "Chatterfang, Squirrel General",
+       "set": "MH2",
+       "crop": "https://cards.scryfall.io/art_crop/front/5/7/57b819b7-c193-446d-b7cf-75a09e1d58a4.jpg",
+       "link": "https://scryfall.com/card/57b819b7-c193-446d-b7cf-75a09e1d58a4",
+       "file": "/cards/squirrels/beastmaster-ascension.webp?v=05543bc26b"
       },
       "print": "1bccf8a9-d135-431e-bcc0-15ab29f8f8cb",
       "img": "https://cards.scryfall.io/normal/front/1/b/1bccf8a9-d135-431e-bcc0-15ab29f8f8cb.jpg"
@@ -2140,12 +2140,12 @@
     "name": "Zulaport Cutthroat",
     "art": {
      "kind": "pasted",
-     "artist": "Christina Kraus",
-     "from": "The Infamous Cruelclaw",
-     "set": "BLB",
-     "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc6c9196-6d28-4cc2-9748-60e9632a502b.jpg",
-     "link": "https://scryfall.com/card/dc6c9196-6d28-4cc2-9748-60e9632a502b",
-     "file": "/cards/squirrels/zulaport-cutthroat.webp?v=62863f23f5"
+     "artist": "Carl Critchlow",
+     "from": "Squirrel Mob",
+     "set": "ODY",
+     "crop": "https://cards.scryfall.io/art_crop/front/1/8/181254ce-259a-4b31-8937-728564f2baf3.jpg",
+     "link": "https://scryfall.com/card/181254ce-259a-4b31-8937-728564f2baf3",
+     "file": "/cards/squirrels/zulaport-cutthroat.webp?v=3fc0dbd521"
     },
     "print": "340efd40-6e1d-440e-b209-9b4993884e1d",
     "img": "https://cards.scryfall.io/normal/front/3/4/340efd40-6e1d-440e-b209-9b4993884e1d.jpg"

@@ -967,6 +967,13 @@
   },
   {
    "name": "Purple-Crystal Crab",
+   "art": {
+    "kind": "pasted",
+    "artist": "Sowerby and Lear",
+    "from": "Tortoises, Terrapins, and Turtles (1872)",
+    "link": "https://www.biodiversitylibrary.org/page/2948297",
+    "file": "/cards/turtles/purple-crystal-crab.webp?v=a62e9251e1"
+   },
    "print": "e26c576d-94c8-4f63-9f54-732fb1eade12",
    "img": "https://cards.scryfall.io/normal/front/f/2/f2da0ce0-799b-40dc-af28-b3d9da968b4f.jpg"
   },
@@ -1302,6 +1309,13 @@
      },
      {
       "name": "Purple-Crystal Crab",
+      "art": {
+       "kind": "pasted",
+       "artist": "Sowerby and Lear",
+       "from": "Tortoises, Terrapins, and Turtles (1872)",
+       "link": "https://www.biodiversitylibrary.org/page/2948297",
+       "file": "/cards/turtles/purple-crystal-crab.webp?v=a62e9251e1"
+      },
       "print": "e26c576d-94c8-4f63-9f54-732fb1eade12",
       "img": "https://cards.scryfall.io/normal/front/f/2/f2da0ce0-799b-40dc-af28-b3d9da968b4f.jpg"
      },

@@ -2,6 +2,16 @@
 
 Newest first. Times in PT.
 
+## 2 December 2026: the turtle's lid without antlers
+
+The operator: "remove the antlers from the wood drawing of the turtle". The bench's `brushkeisai.py` took the Pride of Hull Clade's antlers off (kept there as the option `turtles-antlered`). `src/lib/data/lids/turtles.svg` is copied again from `the-bench/projects/commander-deck-carousel/art/brush-keisai/turtles.svg`, on the branch `sheet-switch` beside the sheet's switch. The credit still holds: the turtle follows Keisai's walking turtle.
+
+Checked: `npm run check` and `npm run build`; the turtles' page shows the plain turtle.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 2 December 2026: the commander switch on the front page's "How it plays" sheet
 
 The operator: "add the switch to the front page sheet too". On the branch `sheet-switch`: the sheet has the deck page's pill switch under the deck's name. Choosing the second shows that commander's tagline, "led by" line, plan and turns. The choice stays as Before and Next page through the eight, so all eight seconds can be read in a row. The link to the deck's page carries `#second`. The how-to card says it is the first commander's.

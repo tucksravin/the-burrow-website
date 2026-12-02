@@ -33,6 +33,15 @@
     },
     {
      "name": "Cheeky House-Mouse",
+     "art": {
+      "kind": "pasted",
+      "artist": "Chuck Grieb",
+      "from": "Manifold Mouse",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/9/0/907a990c-6ee9-44e1-85f9-83b261507308.jpg",
+      "link": "https://scryfall.com/card/907a990c-6ee9-44e1-85f9-83b261507308",
+      "file": "/cards/mice/cheeky-house-mouse.webp"
+     },
      "print": "1f3013bf-9647-4bdb-a638-d299ae00f88e",
      "img": "https://cards.scryfall.io/normal/front/1/f/1f3013bf-9647-4bdb-a638-d299ae00f88e.jpg"
     },
@@ -393,16 +402,7 @@
     },
     {
      "name": "Sol Ring",
-     "art": {
-      "kind": "pasted",
-      "artist": "Volkan Baǵa",
-      "from": "Neglected Heirloom // Ashmouth Blade",
-      "set": "SOI",
-      "crop": "https://cards.scryfall.io/art_crop/front/5/c/5cc2ac21-d31f-4a0d-956a-dabb6e1f3b5a.jpg",
-      "link": "https://scryfall.com/card/5cc2ac21-d31f-4a0d-956a-dabb6e1f3b5a",
-      "file": "/cards/mice/sol-ring.webp"
-     },
-     "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
+     "print": "4d76d52c-7dd0-4d00-af84-fedae29590db",
      "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
     },
     {
@@ -545,6 +545,15 @@
     },
     {
      "name": "Three Blind Mice",
+     "art": {
+      "kind": "pasted",
+      "artist": "Izzy",
+      "from": "Swords to Plowshares",
+      "set": "SPG",
+      "crop": "https://cards.scryfall.io/art_crop/front/8/0/80590c26-285e-4b7b-9ee5-62956dba4ad7.jpg",
+      "link": "https://scryfall.com/card/80590c26-285e-4b7b-9ee5-62956dba4ad7",
+      "file": "/cards/mice/three-blind-mice.webp"
+     },
      "print": "0d2ba371-854c-4529-b72b-e4a1887e33ab",
      "img": "https://cards.scryfall.io/normal/front/0/d/0d2ba371-854c-4529-b72b-e4a1887e33ab.jpg"
     },
@@ -1045,8 +1054,11 @@
    "name": "Mithril Coat",
    "art": {
     "kind": "pasted",
-    "artist": "League of Geeks",
-    "from": "Chainmail Shirt, Armello",
+    "artist": "Ampreh",
+    "from": "Flowerfoot Swordmaster",
+    "set": "SLP",
+    "crop": "https://cards.scryfall.io/art_crop/front/a/d/ad113af1-d9d1-4471-ab7c-9804308a501d.jpg",
+    "link": "https://scryfall.com/card/ad113af1-d9d1-4471-ab7c-9804308a501d",
     "file": "/cards/mice/mithril-coat.webp"
    },
    "print": "0fd1fc09-a09d-45e6-8a07-3a8a83b4e6ec",
@@ -1158,11 +1170,11 @@
    "copies": 2,
    "art": {
     "kind": "pasted",
-    "artist": "Stella Spente",
-    "from": "Fish",
-    "set": "TSNC",
-    "crop": "https://cards.scryfall.io/art_crop/front/3/b/3b2e726b-f124-43f7-87e4-bb06bbe8e3d7.jpg",
-    "link": "https://scryfall.com/card/3b2e726b-f124-43f7-87e4-bb06bbe8e3d7",
+    "artist": "Amy Weber",
+    "from": "Coral Reef",
+    "set": "HML",
+    "crop": "https://cards.scryfall.io/art_crop/front/4/2/42fe2280-a996-4072-b5bf-f4fd56607a51.jpg",
+    "link": "https://scryfall.com/card/42fe2280-a996-4072-b5bf-f4fd56607a51",
     "file": "/cards/mice/fish-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/d/e/de0d6700-49f0-4233-97ba-cef7821c30ed.jpg"
@@ -1305,6 +1317,15 @@
      },
      {
       "name": "Cheeky House-Mouse",
+      "art": {
+       "kind": "pasted",
+       "artist": "Chuck Grieb",
+       "from": "Manifold Mouse",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/9/0/907a990c-6ee9-44e1-85f9-83b261507308.jpg",
+       "link": "https://scryfall.com/card/907a990c-6ee9-44e1-85f9-83b261507308",
+       "file": "/cards/mice/cheeky-house-mouse.webp"
+      },
       "print": "1f3013bf-9647-4bdb-a638-d299ae00f88e",
       "img": "https://cards.scryfall.io/normal/front/1/f/1f3013bf-9647-4bdb-a638-d299ae00f88e.jpg"
      },
@@ -1690,16 +1711,7 @@
      },
      {
       "name": "Sol Ring",
-      "art": {
-       "kind": "pasted",
-       "artist": "Volkan Baǵa",
-       "from": "Neglected Heirloom // Ashmouth Blade",
-       "set": "SOI",
-       "crop": "https://cards.scryfall.io/art_crop/front/5/c/5cc2ac21-d31f-4a0d-956a-dabb6e1f3b5a.jpg",
-       "link": "https://scryfall.com/card/5cc2ac21-d31f-4a0d-956a-dabb6e1f3b5a",
-       "file": "/cards/mice/sol-ring.webp"
-      },
-      "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
+      "print": "4d76d52c-7dd0-4d00-af84-fedae29590db",
       "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
      },
      {
@@ -1846,6 +1858,15 @@
      },
      {
       "name": "Three Blind Mice",
+      "art": {
+       "kind": "pasted",
+       "artist": "Izzy",
+       "from": "Swords to Plowshares",
+       "set": "SPG",
+       "crop": "https://cards.scryfall.io/art_crop/front/8/0/80590c26-285e-4b7b-9ee5-62956dba4ad7.jpg",
+       "link": "https://scryfall.com/card/80590c26-285e-4b7b-9ee5-62956dba4ad7",
+       "file": "/cards/mice/three-blind-mice.webp"
+      },
       "print": "0d2ba371-854c-4529-b72b-e4a1887e33ab",
       "img": "https://cards.scryfall.io/normal/front/0/d/0d2ba371-854c-4529-b72b-e4a1887e33ab.jpg"
      },
@@ -2290,8 +2311,11 @@
     "name": "Mithril Coat",
     "art": {
      "kind": "pasted",
-     "artist": "League of Geeks",
-     "from": "Chainmail Shirt, Armello",
+     "artist": "Ampreh",
+     "from": "Flowerfoot Swordmaster",
+     "set": "SLP",
+     "crop": "https://cards.scryfall.io/art_crop/front/a/d/ad113af1-d9d1-4471-ab7c-9804308a501d.jpg",
+     "link": "https://scryfall.com/card/ad113af1-d9d1-4471-ab7c-9804308a501d",
      "file": "/cards/mice/mithril-coat.webp"
     },
     "print": "0fd1fc09-a09d-45e6-8a07-3a8a83b4e6ec",

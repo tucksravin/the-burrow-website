@@ -2,6 +2,13 @@
 
 Newest first. Times in PT.
 
+## 2 December 2026, about 6:45pm PT: people and kitsune out of the eight decks' art (branch `people-out-of-the-art`)
+
+- At the operator's word (the workspace brief `briefs/2026-12-01-2110-burrow-people-out-of-the-art.md`), every card in the eight decks whose art showed people, and the foxes' kitsune, was repainted with his pick, deck by deck, on the review page. The rounds are in the workspace's `decisions/` (2026-12-01-2145 to 2026-12-02-0229).
+- `tools/export_art.py <workspace> --pictures all` and `tools/export_lists.py <workspace>` were rerun. Only the eight decks' lists and `art.json` change. There are now 846 cards printed with other art (was 810), and 63 of them use art from outside Magic.
+- New outside sources, each credited and linked in `export_art.py`'s `BY_HAND`: galien's fox (ArtStation, his find), five public-domain paintings (John Woodhouse Audubon, 1845; Bruno Liljefors), Sorcery's Arctic Fox, and Grand Archive's Foraging Fox.
+- `npm run check` and `npm run build` pass. Not merged: a push to `main` deploys, and the new cards as printed are asked of him first.
+
 ## 2 December 2026: a #second link showed the first commander's how-to card pictures
 
 Found on the live site after `second-howto-cards` merged: `/decks/bears#second` showed Goreclaw's plan but Ayula's how-to card pictures. The page read `#second` in `$effect.pre`, which runs during hydration. The prerendered page is the first commander's, and Svelte does not correct an `<img src>` that differs at hydration (text and links it does correct), so the pictures stayed the first card's. My earlier test switched by clicking, after hydration, so it never saw this. The page now reads the address in `$effect`, after hydration, so the second commander arrives as an ordinary update.

@@ -126,6 +126,15 @@
     },
     {
      "name": "Thieving Otter",
+     "art": {
+      "kind": "pasted",
+      "artist": "David Petersen",
+      "from": "Kitsa, Otterball Elite",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/d/0/d0bbfdc9-8d68-4b4e-ac68-ac165cdc168d.jpg",
+      "link": "https://scryfall.com/card/d0bbfdc9-8d68-4b4e-ac68-ac165cdc168d",
+      "file": "/cards/otters/thieving-otter.webp"
+     },
      "print": "52a258be-39e3-4689-b2d0-7c353ce7d574",
      "img": "https://cards.scryfall.io/normal/front/5/2/52a258be-39e3-4689-b2d0-7c353ce7d574.jpg"
     },
@@ -600,6 +609,15 @@
     },
     {
      "name": "Sorcerer Class",
+     "art": {
+      "kind": "pasted",
+      "artist": "Cory Godbey",
+      "from": "Alania, Divergent Storm",
+      "set": "BLB",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/9/f9dc7b8e-d381-49a0-a7f8-c8cd9acadc54.jpg",
+      "link": "https://scryfall.com/card/f9dc7b8e-d381-49a0-a7f8-c8cd9acadc54",
+      "file": "/cards/otters/sorcerer-class.webp"
+     },
      "print": "f754b385-a28d-48de-a91f-2b4f33cc47f7",
      "img": "https://cards.scryfall.io/normal/front/f/7/f754b385-a28d-48de-a91f-2b4f33cc47f7.jpg"
     },
@@ -1215,6 +1233,15 @@
      },
      {
       "name": "Thieving Otter",
+      "art": {
+       "kind": "pasted",
+       "artist": "David Petersen",
+       "from": "Kitsa, Otterball Elite",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/d/0/d0bbfdc9-8d68-4b4e-ac68-ac165cdc168d.jpg",
+       "link": "https://scryfall.com/card/d0bbfdc9-8d68-4b4e-ac68-ac165cdc168d",
+       "file": "/cards/otters/thieving-otter.webp"
+      },
       "print": "52a258be-39e3-4689-b2d0-7c353ce7d574",
       "img": "https://cards.scryfall.io/normal/front/5/2/52a258be-39e3-4689-b2d0-7c353ce7d574.jpg"
      },
@@ -1661,6 +1688,15 @@
      },
      {
       "name": "Sorcerer Class",
+      "art": {
+       "kind": "pasted",
+       "artist": "Cory Godbey",
+       "from": "Alania, Divergent Storm",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/f/9/f9dc7b8e-d381-49a0-a7f8-c8cd9acadc54.jpg",
+       "link": "https://scryfall.com/card/f9dc7b8e-d381-49a0-a7f8-c8cd9acadc54",
+       "file": "/cards/otters/sorcerer-class.webp"
+      },
       "print": "f754b385-a28d-48de-a91f-2b4f33cc47f7",
       "img": "https://cards.scryfall.io/normal/front/f/7/f754b385-a28d-48de-a91f-2b4f33cc47f7.jpg"
      },

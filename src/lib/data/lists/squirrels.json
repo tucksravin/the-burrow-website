@@ -195,6 +195,15 @@
     },
     {
      "name": "Ravenous Squirrel",
+     "art": {
+      "kind": "pasted",
+      "artist": "Rudy Siswanto",
+      "from": "Squirrel Mob",
+      "set": "SLD",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/f/ff276249-e7ca-4264-9039-d32b38cc4a7e.jpg",
+      "link": "https://scryfall.com/card/ff276249-e7ca-4264-9039-d32b38cc4a7e",
+      "file": "/cards/squirrels/ravenous-squirrel.webp"
+     },
      "print": "fe425d81-833f-4ab9-b0e4-a1fa8ed26426",
      "img": "https://cards.scryfall.io/normal/front/f/e/fe425d81-833f-4ab9-b0e4-a1fa8ed26426.jpg"
     },
@@ -541,6 +550,15 @@
     },
     {
      "name": "Growing Rites of Itlimoc",
+     "art": {
+      "kind": "pasted",
+      "artist": "Mark Poole",
+      "from": "Verdant Command",
+      "set": "MH2",
+      "crop": "https://cards.scryfall.io/art_crop/front/0/7/070a3f30-0839-4678-a37c-475ee189811e.jpg",
+      "link": "https://scryfall.com/card/070a3f30-0839-4678-a37c-475ee189811e",
+      "file": "/cards/squirrels/growing-rites-of-itlimoc.webp"
+     },
      "print": "004524bf-b249-4dac-9c10-44d57143feb9",
      "img": "https://cards.scryfall.io/normal/front/0/0/004524bf-b249-4dac-9c10-44d57143feb9.jpg"
     },
@@ -950,11 +968,11 @@
    "name": "Icon of Ancestry",
    "art": {
     "kind": "pasted",
-    "artist": "Aldo Domínguez",
-    "from": "Chronicle of Victory",
-    "set": "ECL",
-    "crop": "https://cards.scryfall.io/art_crop/front/b/3/b3c2d68d-690b-41e7-99ed-2d20c7e0a9b4.jpg",
-    "link": "https://scryfall.com/card/b3c2d68d-690b-41e7-99ed-2d20c7e0a9b4",
+    "artist": "Lucas Graciano",
+    "from": "Toski, Bearer of Secrets",
+    "set": "SPG",
+    "crop": "https://cards.scryfall.io/art_crop/front/0/1/0153d1ad-c8ee-42ff-a059-b763c2cfb7be.jpg",
+    "link": "https://scryfall.com/card/0153d1ad-c8ee-42ff-a059-b763c2cfb7be",
     "file": "/cards/squirrels/icon-of-ancestry.webp"
    },
    "print": "f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db",
@@ -1433,6 +1451,15 @@
      },
      {
       "name": "Ravenous Squirrel",
+      "art": {
+       "kind": "pasted",
+       "artist": "Rudy Siswanto",
+       "from": "Squirrel Mob",
+       "set": "SLD",
+       "crop": "https://cards.scryfall.io/art_crop/front/f/f/ff276249-e7ca-4264-9039-d32b38cc4a7e.jpg",
+       "link": "https://scryfall.com/card/ff276249-e7ca-4264-9039-d32b38cc4a7e",
+       "file": "/cards/squirrels/ravenous-squirrel.webp"
+      },
       "print": "fe425d81-833f-4ab9-b0e4-a1fa8ed26426",
       "img": "https://cards.scryfall.io/normal/front/f/e/fe425d81-833f-4ab9-b0e4-a1fa8ed26426.jpg"
      },
@@ -1779,6 +1806,15 @@
      },
      {
       "name": "Growing Rites of Itlimoc",
+      "art": {
+       "kind": "pasted",
+       "artist": "Mark Poole",
+       "from": "Verdant Command",
+       "set": "MH2",
+       "crop": "https://cards.scryfall.io/art_crop/front/0/7/070a3f30-0839-4678-a37c-475ee189811e.jpg",
+       "link": "https://scryfall.com/card/070a3f30-0839-4678-a37c-475ee189811e",
+       "file": "/cards/squirrels/growing-rites-of-itlimoc.webp"
+      },
       "print": "004524bf-b249-4dac-9c10-44d57143feb9",
       "img": "https://cards.scryfall.io/normal/front/0/0/004524bf-b249-4dac-9c10-44d57143feb9.jpg"
      },
@@ -2188,11 +2224,11 @@
     "name": "Icon of Ancestry",
     "art": {
      "kind": "pasted",
-     "artist": "Aldo Domínguez",
-     "from": "Chronicle of Victory",
-     "set": "ECL",
-     "crop": "https://cards.scryfall.io/art_crop/front/b/3/b3c2d68d-690b-41e7-99ed-2d20c7e0a9b4.jpg",
-     "link": "https://scryfall.com/card/b3c2d68d-690b-41e7-99ed-2d20c7e0a9b4",
+     "artist": "Lucas Graciano",
+     "from": "Toski, Bearer of Secrets",
+     "set": "SPG",
+     "crop": "https://cards.scryfall.io/art_crop/front/0/1/0153d1ad-c8ee-42ff-a059-b763c2cfb7be.jpg",
+     "link": "https://scryfall.com/card/0153d1ad-c8ee-42ff-a059-b763c2cfb7be",
      "file": "/cards/squirrels/icon-of-ancestry.webp"
     },
     "print": "f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db",

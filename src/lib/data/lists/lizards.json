@@ -586,11 +586,11 @@
      "name": "Shared Animosity",
      "art": {
       "kind": "pasted",
-      "artist": "Joshua Cairos",
-      "from": "Casualties of War",
-      "set": "BLC",
-      "crop": "https://cards.scryfall.io/art_crop/front/c/5/c579edb6-acba-4e44-b3d6-693cd4e0e2d8.jpg",
-      "link": "https://scryfall.com/card/c579edb6-acba-4e44-b3d6-693cd4e0e2d8",
+      "artist": "Penekor",
+      "from": "Lizard Blades",
+      "set": "NEO",
+      "crop": "https://cards.scryfall.io/art_crop/front/f/0/f0cadc1b-3434-4c38-b414-0f5ab4ca52a0.jpg",
+      "link": "https://scryfall.com/card/f0cadc1b-3434-4c38-b414-0f5ab4ca52a0",
       "file": "/cards/lizards/shared-animosity.webp"
      },
      "print": "1bd77ae9-c5ba-44af-80e9-7c852722ef6c",
@@ -849,14 +849,44 @@
   },
   {
    "name": "Rampart Crawler",
+   "art": {
+    "kind": "pasted",
+    "artist": "Tomasz Jedruszek",
+    "from": "Undercity Necrolisk",
+    "set": "GRN",
+    "crop": "https://cards.scryfall.io/art_crop/front/2/5/2571d168-38d4-46d7-afae-ffbd12bd2313.jpg",
+    "link": "https://scryfall.com/card/2571d168-38d4-46d7-afae-ffbd12bd2313",
+    "file": "/cards/lizards/rampart-crawler.webp"
+   },
+   "print": "8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4",
    "img": "https://cards.scryfall.io/normal/front/8/b/8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4.jpg"
   },
   {
    "name": "Riveteers Requisitioner",
+   "art": {
+    "kind": "pasted",
+    "artist": "Donato Giancola",
+    "from": "Sandstalker Moloch",
+    "set": "MOM",
+    "crop": "https://cards.scryfall.io/art_crop/front/e/b/eb17b083-413b-4a09-a935-ac27594e3bd6.jpg",
+    "link": "https://scryfall.com/card/eb17b083-413b-4a09-a935-ac27594e3bd6",
+    "file": "/cards/lizards/riveteers-requisitioner.webp"
+   },
+   "print": "8ab5152d-767a-47d5-acfc-f439810aaeea",
    "img": "https://cards.scryfall.io/normal/front/8/a/8ab5152d-767a-47d5-acfc-f439810aaeea.jpg"
   },
   {
    "name": "Pyrotechnic Performer",
+   "art": {
+    "kind": "pasted",
+    "artist": "Chris Seaman",
+    "from": "Sizzling Changeling",
+    "set": "ECL",
+    "crop": "https://cards.scryfall.io/art_crop/front/e/5/e58f0722-9ad1-4952-9aee-ea8137c58911.jpg",
+    "link": "https://scryfall.com/card/e58f0722-9ad1-4952-9aee-ea8137c58911",
+    "file": "/cards/lizards/pyrotechnic-performer.webp"
+   },
+   "print": "0fa5671b-2651-4944-a50a-c768ec70229e",
    "img": "https://cards.scryfall.io/normal/front/0/f/0fa5671b-2651-4944-a50a-c768ec70229e.jpg"
   },
   {
@@ -865,14 +895,44 @@
   },
   {
    "name": "Hellspur Posse Boss",
+   "art": {
+    "kind": "pasted",
+    "artist": "Campbell White",
+    "from": "Sunbathing Rootwalla",
+    "set": "DMU",
+    "crop": "https://cards.scryfall.io/art_crop/front/7/a/7ae6f015-2ad6-4b8e-8590-c2c2d01b6d98.jpg",
+    "link": "https://scryfall.com/card/7ae6f015-2ad6-4b8e-8590-c2c2d01b6d98",
+    "file": "/cards/lizards/hellspur-posse-boss.webp"
+   },
+   "print": "5f348c7e-7d72-40f1-a65f-ee7ff4b09412",
    "img": "https://cards.scryfall.io/normal/front/5/f/5f348c7e-7d72-40f1-a65f-ee7ff4b09412.jpg"
   },
   {
    "name": "Graywater's Fixer",
+   "art": {
+    "kind": "pasted",
+    "artist": "Josh Hass",
+    "from": "Lens Flare",
+    "set": "MH2",
+    "crop": "https://cards.scryfall.io/art_crop/front/7/d/7d92f037-a121-428a-ac53-98437366ecfd.jpg",
+    "link": "https://scryfall.com/card/7d92f037-a121-428a-ac53-98437366ecfd",
+    "file": "/cards/lizards/graywater-s-fixer.webp"
+   },
+   "print": "958cef68-8417-40c1-8943-c816a3c8a2fd",
    "img": "https://cards.scryfall.io/normal/front/9/5/958cef68-8417-40c1-8943-c816a3c8a2fd.jpg"
   },
   {
    "name": "Mezzio Mugger",
+   "art": {
+    "kind": "pasted",
+    "artist": "Dave Greco",
+    "from": "Clandestine Chameleon",
+    "set": "UNF",
+    "crop": "https://cards.scryfall.io/art_crop/front/e/7/e7c7254a-68fd-4841-9f88-ebf54d5e9731.jpg",
+    "link": "https://scryfall.com/card/e7c7254a-68fd-4841-9f88-ebf54d5e9731",
+    "file": "/cards/lizards/mezzio-mugger.webp"
+   },
+   "print": "768e84a3-41b9-4f54-ae29-e5c7ae109e9a",
    "img": "https://cards.scryfall.io/normal/front/7/6/768e84a3-41b9-4f54-ae29-e5c7ae109e9a.jpg"
   }
  ],
@@ -1022,6 +1082,16 @@
      },
      {
       "name": "Graywater's Fixer",
+      "art": {
+       "kind": "pasted",
+       "artist": "Josh Hass",
+       "from": "Lens Flare",
+       "set": "MH2",
+       "crop": "https://cards.scryfall.io/art_crop/front/7/d/7d92f037-a121-428a-ac53-98437366ecfd.jpg",
+       "link": "https://scryfall.com/card/7d92f037-a121-428a-ac53-98437366ecfd",
+       "file": "/cards/lizards/graywater-s-fixer.webp"
+      },
+      "print": "958cef68-8417-40c1-8943-c816a3c8a2fd",
       "img": "https://cards.scryfall.io/normal/front/9/5/958cef68-8417-40c1-8943-c816a3c8a2fd.jpg"
      },
      {
@@ -1030,6 +1100,16 @@
      },
      {
       "name": "Hellspur Posse Boss",
+      "art": {
+       "kind": "pasted",
+       "artist": "Campbell White",
+       "from": "Sunbathing Rootwalla",
+       "set": "DMU",
+       "crop": "https://cards.scryfall.io/art_crop/front/7/a/7ae6f015-2ad6-4b8e-8590-c2c2d01b6d98.jpg",
+       "link": "https://scryfall.com/card/7ae6f015-2ad6-4b8e-8590-c2c2d01b6d98",
+       "file": "/cards/lizards/hellspur-posse-boss.webp"
+      },
+      "print": "5f348c7e-7d72-40f1-a65f-ee7ff4b09412",
       "img": "https://cards.scryfall.io/normal/front/5/f/5f348c7e-7d72-40f1-a65f-ee7ff4b09412.jpg"
      },
      {
@@ -1056,14 +1136,44 @@
      },
      {
       "name": "Mezzio Mugger",
+      "art": {
+       "kind": "pasted",
+       "artist": "Dave Greco",
+       "from": "Clandestine Chameleon",
+       "set": "UNF",
+       "crop": "https://cards.scryfall.io/art_crop/front/e/7/e7c7254a-68fd-4841-9f88-ebf54d5e9731.jpg",
+       "link": "https://scryfall.com/card/e7c7254a-68fd-4841-9f88-ebf54d5e9731",
+       "file": "/cards/lizards/mezzio-mugger.webp"
+      },
+      "print": "768e84a3-41b9-4f54-ae29-e5c7ae109e9a",
       "img": "https://cards.scryfall.io/normal/front/7/6/768e84a3-41b9-4f54-ae29-e5c7ae109e9a.jpg"
      },
      {
       "name": "Pyrotechnic Performer",
+      "art": {
+       "kind": "pasted",
+       "artist": "Chris Seaman",
+       "from": "Sizzling Changeling",
+       "set": "ECL",
+       "crop": "https://cards.scryfall.io/art_crop/front/e/5/e58f0722-9ad1-4952-9aee-ea8137c58911.jpg",
+       "link": "https://scryfall.com/card/e58f0722-9ad1-4952-9aee-ea8137c58911",
+       "file": "/cards/lizards/pyrotechnic-performer.webp"
+      },
+      "print": "0fa5671b-2651-4944-a50a-c768ec70229e",
       "img": "https://cards.scryfall.io/normal/front/0/f/0fa5671b-2651-4944-a50a-c768ec70229e.jpg"
      },
      {
       "name": "Rampart Crawler",
+      "art": {
+       "kind": "pasted",
+       "artist": "Tomasz Jedruszek",
+       "from": "Undercity Necrolisk",
+       "set": "GRN",
+       "crop": "https://cards.scryfall.io/art_crop/front/2/5/2571d168-38d4-46d7-afae-ffbd12bd2313.jpg",
+       "link": "https://scryfall.com/card/2571d168-38d4-46d7-afae-ffbd12bd2313",
+       "file": "/cards/lizards/rampart-crawler.webp"
+      },
+      "print": "8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4",
       "img": "https://cards.scryfall.io/normal/front/8/b/8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4.jpg"
      },
      {
@@ -1076,6 +1186,16 @@
      },
      {
       "name": "Riveteers Requisitioner",
+      "art": {
+       "kind": "pasted",
+       "artist": "Donato Giancola",
+       "from": "Sandstalker Moloch",
+       "set": "MOM",
+       "crop": "https://cards.scryfall.io/art_crop/front/e/b/eb17b083-413b-4a09-a935-ac27594e3bd6.jpg",
+       "link": "https://scryfall.com/card/eb17b083-413b-4a09-a935-ac27594e3bd6",
+       "file": "/cards/lizards/riveteers-requisitioner.webp"
+      },
+      "print": "8ab5152d-767a-47d5-acfc-f439810aaeea",
       "img": "https://cards.scryfall.io/normal/front/8/a/8ab5152d-767a-47d5-acfc-f439810aaeea.jpg"
      },
      {
@@ -1497,11 +1617,11 @@
       "name": "Shared Animosity",
       "art": {
        "kind": "pasted",
-       "artist": "Joshua Cairos",
-       "from": "Casualties of War",
-       "set": "BLC",
-       "crop": "https://cards.scryfall.io/art_crop/front/c/5/c579edb6-acba-4e44-b3d6-693cd4e0e2d8.jpg",
-       "link": "https://scryfall.com/card/c579edb6-acba-4e44-b3d6-693cd4e0e2d8",
+       "artist": "Penekor",
+       "from": "Lizard Blades",
+       "set": "NEO",
+       "crop": "https://cards.scryfall.io/art_crop/front/f/0/f0cadc1b-3434-4c38-b414-0f5ab4ca52a0.jpg",
+       "link": "https://scryfall.com/card/f0cadc1b-3434-4c38-b414-0f5ab4ca52a0",
        "file": "/cards/lizards/shared-animosity.webp"
       },
       "print": "1bd77ae9-c5ba-44af-80e9-7c852722ef6c",

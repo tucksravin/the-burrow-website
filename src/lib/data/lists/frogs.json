@@ -232,6 +232,15 @@
     },
     {
      "name": "Rampant Frogantua",
+     "art": {
+      "kind": "pasted",
+      "artist": "Jason Kang",
+      "from": "The Gitrog Monster",
+      "set": "SOI",
+      "crop": "https://cards.scryfall.io/art_crop/front/5/7/5790dd89-2be5-4a77-9450-2d3c1422bfc9.jpg",
+      "link": "https://scryfall.com/card/5790dd89-2be5-4a77-9450-2d3c1422bfc9",
+      "file": "/cards/frogs/rampant-frogantua.webp"
+     },
      "print": "40dd0261-2b45-4ac5-9b95-8769bcb91d0b",
      "img": "https://cards.scryfall.io/normal/front/4/0/40dd0261-2b45-4ac5-9b95-8769bcb91d0b.jpg"
     },
@@ -390,6 +399,15 @@
     },
     {
      "name": "Polliwallop",
+     "art": {
+      "kind": "pasted",
+      "artist": "Lie Setiawan",
+      "from": "Bogwater Lumaret",
+      "set": "SOS",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/a/7a42f51a-3377-47bb-b6fb-c0515bf1dcfb.jpg",
+      "link": "https://scryfall.com/card/7a42f51a-3377-47bb-b6fb-c0515bf1dcfb",
+      "file": "/cards/frogs/polliwallop.webp"
+     },
      "print": "6bc4963c-d90b-4588-bdb7-85956e42a623",
      "img": "https://cards.scryfall.io/normal/front/6/b/6bc4963c-d90b-4588-bdb7-85956e42a623.jpg"
     },
@@ -419,6 +437,15 @@
     },
     {
      "name": "Turn to Frog",
+     "art": {
+      "kind": "pasted",
+      "artist": "Daniel Ljunggren",
+      "from": "Halo Hopper",
+      "set": "MOM",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/0/e07baeb1-c873-42c2-8f1e-757f13572079.jpg",
+      "link": "https://scryfall.com/card/e07baeb1-c873-42c2-8f1e-757f13572079",
+      "file": "/cards/frogs/turn-to-frog.webp"
+     },
      "print": "5c2410cc-4094-48c4-a219-b4fc385b3746",
      "img": "https://cards.scryfall.io/normal/front/5/c/5c2410cc-4094-48c4-a219-b4fc385b3746.jpg"
     }
@@ -566,6 +593,15 @@
     },
     {
      "name": "Frogify",
+     "art": {
+      "kind": "pasted",
+      "artist": "David Auden Nash",
+      "from": "Unwilling Ingredient",
+      "set": "STX",
+      "crop": "https://cards.scryfall.io/art_crop/front/3/0/30448144-639a-43c7-a408-bd6ed543c231.jpg",
+      "link": "https://scryfall.com/card/30448144-639a-43c7-a408-bd6ed543c231",
+      "file": "/cards/frogs/frogify.webp"
+     },
      "print": "d89be5f5-75d4-42a0-81e9-5da5bf868e73",
      "img": "https://cards.scryfall.io/normal/front/b/6/b69cbb20-3c4e-480b-a330-9c6d6b39d12f.jpg"
     }
@@ -945,8 +981,11 @@
    "copies": 2,
    "art": {
     "kind": "pasted",
-    "artist": "Elvira Shakirova",
-    "from": "Four Fat Frogs, Sorcery: Contested Realm",
+    "artist": "Andreas Zafiratos",
+    "from": "Fractal token",
+    "set": "TDSC",
+    "crop": "https://cards.scryfall.io/art_crop/front/0/5/05386ae8-7b94-4820-9e2a-b9da41edd8f0.jpg",
+    "link": "https://scryfall.com/card/05386ae8-7b94-4820-9e2a-b9da41edd8f0",
     "file": "/cards/frogs/copy-token.webp"
    },
    "img": "https://cards.scryfall.io/normal/front/d/b/db388be3-ff31-4415-bc4b-de62f7223b1f.jpg"
@@ -961,6 +1000,12 @@
    "name": "Fractal",
    "what": "0/0 green and blue Creature — Fractal",
    "copies": 2,
+   "art": {
+    "kind": "pasted",
+    "artist": "Elvira Shakirova",
+    "from": "Four Fat Frogs, Sorcery: Contested Realm",
+    "file": "/cards/frogs/fractal-token.webp"
+   },
    "img": "https://cards.scryfall.io/normal/front/0/5/05386ae8-7b94-4820-9e2a-b9da41edd8f0.jpg"
   },
   {
@@ -1257,6 +1302,15 @@
      },
      {
       "name": "Rampant Frogantua",
+      "art": {
+       "kind": "pasted",
+       "artist": "Jason Kang",
+       "from": "The Gitrog Monster",
+       "set": "SOI",
+       "crop": "https://cards.scryfall.io/art_crop/front/5/7/5790dd89-2be5-4a77-9450-2d3c1422bfc9.jpg",
+       "link": "https://scryfall.com/card/5790dd89-2be5-4a77-9450-2d3c1422bfc9",
+       "file": "/cards/frogs/rampant-frogantua.webp"
+      },
       "print": "40dd0261-2b45-4ac5-9b95-8769bcb91d0b",
       "img": "https://cards.scryfall.io/normal/front/4/0/40dd0261-2b45-4ac5-9b95-8769bcb91d0b.jpg"
      },
@@ -1415,6 +1469,15 @@
      },
      {
       "name": "Polliwallop",
+      "art": {
+       "kind": "pasted",
+       "artist": "Lie Setiawan",
+       "from": "Bogwater Lumaret",
+       "set": "SOS",
+       "crop": "https://cards.scryfall.io/art_crop/front/7/a/7a42f51a-3377-47bb-b6fb-c0515bf1dcfb.jpg",
+       "link": "https://scryfall.com/card/7a42f51a-3377-47bb-b6fb-c0515bf1dcfb",
+       "file": "/cards/frogs/polliwallop.webp"
+      },
       "print": "6bc4963c-d90b-4588-bdb7-85956e42a623",
       "img": "https://cards.scryfall.io/normal/front/6/b/6bc4963c-d90b-4588-bdb7-85956e42a623.jpg"
      },
@@ -1439,6 +1502,15 @@
      },
      {
       "name": "Turn to Frog",
+      "art": {
+       "kind": "pasted",
+       "artist": "Daniel Ljunggren",
+       "from": "Halo Hopper",
+       "set": "MOM",
+       "crop": "https://cards.scryfall.io/art_crop/front/e/0/e07baeb1-c873-42c2-8f1e-757f13572079.jpg",
+       "link": "https://scryfall.com/card/e07baeb1-c873-42c2-8f1e-757f13572079",
+       "file": "/cards/frogs/turn-to-frog.webp"
+      },
       "print": "5c2410cc-4094-48c4-a219-b4fc385b3746",
       "img": "https://cards.scryfall.io/normal/front/5/c/5c2410cc-4094-48c4-a219-b4fc385b3746.jpg"
      }
@@ -1586,6 +1658,15 @@
      },
      {
       "name": "Frogify",
+      "art": {
+       "kind": "pasted",
+       "artist": "David Auden Nash",
+       "from": "Unwilling Ingredient",
+       "set": "STX",
+       "crop": "https://cards.scryfall.io/art_crop/front/3/0/30448144-639a-43c7-a408-bd6ed543c231.jpg",
+       "link": "https://scryfall.com/card/30448144-639a-43c7-a408-bd6ed543c231",
+       "file": "/cards/frogs/frogify.webp"
+      },
       "print": "d89be5f5-75d4-42a0-81e9-5da5bf868e73",
       "img": "https://cards.scryfall.io/normal/front/b/6/b69cbb20-3c4e-480b-a330-9c6d6b39d12f.jpg"
      }

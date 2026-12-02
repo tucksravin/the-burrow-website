@@ -31,7 +31,16 @@ CARDS = os.path.join(ROOT, "static", "cards")
 PICTURES = sys.argv[sys.argv.index("--pictures") + 1] if "--pictures" in sys.argv else None
 assert PICTURES in (None, "all", "wizards"), "--pictures all or --pictures wizards"
 # Pictures saved into the workspace by hand; their pages are in decisions/2026-11-29-0533-burrow-art-third-round.md.
-BY_HAND = {("frogs", "Eternal Witness"): "https://www.artstation.com/artwork/2Q6lg"}
+BY_HAND = {("frogs", "Eternal Witness"): "https://www.artstation.com/artwork/2Q6lg",
+           # the people pass, 2 December 2026 (workspace: tools/commander-print/side/people-audit/pass/outside/SOURCES.md)
+           ("fox", "Kitsune Palliator"): "https://www.artstation.com/artwork/Leme6K",
+           ("fox", "Split-Tail Miko"): "https://commons.wikimedia.org/wiki/File:Arctic_Fox_(Vulpes_lagopus)_from_the_viviparous_quadrupeds_of_North_America_(1845)_illustrated_by_John_Woodhouse_Audubon_(1812-1862).jpg",
+           ("fox", "Mother of Runes"): "https://commons.wikimedia.org/wiki/File:American_Black_or_Silver_Fox_(Vulpes_fulvus)_from_the_viviparous_quadrupeds_of_North_America_(1845)_illustrated_by_John_Woodhouse_Audubon_(1812-1862).jpg",
+           ("fox", "Pious Kitsune"): "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Resting_fox_1890.jpg",
+           ("fox", "Giver of Runes"): "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Stalking_fox_1896.jpg",
+           ("fox", "Selfless Samurai"): "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Fox_in_winter_landscape_1919_(02).jpg",
+           ("fox", "Silverstorm Samurai"): "https://curiosa.io/cards/arctic_fox",
+           ("fox", "Kitsune Dawnblade"): "https://index.gatcg.com/card/foraging-fox"}
 
 art, stored = {}, []
 if sys.argv[1] != "--none":

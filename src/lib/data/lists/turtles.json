@@ -89,6 +89,15 @@
     },
     {
      "name": "Bedrock Tortoise",
+     "art": {
+      "kind": "pasted",
+      "artist": "Yokota Katsumi",
+      "from": "Greater Stone Spirit",
+      "set": "CSP",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/7/77697b16-7faa-400d-a865-732c8b0d3d41.jpg",
+      "link": "https://scryfall.com/card/77697b16-7faa-400d-a865-732c8b0d3d41",
+      "file": "/cards/turtles/bedrock-tortoise.webp"
+     },
      "print": "701bd623-3100-44dc-adec-53fa3a95ab19",
      "img": "https://cards.scryfall.io/normal/front/7/0/701bd623-3100-44dc-adec-53fa3a95ab19.jpg"
     },
@@ -101,11 +110,11 @@
      "name": "Charix, the Raging Isle",
      "art": {
       "kind": "pasted",
-      "artist": "Joseph Meehan",
-      "from": "Chromeshell Crab",
-      "set": "C19",
-      "crop": "https://cards.scryfall.io/art_crop/front/c/9/c91cf95f-5007-409c-b891-00e10a3477e0.jpg",
-      "link": "https://scryfall.com/card/c91cf95f-5007-409c-b891-00e10a3477e0",
+      "artist": "Nicholas Gregory",
+      "from": "Steelbane Hydra",
+      "set": "ELD",
+      "crop": "https://cards.scryfall.io/art_crop/front/9/1/91d0e54d-6e18-44a5-adc2-d875d5b6784f.jpg",
+      "link": "https://scryfall.com/card/91d0e54d-6e18-44a5-adc2-d875d5b6784f",
       "file": "/cards/turtles/charix-the-raging-isle.webp"
      },
      "print": "e83a6804-1e3c-428c-af5e-1d56ba11c108",
@@ -663,11 +672,11 @@
      "name": "Spidersilk Armor",
      "art": {
       "kind": "pasted",
-      "artist": "Hugh Jamieson",
-      "from": "Web",
-      "set": "9ED",
-      "crop": "https://cards.scryfall.io/art_crop/front/9/1/91173ce1-62a9-4d0e-8b2a-9bc33858c4fc.jpg",
-      "link": "https://scryfall.com/card/91173ce1-62a9-4d0e-8b2a-9bc33858c4fc",
+      "artist": "Filip Burburan",
+      "from": "Quandrix Cultivator",
+      "set": "STX",
+      "crop": "https://cards.scryfall.io/art_crop/front/e/3/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5.jpg",
+      "link": "https://scryfall.com/card/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5",
       "file": "/cards/turtles/spidersilk-armor.webp"
      },
      "print": "e55202a1-c246-4b5b-94d6-43c86a69d61a",
@@ -1093,6 +1102,15 @@
      },
      {
       "name": "Bedrock Tortoise",
+      "art": {
+       "kind": "pasted",
+       "artist": "Yokota Katsumi",
+       "from": "Greater Stone Spirit",
+       "set": "CSP",
+       "crop": "https://cards.scryfall.io/art_crop/front/7/7/77697b16-7faa-400d-a865-732c8b0d3d41.jpg",
+       "link": "https://scryfall.com/card/77697b16-7faa-400d-a865-732c8b0d3d41",
+       "file": "/cards/turtles/bedrock-tortoise.webp"
+      },
       "print": "701bd623-3100-44dc-adec-53fa3a95ab19",
       "img": "https://cards.scryfall.io/normal/front/7/0/701bd623-3100-44dc-adec-53fa3a95ab19.jpg"
      },
@@ -1105,11 +1123,11 @@
       "name": "Charix, the Raging Isle",
       "art": {
        "kind": "pasted",
-       "artist": "Joseph Meehan",
-       "from": "Chromeshell Crab",
-       "set": "C19",
-       "crop": "https://cards.scryfall.io/art_crop/front/c/9/c91cf95f-5007-409c-b891-00e10a3477e0.jpg",
-       "link": "https://scryfall.com/card/c91cf95f-5007-409c-b891-00e10a3477e0",
+       "artist": "Nicholas Gregory",
+       "from": "Steelbane Hydra",
+       "set": "ELD",
+       "crop": "https://cards.scryfall.io/art_crop/front/9/1/91d0e54d-6e18-44a5-adc2-d875d5b6784f.jpg",
+       "link": "https://scryfall.com/card/91d0e54d-6e18-44a5-adc2-d875d5b6784f",
        "file": "/cards/turtles/charix-the-raging-isle.webp"
       },
       "print": "e83a6804-1e3c-428c-af5e-1d56ba11c108",
@@ -1672,11 +1690,11 @@
       "name": "Spidersilk Armor",
       "art": {
        "kind": "pasted",
-       "artist": "Hugh Jamieson",
-       "from": "Web",
-       "set": "9ED",
-       "crop": "https://cards.scryfall.io/art_crop/front/9/1/91173ce1-62a9-4d0e-8b2a-9bc33858c4fc.jpg",
-       "link": "https://scryfall.com/card/91173ce1-62a9-4d0e-8b2a-9bc33858c4fc",
+       "artist": "Filip Burburan",
+       "from": "Quandrix Cultivator",
+       "set": "STX",
+       "crop": "https://cards.scryfall.io/art_crop/front/e/3/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5.jpg",
+       "link": "https://scryfall.com/card/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5",
        "file": "/cards/turtles/spidersilk-armor.webp"
       },
       "print": "e55202a1-c246-4b5b-94d6-43c86a69d61a",

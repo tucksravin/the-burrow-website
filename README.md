@@ -61,7 +61,7 @@ The site builds on its own. These were copied from the operator's `workspace` re
 | Here | From, in `workspace` |
 |---|---|
 | `src/lib/data/howto.json` | `tools/commander-print/howto/howto.json`, whole: all seventeen decks (copied again 1 December 2026) |
-| `src/lib/data/second.json` | `tools/commander-print/howto/second.json`, whole: the second commander's full plan for each of the eight, in the how-to card's shape (copied 1 December 2026). `decks.js` stops the build if it names a deck the site does not show |
+| `src/lib/data/second.json` | `tools/commander-print/howto/second.json`, whole: the second commander's full plan for each of the sixteen printed decks, in the how-to card's shape, as their second how-to cards print it (copied 2 December 2026). `decks.js` stops the build if it names a deck the site does not show |
 | The eight deck keys in `IN_THE_SET` in `src/lib/data/decks.js` | `DECKS` in `tools/commander-print/fetch.py` |
 | The five deck keys in `LATER` in `src/lib/data/decks.js` | `LATER` in `tools/commander-print/fetch.py` |
 | The eight keys in `IN_THE_SET` and the later adds in `LATER` | `EIGHT` and `LATER_SET` in `tools/commander-print/fetch.py` |
@@ -75,7 +75,7 @@ The site builds on its own. These were copied from the operator's `workspace` re
 | `src/lib/data/box/*.svg`, `facts.json` | Written by `python3 tools/export_box.py /path/to/workspace` from `the-bench/projects/commander-deck-carousel/doc-src/deckbox.py` (`fig_section`, `fig_front`, `fig_plan` and its sizes). The words on the box page are rewritten from that script's concept sheet, `deck-box-standard.pdf`; check them against it if the box changes |
 | `src/lib/assets/stump.svg` | `tools/commander-print/backs/stumps/S1.svg`, the stump the operator picked for the card back (same script) |
 | `static/img/full/*.jpg` | The same help cards and reference cards at the size of the cut card, 750 x 1050, for the gallery |
-| `static/img/*.jpg` | The print path's renders, cropped to the cut line (36 of 822 pixels off each edge) and sized to 520 wide for help cards: `back.jpg` from `render.py backs plain`, the six reference-card sides from `render.py reference`, each deck's help card from `render.py howto <deck>` (the sixteen printed decks drawn again on 1 December 2026 with `render.py howto eight later`; the circus's is older) |
+| `static/img/*.jpg` | The print path's renders, cropped to the cut line (36 of 822 pixels off each edge) and sized to 520 wide for help cards: `back.jpg` from `render.py backs plain`, the six reference-card sides from `render.py reference`, each deck's help card from `render.py howto <deck>` (the sixteen printed decks drawn again on 1 December 2026 with `render.py howto eight later`; the circus's is older), and each second commander's from `render.py howto2` (`<deck>-second-a.jpg` and `-b.jpg`, all sixteen, 2 December 2026) |
 
 `decks.js` also holds each deck's tagline (`TAGLINE`). Each deck's results against the computer come from `sim.json` through `src/lib/data/sim.js`.
 
@@ -113,13 +113,13 @@ Each of the sixteen can be led by a second commander with a small package of swa
 A bar under the site's own (`.cmdbar`) carries the commander's name and the switch, two buttons with `aria-pressed`. It is sticky: it stays just under the site's bar at any scroll position, its height measured by the page, and on a phone it rises with the site's bar when that tucks its second row away (`--tuck` in `src/app.css`). Jumps to a place on the page stop below both bars. Switching flips the whole page:
 
 - the hero's tagline (`SECOND_TAGLINE` in `decks.js`, one for each deck with a second commander) and its "led by" line;
-- "How it plays": the plan, each turn, cards to look for, remember and words. For the eight that is the second commander's own plan, `second.json`. A later add has no full plan for its second: it shows `plan` from `alternates.json` (or `side/<deck>/alternate.json`) and keeps the first commander's other parts, labelled as the first's;
+- "How it plays": the plan, each turn, cards to look for, remember and words, from `second.json` for the second commander. A deck added later without a plan there shows `plan` from `alternates.json` (or `side/<deck>/alternate.json`) and keeps the first commander's other parts, labelled as the first's;
 - the full list: with the second chosen, the package is shown as "Takes out" and "Puts in" above the list, the cards new to the hundred are marked "in" in the list and in pictures, and the sideboard is the box's cards beside that hundred (the cards taken out go in, the cards put in come out). A basic land whose count the package changes is in the lists, but not marked;
 - the numbers against the computer: only the lists that commander led. A list led by the second carries `trades.second` in `sim.json`; every other list is the first's. A commander with no games yet says so.
 
 The page runs in this order (the operator, 1 December 2026: "plan > deck > numbers > how to card"): how it plays, the full list, the numbers, the how-to card, then the way to the other decks.
 
-The how-to card pictures stay the first commander's, one card per deck, and say so while the second leads. The address ends `#second` while the second leads, so a link opens on it; a jump to any other place on the page leaves the commander as it is.
+- the how-to card: each deck has two in the box since 2 December 2026, one for each commander, and the page and the front page's sheet show the leading commander's (`HowToCard` with `second`). The address ends `#second` while the second leads, so a link opens on it; a jump to any other place on the page leaves the commander as it is.
 
 The second hundred is `second` in each list, built by `decklist.second()` in the print path, the same function that draws the decklist cards, so the two cannot disagree.
 

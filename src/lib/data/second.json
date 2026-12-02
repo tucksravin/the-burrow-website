@@ -1,5 +1,5 @@
 {
- "_note": "The second commander's plan for each of the eight, in the how-to card's shape (howto.json's fields). Each describes the hundred decklist.second() builds from alternates.json. Written 1 December 2026 against Scryfall's card text; the operator's to approve.",
+ "_note": "The second commander's plan for each of the sixteen printed decks, in the how-to card's shape (howto.json's fields). Each describes the hundred decklist.second() builds from alternates.json or side/<deck>/alternate.json. Written 1 and 2 December 2026 against Scryfall's card text; render.py howto2 draws them as each deck's second how-to card.",
  "bello": {
   "title": "The Raccoons",
   "commander": "Muerra, Trash Tactician",
@@ -66,7 +66,7 @@
    },
    {
     "card": "Angelic Destiny",
-    "why": "+4/+4, flying and first strike; if the creature dies, the Aura returns to your hand."
+    "why": "+4/+4, flying and first strike; back to your hand if the creature dies."
    },
    {
     "card": "Eidolon of Countless Battles",
@@ -74,8 +74,8 @@
    }
   ],
   "remember": [
-   "Once flipped, Rune-Tail stays flipped. If it leaves play and comes back, it needs 30 or more life to flip again.",
-   "It prevents only damage: destroy, exile and -1/-1 still work on your creatures."
+   "Once flipped, it stays flipped; if it leaves play, it needs 30 life again to flip.",
+   "It stops only damage: destroy, exile and -1/-1 still work."
   ],
   "words": [
    {
@@ -120,12 +120,12 @@
    },
    {
     "card": "Trollbred Guardian",
-    "why": "Your creatures with +1/+1 counters have trample, Berta and the Fractals too."
+    "why": "Creatures with +1/+1 counters have trample, Berta and Fractals too."
    }
   ],
   "remember": [
    "The bigger Berta grows, the more a spell must cost to grow her again.",
-   "Mana Berta gives is lost if it is not spent in the same step."
+   "Mana Berta gives is lost if not spent in the same step."
   ],
   "words": [
    {
@@ -397,6 +397,406 @@
    {
     "word": "ward",
     "means": "A spell or ability that targets it is countered unless its owner pays the cost."
+   }
+  ]
+ },
+ "bears": {
+  "title": "The Bears",
+  "commander": "Goreclaw, Terror of Qal Sisma",
+  "plan": "Goreclaw makes your creatures with power 4 or more cost 2 mana less. When he attacks, each of them gets +1/+1 and trample. Play your big bears early, then attack together.",
+  "each_turn": [
+   "Cast your creatures with power 4 or more: each costs 2 mana less with Goreclaw out.",
+   "Attack with Goreclaw and your big creatures together.",
+   "Keep your small bears home to block."
+  ],
+  "look_for": [
+   {
+    "card": "The Great Henge",
+    "why": "Cheaper by your biggest creature's power; then each creature you play grows and draws."
+   },
+   {
+    "card": "Rishkar's Expertise",
+    "why": "Draw cards equal to your biggest power, then cast a spell of 5 mana or less free."
+   },
+   {
+    "card": "Craterhoof Behemoth",
+    "why": "Every creature gets +1/+1 for each creature you have, and trample: the finishing blow."
+   }
+  ],
+  "remember": [
+   "The discount is only for creatures whose card shows power 4 or more.",
+   "All your creatures with power 4 or more get his attack bonus, attacking or not."
+  ],
+  "words": [
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "haste",
+    "means": "It can attack and tap the turn it enters."
+   },
+   {
+    "word": "ward",
+    "means": "A spell or ability that targets it is countered unless its owner pays the cost."
+   },
+   {
+    "word": "reach",
+    "means": "Can block creatures with flying."
+   },
+   {
+    "word": "flash",
+    "means": "Cast it any time you could cast an instant."
+   }
+  ]
+ },
+ "cats": {
+  "title": "The Cats",
+  "commander": "Sovereign Okinec Ahau",
+  "plan": "When Okinec attacks, each creature you have made bigger than its printed power keeps the difference as +1/+1 counters. Pump your cats before combat, then attack with Okinec so the growth stays.",
+  "each_turn": [
+   "Pump your cats before you attack: Auras, Equipment, and cards that give +1/+1.",
+   "Attack with Okinec, so the extra power turns into counters on every creature.",
+   "Attack with the cats that win their fights."
+  ],
+  "look_for": [
+   {
+    "card": "Mirari's Wake",
+    "why": "Creatures get +1/+1, so every Okinec attack gives each one a counter."
+   },
+   {
+    "card": "Arahbo, Roar of the World",
+    "why": "Another cat gets +3/+3 at each of your combats, before Okinec attacks."
+   },
+   {
+    "card": "Innkeeper's Talent",
+    "why": "A +1/+1 counter at each of your combats; at level 3, every counter you get is doubled."
+   }
+  ],
+  "remember": [
+   "Counters count as growth: a cat with three counters gets three more each Okinec attack.",
+   "Only bonuses still there when Okinec attacks count: pump before, not after."
+  ],
+  "words": [
+   {
+    "word": "Class",
+    "means": "Pay a level cost to add the card's next ability."
+   },
+   {
+    "word": "Aura",
+    "means": "An enchantment that attaches to a creature and changes it."
+   },
+   {
+    "word": "ward",
+    "means": "A spell or ability that targets it is countered unless its owner pays the cost."
+   },
+   {
+    "word": "equip",
+    "means": "In your main phase, pay the cost to attach it to your creature."
+   },
+   {
+    "word": "first strike",
+    "means": "Deals combat damage before creatures without first strike."
+   }
+  ]
+ },
+ "wolves": {
+  "title": "The Wolves",
+  "commander": "Tolsimir, Friend to Wolves",
+  "plan": "Tolsimir brings Voja, a 3/3 Wolf token. Whenever a Wolf of yours comes into play, you gain 3 life and it may fight a creature you don't control. Play wolves to clear the way, then attack.",
+  "each_turn": [
+   "Cast wolves and cards that make Wolf tokens.",
+   "Have each new wolf fight a creature it can beat.",
+   "Attack once their best blockers are gone."
+  ],
+  "look_for": [
+   {
+    "card": "Howl of the Night Pack",
+    "why": "A 2/2 Wolf for each Forest you have: each gains you 3 life and may fight."
+   },
+   {
+    "card": "Somberwald Beastmaster",
+    "why": "A Wolf and two Beasts, and your tokens have deathtouch, so the Wolf's fight kills anything."
+   },
+   {
+    "card": "Hollowhenge Overlord",
+    "why": "At each of your upkeeps, a new 2/2 Wolf for each Wolf you have."
+   }
+  ],
+  "remember": [
+   "In a fight both creatures deal damage to each other: pick one your wolf can beat.",
+   "The fight is your choice; the 3 life is not."
+  ],
+  "words": [
+   {
+    "word": "fight",
+    "means": "Each creature deals damage equal to its power to the other."
+   },
+   {
+    "word": "flash",
+    "means": "Cast it any time you could cast an instant."
+   },
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "deathtouch",
+    "means": "Any damage it deals to a creature destroys that creature."
+   },
+   {
+    "word": "undying",
+    "means": "If it dies with no +1/+1 counter, it comes back with one."
+   }
+  ]
+ },
+ "rabbits": {
+  "title": "The Rabbits",
+  "commander": "Byrke, Long Ear of the Law",
+  "plan": "Byrke puts a +1/+1 counter on each of two creatures when he arrives. Whenever a creature of yours with a +1/+1 counter attacks, its counters double. Spread counters, then attack.",
+  "each_turn": [
+   "Put +1/+1 counters on your creatures.",
+   "Attack with the creatures that have counters: each doubles them.",
+   "Keep attacking with the biggest; it grows faster every time."
+  ],
+  "look_for": [
+   {
+    "card": "Innkeeper's Talent",
+    "why": "A counter at each of your combats; at level 3, every counter you get is doubled."
+   },
+   {
+    "card": "Doubling Season",
+    "why": "Twice the tokens and twice the counters."
+   },
+   {
+    "card": "Good-Fortune Unicorn",
+    "why": "Every other creature that arrives gets a +1/+1 counter."
+   }
+  ],
+  "remember": [
+   "Only +1/+1 counters double, and only on a creature that already has one when it attacks.",
+   "Byrke has vigilance: he attacks and can still block."
+  ],
+  "words": [
+   {
+    "word": "vigilance",
+    "means": "Attacking does not tap it."
+   },
+   {
+    "word": "offspring",
+    "means": "Pay the extra cost: a 1/1 copy arrives with it."
+   },
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "Class",
+    "means": "Pay a level cost to add the card's next ability."
+   },
+   {
+    "word": "double strike",
+    "means": "Deals combat damage twice: first, then again with the others."
+   }
+  ]
+ },
+ "diggers": {
+  "title": "The Diggers",
+  "commander": "Anzrag, the Quake-Mole",
+  "plan": "Anzrag is an 8/4. Whenever he becomes blocked, untap all your creatures, and there is another combat after this one. Make opponents block him, then attack again.",
+  "each_turn": [
+   "Attack with Anzrag: an 8/4 is hard to leave unblocked.",
+   "When he is blocked, untap and attack again with everything.",
+   "Keep 7 mana for his own ability: he must be blocked each combat that turn."
+  ],
+  "look_for": [
+   {
+    "card": "Irresistible Prey",
+    "why": "One green mana: Anzrag must be blocked this turn, and you draw a card."
+   },
+   {
+    "card": "Nessian Boar",
+    "why": "Every creature able to block it must block it, so your others get through."
+   },
+   {
+    "card": "Garruk's Uprising",
+    "why": "Your creatures have trample, and each one with power 4 or more that arrives draws a card."
+   }
+  ],
+  "remember": [
+   "Each time Anzrag is blocked, even in an extra combat, you get another combat.",
+   "An opponent may choose not to block him: then he hits for 8."
+  ],
+  "words": [
+   {
+    "word": "trample",
+    "means": "Damage beyond what kills its blocker goes to the player."
+   },
+   {
+    "word": "landfall",
+    "means": "Each time a land enters under your control."
+   },
+   {
+    "word": "fight",
+    "means": "Each creature deals damage equal to its power to the other."
+   },
+   {
+    "word": "reach",
+    "means": "Can block creatures with flying."
+   },
+   {
+    "word": "Adventure",
+    "means": "Cast the spell half first; the card waits in exile, and you may cast the creature later."
+   }
+  ]
+ },
+ "bats": {
+  "title": "The Bats",
+  "commander": "Elas il-Kor, Sadistic Pilgrim",
+  "plan": "Each creature you play gains you 1 life, and each one of yours that dies makes every opponent lose 1. Trade your small bats in combat freely: losing them still hurts your opponents.",
+  "each_turn": [
+   "Cast bats and other creatures: each gains you 1 life.",
+   "Attack with your flyers, and let small bats trade with blockers.",
+   "Keep Elas back: with deathtouch he is a fine blocker."
+  ],
+  "look_for": [
+   {
+    "card": "Marauding Blight-Priest",
+    "why": "Each time you gain life, every opponent loses 1: with Elas, each creature you play hits them all."
+   },
+   {
+    "card": "Lunar Convocation",
+    "why": "If you gained life this turn, each opponent loses 1 at your end step."
+   },
+   {
+    "card": "Moonrise Cleric",
+    "why": "Flies, and gains you 1 life each time it attacks."
+   }
+  ],
+  "remember": [
+   "Elas counts only your other creatures, tokens too.",
+   "Zoraline still plays in the ninety-nine."
+  ],
+  "words": [
+   {
+    "word": "flying",
+    "means": "Can be blocked only by creatures with flying or reach."
+   },
+   {
+    "word": "lifelink",
+    "means": "Damage it deals also gains you that much life."
+   },
+   {
+    "word": "deathtouch",
+    "means": "Any damage it deals to a creature destroys that creature."
+   },
+   {
+    "word": "offspring",
+    "means": "Pay the extra cost: a 1/1 copy arrives with it."
+   },
+   {
+    "word": "sacrifice",
+    "means": "Put your own permanent into your graveyard."
+   }
+  ]
+ },
+ "birds": {
+  "title": "The Birds",
+  "commander": "Kangee, Sky Warden",
+  "plan": "When Kangee attacks, all your attacking flyers get +2 power; when he blocks, your blocking flyers get +2 toughness. Attack with every bird, every turn.",
+  "each_turn": [
+   "Cast birds: almost all of them fly.",
+   "Attack with Kangee and every flyer together.",
+   "Kangee has vigilance, so he can block too."
+  ],
+  "look_for": [
+   {
+    "card": "Steel-Plume Marshal",
+    "why": "When it attacks, your other attacking flyers get +2/+2."
+   },
+   {
+    "card": "Battle Screech",
+    "why": "Two 1/1 flying Birds, and two more from your graveyard by tapping three white creatures."
+   },
+   {
+    "card": "Murmuration",
+    "why": "Birds get +1/+1 and vigilance, and a flying Storm Crow at your end step for each spell you cast."
+   }
+  ],
+  "remember": [
+   "Kangee's bonus needs Kangee himself to attack or block.",
+   "Flying creatures can be blocked only by creatures with flying or reach."
+  ],
+  "words": [
+   {
+    "word": "flying",
+    "means": "Can be blocked only by creatures with flying or reach."
+   },
+   {
+    "word": "vigilance",
+    "means": "Attacking does not tap it."
+   },
+   {
+    "word": "flash",
+    "means": "Cast it any time you could cast an instant."
+   },
+   {
+    "word": "scry",
+    "means": "Look at the top cards; put any of them on the bottom."
+   },
+   {
+    "word": "first strike",
+    "means": "Deals combat damage before creatures without first strike."
+   }
+  ]
+ },
+ "rats": {
+  "title": "The Rats",
+  "commander": "Marrow-Gnawer",
+  "plan": "All rats have fear: only black or artifact creatures can block them. Tap Marrow-Gnawer and sacrifice a rat to make a 1/1 Rat for each rat you still have, then send the pack in.",
+  "each_turn": [
+   "Cast rats and cards that make rats.",
+   "Tap Marrow-Gnawer and sacrifice a rat for a wave of 1/1 rats.",
+   "Attack with your rats where only black or artifact creatures could block."
+  ],
+  "look_for": [
+   {
+    "card": "Rat Colony",
+    "why": "+1/+0 for each other rat; the deck has sixteen."
+   },
+   {
+    "card": "Pack Rat",
+    "why": "As big as the number of rats you have; discard a card to copy it."
+   },
+   {
+    "card": "Lord Skitter, Sewer King",
+    "why": "A 1/1 Rat at each of your combats."
+   }
+  ],
+  "remember": [
+   "Marrow-Gnawer taps to make rats, so he must have been out since your turn began.",
+   "The new rats are counted after the sacrifice, without the one you gave up."
+  ],
+  "words": [
+   {
+    "word": "fear",
+    "means": "Can be blocked only by black or artifact creatures."
+   },
+   {
+    "word": "ninjutsu",
+    "means": "Return your unblocked attacker to hand; this enters tapped and attacking."
+   },
+   {
+    "word": "deathtouch",
+    "means": "Any damage it deals to a creature destroys that creature."
+   },
+   {
+    "word": "menace",
+    "means": "Can't be blocked except by two or more creatures."
+   },
+   {
+    "word": "sacrifice",
+    "means": "Put your own permanent into your graveyard."
    }
   ]
  }

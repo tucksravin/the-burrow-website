@@ -87,8 +87,8 @@
 					</div>
 					<div class="plays-card">
 						{#if deck.howtoCard}
-							<HowToCard {deck} />
-							<p class="pairnote">Its how-to card, front and back. Tap one to read it large.{#if leading} It is {deck.commander}’s, the first commander’s: there is one card for each deck.{/if}</p>
+							<HowToCard {deck} second={!!leading} />
+							<p class="pairnote">{leading ? `${how.commander}’s how-to card` : 'Its how-to card'}, front and back. Tap one to read it large.</p>
 						{:else}
 							<p class="pairnote">Its how-to card is written; the picture of it follows once it is printed.</p>
 						{/if}

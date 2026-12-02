@@ -2,6 +2,21 @@
 
 Newest first. Times in PT.
 
+## 2 December 2026: a second how-to card for every deck
+
+The operator: "yes, make second how-to cards for all sixteen". In `workspace`, `howto/second.json` now holds a full plan for all sixteen second commanders, and `render.py howto2` draws each as a second how-to card.
+
+On the branch `second-howto-cards`:
+- `src/lib/data/second.json`, copied again: the later adds now have full plans, so their pages no longer fall back to the one-line plan.
+- The pictures: the sixteen second cards, cropped to the cut line and sized as the first ones (`static/img/full/<deck>-second-{a,b}.jpg` at 750 x 1050, `static/img/<deck>-second-{a,b}.jpg` at 520 wide, and their WebPs from `make_webp.py`), 96 files. No other picture changed.
+- `HowToCard` takes `second`. The deck page and the front page's sheet show the leading commander's card, and say the box holds one for each commander. The build stops if a printed deck has no second plan.
+
+Checked: `npm run check` and `npm run build`. In Chromium, on all sixteen pages: switching shows the second card's pictures, which load; the gallery opens the second card; the plan is the full one. The sheet swaps its card too. The commander-bar suite passes.
+
+Backlog: none.
+
+Usage: rate limit `allowed` (seven-day window, not in overage); cost and tokens n/a.
+
 ## 2 December 2026: the turtle's lid without antlers
 
 The operator: "remove the antlers from the wood drawing of the turtle". The bench's `brushkeisai.py` took the Pride of Hull Clade's antlers off (kept there as the option `turtles-antlered`). `src/lib/data/lids/turtles.svg` is copied again from `the-bench/projects/commander-deck-carousel/art/brush-keisai/turtles.svg`, on the branch `sheet-switch` beside the sheet's switch. The credit still holds: the turtle follows Keisai's walking turtle.

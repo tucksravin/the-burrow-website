@@ -315,17 +315,20 @@
 		<div class="split cardsplit">
 			<div>
 		<p class="eyebrow">Help in the box</p>
-		<h2>Its how-to card</h2>
+		<h2>{leading ? 'Its second how-to card' : 'Its how-to card'}</h2>
 		<p class="sub">
 			{#if deck.cut}
 				The card that would have gone in the box, front and back. Tap one to read it large.
 			{:else}
-				The card that goes in the box with the deck, front and back. Tap one to read it large.
-				{#if leading}There is one card for each deck, and it is {curly(firstName)}’s, the first commander’s.{/if}
+				{#if second && deck.secondPlan}
+					The box holds two how-to cards, one for each commander. This one is {leader}’s, front and back. Tap one to read it large.
+				{:else}
+					The card that goes in the box with the deck, front and back. Tap one to read it large.
+				{/if}
 			{/if}
 		</p>
 			</div>
-			<div class="cardpair"><HowToCard {deck} /></div>
+			<div class="cardpair"><HowToCard {deck} second={!!(leading && deck.secondPlan)} /></div>
 		</div>
 	</section>
 

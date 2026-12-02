@@ -1,8 +1,9 @@
 // The decks of the Burrow: the eight in the set, the later adds and the one that was cut. What the site says about each,
 // joined to its how-to text and its lid drawing. README.md says where howto.json and lids/ come from.
 import howto from './howto.json';
-// The second commander's full plan, in the how-to card's shape, for the eight (tools/commander-print/howto/second.json in
-// the workspace repo). A later add has none: its page shows the one-line plan in its list's `second` instead.
+// The second commander's full plan, in the how-to card's shape, for each of the sixteen printed decks, as its second how-to
+// card prints it (tools/commander-print/howto/second.json in the workspace repo). A deck added later without one shows
+// the one-line plan in its list's `second` instead.
 import secondPlans from './second.json';
 
 const svgs = import.meta.glob('./lids/*.svg', { query: '?raw', import: 'default', eager: true });
@@ -224,6 +225,7 @@ export const everyDeck = [...decks, ...laterDecks, ...cutDecks];
 
 if (everyDeck.length !== Object.keys(howto).length) throw new Error("the site's decks must be the decks in howto.json");
 for (const d of printedDecks) if (!d.secondTagline) throw new Error(`no second commander's tagline for ${d.key}`);
+for (const d of printedDecks) if (!d.secondPlan) throw new Error(`no second commander's plan for ${d.key} in second.json`);
 for (const key of Object.keys(secondPlans).filter((k) => !k.startsWith('_')))
 	if (!everyDeck.some((d) => d.key === key)) throw new Error(`second.json has a plan for ${key}, which the site does not show`);
 

@@ -20,7 +20,7 @@
       "set": "M10",
       "crop": "https://cards.scryfall.io/art_crop/front/d/4/d48af662-25a3-46a0-a48c-ba8cc417490c.jpg",
       "link": "https://scryfall.com/card/d48af662-25a3-46a0-a48c-ba8cc417490c",
-      "file": "/cards/birds/augury-owl.webp"
+      "file": "/cards/birds/augury-owl.webp?v=0563e578a7"
      },
      "print": "42b8b752-086c-4d7c-a0a2-e359819c550e",
      "img": "https://cards.scryfall.io/normal/front/e/2/e25dd284-ccc5-423c-830d-d3d331212293.jpg"
@@ -44,7 +44,7 @@
       "set": "KLD",
       "crop": "https://cards.scryfall.io/art_crop/front/8/1/81dcaec6-4cb9-46d8-aed1-46f33c67dff2.jpg",
       "link": "https://scryfall.com/card/81dcaec6-4cb9-46d8-aed1-46f33c67dff2",
-      "file": "/cards/birds/beacon-hawk.webp"
+      "file": "/cards/birds/beacon-hawk.webp?v=5c2291ac7c"
      },
      "print": "be04ea4a-087e-4a6d-9973-0778a1ed2b7e",
      "img": "https://cards.scryfall.io/normal/front/b/e/be04ea4a-087e-4a6d-9973-0778a1ed2b7e.jpg"
@@ -83,7 +83,7 @@
       "set": "KHM",
       "crop": "https://cards.scryfall.io/art_crop/front/7/6/76ee3829-8dec-4c0f-a6c2-ad47a1c94cfc.jpg",
       "link": "https://scryfall.com/card/76ee3829-8dec-4c0f-a6c2-ad47a1c94cfc",
-      "file": "/cards/birds/courier-hawk.webp"
+      "file": "/cards/birds/courier-hawk.webp?v=e94027b0e6"
      },
      "print": "d06a2fb5-248d-4d2d-aa06-f325d786e949",
      "img": "https://cards.scryfall.io/normal/front/9/3/9395663f-c7af-4d51-ba2a-3b76db8c25ec.jpg"
@@ -97,7 +97,7 @@
       "set": "PCY",
       "crop": "https://cards.scryfall.io/art_crop/front/2/1/21c3bb62-63b4-4b53-9e4d-edfc7487494b.jpg",
       "link": "https://scryfall.com/card/21c3bb62-63b4-4b53-9e4d-edfc7487494b",
-      "file": "/cards/birds/eagle-of-the-watch.webp"
+      "file": "/cards/birds/eagle-of-the-watch.webp?v=4784e6eab7"
      },
      "print": "dc4b6fb1-dc06-48f4-aae2-aa8bbb573548",
      "img": "https://cards.scryfall.io/normal/front/8/a/8af7956d-f811-49d3-bef7-07f294dcea3c.jpg"
@@ -121,7 +121,7 @@
       "set": "MH1",
       "crop": "https://cards.scryfall.io/art_crop/front/2/1/217dfa26-d3ad-4fe8-9db4-ddd753a4b679.jpg",
       "link": "https://scryfall.com/card/217dfa26-d3ad-4fe8-9db4-ddd753a4b679",
-      "file": "/cards/birds/frost-trickster.webp"
+      "file": "/cards/birds/frost-trickster.webp?v=4e4ce4f808"
      },
      "print": "fd79c9cc-0a8c-4d88-96e2-cb177134a18d",
      "img": "https://cards.scryfall.io/normal/front/b/e/be2a0b62-7473-4c7e-9bf4-f0514bb2c151.jpg"
@@ -135,7 +135,7 @@
       "set": "C20",
       "crop": "https://cards.scryfall.io/art_crop/front/1/b/1b1d26c3-ce06-4d46-87fc-7623edae85b2.jpg",
       "link": "https://scryfall.com/card/1b1d26c3-ce06-4d46-87fc-7623edae85b2",
-      "file": "/cards/birds/ghirapur-osprey.webp"
+      "file": "/cards/birds/ghirapur-osprey.webp?v=ef85ff1503"
      },
      "print": "2186f382-2d68-4191-b490-a072f49eaabf",
      "img": "https://cards.scryfall.io/normal/front/2/1/2186f382-2d68-4191-b490-a072f49eaabf.jpg"
@@ -154,7 +154,7 @@
       "set": "HML",
       "crop": "https://cards.scryfall.io/art_crop/front/0/4/04d2f5e2-fb95-48b0-b7bf-689d45fa8970.jpg",
       "link": "https://scryfall.com/card/04d2f5e2-fb95-48b0-b7bf-689d45fa8970",
-      "file": "/cards/birds/healer-s-hawk.webp"
+      "file": "/cards/birds/healer-s-hawk.webp?v=b2d693627c"
      },
      "print": "3313bd5c-b657-47a3-822a-dd0d9165492a",
      "img": "https://cards.scryfall.io/normal/front/0/6/069cfaa5-bba4-4503-b54e-b98fa9f0a0fc.jpg"
@@ -173,7 +173,7 @@
       "set": "EVE",
       "crop": "https://cards.scryfall.io/art_crop/front/5/4/547f9f53-0a54-4097-9bb5-8a39732c7016.jpg",
       "link": "https://scryfall.com/card/547f9f53-0a54-4097-9bb5-8a39732c7016",
-      "file": "/cards/birds/judge-s-familiar.webp"
+      "file": "/cards/birds/judge-s-familiar.webp?v=8d51265bb4"
      },
      "print": "0fc51899-3970-416b-b7de-fadbc9678955",
      "img": "https://cards.scryfall.io/normal/front/e/d/ed363208-cf66-4205-8512-b999b67227d3.jpg"
@@ -187,7 +187,7 @@
       "set": "C20",
       "crop": "https://cards.scryfall.io/art_crop/front/2/3/23736c5f-bd1c-4505-8639-5fb92cd74b21.jpg",
       "link": "https://scryfall.com/card/23736c5f-bd1c-4505-8639-5fb92cd74b21",
-      "file": "/cards/birds/kangee-sky-warden.webp"
+      "file": "/cards/birds/kangee-sky-warden.webp?v=f4072d5117"
      },
      "print": "99988f41-99b4-4423-be5f-9dc4ec7d813b",
      "img": "https://cards.scryfall.io/normal/front/2/f/2f146425-749c-47f1-ae79-1c6cb113f425.jpg"
@@ -201,7 +201,7 @@
       "set": "CN2",
       "crop": "https://cards.scryfall.io/art_crop/front/1/f/1fe7a4f0-d677-4ae2-883c-eb46d0999584.jpg",
       "link": "https://scryfall.com/card/1fe7a4f0-d677-4ae2-883c-eb46d0999584",
-      "file": "/cards/birds/keeper-of-the-nine-gales.webp"
+      "file": "/cards/birds/keeper-of-the-nine-gales.webp?v=6af8f90eae"
      },
      "print": "f75eef50-b474-44bb-8222-3e473928304a",
      "img": "https://cards.scryfall.io/normal/front/f/7/f75eef50-b474-44bb-8222-3e473928304a.jpg"
@@ -250,7 +250,7 @@
       "set": "HML",
       "crop": "https://cards.scryfall.io/art_crop/front/7/c/7c2c7004-691b-4385-ad9b-60b93d474ebd.jpg",
       "link": "https://scryfall.com/card/7c2c7004-691b-4385-ad9b-60b93d474ebd",
-      "file": "/cards/birds/royal-falcon.webp"
+      "file": "/cards/birds/royal-falcon.webp?v=68f38d8c1d"
      },
      "print": "11270682-d751-49e7-9c84-e47bde2f2647",
      "img": "https://cards.scryfall.io/normal/front/1/0/10dfc217-ae94-4ff0-bf30-7131f97aa3c9.jpg"
@@ -294,7 +294,7 @@
       "set": "ALL",
       "crop": "https://cards.scryfall.io/art_crop/front/2/d/2dbf72f7-2360-4105-beae-946556884e40.jpg",
       "link": "https://scryfall.com/card/2dbf72f7-2360-4105-beae-946556884e40",
-      "file": "/cards/birds/silver-raven.webp"
+      "file": "/cards/birds/silver-raven.webp?v=349f0c40c5"
      },
      "print": "a671ec19-32f4-4fde-8ee0-1224471e79db",
      "img": "https://cards.scryfall.io/normal/front/a/6/a671ec19-32f4-4fde-8ee0-1224471e79db.jpg"
@@ -308,7 +308,7 @@
       "set": "KLD",
       "crop": "https://cards.scryfall.io/art_crop/front/7/9/79fb7541-7a27-40a5-aabd-fce26df03485.jpg",
       "link": "https://scryfall.com/card/79fb7541-7a27-40a5-aabd-fce26df03485",
-      "file": "/cards/birds/skymark-roc.webp"
+      "file": "/cards/birds/skymark-roc.webp?v=64de83de9c"
      },
      "print": "60601296-2229-4c48-94cc-1903926750ce",
      "img": "https://cards.scryfall.io/normal/front/6/0/60601296-2229-4c48-94cc-1903926750ce.jpg"
@@ -362,7 +362,7 @@
       "set": "LEA",
       "crop": "https://cards.scryfall.io/art_crop/front/5/5/55fe6449-1f23-43dc-adee-d144cd505b5c.jpg",
       "link": "https://scryfall.com/card/55fe6449-1f23-43dc-adee-d144cd505b5c",
-      "file": "/cards/birds/watcher-of-the-spheres.webp"
+      "file": "/cards/birds/watcher-of-the-spheres.webp?v=83c9b360ed"
      },
      "print": "354b9ea4-3d55-48cc-b426-c46b1d1bb397",
      "img": "https://cards.scryfall.io/normal/front/3/5/354b9ea4-3d55-48cc-b426-c46b1d1bb397.jpg"
@@ -402,7 +402,7 @@
       "set": "TDM",
       "crop": "https://cards.scryfall.io/art_crop/front/4/2/422f9453-ab12-4e3c-8c51-be87391395a1.jpg",
       "link": "https://scryfall.com/card/422f9453-ab12-4e3c-8c51-be87391395a1",
-      "file": "/cards/birds/get-lost.webp"
+      "file": "/cards/birds/get-lost.webp?v=71ce5ceb68"
      },
      "print": "522aa72b-2b8c-484c-872b-f082101cee35",
      "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
@@ -416,7 +416,7 @@
       "set": "WOE",
       "crop": "https://cards.scryfall.io/art_crop/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg",
       "link": "https://scryfall.com/card/1024d5f1-69f4-4a09-ba83-6fcc249217fa",
-      "file": "/cards/birds/lofty-denial.webp"
+      "file": "/cards/birds/lofty-denial.webp?v=93b1339e0c"
      },
      "print": "64832674-beb1-446e-b2f7-8a5e271139a5",
      "img": "https://cards.scryfall.io/normal/front/6/4/64832674-beb1-446e-b2f7-8a5e271139a5.jpg"
@@ -446,7 +446,7 @@
       "set": "ELD",
       "crop": "https://cards.scryfall.io/art_crop/front/3/0/30377bf0-d9b1-4c14-8dde-f74b1e02d604.jpg",
       "link": "https://scryfall.com/card/30377bf0-d9b1-4c14-8dde-f74b1e02d604",
-      "file": "/cards/birds/airborne-aid.webp"
+      "file": "/cards/birds/airborne-aid.webp?v=317085875e"
      },
      "print": "0aaa43b0-601f-4b99-a328-541b04d5696d",
      "img": "https://cards.scryfall.io/normal/front/0/a/0aaa43b0-601f-4b99-a328-541b04d5696d.jpg"
@@ -492,7 +492,7 @@
       "set": "POR",
       "crop": "https://cards.scryfall.io/art_crop/front/d/f/dfe87b59-b456-4532-a695-0dea3110d878.jpg",
       "link": "https://scryfall.com/card/dfe87b59-b456-4532-a695-0dea3110d878",
-      "file": "/cards/birds/banishing-light.webp"
+      "file": "/cards/birds/banishing-light.webp?v=d4dec841a0"
      },
      "print": "25a06f82-ebdb-4dd6-bfe8-958018ce557c",
      "img": "https://cards.scryfall.io/normal/front/2/5/25a06f82-ebdb-4dd6-bfe8-958018ce557c.jpg"
@@ -562,7 +562,7 @@
       "set": "JMP",
       "crop": "https://cards.scryfall.io/art_crop/front/2/5/25d96d9e-c6c2-4c51-ac57-b63dee0cf27a.jpg",
       "link": "https://scryfall.com/card/25d96d9e-c6c2-4c51-ac57-b63dee0cf27a",
-      "file": "/cards/birds/lupinflower-village.webp"
+      "file": "/cards/birds/lupinflower-village.webp?v=15fd8f0faf"
      },
      "print": "8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d",
      "img": "https://cards.scryfall.io/normal/front/8/a/8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d.jpg"
@@ -596,7 +596,7 @@
       "set": "DOM",
       "crop": "https://cards.scryfall.io/art_crop/front/0/2/023d333b-14f2-40ad-bb76-8b9e38040f89.jpg",
       "link": "https://scryfall.com/card/023d333b-14f2-40ad-bb76-8b9e38040f89",
-      "file": "/cards/birds/prairie-stream.webp"
+      "file": "/cards/birds/prairie-stream.webp?v=ee62f25170"
      },
      "print": "9625911f-1dd3-4044-ac06-3c0c3198b6fd",
      "img": "https://cards.scryfall.io/normal/front/e/b/ebe09b89-6b2d-4512-9bfd-b897810e8c40.jpg"
@@ -630,7 +630,7 @@
     "set": "ALL",
     "crop": "https://cards.scryfall.io/art_crop/front/f/f/ffecf097-a5b1-4bd9-ac3f-784bd44e447c.jpg",
     "link": "https://scryfall.com/card/ffecf097-a5b1-4bd9-ac3f-784bd44e447c",
-    "file": "/cards/birds/steel-plume-marshal.webp"
+    "file": "/cards/birds/steel-plume-marshal.webp?v=6a6bd99cc3"
    },
    "print": "ddbcb165-0a60-493a-8cbb-ba8b36c527da",
    "img": "https://cards.scryfall.io/normal/front/d/3/d35353c1-65a9-4ddc-b7c7-f15b93a7f21c.jpg"
@@ -659,7 +659,7 @@
     "set": "M11",
     "crop": "https://cards.scryfall.io/art_crop/front/b/e/beddd409-0154-45a5-a20d-833cf1b5e1f4.jpg",
     "link": "https://scryfall.com/card/beddd409-0154-45a5-a20d-833cf1b5e1f4",
-    "file": "/cards/birds/kangee-s-lieutenant.webp"
+    "file": "/cards/birds/kangee-s-lieutenant.webp?v=6e6921cdbe"
    },
    "print": "a0f431b3-6f4e-40a5-b9d1-f2c67b70544d",
    "img": "https://cards.scryfall.io/normal/front/d/0/d0caf32b-ab0e-4207-9aaa-75c19f88cdd9.jpg"
@@ -683,7 +683,7 @@
     "set": "THB",
     "crop": "https://cards.scryfall.io/art_crop/front/8/6/869fee23-df75-448d-9fca-6ba6713d459f.jpg",
     "link": "https://scryfall.com/card/869fee23-df75-448d-9fca-6ba6713d459f",
-    "file": "/cards/birds/aven-fisher.webp"
+    "file": "/cards/birds/aven-fisher.webp?v=6286be0742"
    },
    "print": "5b27130d-2296-4076-9829-15ab63081896",
    "img": "https://cards.scryfall.io/normal/front/9/2/92b8cd57-df68-4f6d-9612-21e66b9f0190.jpg"
@@ -750,7 +750,7 @@
      "set": "C20",
      "crop": "https://cards.scryfall.io/art_crop/front/2/3/23736c5f-bd1c-4505-8639-5fb92cd74b21.jpg",
      "link": "https://scryfall.com/card/23736c5f-bd1c-4505-8639-5fb92cd74b21",
-     "file": "/cards/birds/kangee-sky-warden.webp"
+     "file": "/cards/birds/kangee-sky-warden.webp?v=f4072d5117"
     },
     "print": "99988f41-99b4-4423-be5f-9dc4ec7d813b",
     "img": "https://cards.scryfall.io/normal/front/2/f/2f146425-749c-47f1-ae79-1c6cb113f425.jpg"
@@ -770,7 +770,7 @@
        "set": "M10",
        "crop": "https://cards.scryfall.io/art_crop/front/d/4/d48af662-25a3-46a0-a48c-ba8cc417490c.jpg",
        "link": "https://scryfall.com/card/d48af662-25a3-46a0-a48c-ba8cc417490c",
-       "file": "/cards/birds/augury-owl.webp"
+       "file": "/cards/birds/augury-owl.webp?v=0563e578a7"
       },
       "print": "42b8b752-086c-4d7c-a0a2-e359819c550e",
       "img": "https://cards.scryfall.io/normal/front/e/2/e25dd284-ccc5-423c-830d-d3d331212293.jpg"
@@ -794,7 +794,7 @@
        "set": "KLD",
        "crop": "https://cards.scryfall.io/art_crop/front/8/1/81dcaec6-4cb9-46d8-aed1-46f33c67dff2.jpg",
        "link": "https://scryfall.com/card/81dcaec6-4cb9-46d8-aed1-46f33c67dff2",
-       "file": "/cards/birds/beacon-hawk.webp"
+       "file": "/cards/birds/beacon-hawk.webp?v=5c2291ac7c"
       },
       "print": "be04ea4a-087e-4a6d-9973-0778a1ed2b7e",
       "img": "https://cards.scryfall.io/normal/front/b/e/be04ea4a-087e-4a6d-9973-0778a1ed2b7e.jpg"
@@ -828,7 +828,7 @@
        "set": "KHM",
        "crop": "https://cards.scryfall.io/art_crop/front/7/6/76ee3829-8dec-4c0f-a6c2-ad47a1c94cfc.jpg",
        "link": "https://scryfall.com/card/76ee3829-8dec-4c0f-a6c2-ad47a1c94cfc",
-       "file": "/cards/birds/courier-hawk.webp"
+       "file": "/cards/birds/courier-hawk.webp?v=e94027b0e6"
       },
       "print": "d06a2fb5-248d-4d2d-aa06-f325d786e949",
       "img": "https://cards.scryfall.io/normal/front/9/3/9395663f-c7af-4d51-ba2a-3b76db8c25ec.jpg"
@@ -847,7 +847,7 @@
        "set": "PCY",
        "crop": "https://cards.scryfall.io/art_crop/front/2/1/21c3bb62-63b4-4b53-9e4d-edfc7487494b.jpg",
        "link": "https://scryfall.com/card/21c3bb62-63b4-4b53-9e4d-edfc7487494b",
-       "file": "/cards/birds/eagle-of-the-watch.webp"
+       "file": "/cards/birds/eagle-of-the-watch.webp?v=4784e6eab7"
       },
       "print": "dc4b6fb1-dc06-48f4-aae2-aa8bbb573548",
       "img": "https://cards.scryfall.io/normal/front/8/a/8af7956d-f811-49d3-bef7-07f294dcea3c.jpg"
@@ -871,7 +871,7 @@
        "set": "MH1",
        "crop": "https://cards.scryfall.io/art_crop/front/2/1/217dfa26-d3ad-4fe8-9db4-ddd753a4b679.jpg",
        "link": "https://scryfall.com/card/217dfa26-d3ad-4fe8-9db4-ddd753a4b679",
-       "file": "/cards/birds/frost-trickster.webp"
+       "file": "/cards/birds/frost-trickster.webp?v=4e4ce4f808"
       },
       "print": "fd79c9cc-0a8c-4d88-96e2-cb177134a18d",
       "img": "https://cards.scryfall.io/normal/front/b/e/be2a0b62-7473-4c7e-9bf4-f0514bb2c151.jpg"
@@ -885,7 +885,7 @@
        "set": "C20",
        "crop": "https://cards.scryfall.io/art_crop/front/1/b/1b1d26c3-ce06-4d46-87fc-7623edae85b2.jpg",
        "link": "https://scryfall.com/card/1b1d26c3-ce06-4d46-87fc-7623edae85b2",
-       "file": "/cards/birds/ghirapur-osprey.webp"
+       "file": "/cards/birds/ghirapur-osprey.webp?v=ef85ff1503"
       },
       "print": "2186f382-2d68-4191-b490-a072f49eaabf",
       "img": "https://cards.scryfall.io/normal/front/2/1/2186f382-2d68-4191-b490-a072f49eaabf.jpg"
@@ -904,7 +904,7 @@
        "set": "HML",
        "crop": "https://cards.scryfall.io/art_crop/front/0/4/04d2f5e2-fb95-48b0-b7bf-689d45fa8970.jpg",
        "link": "https://scryfall.com/card/04d2f5e2-fb95-48b0-b7bf-689d45fa8970",
-       "file": "/cards/birds/healer-s-hawk.webp"
+       "file": "/cards/birds/healer-s-hawk.webp?v=b2d693627c"
       },
       "print": "3313bd5c-b657-47a3-822a-dd0d9165492a",
       "img": "https://cards.scryfall.io/normal/front/0/6/069cfaa5-bba4-4503-b54e-b98fa9f0a0fc.jpg"
@@ -923,7 +923,7 @@
        "set": "EVE",
        "crop": "https://cards.scryfall.io/art_crop/front/5/4/547f9f53-0a54-4097-9bb5-8a39732c7016.jpg",
        "link": "https://scryfall.com/card/547f9f53-0a54-4097-9bb5-8a39732c7016",
-       "file": "/cards/birds/judge-s-familiar.webp"
+       "file": "/cards/birds/judge-s-familiar.webp?v=8d51265bb4"
       },
       "print": "0fc51899-3970-416b-b7de-fadbc9678955",
       "img": "https://cards.scryfall.io/normal/front/e/d/ed363208-cf66-4205-8512-b999b67227d3.jpg"
@@ -937,7 +937,7 @@
        "set": "M11",
        "crop": "https://cards.scryfall.io/art_crop/front/b/e/beddd409-0154-45a5-a20d-833cf1b5e1f4.jpg",
        "link": "https://scryfall.com/card/beddd409-0154-45a5-a20d-833cf1b5e1f4",
-       "file": "/cards/birds/kangee-s-lieutenant.webp"
+       "file": "/cards/birds/kangee-s-lieutenant.webp?v=6e6921cdbe"
       },
       "print": "a0f431b3-6f4e-40a5-b9d1-f2c67b70544d",
       "img": "https://cards.scryfall.io/normal/front/d/0/d0caf32b-ab0e-4207-9aaa-75c19f88cdd9.jpg"
@@ -986,7 +986,7 @@
        "set": "HML",
        "crop": "https://cards.scryfall.io/art_crop/front/7/c/7c2c7004-691b-4385-ad9b-60b93d474ebd.jpg",
        "link": "https://scryfall.com/card/7c2c7004-691b-4385-ad9b-60b93d474ebd",
-       "file": "/cards/birds/royal-falcon.webp"
+       "file": "/cards/birds/royal-falcon.webp?v=68f38d8c1d"
       },
       "print": "11270682-d751-49e7-9c84-e47bde2f2647",
       "img": "https://cards.scryfall.io/normal/front/1/0/10dfc217-ae94-4ff0-bf30-7131f97aa3c9.jpg"
@@ -1020,7 +1020,7 @@
        "set": "ALL",
        "crop": "https://cards.scryfall.io/art_crop/front/2/d/2dbf72f7-2360-4105-beae-946556884e40.jpg",
        "link": "https://scryfall.com/card/2dbf72f7-2360-4105-beae-946556884e40",
-       "file": "/cards/birds/silver-raven.webp"
+       "file": "/cards/birds/silver-raven.webp?v=349f0c40c5"
       },
       "print": "a671ec19-32f4-4fde-8ee0-1224471e79db",
       "img": "https://cards.scryfall.io/normal/front/a/6/a671ec19-32f4-4fde-8ee0-1224471e79db.jpg"
@@ -1034,7 +1034,7 @@
        "set": "KLD",
        "crop": "https://cards.scryfall.io/art_crop/front/7/9/79fb7541-7a27-40a5-aabd-fce26df03485.jpg",
        "link": "https://scryfall.com/card/79fb7541-7a27-40a5-aabd-fce26df03485",
-       "file": "/cards/birds/skymark-roc.webp"
+       "file": "/cards/birds/skymark-roc.webp?v=64de83de9c"
       },
       "print": "60601296-2229-4c48-94cc-1903926750ce",
       "img": "https://cards.scryfall.io/normal/front/6/0/60601296-2229-4c48-94cc-1903926750ce.jpg"
@@ -1053,7 +1053,7 @@
        "set": "ALL",
        "crop": "https://cards.scryfall.io/art_crop/front/f/f/ffecf097-a5b1-4bd9-ac3f-784bd44e447c.jpg",
        "link": "https://scryfall.com/card/ffecf097-a5b1-4bd9-ac3f-784bd44e447c",
-       "file": "/cards/birds/steel-plume-marshal.webp"
+       "file": "/cards/birds/steel-plume-marshal.webp?v=6a6bd99cc3"
       },
       "print": "ddbcb165-0a60-493a-8cbb-ba8b36c527da",
       "img": "https://cards.scryfall.io/normal/front/d/3/d35353c1-65a9-4ddc-b7c7-f15b93a7f21c.jpg"
@@ -1102,7 +1102,7 @@
        "set": "LEA",
        "crop": "https://cards.scryfall.io/art_crop/front/5/5/55fe6449-1f23-43dc-adee-d144cd505b5c.jpg",
        "link": "https://scryfall.com/card/55fe6449-1f23-43dc-adee-d144cd505b5c",
-       "file": "/cards/birds/watcher-of-the-spheres.webp"
+       "file": "/cards/birds/watcher-of-the-spheres.webp?v=83c9b360ed"
       },
       "print": "354b9ea4-3d55-48cc-b426-c46b1d1bb397",
       "img": "https://cards.scryfall.io/normal/front/3/5/354b9ea4-3d55-48cc-b426-c46b1d1bb397.jpg"
@@ -1152,7 +1152,7 @@
        "set": "TDM",
        "crop": "https://cards.scryfall.io/art_crop/front/4/2/422f9453-ab12-4e3c-8c51-be87391395a1.jpg",
        "link": "https://scryfall.com/card/422f9453-ab12-4e3c-8c51-be87391395a1",
-       "file": "/cards/birds/get-lost.webp"
+       "file": "/cards/birds/get-lost.webp?v=71ce5ceb68"
       },
       "print": "522aa72b-2b8c-484c-872b-f082101cee35",
       "img": "https://cards.scryfall.io/normal/front/5/2/522aa72b-2b8c-484c-872b-f082101cee35.jpg"
@@ -1166,7 +1166,7 @@
        "set": "WOE",
        "crop": "https://cards.scryfall.io/art_crop/front/1/0/1024d5f1-69f4-4a09-ba83-6fcc249217fa.jpg",
        "link": "https://scryfall.com/card/1024d5f1-69f4-4a09-ba83-6fcc249217fa",
-       "file": "/cards/birds/lofty-denial.webp"
+       "file": "/cards/birds/lofty-denial.webp?v=93b1339e0c"
       },
       "print": "64832674-beb1-446e-b2f7-8a5e271139a5",
       "img": "https://cards.scryfall.io/normal/front/6/4/64832674-beb1-446e-b2f7-8a5e271139a5.jpg"
@@ -1196,7 +1196,7 @@
        "set": "ELD",
        "crop": "https://cards.scryfall.io/art_crop/front/3/0/30377bf0-d9b1-4c14-8dde-f74b1e02d604.jpg",
        "link": "https://scryfall.com/card/30377bf0-d9b1-4c14-8dde-f74b1e02d604",
-       "file": "/cards/birds/airborne-aid.webp"
+       "file": "/cards/birds/airborne-aid.webp?v=317085875e"
       },
       "print": "0aaa43b0-601f-4b99-a328-541b04d5696d",
       "img": "https://cards.scryfall.io/normal/front/0/a/0aaa43b0-601f-4b99-a328-541b04d5696d.jpg"
@@ -1242,7 +1242,7 @@
        "set": "POR",
        "crop": "https://cards.scryfall.io/art_crop/front/d/f/dfe87b59-b456-4532-a695-0dea3110d878.jpg",
        "link": "https://scryfall.com/card/dfe87b59-b456-4532-a695-0dea3110d878",
-       "file": "/cards/birds/banishing-light.webp"
+       "file": "/cards/birds/banishing-light.webp?v=d4dec841a0"
       },
       "print": "25a06f82-ebdb-4dd6-bfe8-958018ce557c",
       "img": "https://cards.scryfall.io/normal/front/2/5/25a06f82-ebdb-4dd6-bfe8-958018ce557c.jpg"
@@ -1312,7 +1312,7 @@
        "set": "JMP",
        "crop": "https://cards.scryfall.io/art_crop/front/2/5/25d96d9e-c6c2-4c51-ac57-b63dee0cf27a.jpg",
        "link": "https://scryfall.com/card/25d96d9e-c6c2-4c51-ac57-b63dee0cf27a",
-       "file": "/cards/birds/lupinflower-village.webp"
+       "file": "/cards/birds/lupinflower-village.webp?v=15fd8f0faf"
       },
       "print": "8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d",
       "img": "https://cards.scryfall.io/normal/front/8/a/8ab9d56f-9178-4ec9-a5f6-b934f50d8d9d.jpg"
@@ -1346,7 +1346,7 @@
        "set": "DOM",
        "crop": "https://cards.scryfall.io/art_crop/front/0/2/023d333b-14f2-40ad-bb76-8b9e38040f89.jpg",
        "link": "https://scryfall.com/card/023d333b-14f2-40ad-bb76-8b9e38040f89",
-       "file": "/cards/birds/prairie-stream.webp"
+       "file": "/cards/birds/prairie-stream.webp?v=ee62f25170"
       },
       "print": "9625911f-1dd3-4044-ac06-3c0c3198b6fd",
       "img": "https://cards.scryfall.io/normal/front/e/b/ebe09b89-6b2d-4512-9bfd-b897810e8c40.jpg"
@@ -1385,7 +1385,7 @@
      "set": "THB",
      "crop": "https://cards.scryfall.io/art_crop/front/8/6/869fee23-df75-448d-9fca-6ba6713d459f.jpg",
      "link": "https://scryfall.com/card/869fee23-df75-448d-9fca-6ba6713d459f",
-     "file": "/cards/birds/aven-fisher.webp"
+     "file": "/cards/birds/aven-fisher.webp?v=6286be0742"
     },
     "print": "5b27130d-2296-4076-9829-15ab63081896",
     "img": "https://cards.scryfall.io/normal/front/9/2/92b8cd57-df68-4f6d-9612-21e66b9f0190.jpg"
@@ -1419,7 +1419,7 @@
      "set": "CN2",
      "crop": "https://cards.scryfall.io/art_crop/front/1/f/1fe7a4f0-d677-4ae2-883c-eb46d0999584.jpg",
      "link": "https://scryfall.com/card/1fe7a4f0-d677-4ae2-883c-eb46d0999584",
-     "file": "/cards/birds/keeper-of-the-nine-gales.webp"
+     "file": "/cards/birds/keeper-of-the-nine-gales.webp?v=6af8f90eae"
     },
     "print": "f75eef50-b474-44bb-8222-3e473928304a",
     "img": "https://cards.scryfall.io/normal/front/f/7/f75eef50-b474-44bb-8222-3e473928304a.jpg"

@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 2 December 2026: changed card pictures load fresh; the foxes as they now print (branch `fresh-card-pictures`)
+
+- The operator saw the foxes' old kitsune on the site after the people pass had gone live. The cause: the files in `static/cards/` are cached for a week under their names (`static/_headers`), and a repainted card keeps its name. `export_art.py` now ends each picture's address with `?v=` and a short hash of the picture, so a changed picture is a new address. The live files themselves were right.
+- The re-export also brings in the fox's toned-down list (workspace `a4f683e`): Essence Channeler, Lifecreed Duo, Vulpikeet and Carrot Cake into the hundred, and eight cards out to the sideboard.
+- Checked: `npm run check` and `npm run build` pass.
+
 ## 3 December 2026: his taglines, a Flip button for flip cards, the bar on every deck (branch `taglines-flip-circus`)
 
 - **Taglines:** his new words for twelve commanders, among them "Sorcerous slaps!" and "Again! Again! Again!" (2 December). `decks.js` now reads every tagline from `src/lib/data/taglines.json`, a copy of the workspace's `tools/commander-print/howto/taglines.json`, so the decklist cards and the site carry the same words.

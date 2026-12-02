@@ -25,7 +25,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/6/b/6b2f6dc5-9fe8-49c1-b24c-1d99ce1da619.jpg",
       "link": "https://scryfall.com/card/6b2f6dc5-9fe8-49c1-b24c-1d99ce1da619",
-      "file": "/cards/squirrels/blood-artist.webp"
+      "file": "/cards/squirrels/blood-artist.webp?v=e3a60ea32d"
      },
      "print": "b5275d76-2947-4219-be21-614c7421614a",
      "img": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg"
@@ -79,7 +79,7 @@
       "set": "UST",
       "crop": "https://cards.scryfall.io/art_crop/front/8/3/83b60a89-cf45-4e90-a84f-d4674b926bf7.jpg",
       "link": "https://scryfall.com/card/83b60a89-cf45-4e90-a84f-d4674b926bf7",
-      "file": "/cards/squirrels/deep-forest-hermit.webp"
+      "file": "/cards/squirrels/deep-forest-hermit.webp?v=5081520fa4"
      },
      "print": "f712e233-1de8-45e4-9225-790d608ac90b",
      "img": "https://cards.scryfall.io/normal/front/f/7/f712e233-1de8-45e4-9225-790d608ac90b.jpg"
@@ -93,7 +93,7 @@
       "set": "UST",
       "crop": "https://cards.scryfall.io/art_crop/front/c/3/c3bbf567-bdb4-4f88-906c-eb1503c02d9f.jpg",
       "link": "https://scryfall.com/card/c3bbf567-bdb4-4f88-906c-eb1503c02d9f",
-      "file": "/cards/squirrels/deranged-hermit.webp"
+      "file": "/cards/squirrels/deranged-hermit.webp?v=4585e12140"
      },
      "print": "bf0e94c9-61c4-4cc0-b5ce-db62bc2660ee",
      "img": "https://cards.scryfall.io/normal/front/b/f/bf0e94c9-61c4-4cc0-b5ce-db62bc2660ee.jpg"
@@ -107,7 +107,7 @@
       "set": "UNF",
       "crop": "https://cards.scryfall.io/art_crop/front/c/f/cff9491e-ea18-4b80-ae27-8ce8a8eca9cb.jpg",
       "link": "https://scryfall.com/card/cff9491e-ea18-4b80-ae27-8ce8a8eca9cb",
-      "file": "/cards/squirrels/drey-keeper.webp"
+      "file": "/cards/squirrels/drey-keeper.webp?v=9fa14c44a7"
      },
      "print": "995529d1-e2b0-4cce-bd40-56c7ef3c33da",
      "img": "https://cards.scryfall.io/normal/front/9/9/995529d1-e2b0-4cce-bd40-56c7ef3c33da.jpg"
@@ -121,7 +121,7 @@
       "set": "TCNS",
       "crop": "https://cards.scryfall.io/art_crop/front/3/a/3af9733f-192f-4028-8ad6-aa1187dd15e7.jpg",
       "link": "https://scryfall.com/card/3af9733f-192f-4028-8ad6-aa1187dd15e7",
-      "file": "/cards/squirrels/elvish-mystic.webp"
+      "file": "/cards/squirrels/elvish-mystic.webp?v=c35ab44e3a"
      },
      "print": "4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0",
      "img": "https://cards.scryfall.io/normal/front/4/b/4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0.jpg"
@@ -155,7 +155,7 @@
       "set": "UST",
       "crop": "https://cards.scryfall.io/art_crop/front/b/7/b7793b65-d752-4563-85b4-e7666a51f2be.jpg",
       "link": "https://scryfall.com/card/b7793b65-d752-4563-85b4-e7666a51f2be",
-      "file": "/cards/squirrels/krosan-beast.webp"
+      "file": "/cards/squirrels/krosan-beast.webp?v=94dd16ba9f"
      },
      "print": "af822507-fd4c-454b-ab07-106c81c535bf",
      "img": "https://cards.scryfall.io/normal/front/a/f/af822507-fd4c-454b-ab07-106c81c535bf.jpg"
@@ -169,7 +169,7 @@
       "set": "PUST",
       "crop": "https://cards.scryfall.io/art_crop/front/c/7/c7188d0f-0329-4ecc-ab2e-dea7c5f39852.jpg",
       "link": "https://scryfall.com/card/c7188d0f-0329-4ecc-ab2e-dea7c5f39852",
-      "file": "/cards/squirrels/llanowar-elves.webp"
+      "file": "/cards/squirrels/llanowar-elves.webp?v=ce76abd17a"
      },
      "print": "5368ce20-0970-4630-8c46-439db2231a39",
      "img": "https://cards.scryfall.io/normal/front/5/3/5368ce20-0970-4630-8c46-439db2231a39.jpg"
@@ -183,7 +183,7 @@
       "set": "UND",
       "crop": "https://cards.scryfall.io/art_crop/front/e/9/e9c37a83-3d5e-4019-b180-88e2bc106dd0.jpg",
       "link": "https://scryfall.com/card/e9c37a83-3d5e-4019-b180-88e2bc106dd0",
-      "file": "/cards/squirrels/nut-collector.webp"
+      "file": "/cards/squirrels/nut-collector.webp?v=38844ef626"
      },
      "print": "32980fc5-32ef-4f6d-8972-7a9e122c02e2",
      "img": "https://cards.scryfall.io/normal/front/3/2/32980fc5-32ef-4f6d-8972-7a9e122c02e2.jpg"
@@ -202,7 +202,7 @@
       "set": "SLD",
       "crop": "https://cards.scryfall.io/art_crop/front/f/f/ff276249-e7ca-4264-9039-d32b38cc4a7e.jpg",
       "link": "https://scryfall.com/card/ff276249-e7ca-4264-9039-d32b38cc4a7e",
-      "file": "/cards/squirrels/ravenous-squirrel.webp"
+      "file": "/cards/squirrels/ravenous-squirrel.webp?v=dd2bb01d84"
      },
      "print": "fe425d81-833f-4ab9-b0e4-a1fa8ed26426",
      "img": "https://cards.scryfall.io/normal/front/f/e/fe425d81-833f-4ab9-b0e4-a1fa8ed26426.jpg"
@@ -216,7 +216,7 @@
       "set": "UNH",
       "crop": "https://cards.scryfall.io/art_crop/front/2/2/2241203c-1219-4e75-9973-7e1a44885341.jpg",
       "link": "https://scryfall.com/card/2241203c-1219-4e75-9973-7e1a44885341",
-      "file": "/cards/squirrels/scurrid-colony.webp"
+      "file": "/cards/squirrels/scurrid-colony.webp?v=65159677bd"
      },
      "print": "c9c0a096-870d-443c-92d3-f7ec1f362616",
      "img": "https://cards.scryfall.io/normal/front/c/9/c9c0a096-870d-443c-92d3-f7ec1f362616.jpg"
@@ -265,7 +265,7 @@
       "set": "PBLB",
       "crop": "https://cards.scryfall.io/art_crop/front/f/a/faa3f7e2-2cb1-4936-9577-4a00169bb3e5.jpg",
       "link": "https://scryfall.com/card/faa3f7e2-2cb1-4936-9577-4a00169bb3e5",
-      "file": "/cards/squirrels/tireless-provisioner.webp"
+      "file": "/cards/squirrels/tireless-provisioner.webp?v=cdba7f873f"
      },
      "print": "ac73d130-ceb6-41ea-af0d-314d5adba9e6",
      "img": "https://cards.scryfall.io/normal/front/a/c/ac73d130-ceb6-41ea-af0d-314d5adba9e6.jpg"
@@ -305,7 +305,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/d/f/dfd977dc-a7c3-4d0a-aca7-b25bd154e963.jpg",
       "link": "https://scryfall.com/card/dfd977dc-a7c3-4d0a-aca7-b25bd154e963",
-      "file": "/cards/squirrels/deadly-dispute.webp"
+      "file": "/cards/squirrels/deadly-dispute.webp?v=69a9db1c98"
      },
      "print": "61f2155e-c3b2-4c8e-b5b0-25dd5e29228c",
      "img": "https://cards.scryfall.io/normal/front/6/1/61f2155e-c3b2-4c8e-b5b0-25dd5e29228c.jpg"
@@ -319,7 +319,7 @@
       "set": "WOE",
       "crop": "https://cards.scryfall.io/art_crop/front/2/7/2785f716-274c-495c-b4e3-71a72e22f856.jpg",
       "link": "https://scryfall.com/card/2785f716-274c-495c-b4e3-71a72e22f856",
-      "file": "/cards/squirrels/heroic-intervention.webp"
+      "file": "/cards/squirrels/heroic-intervention.webp?v=9e8d8f06dd"
      },
      "print": "e32c67d1-187f-40df-b3b3-6036f5c92834",
      "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
@@ -333,7 +333,7 @@
       "set": "ECL",
       "crop": "https://cards.scryfall.io/art_crop/front/5/2/5201bdeb-ba47-459b-ac0d-603367914578.jpg",
       "link": "https://scryfall.com/card/5201bdeb-ba47-459b-ac0d-603367914578",
-      "file": "/cards/squirrels/putrefy.webp"
+      "file": "/cards/squirrels/putrefy.webp?v=12bd88b130"
      },
      "print": "916b3272-1b36-4c4e-b773-0bc696a7ef98",
      "img": "https://cards.scryfall.io/normal/front/9/1/916b3272-1b36-4c4e-b773-0bc696a7ef98.jpg"
@@ -352,7 +352,7 @@
       "set": "LTR",
       "crop": "https://cards.scryfall.io/art_crop/front/8/5/85d22d5d-3875-42ff-b51e-c6e21db201f5.jpg",
       "link": "https://scryfall.com/card/85d22d5d-3875-42ff-b51e-c6e21db201f5",
-      "file": "/cards/squirrels/second-harvest.webp"
+      "file": "/cards/squirrels/second-harvest.webp?v=5c00a97180"
      },
      "print": "1ee78a73-10af-461a-9fd3-962fc1f0ccb0",
      "img": "https://cards.scryfall.io/normal/front/1/e/1ee78a73-10af-461a-9fd3-962fc1f0ccb0.jpg"
@@ -366,7 +366,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/f/d/fded2b83-3b7d-4c8c-83c4-0624a1069628.jpg",
       "link": "https://scryfall.com/card/fded2b83-3b7d-4c8c-83c4-0624a1069628",
-      "file": "/cards/squirrels/tear-asunder.webp"
+      "file": "/cards/squirrels/tear-asunder.webp?v=2a06245bf3"
      },
      "print": "1c81a779-6b91-4de2-9065-d6821a787e7d",
      "img": "https://cards.scryfall.io/normal/front/1/c/1c81a779-6b91-4de2-9065-d6821a787e7d.jpg"
@@ -391,7 +391,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/5/0/50e95c7b-f0b2-4276-8c5e-4191b7ba35d1.jpg",
       "link": "https://scryfall.com/card/50e95c7b-f0b2-4276-8c5e-4191b7ba35d1",
-      "file": "/cards/squirrels/acorn-harvest.webp"
+      "file": "/cards/squirrels/acorn-harvest.webp?v=e5a418434b"
      },
      "print": "32987720-cc0c-416b-b79b-217d3b37542d",
      "img": "https://cards.scryfall.io/normal/front/3/2/32987720-cc0c-416b-b79b-217d3b37542d.jpg"
@@ -420,7 +420,7 @@
       "set": "FRA",
       "crop": "https://cards.scryfall.io/art_crop/front/d/b/db61361b-bd12-453e-abc2-bbe09b66e3d9.jpg",
       "link": "https://scryfall.com/card/db61361b-bd12-453e-abc2-bbe09b66e3d9",
-      "file": "/cards/squirrels/maelstrom-pulse.webp"
+      "file": "/cards/squirrels/maelstrom-pulse.webp?v=389a137bca"
      },
      "print": "d8f4d07b-2fc1-4d86-865b-b35526850c8e",
      "img": "https://cards.scryfall.io/normal/front/d/8/d8f4d07b-2fc1-4d86-865b-b35526850c8e.jpg"
@@ -455,7 +455,7 @@
       "set": "RTR",
       "crop": "https://cards.scryfall.io/art_crop/front/5/7/57f4e0f0-13d1-43ed-8d95-13cff94a26e7.jpg",
       "link": "https://scryfall.com/card/57f4e0f0-13d1-43ed-8d95-13cff94a26e7",
-      "file": "/cards/squirrels/arcane-signet.webp"
+      "file": "/cards/squirrels/arcane-signet.webp?v=9444907a6e"
      },
      "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
      "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
@@ -469,7 +469,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/5/f/5f0affd5-5dcd-4dd1-a694-37a9aedf4084.jpg",
       "link": "https://scryfall.com/card/5f0affd5-5dcd-4dd1-a694-37a9aedf4084",
-      "file": "/cards/squirrels/cauldron-of-essence.webp"
+      "file": "/cards/squirrels/cauldron-of-essence.webp?v=caa4ffb245"
      },
      "print": "b7091740-e70c-4cf2-8d3d-b8e1ac1fbbdd",
      "img": "https://cards.scryfall.io/normal/front/b/7/b7091740-e70c-4cf2-8d3d-b8e1ac1fbbdd.jpg"
@@ -493,7 +493,7 @@
       "set": "TKHM",
       "crop": "https://cards.scryfall.io/art_crop/front/b/3/b3ce1236-ec2f-4cd1-9701-ba6ead74c220.jpg",
       "link": "https://scryfall.com/card/b3ce1236-ec2f-4cd1-9701-ba6ead74c220",
-      "file": "/cards/squirrels/sol-ring.webp"
+      "file": "/cards/squirrels/sol-ring.webp?v=83d591c5c2"
      },
      "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
      "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
@@ -518,7 +518,7 @@
       "set": "YBLB",
       "crop": "https://cards.scryfall.io/art_crop/front/7/c/7cdc2fb2-e6f1-44c1-8d35-14df611ca15c.jpg",
       "link": "https://scryfall.com/card/7cdc2fb2-e6f1-44c1-8d35-14df611ca15c",
-      "file": "/cards/squirrels/animal-friend.webp"
+      "file": "/cards/squirrels/animal-friend.webp?v=e559d48bc5"
      },
      "print": "f6a34ff7-4e2e-4773-a0c4-10526e7369eb",
      "img": "https://cards.scryfall.io/normal/front/f/6/f6a34ff7-4e2e-4773-a0c4-10526e7369eb.jpg"
@@ -532,7 +532,7 @@
       "set": "MBC",
       "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc63c971-458a-4be9-aaa0-18df47547d59.jpg",
       "link": "https://scryfall.com/card/dc63c971-458a-4be9-aaa0-18df47547d59",
-      "file": "/cards/squirrels/beastmaster-ascension.webp"
+      "file": "/cards/squirrels/beastmaster-ascension.webp?v=16b52a0f47"
      },
      "print": "1bccf8a9-d135-431e-bcc0-15ab29f8f8cb",
      "img": "https://cards.scryfall.io/normal/front/1/b/1bccf8a9-d135-431e-bcc0-15ab29f8f8cb.jpg"
@@ -543,7 +543,7 @@
       "kind": "pasted",
       "artist": "Heidi Taillefer",
       "from": "Grain Sparrow, Sorcery: Contested Realm",
-      "file": "/cards/squirrels/druid-s-call.webp"
+      "file": "/cards/squirrels/druid-s-call.webp?v=84163a57db"
      },
      "print": "e22318a5-80c8-4fa3-ad05-8d3035caf336",
      "img": "https://cards.scryfall.io/normal/front/e/2/e22318a5-80c8-4fa3-ad05-8d3035caf336.jpg"
@@ -557,7 +557,7 @@
       "set": "MH2",
       "crop": "https://cards.scryfall.io/art_crop/front/0/7/070a3f30-0839-4678-a37c-475ee189811e.jpg",
       "link": "https://scryfall.com/card/070a3f30-0839-4678-a37c-475ee189811e",
-      "file": "/cards/squirrels/growing-rites-of-itlimoc.webp"
+      "file": "/cards/squirrels/growing-rites-of-itlimoc.webp?v=18ab01d445"
      },
      "print": "004524bf-b249-4dac-9c10-44d57143feb9",
      "img": "https://cards.scryfall.io/normal/front/0/0/004524bf-b249-4dac-9c10-44d57143feb9.jpg"
@@ -571,7 +571,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/2/3/239363df-4de8-4b64-80fc-a1f4b5c36027.jpg",
       "link": "https://scryfall.com/card/239363df-4de8-4b64-80fc-a1f4b5c36027",
-      "file": "/cards/squirrels/moldervine-reclamation.webp"
+      "file": "/cards/squirrels/moldervine-reclamation.webp?v=39dea7d8de"
      },
      "print": "ab923455-5d5d-495e-ac93-ae0f01e0605e",
      "img": "https://cards.scryfall.io/normal/front/a/b/ab923455-5d5d-495e-ac93-ae0f01e0605e.jpg"
@@ -601,7 +601,7 @@
       "set": "OLGC",
       "crop": "https://cards.scryfall.io/art_crop/front/7/7/771ab45c-1a14-4ea1-b35a-1cb00a0fc5ff.jpg",
       "link": "https://scryfall.com/card/771ab45c-1a14-4ea1-b35a-1cb00a0fc5ff",
-      "file": "/cards/squirrels/bojuka-bog.webp"
+      "file": "/cards/squirrels/bojuka-bog.webp?v=d8f82441ce"
      },
      "print": "7519b793-8fcb-40ea-bed9-285c390ded64",
      "img": "https://cards.scryfall.io/normal/front/7/5/7519b793-8fcb-40ea-bed9-285c390ded64.jpg"
@@ -615,7 +615,7 @@
       "set": "CHK",
       "crop": "https://cards.scryfall.io/art_crop/front/e/e/ee8cf7aa-388c-47ec-be59-6ba98f3853cb.jpg",
       "link": "https://scryfall.com/card/ee8cf7aa-388c-47ec-be59-6ba98f3853cb",
-      "file": "/cards/squirrels/command-tower.webp"
+      "file": "/cards/squirrels/command-tower.webp?v=a1da22b77c"
      },
      "print": "63a39996-48b7-42bb-9759-a42382ee0468",
      "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
@@ -634,7 +634,7 @@
       "set": "M10",
       "crop": "https://cards.scryfall.io/art_crop/front/d/2/d225382c-cc6f-4224-82b5-4309b72feb0b.jpg",
       "link": "https://scryfall.com/card/d225382c-cc6f-4224-82b5-4309b72feb0b",
-      "file": "/cards/squirrels/exotic-orchard.webp"
+      "file": "/cards/squirrels/exotic-orchard.webp?v=cdbc1396d0"
      },
      "print": "e6d8d98d-29b2-4ca2-bbda-4db2e8f6ae0b",
      "img": "https://cards.scryfall.io/normal/front/e/6/e6d8d98d-29b2-4ca2-bbda-4db2e8f6ae0b.jpg"
@@ -664,7 +664,7 @@
       "set": "ECC",
       "crop": "https://cards.scryfall.io/art_crop/front/8/9/89891685-d4cf-4aaf-8179-210ed135f171.jpg",
       "link": "https://scryfall.com/card/89891685-d4cf-4aaf-8179-210ed135f171",
-      "file": "/cards/squirrels/llanowar-wastes.webp"
+      "file": "/cards/squirrels/llanowar-wastes.webp?v=b865b92256"
      },
      "print": "f01e0e0e-f8c1-416d-bf4b-2b7661924e9b",
      "img": "https://cards.scryfall.io/normal/front/f/0/f01e0e0e-f8c1-416d-bf4b-2b7661924e9b.jpg"
@@ -683,7 +683,7 @@
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/d/c/dcad6aed-4694-4a5e-9a27-e9cced43a29f.jpg",
       "link": "https://scryfall.com/card/dcad6aed-4694-4a5e-9a27-e9cced43a29f",
-      "file": "/cards/squirrels/necroblossom-snarl.webp"
+      "file": "/cards/squirrels/necroblossom-snarl.webp?v=5dc9def841"
      },
      "print": "078de083-d86c-4d51-b38f-58991c0d0e0a",
      "img": "https://cards.scryfall.io/normal/front/0/7/078de083-d86c-4d51-b38f-58991c0d0e0a.jpg"
@@ -694,7 +694,7 @@
       "kind": "pasted",
       "artist": "Caio Calazans",
       "from": "Treetop Hideout, Sorcery: Contested Realm",
-      "file": "/cards/squirrels/oakhollow-village.webp"
+      "file": "/cards/squirrels/oakhollow-village.webp?v=8782cb05f6"
      },
      "print": "0d49b016-b02b-459f-85e9-c04f6bdcb94e",
      "img": "https://cards.scryfall.io/normal/front/0/d/0d49b016-b02b-459f-85e9-c04f6bdcb94e.jpg"
@@ -708,7 +708,7 @@
       "set": "MH3",
       "crop": "https://cards.scryfall.io/art_crop/front/6/5/6527c8ce-4a63-45f2-ae8e-c651e8713716.jpg",
       "link": "https://scryfall.com/card/6527c8ce-4a63-45f2-ae8e-c651e8713716",
-      "file": "/cards/squirrels/oran-rief-the-vastwood.webp"
+      "file": "/cards/squirrels/oran-rief-the-vastwood.webp?v=2cabe3bf5e"
      },
      "print": "fc3d73d8-47cd-481c-ae13-9d993fd54420",
      "img": "https://cards.scryfall.io/normal/front/f/c/fc3d73d8-47cd-481c-ae13-9d993fd54420.jpg"
@@ -727,7 +727,7 @@
       "set": "CMM",
       "crop": "https://cards.scryfall.io/art_crop/front/7/f/7f3d574a-72b5-43be-b4b5-87865bbc7b5c.jpg",
       "link": "https://scryfall.com/card/7f3d574a-72b5-43be-b4b5-87865bbc7b5c",
-      "file": "/cards/squirrels/path-of-ancestry.webp"
+      "file": "/cards/squirrels/path-of-ancestry.webp?v=c71ecae5d3"
      },
      "print": "821cb722-146d-447e-907d-dc97baa5bc4f",
      "img": "https://cards.scryfall.io/normal/front/8/2/821cb722-146d-447e-907d-dc97baa5bc4f.jpg"
@@ -752,7 +752,7 @@
       "set": "MH3",
       "crop": "https://cards.scryfall.io/art_crop/front/0/5/059164e1-894d-4586-9800-e60d6fbd6eb6.jpg",
       "link": "https://scryfall.com/card/059164e1-894d-4586-9800-e60d6fbd6eb6",
-      "file": "/cards/squirrels/swarmyard.webp"
+      "file": "/cards/squirrels/swarmyard.webp?v=cc135e1c95"
      },
      "print": "5dd51c2a-99ad-4866-9e0c-162746cb04d3",
      "img": "https://cards.scryfall.io/normal/front/5/d/5dd51c2a-99ad-4866-9e0c-162746cb04d3.jpg"
@@ -771,7 +771,7 @@
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/a/3/a3ed4f23-b237-425e-9d26-f90d70713f7b.jpg",
       "link": "https://scryfall.com/card/a3ed4f23-b237-425e-9d26-f90d70713f7b",
-      "file": "/cards/squirrels/temple-of-malady.webp"
+      "file": "/cards/squirrels/temple-of-malady.webp?v=9fc34923fd"
      },
      "print": "4685198b-d40e-47be-8632-af4a1e71e7a1",
      "img": "https://cards.scryfall.io/normal/front/4/6/4685198b-d40e-47be-8632-af4a1e71e7a1.jpg"
@@ -785,7 +785,7 @@
       "set": "STX",
       "crop": "https://cards.scryfall.io/art_crop/front/6/5/659a7d45-af0d-4a4a-a878-e8e40b732bfa.jpg",
       "link": "https://scryfall.com/card/659a7d45-af0d-4a4a-a878-e8e40b732bfa",
-      "file": "/cards/squirrels/three-tree-city.webp"
+      "file": "/cards/squirrels/three-tree-city.webp?v=10623f776c"
      },
      "print": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
      "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
@@ -804,7 +804,7 @@
       "set": "MOR",
       "crop": "https://cards.scryfall.io/art_crop/front/7/d/7d4f8cc7-3d02-4cf2-920f-2cc32b58f397.jpg",
       "link": "https://scryfall.com/card/7d4f8cc7-3d02-4cf2-920f-2cc32b58f397",
-      "file": "/cards/squirrels/undergrowth-stadium.webp"
+      "file": "/cards/squirrels/undergrowth-stadium.webp?v=4e2852ddb5"
      },
      "print": "ae16c7da-912c-4d66-b1e7-17480cd3af99",
      "img": "https://cards.scryfall.io/normal/front/a/e/ae16c7da-912c-4d66-b1e7-17480cd3af99.jpg"
@@ -823,7 +823,7 @@
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/0/9/098685c9-cd85-4279-a3b5-b495485bba35.jpg",
       "link": "https://scryfall.com/card/098685c9-cd85-4279-a3b5-b495485bba35",
-      "file": "/cards/squirrels/woodland-cemetery.webp"
+      "file": "/cards/squirrels/woodland-cemetery.webp?v=2d25dcec15"
      },
      "print": "7ab2f083-b674-4f8d-897b-9dc84ff85658",
      "img": "https://cards.scryfall.io/normal/front/7/a/7ab2f083-b674-4f8d-897b-9dc84ff85658.jpg"
@@ -842,7 +842,7 @@
     "set": "MBC",
     "crop": "https://cards.scryfall.io/art_crop/front/9/1/9121582e-5a24-45c6-8c81-c296e379b3fb.jpg",
     "link": "https://scryfall.com/card/9121582e-5a24-45c6-8c81-c296e379b3fb",
-    "file": "/cards/squirrels/garruk-cursed-huntsman.webp"
+    "file": "/cards/squirrels/garruk-cursed-huntsman.webp?v=6a64b24c3c"
    },
    "print": "abef512f-8f1d-4257-b16f-c0eed58670ec",
    "img": "https://cards.scryfall.io/normal/front/3/8/3874f322-9847-4a63-b7e1-718abbe1e0bd.jpg"
@@ -861,7 +861,7 @@
     "set": "ULG",
     "crop": "https://cards.scryfall.io/art_crop/front/5/e/5e48b989-bb64-4c71-9921-0a230fed5b11.jpg",
     "link": "https://scryfall.com/card/5e48b989-bb64-4c71-9921-0a230fed5b11",
-    "file": "/cards/squirrels/craterhoof-behemoth.webp"
+    "file": "/cards/squirrels/craterhoof-behemoth.webp?v=890ad373c6"
    },
    "print": "e8f4435a-8604-45b5-a537-dfdfcb922e16",
    "img": "https://cards.scryfall.io/normal/front/e/8/e8f4435a-8604-45b5-a537-dfdfcb922e16.jpg"
@@ -875,7 +875,7 @@
     "set": "ECL",
     "crop": "https://cards.scryfall.io/art_crop/front/8/1/81dfbfe1-143a-4637-b683-a34cfc51993d.jpg",
     "link": "https://scryfall.com/card/81dfbfe1-143a-4637-b683-a34cfc51993d",
-    "file": "/cards/squirrels/parallel-lives.webp"
+    "file": "/cards/squirrels/parallel-lives.webp?v=e6353e9709"
    },
    "print": "01033dae-fec1-41f2-b7f2-cc6a43331790",
    "img": "https://cards.scryfall.io/normal/front/0/1/01033dae-fec1-41f2-b7f2-cc6a43331790.jpg"
@@ -889,7 +889,7 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc6c9196-6d28-4cc2-9748-60e9632a502b.jpg",
     "link": "https://scryfall.com/card/dc6c9196-6d28-4cc2-9748-60e9632a502b",
-    "file": "/cards/squirrels/zulaport-cutthroat.webp"
+    "file": "/cards/squirrels/zulaport-cutthroat.webp?v=62863f23f5"
    },
    "print": "340efd40-6e1d-440e-b209-9b4993884e1d",
    "img": "https://cards.scryfall.io/normal/front/3/4/340efd40-6e1d-440e-b209-9b4993884e1d.jpg"
@@ -903,7 +903,7 @@
     "set": "YBLB",
     "crop": "https://cards.scryfall.io/art_crop/front/b/f/bf6d5001-a84e-48b7-8167-b94aa92690ac.jpg",
     "link": "https://scryfall.com/card/bf6d5001-a84e-48b7-8167-b94aa92690ac",
-    "file": "/cards/squirrels/bastion-of-remembrance.webp"
+    "file": "/cards/squirrels/bastion-of-remembrance.webp?v=952c4dafee"
    },
    "print": "3be363dc-70f0-4de3-b7de-5e4db2264883",
    "img": "https://cards.scryfall.io/normal/front/3/b/3be363dc-70f0-4de3-b7de-5e4db2264883.jpg"
@@ -917,7 +917,7 @@
     "set": "GRN",
     "crop": "https://cards.scryfall.io/art_crop/front/e/e/ee1db693-5dd9-48de-8520-014d9ad5b596.jpg",
     "link": "https://scryfall.com/card/ee1db693-5dd9-48de-8520-014d9ad5b596",
-    "file": "/cards/squirrels/door-of-destinies.webp"
+    "file": "/cards/squirrels/door-of-destinies.webp?v=1580c3850c"
    },
    "print": "ac4800be-5f77-42f5-914c-2a8e647e3af5",
    "img": "https://cards.scryfall.io/normal/front/a/c/ac4800be-5f77-42f5-914c-2a8e647e3af5.jpg"
@@ -931,7 +931,7 @@
     "set": "WWK",
     "crop": "https://cards.scryfall.io/art_crop/front/2/1/217a05a7-557f-4879-8fd1-d6c003f1751e.jpg",
     "link": "https://scryfall.com/card/217a05a7-557f-4879-8fd1-d6c003f1751e",
-    "file": "/cards/squirrels/vanquisher-s-banner.webp"
+    "file": "/cards/squirrels/vanquisher-s-banner.webp?v=422bdea8b6"
    },
    "print": "8eae5f95-909e-4de7-b767-8a16bdba5ede",
    "img": "https://cards.scryfall.io/normal/front/8/e/8eae5f95-909e-4de7-b767-8a16bdba5ede.jpg"
@@ -945,7 +945,7 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/f/7/f77049a6-0f22-415b-bc89-20bcb32accf6.jpg",
     "link": "https://scryfall.com/card/f77049a6-0f22-415b-bc89-20bcb32accf6",
-    "file": "/cards/squirrels/adaptive-automaton.webp"
+    "file": "/cards/squirrels/adaptive-automaton.webp?v=5dfa7cab94"
    },
    "print": "0955a8e9-05ea-4747-a148-8d86a800d850",
    "img": "https://cards.scryfall.io/normal/front/e/3/e35e614c-51a9-4d5c-b7fa-1a0a87108785.jpg"
@@ -959,7 +959,7 @@
     "set": "UST",
     "crop": "https://cards.scryfall.io/art_crop/front/0/0/00feacac-9496-44bf-ad58-0fd5f3b5675a.jpg",
     "link": "https://scryfall.com/card/00feacac-9496-44bf-ad58-0fd5f3b5675a",
-    "file": "/cards/squirrels/metallic-mimic.webp"
+    "file": "/cards/squirrels/metallic-mimic.webp?v=21b4b835f9"
    },
    "print": "97021da6-7008-4271-a83b-459e5c9691fa",
    "img": "https://cards.scryfall.io/normal/front/9/7/97021da6-7008-4271-a83b-459e5c9691fa.jpg"
@@ -973,7 +973,7 @@
     "set": "SPG",
     "crop": "https://cards.scryfall.io/art_crop/front/0/1/0153d1ad-c8ee-42ff-a059-b763c2cfb7be.jpg",
     "link": "https://scryfall.com/card/0153d1ad-c8ee-42ff-a059-b763c2cfb7be",
-    "file": "/cards/squirrels/icon-of-ancestry.webp"
+    "file": "/cards/squirrels/icon-of-ancestry.webp?v=bdb63c2f57"
    },
    "print": "f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db",
    "img": "https://cards.scryfall.io/normal/front/f/6/f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db.jpg"
@@ -987,7 +987,7 @@
     "set": "LCI",
     "crop": "https://cards.scryfall.io/art_crop/front/d/6/d6bedf13-c2bc-4e5d-aba3-3c0d5495a9bb.jpg",
     "link": "https://scryfall.com/card/d6bedf13-c2bc-4e5d-aba3-3c0d5495a9bb",
-    "file": "/cards/squirrels/mirkwood-bats.webp"
+    "file": "/cards/squirrels/mirkwood-bats.webp?v=18087eefb0"
    },
    "print": "15f035df-784a-4dc8-b7f5-77139a4e6e99",
    "img": "https://cards.scryfall.io/normal/front/1/5/15f035df-784a-4dc8-b7f5-77139a4e6e99.jpg"
@@ -1001,7 +1001,7 @@
     "set": "YBLB",
     "crop": "https://cards.scryfall.io/art_crop/front/5/a/5ac04d21-2610-4974-a2b3-087707bb3ccc.jpg",
     "link": "https://scryfall.com/card/5ac04d21-2610-4974-a2b3-087707bb3ccc",
-    "file": "/cards/squirrels/nadier-s-nightblade.webp"
+    "file": "/cards/squirrels/nadier-s-nightblade.webp?v=8c8a3c1e88"
    },
    "print": "b533e358-3b30-4719-a2a3-13fb9ea817c6",
    "img": "https://cards.scryfall.io/normal/front/b/5/b533e358-3b30-4719-a2a3-13fb9ea817c6.jpg"
@@ -1015,7 +1015,7 @@
     "set": "ARB",
     "crop": "https://cards.scryfall.io/art_crop/front/5/9/59038868-6278-4d8c-a107-35aa85b5648f.jpg",
     "link": "https://scryfall.com/card/59038868-6278-4d8c-a107-35aa85b5648f",
-    "file": "/cards/squirrels/seedborn-muse.webp"
+    "file": "/cards/squirrels/seedborn-muse.webp?v=90921f11ec"
    },
    "print": "f4a9cb46-d4e0-46f2-973f-09275ba0d99c",
    "img": "https://cards.scryfall.io/normal/front/f/4/f4a9cb46-d4e0-46f2-973f-09275ba0d99c.jpg"
@@ -1026,7 +1026,7 @@
     "kind": "fan card",
     "artist": "Asmodeus",
     "link": "https://drive.google.com/file/d/1jSAkiA3bycn6_GI3d-2gxurXfsljIaQJ/view",
-    "file": "/cards/squirrels/tippy-toe-terrific-partner.webp"
+    "file": "/cards/squirrels/tippy-toe-terrific-partner.webp?v=976a5ba987"
    },
    "print": "6082ab9f-290e-4230-84a0-46c7f8ed712d",
    "img": "https://cards.scryfall.io/normal/front/6/0/6082ab9f-290e-4230-84a0-46c7f8ed712d.jpg"
@@ -1040,7 +1040,7 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/3/b/3b5349db-0e0a-4b15-886e-0db403ef49cb.jpg",
     "link": "https://scryfall.com/card/3b5349db-0e0a-4b15-886e-0db403ef49cb",
-    "file": "/cards/squirrels/academy-manufactor.webp"
+    "file": "/cards/squirrels/academy-manufactor.webp?v=d9254b35ce"
    },
    "print": "2f5b4544-70d9-45ee-84a3-fa6253a53a82",
    "img": "https://cards.scryfall.io/normal/front/2/f/2f5b4544-70d9-45ee-84a3-fa6253a53a82.jpg"
@@ -1054,7 +1054,7 @@
     "set": "YDSK",
     "crop": "https://cards.scryfall.io/art_crop/front/4/6/461a7f23-ad51-4706-80b5-60d2bb40881f.jpg",
     "link": "https://scryfall.com/card/461a7f23-ad51-4706-80b5-60d2bb40881f",
-    "file": "/cards/squirrels/shamanic-revelation.webp"
+    "file": "/cards/squirrels/shamanic-revelation.webp?v=d650b9a10b"
    },
    "print": "b4e193e8-1127-475b-9af6-d0d0c44adf49",
    "img": "https://cards.scryfall.io/normal/front/b/4/b4e193e8-1127-475b-9af6-d0d0c44adf49.jpg"
@@ -1068,7 +1068,7 @@
     "set": "5DN",
     "crop": "https://cards.scryfall.io/art_crop/front/7/4/749c408a-0a19-44a3-a436-295380573f91.jpg",
     "link": "https://scryfall.com/card/749c408a-0a19-44a3-a436-295380573f91",
-    "file": "/cards/squirrels/skullclamp.webp"
+    "file": "/cards/squirrels/skullclamp.webp?v=0c79cc0ced"
    },
    "print": "e1da8b79-249b-439a-a0ad-c8784bd716df",
    "img": "https://cards.scryfall.io/normal/front/9/7/97b729d3-5965-4e16-a50a-1e9bf51a9f13.jpg"
@@ -1082,7 +1082,7 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/e/5/e50acc41-3517-42db-b1d3-1bdfd7294d84.jpg",
     "link": "https://scryfall.com/card/e50acc41-3517-42db-b1d3-1bdfd7294d84",
-    "file": "/cards/squirrels/black-market-connections.webp"
+    "file": "/cards/squirrels/black-market-connections.webp?v=c20bc91dad"
    },
    "print": "b8c66fab-7494-42b1-bc4e-dae85a48fa41",
    "img": "https://cards.scryfall.io/normal/front/b/8/b8c66fab-7494-42b1-bc4e-dae85a48fa41.jpg"
@@ -1096,7 +1096,7 @@
     "set": "CMA",
     "crop": "https://cards.scryfall.io/art_crop/front/4/2/42154a89-c12a-48fa-8eb4-1185b5df1b38.jpg",
     "link": "https://scryfall.com/card/42154a89-c12a-48fa-8eb4-1185b5df1b38",
-    "file": "/cards/squirrels/doubling-season.webp"
+    "file": "/cards/squirrels/doubling-season.webp?v=20dc06c3f0"
    },
    "print": "f2c4f80e-84a0-463b-82c3-5c6503809351",
    "img": "https://cards.scryfall.io/normal/front/f/2/f2c4f80e-84a0-463b-82c3-5c6503809351.jpg"
@@ -1110,7 +1110,7 @@
     "set": "BLC",
     "crop": "https://cards.scryfall.io/art_crop/front/a/b/ab962037-6cf3-43a7-be74-b43bfd77a7a2.jpg",
     "link": "https://scryfall.com/card/ab962037-6cf3-43a7-be74-b43bfd77a7a2",
-    "file": "/cards/squirrels/gaea-s-cradle.webp"
+    "file": "/cards/squirrels/gaea-s-cradle.webp?v=c73b4290f9"
    },
    "print": "25b0b816-0583-44aa-9dc5-f3ff48993a51",
    "img": "https://cards.scryfall.io/normal/front/2/5/25b0b816-0583-44aa-9dc5-f3ff48993a51.jpg"
@@ -1128,7 +1128,7 @@
     "set": "THB",
     "crop": "https://cards.scryfall.io/art_crop/front/c/1/c1e9c025-1cdb-4da8-8d28-14ad5efb512d.jpg",
     "link": "https://scryfall.com/card/c1e9c025-1cdb-4da8-8d28-14ad5efb512d",
-    "file": "/cards/squirrels/copy-token.webp"
+    "file": "/cards/squirrels/copy-token.webp?v=7a88e65970"
    },
    "img": "https://cards.scryfall.io/normal/front/d/b/db388be3-ff31-4415-bc4b-de62f7223b1f.jpg"
   },
@@ -1141,7 +1141,7 @@
     "artist": "Marco Ortiz Walters",
     "from": "ArtStation",
     "link": "https://www.artstation.com/artwork/qADLAz",
-    "file": "/cards/squirrels/human-soldier-token.webp"
+    "file": "/cards/squirrels/human-soldier-token.webp?v=fe6ce23910"
    },
    "img": "https://cards.scryfall.io/normal/front/6/3/631c2c16-132d-4607-ab7e-207a6af188e5.jpg"
   },
@@ -1162,7 +1162,7 @@
     "set": "IKO",
     "crop": "https://cards.scryfall.io/art_crop/front/8/f/8fc88fe0-2424-49a7-9abf-4773a547d010.jpg",
     "link": "https://scryfall.com/card/8fc88fe0-2424-49a7-9abf-4773a547d010",
-    "file": "/cards/squirrels/shapeshifter-token.webp"
+    "file": "/cards/squirrels/shapeshifter-token.webp?v=9c7809aff5"
    },
    "img": "https://cards.scryfall.io/normal/front/c/4/c4846f1d-d9ff-454b-8408-2809012d28b3.jpg"
   },
@@ -1183,7 +1183,7 @@
     "set": "KHM",
     "crop": "https://cards.scryfall.io/art_crop/front/6/0/6061113e-7dd8-4739-b4dd-55bb7f9e39a2.jpg",
     "link": "https://scryfall.com/card/6061113e-7dd8-4739-b4dd-55bb7f9e39a2",
-    "file": "/cards/squirrels/wolf-token.webp"
+    "file": "/cards/squirrels/wolf-token.webp?v=086b958473"
    },
    "img": "https://cards.scryfall.io/normal/front/8/8/88452ed7-1065-41c3-94a6-dc41108c45c1.jpg"
   },
@@ -1204,7 +1204,7 @@
     "set": "MH2",
     "crop": "https://cards.scryfall.io/art_crop/front/1/3/135db79f-6f07-486c-ae3a-d4244aaf6dc8.jpg",
     "link": "https://scryfall.com/card/135db79f-6f07-486c-ae3a-d4244aaf6dc8",
-    "file": "/cards/squirrels/clue-token.webp"
+    "file": "/cards/squirrels/clue-token.webp?v=2d1f29e6e0"
    },
    "img": "https://cards.scryfall.io/normal/front/7/6/764a906c-8b27-4ffa-bdc3-7825c6919d3e.jpg"
   },
@@ -1219,7 +1219,7 @@
     "set": "ELD",
     "crop": "https://cards.scryfall.io/art_crop/front/b/1/b11f5296-5f7d-41ca-a67d-e976273d7386.jpg",
     "link": "https://scryfall.com/card/b11f5296-5f7d-41ca-a67d-e976273d7386",
-    "file": "/cards/squirrels/food-token.webp"
+    "file": "/cards/squirrels/food-token.webp?v=4286072c15"
    },
    "img": "https://cards.scryfall.io/normal/front/0/d/0dce2241-e58b-41d4-b57c-9794fc8ee004.jpg"
   },
@@ -1234,7 +1234,7 @@
     "set": "J22",
     "crop": "https://cards.scryfall.io/art_crop/front/e/3/e3c2c145-3ddf-45d8-a5f0-f757dbd94ad1.jpg",
     "link": "https://scryfall.com/card/e3c2c145-3ddf-45d8-a5f0-f757dbd94ad1",
-    "file": "/cards/squirrels/garruk-cursed-huntsman-emblem-token.webp"
+    "file": "/cards/squirrels/garruk-cursed-huntsman-emblem-token.webp?v=ed9611d949"
    },
    "img": "https://cards.scryfall.io/normal/front/d/6/d6c65749-1774-4b36-891e-abf762c95cec.jpg"
   },
@@ -1249,7 +1249,7 @@
     "set": "LCI",
     "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c9c45b6-dedd-4481-a06a-c83ace2f18fa.jpg",
     "link": "https://scryfall.com/card/4c9c45b6-dedd-4481-a06a-c83ace2f18fa",
-    "file": "/cards/squirrels/treasure-token.webp"
+    "file": "/cards/squirrels/treasure-token.webp?v=c1873b585a"
    },
    "img": "https://cards.scryfall.io/normal/front/f/f/ff0357fb-d90c-49c7-b16a-8b52ac686c3b.jpg"
   }
@@ -1281,7 +1281,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/6/b/6b2f6dc5-9fe8-49c1-b24c-1d99ce1da619.jpg",
        "link": "https://scryfall.com/card/6b2f6dc5-9fe8-49c1-b24c-1d99ce1da619",
-       "file": "/cards/squirrels/blood-artist.webp"
+       "file": "/cards/squirrels/blood-artist.webp?v=e3a60ea32d"
       },
       "print": "b5275d76-2947-4219-be21-614c7421614a",
       "img": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg"
@@ -1340,7 +1340,7 @@
        "set": "UST",
        "crop": "https://cards.scryfall.io/art_crop/front/8/3/83b60a89-cf45-4e90-a84f-d4674b926bf7.jpg",
        "link": "https://scryfall.com/card/83b60a89-cf45-4e90-a84f-d4674b926bf7",
-       "file": "/cards/squirrels/deep-forest-hermit.webp"
+       "file": "/cards/squirrels/deep-forest-hermit.webp?v=5081520fa4"
       },
       "print": "f712e233-1de8-45e4-9225-790d608ac90b",
       "img": "https://cards.scryfall.io/normal/front/f/7/f712e233-1de8-45e4-9225-790d608ac90b.jpg"
@@ -1354,7 +1354,7 @@
        "set": "UST",
        "crop": "https://cards.scryfall.io/art_crop/front/c/3/c3bbf567-bdb4-4f88-906c-eb1503c02d9f.jpg",
        "link": "https://scryfall.com/card/c3bbf567-bdb4-4f88-906c-eb1503c02d9f",
-       "file": "/cards/squirrels/deranged-hermit.webp"
+       "file": "/cards/squirrels/deranged-hermit.webp?v=4585e12140"
       },
       "print": "bf0e94c9-61c4-4cc0-b5ce-db62bc2660ee",
       "img": "https://cards.scryfall.io/normal/front/b/f/bf0e94c9-61c4-4cc0-b5ce-db62bc2660ee.jpg"
@@ -1368,7 +1368,7 @@
        "set": "UNF",
        "crop": "https://cards.scryfall.io/art_crop/front/c/f/cff9491e-ea18-4b80-ae27-8ce8a8eca9cb.jpg",
        "link": "https://scryfall.com/card/cff9491e-ea18-4b80-ae27-8ce8a8eca9cb",
-       "file": "/cards/squirrels/drey-keeper.webp"
+       "file": "/cards/squirrels/drey-keeper.webp?v=9fa14c44a7"
       },
       "print": "995529d1-e2b0-4cce-bd40-56c7ef3c33da",
       "img": "https://cards.scryfall.io/normal/front/9/9/995529d1-e2b0-4cce-bd40-56c7ef3c33da.jpg"
@@ -1382,7 +1382,7 @@
        "set": "TCNS",
        "crop": "https://cards.scryfall.io/art_crop/front/3/a/3af9733f-192f-4028-8ad6-aa1187dd15e7.jpg",
        "link": "https://scryfall.com/card/3af9733f-192f-4028-8ad6-aa1187dd15e7",
-       "file": "/cards/squirrels/elvish-mystic.webp"
+       "file": "/cards/squirrels/elvish-mystic.webp?v=c35ab44e3a"
       },
       "print": "4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0",
       "img": "https://cards.scryfall.io/normal/front/4/b/4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0.jpg"
@@ -1411,7 +1411,7 @@
        "set": "UST",
        "crop": "https://cards.scryfall.io/art_crop/front/b/7/b7793b65-d752-4563-85b4-e7666a51f2be.jpg",
        "link": "https://scryfall.com/card/b7793b65-d752-4563-85b4-e7666a51f2be",
-       "file": "/cards/squirrels/krosan-beast.webp"
+       "file": "/cards/squirrels/krosan-beast.webp?v=94dd16ba9f"
       },
       "print": "af822507-fd4c-454b-ab07-106c81c535bf",
       "img": "https://cards.scryfall.io/normal/front/a/f/af822507-fd4c-454b-ab07-106c81c535bf.jpg"
@@ -1425,7 +1425,7 @@
        "set": "PUST",
        "crop": "https://cards.scryfall.io/art_crop/front/c/7/c7188d0f-0329-4ecc-ab2e-dea7c5f39852.jpg",
        "link": "https://scryfall.com/card/c7188d0f-0329-4ecc-ab2e-dea7c5f39852",
-       "file": "/cards/squirrels/llanowar-elves.webp"
+       "file": "/cards/squirrels/llanowar-elves.webp?v=ce76abd17a"
       },
       "print": "5368ce20-0970-4630-8c46-439db2231a39",
       "img": "https://cards.scryfall.io/normal/front/5/3/5368ce20-0970-4630-8c46-439db2231a39.jpg"
@@ -1439,7 +1439,7 @@
        "set": "UND",
        "crop": "https://cards.scryfall.io/art_crop/front/e/9/e9c37a83-3d5e-4019-b180-88e2bc106dd0.jpg",
        "link": "https://scryfall.com/card/e9c37a83-3d5e-4019-b180-88e2bc106dd0",
-       "file": "/cards/squirrels/nut-collector.webp"
+       "file": "/cards/squirrels/nut-collector.webp?v=38844ef626"
       },
       "print": "32980fc5-32ef-4f6d-8972-7a9e122c02e2",
       "img": "https://cards.scryfall.io/normal/front/3/2/32980fc5-32ef-4f6d-8972-7a9e122c02e2.jpg"
@@ -1458,7 +1458,7 @@
        "set": "SLD",
        "crop": "https://cards.scryfall.io/art_crop/front/f/f/ff276249-e7ca-4264-9039-d32b38cc4a7e.jpg",
        "link": "https://scryfall.com/card/ff276249-e7ca-4264-9039-d32b38cc4a7e",
-       "file": "/cards/squirrels/ravenous-squirrel.webp"
+       "file": "/cards/squirrels/ravenous-squirrel.webp?v=dd2bb01d84"
       },
       "print": "fe425d81-833f-4ab9-b0e4-a1fa8ed26426",
       "img": "https://cards.scryfall.io/normal/front/f/e/fe425d81-833f-4ab9-b0e4-a1fa8ed26426.jpg"
@@ -1472,7 +1472,7 @@
        "set": "UNH",
        "crop": "https://cards.scryfall.io/art_crop/front/2/2/2241203c-1219-4e75-9973-7e1a44885341.jpg",
        "link": "https://scryfall.com/card/2241203c-1219-4e75-9973-7e1a44885341",
-       "file": "/cards/squirrels/scurrid-colony.webp"
+       "file": "/cards/squirrels/scurrid-colony.webp?v=65159677bd"
       },
       "print": "c9c0a096-870d-443c-92d3-f7ec1f362616",
       "img": "https://cards.scryfall.io/normal/front/c/9/c9c0a096-870d-443c-92d3-f7ec1f362616.jpg"
@@ -1521,7 +1521,7 @@
        "set": "PBLB",
        "crop": "https://cards.scryfall.io/art_crop/front/f/a/faa3f7e2-2cb1-4936-9577-4a00169bb3e5.jpg",
        "link": "https://scryfall.com/card/faa3f7e2-2cb1-4936-9577-4a00169bb3e5",
-       "file": "/cards/squirrels/tireless-provisioner.webp"
+       "file": "/cards/squirrels/tireless-provisioner.webp?v=cdba7f873f"
       },
       "print": "ac73d130-ceb6-41ea-af0d-314d5adba9e6",
       "img": "https://cards.scryfall.io/normal/front/a/c/ac73d130-ceb6-41ea-af0d-314d5adba9e6.jpg"
@@ -1561,7 +1561,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/d/f/dfd977dc-a7c3-4d0a-aca7-b25bd154e963.jpg",
        "link": "https://scryfall.com/card/dfd977dc-a7c3-4d0a-aca7-b25bd154e963",
-       "file": "/cards/squirrels/deadly-dispute.webp"
+       "file": "/cards/squirrels/deadly-dispute.webp?v=69a9db1c98"
       },
       "print": "61f2155e-c3b2-4c8e-b5b0-25dd5e29228c",
       "img": "https://cards.scryfall.io/normal/front/6/1/61f2155e-c3b2-4c8e-b5b0-25dd5e29228c.jpg"
@@ -1575,7 +1575,7 @@
        "set": "WOE",
        "crop": "https://cards.scryfall.io/art_crop/front/2/7/2785f716-274c-495c-b4e3-71a72e22f856.jpg",
        "link": "https://scryfall.com/card/2785f716-274c-495c-b4e3-71a72e22f856",
-       "file": "/cards/squirrels/heroic-intervention.webp"
+       "file": "/cards/squirrels/heroic-intervention.webp?v=9e8d8f06dd"
       },
       "print": "e32c67d1-187f-40df-b3b3-6036f5c92834",
       "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
@@ -1589,7 +1589,7 @@
        "set": "ECL",
        "crop": "https://cards.scryfall.io/art_crop/front/5/2/5201bdeb-ba47-459b-ac0d-603367914578.jpg",
        "link": "https://scryfall.com/card/5201bdeb-ba47-459b-ac0d-603367914578",
-       "file": "/cards/squirrels/putrefy.webp"
+       "file": "/cards/squirrels/putrefy.webp?v=12bd88b130"
       },
       "print": "916b3272-1b36-4c4e-b773-0bc696a7ef98",
       "img": "https://cards.scryfall.io/normal/front/9/1/916b3272-1b36-4c4e-b773-0bc696a7ef98.jpg"
@@ -1608,7 +1608,7 @@
        "set": "LTR",
        "crop": "https://cards.scryfall.io/art_crop/front/8/5/85d22d5d-3875-42ff-b51e-c6e21db201f5.jpg",
        "link": "https://scryfall.com/card/85d22d5d-3875-42ff-b51e-c6e21db201f5",
-       "file": "/cards/squirrels/second-harvest.webp"
+       "file": "/cards/squirrels/second-harvest.webp?v=5c00a97180"
       },
       "print": "1ee78a73-10af-461a-9fd3-962fc1f0ccb0",
       "img": "https://cards.scryfall.io/normal/front/1/e/1ee78a73-10af-461a-9fd3-962fc1f0ccb0.jpg"
@@ -1622,7 +1622,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/f/d/fded2b83-3b7d-4c8c-83c4-0624a1069628.jpg",
        "link": "https://scryfall.com/card/fded2b83-3b7d-4c8c-83c4-0624a1069628",
-       "file": "/cards/squirrels/tear-asunder.webp"
+       "file": "/cards/squirrels/tear-asunder.webp?v=2a06245bf3"
       },
       "print": "1c81a779-6b91-4de2-9065-d6821a787e7d",
       "img": "https://cards.scryfall.io/normal/front/1/c/1c81a779-6b91-4de2-9065-d6821a787e7d.jpg"
@@ -1647,7 +1647,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/5/0/50e95c7b-f0b2-4276-8c5e-4191b7ba35d1.jpg",
        "link": "https://scryfall.com/card/50e95c7b-f0b2-4276-8c5e-4191b7ba35d1",
-       "file": "/cards/squirrels/acorn-harvest.webp"
+       "file": "/cards/squirrels/acorn-harvest.webp?v=e5a418434b"
       },
       "print": "32987720-cc0c-416b-b79b-217d3b37542d",
       "img": "https://cards.scryfall.io/normal/front/3/2/32987720-cc0c-416b-b79b-217d3b37542d.jpg"
@@ -1676,7 +1676,7 @@
        "set": "FRA",
        "crop": "https://cards.scryfall.io/art_crop/front/d/b/db61361b-bd12-453e-abc2-bbe09b66e3d9.jpg",
        "link": "https://scryfall.com/card/db61361b-bd12-453e-abc2-bbe09b66e3d9",
-       "file": "/cards/squirrels/maelstrom-pulse.webp"
+       "file": "/cards/squirrels/maelstrom-pulse.webp?v=389a137bca"
       },
       "print": "d8f4d07b-2fc1-4d86-865b-b35526850c8e",
       "img": "https://cards.scryfall.io/normal/front/d/8/d8f4d07b-2fc1-4d86-865b-b35526850c8e.jpg"
@@ -1711,7 +1711,7 @@
        "set": "RTR",
        "crop": "https://cards.scryfall.io/art_crop/front/5/7/57f4e0f0-13d1-43ed-8d95-13cff94a26e7.jpg",
        "link": "https://scryfall.com/card/57f4e0f0-13d1-43ed-8d95-13cff94a26e7",
-       "file": "/cards/squirrels/arcane-signet.webp"
+       "file": "/cards/squirrels/arcane-signet.webp?v=9444907a6e"
       },
       "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
       "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
@@ -1725,7 +1725,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/5/f/5f0affd5-5dcd-4dd1-a694-37a9aedf4084.jpg",
        "link": "https://scryfall.com/card/5f0affd5-5dcd-4dd1-a694-37a9aedf4084",
-       "file": "/cards/squirrels/cauldron-of-essence.webp"
+       "file": "/cards/squirrels/cauldron-of-essence.webp?v=caa4ffb245"
       },
       "print": "b7091740-e70c-4cf2-8d3d-b8e1ac1fbbdd",
       "img": "https://cards.scryfall.io/normal/front/b/7/b7091740-e70c-4cf2-8d3d-b8e1ac1fbbdd.jpg"
@@ -1749,7 +1749,7 @@
        "set": "TKHM",
        "crop": "https://cards.scryfall.io/art_crop/front/b/3/b3ce1236-ec2f-4cd1-9701-ba6ead74c220.jpg",
        "link": "https://scryfall.com/card/b3ce1236-ec2f-4cd1-9701-ba6ead74c220",
-       "file": "/cards/squirrels/sol-ring.webp"
+       "file": "/cards/squirrels/sol-ring.webp?v=83d591c5c2"
       },
       "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
       "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
@@ -1774,7 +1774,7 @@
        "set": "YBLB",
        "crop": "https://cards.scryfall.io/art_crop/front/7/c/7cdc2fb2-e6f1-44c1-8d35-14df611ca15c.jpg",
        "link": "https://scryfall.com/card/7cdc2fb2-e6f1-44c1-8d35-14df611ca15c",
-       "file": "/cards/squirrels/animal-friend.webp"
+       "file": "/cards/squirrels/animal-friend.webp?v=e559d48bc5"
       },
       "print": "f6a34ff7-4e2e-4773-a0c4-10526e7369eb",
       "img": "https://cards.scryfall.io/normal/front/f/6/f6a34ff7-4e2e-4773-a0c4-10526e7369eb.jpg"
@@ -1788,7 +1788,7 @@
        "set": "MBC",
        "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc63c971-458a-4be9-aaa0-18df47547d59.jpg",
        "link": "https://scryfall.com/card/dc63c971-458a-4be9-aaa0-18df47547d59",
-       "file": "/cards/squirrels/beastmaster-ascension.webp"
+       "file": "/cards/squirrels/beastmaster-ascension.webp?v=16b52a0f47"
       },
       "print": "1bccf8a9-d135-431e-bcc0-15ab29f8f8cb",
       "img": "https://cards.scryfall.io/normal/front/1/b/1bccf8a9-d135-431e-bcc0-15ab29f8f8cb.jpg"
@@ -1799,7 +1799,7 @@
        "kind": "pasted",
        "artist": "Heidi Taillefer",
        "from": "Grain Sparrow, Sorcery: Contested Realm",
-       "file": "/cards/squirrels/druid-s-call.webp"
+       "file": "/cards/squirrels/druid-s-call.webp?v=84163a57db"
       },
       "print": "e22318a5-80c8-4fa3-ad05-8d3035caf336",
       "img": "https://cards.scryfall.io/normal/front/e/2/e22318a5-80c8-4fa3-ad05-8d3035caf336.jpg"
@@ -1813,7 +1813,7 @@
        "set": "MH2",
        "crop": "https://cards.scryfall.io/art_crop/front/0/7/070a3f30-0839-4678-a37c-475ee189811e.jpg",
        "link": "https://scryfall.com/card/070a3f30-0839-4678-a37c-475ee189811e",
-       "file": "/cards/squirrels/growing-rites-of-itlimoc.webp"
+       "file": "/cards/squirrels/growing-rites-of-itlimoc.webp?v=18ab01d445"
       },
       "print": "004524bf-b249-4dac-9c10-44d57143feb9",
       "img": "https://cards.scryfall.io/normal/front/0/0/004524bf-b249-4dac-9c10-44d57143feb9.jpg"
@@ -1827,7 +1827,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/2/3/239363df-4de8-4b64-80fc-a1f4b5c36027.jpg",
        "link": "https://scryfall.com/card/239363df-4de8-4b64-80fc-a1f4b5c36027",
-       "file": "/cards/squirrels/moldervine-reclamation.webp"
+       "file": "/cards/squirrels/moldervine-reclamation.webp?v=39dea7d8de"
       },
       "print": "ab923455-5d5d-495e-ac93-ae0f01e0605e",
       "img": "https://cards.scryfall.io/normal/front/a/b/ab923455-5d5d-495e-ac93-ae0f01e0605e.jpg"
@@ -1857,7 +1857,7 @@
        "set": "OLGC",
        "crop": "https://cards.scryfall.io/art_crop/front/7/7/771ab45c-1a14-4ea1-b35a-1cb00a0fc5ff.jpg",
        "link": "https://scryfall.com/card/771ab45c-1a14-4ea1-b35a-1cb00a0fc5ff",
-       "file": "/cards/squirrels/bojuka-bog.webp"
+       "file": "/cards/squirrels/bojuka-bog.webp?v=d8f82441ce"
       },
       "print": "7519b793-8fcb-40ea-bed9-285c390ded64",
       "img": "https://cards.scryfall.io/normal/front/7/5/7519b793-8fcb-40ea-bed9-285c390ded64.jpg"
@@ -1871,7 +1871,7 @@
        "set": "CHK",
        "crop": "https://cards.scryfall.io/art_crop/front/e/e/ee8cf7aa-388c-47ec-be59-6ba98f3853cb.jpg",
        "link": "https://scryfall.com/card/ee8cf7aa-388c-47ec-be59-6ba98f3853cb",
-       "file": "/cards/squirrels/command-tower.webp"
+       "file": "/cards/squirrels/command-tower.webp?v=a1da22b77c"
       },
       "print": "63a39996-48b7-42bb-9759-a42382ee0468",
       "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
@@ -1890,7 +1890,7 @@
        "set": "M10",
        "crop": "https://cards.scryfall.io/art_crop/front/d/2/d225382c-cc6f-4224-82b5-4309b72feb0b.jpg",
        "link": "https://scryfall.com/card/d225382c-cc6f-4224-82b5-4309b72feb0b",
-       "file": "/cards/squirrels/exotic-orchard.webp"
+       "file": "/cards/squirrels/exotic-orchard.webp?v=cdbc1396d0"
       },
       "print": "e6d8d98d-29b2-4ca2-bbda-4db2e8f6ae0b",
       "img": "https://cards.scryfall.io/normal/front/e/6/e6d8d98d-29b2-4ca2-bbda-4db2e8f6ae0b.jpg"
@@ -1920,7 +1920,7 @@
        "set": "ECC",
        "crop": "https://cards.scryfall.io/art_crop/front/8/9/89891685-d4cf-4aaf-8179-210ed135f171.jpg",
        "link": "https://scryfall.com/card/89891685-d4cf-4aaf-8179-210ed135f171",
-       "file": "/cards/squirrels/llanowar-wastes.webp"
+       "file": "/cards/squirrels/llanowar-wastes.webp?v=b865b92256"
       },
       "print": "f01e0e0e-f8c1-416d-bf4b-2b7661924e9b",
       "img": "https://cards.scryfall.io/normal/front/f/0/f01e0e0e-f8c1-416d-bf4b-2b7661924e9b.jpg"
@@ -1939,7 +1939,7 @@
        "set": "BLC",
        "crop": "https://cards.scryfall.io/art_crop/front/d/c/dcad6aed-4694-4a5e-9a27-e9cced43a29f.jpg",
        "link": "https://scryfall.com/card/dcad6aed-4694-4a5e-9a27-e9cced43a29f",
-       "file": "/cards/squirrels/necroblossom-snarl.webp"
+       "file": "/cards/squirrels/necroblossom-snarl.webp?v=5dc9def841"
       },
       "print": "078de083-d86c-4d51-b38f-58991c0d0e0a",
       "img": "https://cards.scryfall.io/normal/front/0/7/078de083-d86c-4d51-b38f-58991c0d0e0a.jpg"
@@ -1950,7 +1950,7 @@
        "kind": "pasted",
        "artist": "Caio Calazans",
        "from": "Treetop Hideout, Sorcery: Contested Realm",
-       "file": "/cards/squirrels/oakhollow-village.webp"
+       "file": "/cards/squirrels/oakhollow-village.webp?v=8782cb05f6"
       },
       "print": "0d49b016-b02b-459f-85e9-c04f6bdcb94e",
       "img": "https://cards.scryfall.io/normal/front/0/d/0d49b016-b02b-459f-85e9-c04f6bdcb94e.jpg"
@@ -1964,7 +1964,7 @@
        "set": "MH3",
        "crop": "https://cards.scryfall.io/art_crop/front/6/5/6527c8ce-4a63-45f2-ae8e-c651e8713716.jpg",
        "link": "https://scryfall.com/card/6527c8ce-4a63-45f2-ae8e-c651e8713716",
-       "file": "/cards/squirrels/oran-rief-the-vastwood.webp"
+       "file": "/cards/squirrels/oran-rief-the-vastwood.webp?v=2cabe3bf5e"
       },
       "print": "fc3d73d8-47cd-481c-ae13-9d993fd54420",
       "img": "https://cards.scryfall.io/normal/front/f/c/fc3d73d8-47cd-481c-ae13-9d993fd54420.jpg"
@@ -1983,7 +1983,7 @@
        "set": "CMM",
        "crop": "https://cards.scryfall.io/art_crop/front/7/f/7f3d574a-72b5-43be-b4b5-87865bbc7b5c.jpg",
        "link": "https://scryfall.com/card/7f3d574a-72b5-43be-b4b5-87865bbc7b5c",
-       "file": "/cards/squirrels/path-of-ancestry.webp"
+       "file": "/cards/squirrels/path-of-ancestry.webp?v=c71ecae5d3"
       },
       "print": "821cb722-146d-447e-907d-dc97baa5bc4f",
       "img": "https://cards.scryfall.io/normal/front/8/2/821cb722-146d-447e-907d-dc97baa5bc4f.jpg"
@@ -2008,7 +2008,7 @@
        "set": "MH3",
        "crop": "https://cards.scryfall.io/art_crop/front/0/5/059164e1-894d-4586-9800-e60d6fbd6eb6.jpg",
        "link": "https://scryfall.com/card/059164e1-894d-4586-9800-e60d6fbd6eb6",
-       "file": "/cards/squirrels/swarmyard.webp"
+       "file": "/cards/squirrels/swarmyard.webp?v=cc135e1c95"
       },
       "print": "5dd51c2a-99ad-4866-9e0c-162746cb04d3",
       "img": "https://cards.scryfall.io/normal/front/5/d/5dd51c2a-99ad-4866-9e0c-162746cb04d3.jpg"
@@ -2027,7 +2027,7 @@
        "set": "BLC",
        "crop": "https://cards.scryfall.io/art_crop/front/a/3/a3ed4f23-b237-425e-9d26-f90d70713f7b.jpg",
        "link": "https://scryfall.com/card/a3ed4f23-b237-425e-9d26-f90d70713f7b",
-       "file": "/cards/squirrels/temple-of-malady.webp"
+       "file": "/cards/squirrels/temple-of-malady.webp?v=9fc34923fd"
       },
       "print": "4685198b-d40e-47be-8632-af4a1e71e7a1",
       "img": "https://cards.scryfall.io/normal/front/4/6/4685198b-d40e-47be-8632-af4a1e71e7a1.jpg"
@@ -2041,7 +2041,7 @@
        "set": "STX",
        "crop": "https://cards.scryfall.io/art_crop/front/6/5/659a7d45-af0d-4a4a-a878-e8e40b732bfa.jpg",
        "link": "https://scryfall.com/card/659a7d45-af0d-4a4a-a878-e8e40b732bfa",
-       "file": "/cards/squirrels/three-tree-city.webp"
+       "file": "/cards/squirrels/three-tree-city.webp?v=10623f776c"
       },
       "print": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
       "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
@@ -2060,7 +2060,7 @@
        "set": "MOR",
        "crop": "https://cards.scryfall.io/art_crop/front/7/d/7d4f8cc7-3d02-4cf2-920f-2cc32b58f397.jpg",
        "link": "https://scryfall.com/card/7d4f8cc7-3d02-4cf2-920f-2cc32b58f397",
-       "file": "/cards/squirrels/undergrowth-stadium.webp"
+       "file": "/cards/squirrels/undergrowth-stadium.webp?v=4e2852ddb5"
       },
       "print": "ae16c7da-912c-4d66-b1e7-17480cd3af99",
       "img": "https://cards.scryfall.io/normal/front/a/e/ae16c7da-912c-4d66-b1e7-17480cd3af99.jpg"
@@ -2079,7 +2079,7 @@
        "set": "LRW",
        "crop": "https://cards.scryfall.io/art_crop/front/0/9/098685c9-cd85-4279-a3b5-b495485bba35.jpg",
        "link": "https://scryfall.com/card/098685c9-cd85-4279-a3b5-b495485bba35",
-       "file": "/cards/squirrels/woodland-cemetery.webp"
+       "file": "/cards/squirrels/woodland-cemetery.webp?v=2d25dcec15"
       },
       "print": "7ab2f083-b674-4f8d-897b-9dc84ff85658",
       "img": "https://cards.scryfall.io/normal/front/7/a/7ab2f083-b674-4f8d-897b-9dc84ff85658.jpg"
@@ -2098,7 +2098,7 @@
      "set": "MBC",
      "crop": "https://cards.scryfall.io/art_crop/front/9/1/9121582e-5a24-45c6-8c81-c296e379b3fb.jpg",
      "link": "https://scryfall.com/card/9121582e-5a24-45c6-8c81-c296e379b3fb",
-     "file": "/cards/squirrels/garruk-cursed-huntsman.webp"
+     "file": "/cards/squirrels/garruk-cursed-huntsman.webp?v=6a64b24c3c"
     },
     "print": "abef512f-8f1d-4257-b16f-c0eed58670ec",
     "img": "https://cards.scryfall.io/normal/front/3/8/3874f322-9847-4a63-b7e1-718abbe1e0bd.jpg"
@@ -2117,7 +2117,7 @@
      "set": "ULG",
      "crop": "https://cards.scryfall.io/art_crop/front/5/e/5e48b989-bb64-4c71-9921-0a230fed5b11.jpg",
      "link": "https://scryfall.com/card/5e48b989-bb64-4c71-9921-0a230fed5b11",
-     "file": "/cards/squirrels/craterhoof-behemoth.webp"
+     "file": "/cards/squirrels/craterhoof-behemoth.webp?v=890ad373c6"
     },
     "print": "e8f4435a-8604-45b5-a537-dfdfcb922e16",
     "img": "https://cards.scryfall.io/normal/front/e/8/e8f4435a-8604-45b5-a537-dfdfcb922e16.jpg"
@@ -2131,7 +2131,7 @@
      "set": "ECL",
      "crop": "https://cards.scryfall.io/art_crop/front/8/1/81dfbfe1-143a-4637-b683-a34cfc51993d.jpg",
      "link": "https://scryfall.com/card/81dfbfe1-143a-4637-b683-a34cfc51993d",
-     "file": "/cards/squirrels/parallel-lives.webp"
+     "file": "/cards/squirrels/parallel-lives.webp?v=e6353e9709"
     },
     "print": "01033dae-fec1-41f2-b7f2-cc6a43331790",
     "img": "https://cards.scryfall.io/normal/front/0/1/01033dae-fec1-41f2-b7f2-cc6a43331790.jpg"
@@ -2145,7 +2145,7 @@
      "set": "BLB",
      "crop": "https://cards.scryfall.io/art_crop/front/d/c/dc6c9196-6d28-4cc2-9748-60e9632a502b.jpg",
      "link": "https://scryfall.com/card/dc6c9196-6d28-4cc2-9748-60e9632a502b",
-     "file": "/cards/squirrels/zulaport-cutthroat.webp"
+     "file": "/cards/squirrels/zulaport-cutthroat.webp?v=62863f23f5"
     },
     "print": "340efd40-6e1d-440e-b209-9b4993884e1d",
     "img": "https://cards.scryfall.io/normal/front/3/4/340efd40-6e1d-440e-b209-9b4993884e1d.jpg"
@@ -2159,7 +2159,7 @@
      "set": "YBLB",
      "crop": "https://cards.scryfall.io/art_crop/front/b/f/bf6d5001-a84e-48b7-8167-b94aa92690ac.jpg",
      "link": "https://scryfall.com/card/bf6d5001-a84e-48b7-8167-b94aa92690ac",
-     "file": "/cards/squirrels/bastion-of-remembrance.webp"
+     "file": "/cards/squirrels/bastion-of-remembrance.webp?v=952c4dafee"
     },
     "print": "3be363dc-70f0-4de3-b7de-5e4db2264883",
     "img": "https://cards.scryfall.io/normal/front/3/b/3be363dc-70f0-4de3-b7de-5e4db2264883.jpg"
@@ -2173,7 +2173,7 @@
      "set": "GRN",
      "crop": "https://cards.scryfall.io/art_crop/front/e/e/ee1db693-5dd9-48de-8520-014d9ad5b596.jpg",
      "link": "https://scryfall.com/card/ee1db693-5dd9-48de-8520-014d9ad5b596",
-     "file": "/cards/squirrels/door-of-destinies.webp"
+     "file": "/cards/squirrels/door-of-destinies.webp?v=1580c3850c"
     },
     "print": "ac4800be-5f77-42f5-914c-2a8e647e3af5",
     "img": "https://cards.scryfall.io/normal/front/a/c/ac4800be-5f77-42f5-914c-2a8e647e3af5.jpg"
@@ -2187,7 +2187,7 @@
      "set": "WWK",
      "crop": "https://cards.scryfall.io/art_crop/front/2/1/217a05a7-557f-4879-8fd1-d6c003f1751e.jpg",
      "link": "https://scryfall.com/card/217a05a7-557f-4879-8fd1-d6c003f1751e",
-     "file": "/cards/squirrels/vanquisher-s-banner.webp"
+     "file": "/cards/squirrels/vanquisher-s-banner.webp?v=422bdea8b6"
     },
     "print": "8eae5f95-909e-4de7-b767-8a16bdba5ede",
     "img": "https://cards.scryfall.io/normal/front/8/e/8eae5f95-909e-4de7-b767-8a16bdba5ede.jpg"
@@ -2201,7 +2201,7 @@
      "set": "BLB",
      "crop": "https://cards.scryfall.io/art_crop/front/f/7/f77049a6-0f22-415b-bc89-20bcb32accf6.jpg",
      "link": "https://scryfall.com/card/f77049a6-0f22-415b-bc89-20bcb32accf6",
-     "file": "/cards/squirrels/adaptive-automaton.webp"
+     "file": "/cards/squirrels/adaptive-automaton.webp?v=5dfa7cab94"
     },
     "print": "0955a8e9-05ea-4747-a148-8d86a800d850",
     "img": "https://cards.scryfall.io/normal/front/e/3/e35e614c-51a9-4d5c-b7fa-1a0a87108785.jpg"
@@ -2215,7 +2215,7 @@
      "set": "UST",
      "crop": "https://cards.scryfall.io/art_crop/front/0/0/00feacac-9496-44bf-ad58-0fd5f3b5675a.jpg",
      "link": "https://scryfall.com/card/00feacac-9496-44bf-ad58-0fd5f3b5675a",
-     "file": "/cards/squirrels/metallic-mimic.webp"
+     "file": "/cards/squirrels/metallic-mimic.webp?v=21b4b835f9"
     },
     "print": "97021da6-7008-4271-a83b-459e5c9691fa",
     "img": "https://cards.scryfall.io/normal/front/9/7/97021da6-7008-4271-a83b-459e5c9691fa.jpg"
@@ -2229,7 +2229,7 @@
      "set": "SPG",
      "crop": "https://cards.scryfall.io/art_crop/front/0/1/0153d1ad-c8ee-42ff-a059-b763c2cfb7be.jpg",
      "link": "https://scryfall.com/card/0153d1ad-c8ee-42ff-a059-b763c2cfb7be",
-     "file": "/cards/squirrels/icon-of-ancestry.webp"
+     "file": "/cards/squirrels/icon-of-ancestry.webp?v=bdb63c2f57"
     },
     "print": "f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db",
     "img": "https://cards.scryfall.io/normal/front/f/6/f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db.jpg"
@@ -2243,7 +2243,7 @@
      "set": "LCI",
      "crop": "https://cards.scryfall.io/art_crop/front/d/6/d6bedf13-c2bc-4e5d-aba3-3c0d5495a9bb.jpg",
      "link": "https://scryfall.com/card/d6bedf13-c2bc-4e5d-aba3-3c0d5495a9bb",
-     "file": "/cards/squirrels/mirkwood-bats.webp"
+     "file": "/cards/squirrels/mirkwood-bats.webp?v=18087eefb0"
     },
     "print": "15f035df-784a-4dc8-b7f5-77139a4e6e99",
     "img": "https://cards.scryfall.io/normal/front/1/5/15f035df-784a-4dc8-b7f5-77139a4e6e99.jpg"
@@ -2257,7 +2257,7 @@
      "set": "YBLB",
      "crop": "https://cards.scryfall.io/art_crop/front/5/a/5ac04d21-2610-4974-a2b3-087707bb3ccc.jpg",
      "link": "https://scryfall.com/card/5ac04d21-2610-4974-a2b3-087707bb3ccc",
-     "file": "/cards/squirrels/nadier-s-nightblade.webp"
+     "file": "/cards/squirrels/nadier-s-nightblade.webp?v=8c8a3c1e88"
     },
     "print": "b533e358-3b30-4719-a2a3-13fb9ea817c6",
     "img": "https://cards.scryfall.io/normal/front/b/5/b533e358-3b30-4719-a2a3-13fb9ea817c6.jpg"
@@ -2271,7 +2271,7 @@
      "set": "ARB",
      "crop": "https://cards.scryfall.io/art_crop/front/5/9/59038868-6278-4d8c-a107-35aa85b5648f.jpg",
      "link": "https://scryfall.com/card/59038868-6278-4d8c-a107-35aa85b5648f",
-     "file": "/cards/squirrels/seedborn-muse.webp"
+     "file": "/cards/squirrels/seedborn-muse.webp?v=90921f11ec"
     },
     "print": "f4a9cb46-d4e0-46f2-973f-09275ba0d99c",
     "img": "https://cards.scryfall.io/normal/front/f/4/f4a9cb46-d4e0-46f2-973f-09275ba0d99c.jpg"
@@ -2282,7 +2282,7 @@
      "kind": "fan card",
      "artist": "Asmodeus",
      "link": "https://drive.google.com/file/d/1jSAkiA3bycn6_GI3d-2gxurXfsljIaQJ/view",
-     "file": "/cards/squirrels/tippy-toe-terrific-partner.webp"
+     "file": "/cards/squirrels/tippy-toe-terrific-partner.webp?v=976a5ba987"
     },
     "print": "6082ab9f-290e-4230-84a0-46c7f8ed712d",
     "img": "https://cards.scryfall.io/normal/front/6/0/6082ab9f-290e-4230-84a0-46c7f8ed712d.jpg"
@@ -2296,7 +2296,7 @@
      "set": "BLB",
      "crop": "https://cards.scryfall.io/art_crop/front/3/b/3b5349db-0e0a-4b15-886e-0db403ef49cb.jpg",
      "link": "https://scryfall.com/card/3b5349db-0e0a-4b15-886e-0db403ef49cb",
-     "file": "/cards/squirrels/academy-manufactor.webp"
+     "file": "/cards/squirrels/academy-manufactor.webp?v=d9254b35ce"
     },
     "print": "2f5b4544-70d9-45ee-84a3-fa6253a53a82",
     "img": "https://cards.scryfall.io/normal/front/2/f/2f5b4544-70d9-45ee-84a3-fa6253a53a82.jpg"
@@ -2310,7 +2310,7 @@
      "set": "YDSK",
      "crop": "https://cards.scryfall.io/art_crop/front/4/6/461a7f23-ad51-4706-80b5-60d2bb40881f.jpg",
      "link": "https://scryfall.com/card/461a7f23-ad51-4706-80b5-60d2bb40881f",
-     "file": "/cards/squirrels/shamanic-revelation.webp"
+     "file": "/cards/squirrels/shamanic-revelation.webp?v=d650b9a10b"
     },
     "print": "b4e193e8-1127-475b-9af6-d0d0c44adf49",
     "img": "https://cards.scryfall.io/normal/front/b/4/b4e193e8-1127-475b-9af6-d0d0c44adf49.jpg"
@@ -2324,7 +2324,7 @@
      "set": "5DN",
      "crop": "https://cards.scryfall.io/art_crop/front/7/4/749c408a-0a19-44a3-a436-295380573f91.jpg",
      "link": "https://scryfall.com/card/749c408a-0a19-44a3-a436-295380573f91",
-     "file": "/cards/squirrels/skullclamp.webp"
+     "file": "/cards/squirrels/skullclamp.webp?v=0c79cc0ced"
     },
     "print": "e1da8b79-249b-439a-a0ad-c8784bd716df",
     "img": "https://cards.scryfall.io/normal/front/9/7/97b729d3-5965-4e16-a50a-1e9bf51a9f13.jpg"
@@ -2338,7 +2338,7 @@
      "set": "BLB",
      "crop": "https://cards.scryfall.io/art_crop/front/e/5/e50acc41-3517-42db-b1d3-1bdfd7294d84.jpg",
      "link": "https://scryfall.com/card/e50acc41-3517-42db-b1d3-1bdfd7294d84",
-     "file": "/cards/squirrels/black-market-connections.webp"
+     "file": "/cards/squirrels/black-market-connections.webp?v=c20bc91dad"
     },
     "print": "b8c66fab-7494-42b1-bc4e-dae85a48fa41",
     "img": "https://cards.scryfall.io/normal/front/b/8/b8c66fab-7494-42b1-bc4e-dae85a48fa41.jpg"
@@ -2352,7 +2352,7 @@
      "set": "CMA",
      "crop": "https://cards.scryfall.io/art_crop/front/4/2/42154a89-c12a-48fa-8eb4-1185b5df1b38.jpg",
      "link": "https://scryfall.com/card/42154a89-c12a-48fa-8eb4-1185b5df1b38",
-     "file": "/cards/squirrels/doubling-season.webp"
+     "file": "/cards/squirrels/doubling-season.webp?v=20dc06c3f0"
     },
     "print": "f2c4f80e-84a0-463b-82c3-5c6503809351",
     "img": "https://cards.scryfall.io/normal/front/f/2/f2c4f80e-84a0-463b-82c3-5c6503809351.jpg"
@@ -2366,7 +2366,7 @@
      "set": "BLC",
      "crop": "https://cards.scryfall.io/art_crop/front/a/b/ab962037-6cf3-43a7-be74-b43bfd77a7a2.jpg",
      "link": "https://scryfall.com/card/ab962037-6cf3-43a7-be74-b43bfd77a7a2",
-     "file": "/cards/squirrels/gaea-s-cradle.webp"
+     "file": "/cards/squirrels/gaea-s-cradle.webp?v=c73b4290f9"
     },
     "print": "25b0b816-0583-44aa-9dc5-f3ff48993a51",
     "img": "https://cards.scryfall.io/normal/front/2/5/25b0b816-0583-44aa-9dc5-f3ff48993a51.jpg"

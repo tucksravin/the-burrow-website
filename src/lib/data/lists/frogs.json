@@ -20,7 +20,7 @@
       "set": "STX",
       "crop": "https://cards.scryfall.io/art_crop/front/6/0/6040c573-cd8c-4593-8ade-d9922482035c.jpg",
       "link": "https://scryfall.com/card/6040c573-cd8c-4593-8ade-d9922482035c",
-      "file": "/cards/frogs/aether-channeler.webp"
+      "file": "/cards/frogs/aether-channeler.webp?v=3fa0a0880b"
      },
      "print": "213df60e-5ada-41ff-98e6-0ba094a6bed2",
      "img": "https://cards.scryfall.io/normal/front/2/1/213df60e-5ada-41ff-98e6-0ba094a6bed2.jpg"
@@ -34,7 +34,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/f/f/ffc70b2d-5a3a-49ea-97db-175a62248302.jpg",
       "link": "https://scryfall.com/card/ffc70b2d-5a3a-49ea-97db-175a62248302",
-      "file": "/cards/frogs/barrin-tolarian-archmage.webp"
+      "file": "/cards/frogs/barrin-tolarian-archmage.webp?v=4208295703"
      },
      "print": "1ba45332-1231-41be-ae79-454674b70ff4",
      "img": "https://cards.scryfall.io/normal/front/1/b/1ba45332-1231-41be-ae79-454674b70ff4.jpg"
@@ -68,7 +68,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/4/0/40339715-22d0-4f99-822b-a00d9824f27a.jpg",
       "link": "https://scryfall.com/card/40339715-22d0-4f99-822b-a00d9824f27a",
-      "file": "/cards/frogs/coiling-oracle.webp"
+      "file": "/cards/frogs/coiling-oracle.webp?v=c91840e65c"
      },
      "print": "9cfb4080-0f31-4352-b47a-a36955b68a18",
      "img": "https://cards.scryfall.io/normal/front/9/c/9cfb4080-0f31-4352-b47a-a36955b68a18.jpg"
@@ -95,7 +95,7 @@
       "artist": "Benjamin Goutte",
       "from": "\"Sodi, the Shaman Frog\", ArtStation",
       "link": "https://www.artstation.com/artwork/2Q6lg",
-      "file": "/cards/frogs/eternal-witness.webp"
+      "file": "/cards/frogs/eternal-witness.webp?v=ab49b1bc4b"
      },
      "print": "f13553a6-d565-4c18-a60d-20021bc813e7",
      "img": "https://cards.scryfall.io/normal/front/f/1/f13553a6-d565-4c18-a60d-20021bc813e7.jpg"
@@ -109,7 +109,7 @@
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/4/1/41e58eb8-e5b9-4ef6-be1f-00e28cebb998.jpg",
       "link": "https://scryfall.com/card/41e58eb8-e5b9-4ef6-be1f-00e28cebb998",
-      "file": "/cards/frogs/frog-butler.webp"
+      "file": "/cards/frogs/frog-butler.webp?v=af36531d2c"
      },
      "print": "d1a72d09-9cfc-463a-a9ec-3359003d54da",
      "img": "https://cards.scryfall.io/normal/front/d/1/d1a72d09-9cfc-463a-a9ec-3359003d54da.jpg"
@@ -123,7 +123,7 @@
       "set": "M15",
       "crop": "https://cards.scryfall.io/art_crop/front/8/c/8c9f3b3b-de16-4ae5-844e-1373e0f84469.jpg",
       "link": "https://scryfall.com/card/8c9f3b3b-de16-4ae5-844e-1373e0f84469",
-      "file": "/cards/frogs/froghemoth.webp"
+      "file": "/cards/frogs/froghemoth.webp?v=e10d73a1e8"
      },
      "print": "728e9567-2585-4c03-99a5-3e84fd8044d2",
      "img": "https://cards.scryfall.io/normal/front/7/2/728e9567-2585-4c03-99a5-3e84fd8044d2.jpg"
@@ -142,7 +142,7 @@
       "set": "ZNR",
       "crop": "https://cards.scryfall.io/art_crop/front/4/2/42914fd9-e56e-4c3e-a445-fdfa45a45178.jpg",
       "link": "https://scryfall.com/card/42914fd9-e56e-4c3e-a445-fdfa45a45178",
-      "file": "/cards/frogs/galloping-lizrog.webp"
+      "file": "/cards/frogs/galloping-lizrog.webp?v=a5098fc76f"
      },
      "print": "cc2b7cfe-4696-4448-93d2-33be596e32d9",
      "img": "https://cards.scryfall.io/normal/front/c/c/cc2b7cfe-4696-4448-93d2-33be596e32d9.jpg"
@@ -156,7 +156,7 @@
       "set": "IKO",
       "crop": "https://cards.scryfall.io/art_crop/front/7/7/77adf375-e7d7-4ebd-8c86-ad7e822a5483.jpg",
       "link": "https://scryfall.com/card/77adf375-e7d7-4ebd-8c86-ad7e822a5483",
-      "file": "/cards/frogs/gigantoad.webp"
+      "file": "/cards/frogs/gigantoad.webp?v=da08db70ff"
      },
      "print": "bc10d648-4053-460f-bc52-9c20477bf6de",
      "img": "https://cards.scryfall.io/normal/front/b/c/bc10d648-4053-460f-bc52-9c20477bf6de.jpg"
@@ -175,7 +175,7 @@
       "set": "SOS",
       "crop": "https://cards.scryfall.io/art_crop/front/9/5/95d5b0a8-2b66-418e-9e5e-ecf7b304c31e.jpg",
       "link": "https://scryfall.com/card/95d5b0a8-2b66-418e-9e5e-ecf7b304c31e",
-      "file": "/cards/frogs/haze-frog.webp"
+      "file": "/cards/frogs/haze-frog.webp?v=f92ad0d2d8"
      },
      "print": "72d8e000-5b4c-4340-ab85-7522107ab589",
      "img": "https://cards.scryfall.io/normal/front/7/2/72d8e000-5b4c-4340-ab85-7522107ab589.jpg"
@@ -239,7 +239,7 @@
       "set": "SOI",
       "crop": "https://cards.scryfall.io/art_crop/front/5/7/5790dd89-2be5-4a77-9450-2d3c1422bfc9.jpg",
       "link": "https://scryfall.com/card/5790dd89-2be5-4a77-9450-2d3c1422bfc9",
-      "file": "/cards/frogs/rampant-frogantua.webp"
+      "file": "/cards/frogs/rampant-frogantua.webp?v=322e9aa695"
      },
      "print": "40dd0261-2b45-4ac5-9b95-8769bcb91d0b",
      "img": "https://cards.scryfall.io/normal/front/4/0/40dd0261-2b45-4ac5-9b95-8769bcb91d0b.jpg"
@@ -251,7 +251,7 @@
       "artist": "Florian Fiedler",
       "from": "ArtStation",
       "link": "https://www.artstation.com/artwork/0lvLv8",
-      "file": "/cards/frogs/reclamation-sage.webp"
+      "file": "/cards/frogs/reclamation-sage.webp?v=b0052404e7"
      },
      "print": "1918ea65-ab7f-4d40-97fd-a656c892a2a1",
      "img": "https://cards.scryfall.io/normal/front/1/9/1918ea65-ab7f-4d40-97fd-a656c892a2a1.jpg"
@@ -265,7 +265,7 @@
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/7/1/71f10049-8fd2-48f4-9319-d747546cf22d.jpg",
       "link": "https://scryfall.com/card/71f10049-8fd2-48f4-9319-d747546cf22d",
-      "file": "/cards/frogs/seedborn-muse.webp"
+      "file": "/cards/frogs/seedborn-muse.webp?v=6b6bad68de"
      },
      "print": "f4a9cb46-d4e0-46f2-973f-09275ba0d99c",
      "img": "https://cards.scryfall.io/normal/front/f/4/f4a9cb46-d4e0-46f2-973f-09275ba0d99c.jpg"
@@ -319,7 +319,7 @@
       "set": "MBC",
       "crop": "https://cards.scryfall.io/art_crop/front/9/c/9c2239e5-cdbd-4d3d-81a1-5e18174f1209.jpg",
       "link": "https://scryfall.com/card/9c2239e5-cdbd-4d3d-81a1-5e18174f1209",
-      "file": "/cards/frogs/trollbred-guardian.webp"
+      "file": "/cards/frogs/trollbred-guardian.webp?v=651cfed456"
      },
      "print": "8e3e51f6-7091-4cf3-86a3-b8c5946f3796",
      "img": "https://cards.scryfall.io/normal/front/8/e/8e3e51f6-7091-4cf3-86a3-b8c5946f3796.jpg"
@@ -354,7 +354,7 @@
       "set": "OGW",
       "crop": "https://cards.scryfall.io/art_crop/front/3/f/3f9c87f4-4fa5-4c97-9654-c4acd250f850.jpg",
       "link": "https://scryfall.com/card/3f9c87f4-4fa5-4c97-9654-c4acd250f850",
-      "file": "/cards/frogs/beast-within.webp"
+      "file": "/cards/frogs/beast-within.webp?v=cda541c92d"
      },
      "print": "15d24a9b-05a0-4759-80eb-22743ed5c228",
      "img": "https://cards.scryfall.io/normal/front/6/0/601c59cf-f3df-4003-9ae9-613a1d4a620b.jpg"
@@ -368,7 +368,7 @@
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/2/d/2d378437-4fc1-4004-a49a-98d7bac36ef5.jpg",
       "link": "https://scryfall.com/card/2d378437-4fc1-4004-a49a-98d7bac36ef5",
-      "file": "/cards/frogs/growth-spiral.webp"
+      "file": "/cards/frogs/growth-spiral.webp?v=07da98880a"
      },
      "print": "1e10e2b4-9639-41ae-8b8e-253224d3d513",
      "img": "https://cards.scryfall.io/normal/front/1/e/1e10e2b4-9639-41ae-8b8e-253224d3d513.jpg"
@@ -382,7 +382,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/0/7/079e979f-b618-4625-989c-e0ea5b61ed8a.jpg",
       "link": "https://scryfall.com/card/079e979f-b618-4625-989c-e0ea5b61ed8a",
-      "file": "/cards/frogs/heroic-intervention.webp"
+      "file": "/cards/frogs/heroic-intervention.webp?v=ed2f78b9dd"
      },
      "print": "e32c67d1-187f-40df-b3b3-6036f5c92834",
      "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
@@ -406,7 +406,7 @@
       "set": "SOS",
       "crop": "https://cards.scryfall.io/art_crop/front/7/a/7a42f51a-3377-47bb-b6fb-c0515bf1dcfb.jpg",
       "link": "https://scryfall.com/card/7a42f51a-3377-47bb-b6fb-c0515bf1dcfb",
-      "file": "/cards/frogs/polliwallop.webp"
+      "file": "/cards/frogs/polliwallop.webp?v=5a8667c076"
      },
      "print": "6bc4963c-d90b-4588-bdb7-85956e42a623",
      "img": "https://cards.scryfall.io/normal/front/6/b/6bc4963c-d90b-4588-bdb7-85956e42a623.jpg"
@@ -425,7 +425,7 @@
       "set": "OTJ",
       "crop": "https://cards.scryfall.io/art_crop/front/b/6/b6822d12-1a25-42e7-94cc-71bd29daed93.jpg",
       "link": "https://scryfall.com/card/b6822d12-1a25-42e7-94cc-71bd29daed93",
-      "file": "/cards/frogs/rapid-hybridization.webp"
+      "file": "/cards/frogs/rapid-hybridization.webp?v=6a58df91d5"
      },
      "print": "213bdaac-8044-4af3-b568-2859e3087082",
      "img": "https://cards.scryfall.io/normal/front/2/1/213bdaac-8044-4af3-b568-2859e3087082.jpg"
@@ -444,7 +444,7 @@
       "set": "MOM",
       "crop": "https://cards.scryfall.io/art_crop/front/e/0/e07baeb1-c873-42c2-8f1e-757f13572079.jpg",
       "link": "https://scryfall.com/card/e07baeb1-c873-42c2-8f1e-757f13572079",
-      "file": "/cards/frogs/turn-to-frog.webp"
+      "file": "/cards/frogs/turn-to-frog.webp?v=fffb4b9fc9"
      },
      "print": "5c2410cc-4094-48c4-a219-b4fc385b3746",
      "img": "https://cards.scryfall.io/normal/front/5/c/5c2410cc-4094-48c4-a219-b4fc385b3746.jpg"
@@ -469,7 +469,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/4/3/43b3be4a-973d-4aeb-a94e-37e2710ac178.jpg",
       "link": "https://scryfall.com/card/43b3be4a-973d-4aeb-a94e-37e2710ac178",
-      "file": "/cards/frogs/explore.webp"
+      "file": "/cards/frogs/explore.webp?v=135681438f"
      },
      "print": "18e5fdee-1ec4-44a2-b84c-35897f1d2912",
      "img": "https://cards.scryfall.io/normal/front/1/8/18e5fdee-1ec4-44a2-b84c-35897f1d2912.jpg"
@@ -499,7 +499,7 @@
       "set": "FUT",
       "crop": "https://cards.scryfall.io/art_crop/front/7/a/7a7c98b0-d64d-4d0a-b284-1187a8e7095e.jpg",
       "link": "https://scryfall.com/card/7a7c98b0-d64d-4d0a-b284-1187a8e7095e",
-      "file": "/cards/frogs/arcane-signet.webp"
+      "file": "/cards/frogs/arcane-signet.webp?v=ea68f2c04c"
      },
      "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
      "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
@@ -510,7 +510,7 @@
       "kind": "pasted",
       "artist": "Bryon Wackwitz",
       "from": "Wormelow Tump, Sorcery: Contested Realm",
-      "file": "/cards/frogs/door-of-destinies.webp"
+      "file": "/cards/frogs/door-of-destinies.webp?v=b0e9759bb5"
      },
      "print": "ac4800be-5f77-42f5-914c-2a8e647e3af5",
      "img": "https://cards.scryfall.io/normal/front/a/c/ac4800be-5f77-42f5-914c-2a8e647e3af5.jpg"
@@ -524,7 +524,7 @@
       "set": "GRN",
       "crop": "https://cards.scryfall.io/art_crop/front/2/e/2e415a03-f7f8-4fca-954a-ef21b4a2c60f.jpg",
       "link": "https://scryfall.com/card/2e415a03-f7f8-4fca-954a-ef21b4a2c60f",
-      "file": "/cards/frogs/lightning-greaves.webp"
+      "file": "/cards/frogs/lightning-greaves.webp?v=66cbf5b060"
      },
      "print": "da9da49d-e319-4897-9ab6-57c7c69478a6",
      "img": "https://cards.scryfall.io/normal/front/0/8/08005be9-fbf4-43e6-a742-b1fb8196c4a5.jpg"
@@ -538,7 +538,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/1/0/10125dab-fe82-4796-b5db-3bd6ad389e1d.jpg",
       "link": "https://scryfall.com/card/10125dab-fe82-4796-b5db-3bd6ad389e1d",
-      "file": "/cards/frogs/patchwork-banner.webp"
+      "file": "/cards/frogs/patchwork-banner.webp?v=b582a4762e"
      },
      "print": "a8a982c8-bc08-44ba-b3ed-9e4b124615d6",
      "img": "https://cards.scryfall.io/normal/front/a/8/a8a982c8-bc08-44ba-b3ed-9e4b124615d6.jpg"
@@ -552,7 +552,7 @@
       "set": "OVNT",
       "crop": "https://cards.scryfall.io/art_crop/front/1/1/11e5a2c6-dcc4-4ad3-a4b5-b9095d77c4f8.jpg",
       "link": "https://scryfall.com/card/11e5a2c6-dcc4-4ad3-a4b5-b9095d77c4f8",
-      "file": "/cards/frogs/simic-signet.webp"
+      "file": "/cards/frogs/simic-signet.webp?v=244279afa7"
      },
      "print": "bf222c78-f12e-4857-93da-fade99c740b8",
      "img": "https://cards.scryfall.io/normal/front/b/f/bf222c78-f12e-4857-93da-fade99c740b8.jpg"
@@ -566,7 +566,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/1/0/106a5332-0104-4ec9-9e1f-806381ae4cad.jpg",
       "link": "https://scryfall.com/card/106a5332-0104-4ec9-9e1f-806381ae4cad",
-      "file": "/cards/frogs/sol-ring.webp"
+      "file": "/cards/frogs/sol-ring.webp?v=8ea8b14cc0"
      },
      "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
      "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
@@ -586,7 +586,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/5/f/5fb6618b-276b-4ce1-873f-eace471fafde.jpg",
       "link": "https://scryfall.com/card/5fb6618b-276b-4ce1-873f-eace471fafde",
-      "file": "/cards/frogs/amphibian-downpour.webp"
+      "file": "/cards/frogs/amphibian-downpour.webp?v=ab83bc7584"
      },
      "print": "2d8aeca5-622a-45be-8168-07e7c00e3092",
      "img": "https://cards.scryfall.io/normal/front/2/d/2d8aeca5-622a-45be-8168-07e7c00e3092.jpg"
@@ -600,7 +600,7 @@
       "set": "STX",
       "crop": "https://cards.scryfall.io/art_crop/front/3/0/30448144-639a-43c7-a408-bd6ed543c231.jpg",
       "link": "https://scryfall.com/card/30448144-639a-43c7-a408-bd6ed543c231",
-      "file": "/cards/frogs/frogify.webp"
+      "file": "/cards/frogs/frogify.webp?v=0ecf875d3b"
      },
      "print": "d89be5f5-75d4-42a0-81e9-5da5bf868e73",
      "img": "https://cards.scryfall.io/normal/front/b/6/b69cbb20-3c4e-480b-a330-9c6d6b39d12f.jpg"
@@ -630,7 +630,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/6/1/6125ffe3-4e48-4e0f-8390-7462446fc8bf.jpg",
       "link": "https://scryfall.com/card/6125ffe3-4e48-4e0f-8390-7462446fc8bf",
-      "file": "/cards/frogs/breeding-pool.webp"
+      "file": "/cards/frogs/breeding-pool.webp?v=76224ed5c2"
      },
      "print": "bb54233c-0844-4965-9cde-e8a4ef3e11b8",
      "img": "https://cards.scryfall.io/normal/front/3/c/3c750d5a-f743-41ff-b5ba-02025ca0bec2.jpg"
@@ -644,7 +644,7 @@
       "set": "M21",
       "crop": "https://cards.scryfall.io/art_crop/front/8/0/80b2fb65-5868-4cab-b45d-e103558ce7dc.jpg",
       "link": "https://scryfall.com/card/80b2fb65-5868-4cab-b45d-e103558ce7dc",
-      "file": "/cards/frogs/command-tower.webp"
+      "file": "/cards/frogs/command-tower.webp?v=d0798fa668"
      },
      "print": "63a39996-48b7-42bb-9759-a42382ee0468",
      "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
@@ -658,7 +658,7 @@
       "set": "WOE",
       "crop": "https://cards.scryfall.io/art_crop/front/6/2/6245d2f8-8ef0-4d2a-9abb-99839dc3abf0.jpg",
       "link": "https://scryfall.com/card/6245d2f8-8ef0-4d2a-9abb-99839dc3abf0",
-      "file": "/cards/frogs/dreamroot-cascade.webp"
+      "file": "/cards/frogs/dreamroot-cascade.webp?v=0af4d25728"
      },
      "print": "ef662b92-5a7f-48c9-bcc1-14b55e091aef",
      "img": "https://cards.scryfall.io/normal/front/e/f/ef662b92-5a7f-48c9-bcc1-14b55e091aef.jpg"
@@ -672,7 +672,7 @@
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/d/7/d714d196-8cbc-4b53-8219-21044a017bce.jpg",
       "link": "https://scryfall.com/card/d714d196-8cbc-4b53-8219-21044a017bce",
-      "file": "/cards/frogs/flooded-grove.webp"
+      "file": "/cards/frogs/flooded-grove.webp?v=1af41bbe9b"
      },
      "print": "f2017e4f-8f1e-4e4e-b7d4-23760c8de084",
      "img": "https://cards.scryfall.io/normal/front/f/2/f2017e4f-8f1e-4e4e-b7d4-23760c8de084.jpg"
@@ -720,7 +720,7 @@
       "kind": "pasted",
       "artist": "Drew Tucker",
       "from": "Croaking Swamp, Sorcery: Contested Realm",
-      "file": "/cards/frogs/path-of-ancestry.webp"
+      "file": "/cards/frogs/path-of-ancestry.webp?v=31198d5ae8"
      },
      "print": "821cb722-146d-447e-907d-dc97baa5bc4f",
      "img": "https://cards.scryfall.io/normal/front/8/2/821cb722-146d-447e-907d-dc97baa5bc4f.jpg"
@@ -731,7 +731,7 @@
       "kind": "pasted",
       "artist": "Sam McKinnon",
       "from": "Pond, Sorcery: Contested Realm",
-      "file": "/cards/frogs/rejuvenating-springs.webp"
+      "file": "/cards/frogs/rejuvenating-springs.webp?v=681947b3a5"
      },
      "print": "455be293-80cf-4bc6-8904-8dd21a2b9d19",
      "img": "https://cards.scryfall.io/normal/front/4/5/455be293-80cf-4bc6-8904-8dd21a2b9d19.jpg"
@@ -745,7 +745,7 @@
       "set": "CMM",
       "crop": "https://cards.scryfall.io/art_crop/front/d/f/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b.jpg",
       "link": "https://scryfall.com/card/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b",
-      "file": "/cards/frogs/reliquary-tower.webp"
+      "file": "/cards/frogs/reliquary-tower.webp?v=223d93afd1"
      },
      "print": "c4bb10b5-13ee-43b9-8d5f-4ef812373d20",
      "img": "https://cards.scryfall.io/normal/front/c/4/c4bb10b5-13ee-43b9-8d5f-4ef812373d20.jpg"
@@ -759,7 +759,7 @@
       "set": "WOE",
       "crop": "https://cards.scryfall.io/art_crop/front/e/c/ecd6d8fb-780c-446c-a8bf-93386b22fe95.jpg",
       "link": "https://scryfall.com/card/ecd6d8fb-780c-446c-a8bf-93386b22fe95",
-      "file": "/cards/frogs/simic-growth-chamber.webp"
+      "file": "/cards/frogs/simic-growth-chamber.webp?v=4b9ec19ff1"
      },
      "print": "212d97c5-c144-483b-b42e-00623477e928",
      "img": "https://cards.scryfall.io/normal/front/2/1/212d97c5-c144-483b-b42e-00623477e928.jpg"
@@ -773,7 +773,7 @@
       "set": "DMU",
       "crop": "https://cards.scryfall.io/art_crop/front/1/a/1a1b6004-6dda-4495-85f7-eb8fa29873e9.jpg",
       "link": "https://scryfall.com/card/1a1b6004-6dda-4495-85f7-eb8fa29873e9",
-      "file": "/cards/frogs/three-tree-city.webp"
+      "file": "/cards/frogs/three-tree-city.webp?v=60ec3fef05"
      },
      "print": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
      "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
@@ -802,7 +802,7 @@
     "set": "BLC",
     "crop": "https://cards.scryfall.io/art_crop/front/3/6/36459b89-b273-43c9-aeab-86bcd60edfd1.jpg",
     "link": "https://scryfall.com/card/36459b89-b273-43c9-aeab-86bcd60edfd1",
-    "file": "/cards/frogs/leyline-of-abundance.webp"
+    "file": "/cards/frogs/leyline-of-abundance.webp?v=634bfcc994"
    },
    "print": "c68e8342-78d2-4826-a287-64c371b97d19",
    "img": "https://cards.scryfall.io/normal/front/c/6/c68e8342-78d2-4826-a287-64c371b97d19.jpg"
@@ -816,7 +816,7 @@
     "set": "SOS",
     "crop": "https://cards.scryfall.io/art_crop/front/3/e/3e4f9d23-1a17-4188-ac91-f8ddea46a1c4.jpg",
     "link": "https://scryfall.com/card/3e4f9d23-1a17-4188-ac91-f8ddea46a1c4",
-    "file": "/cards/frogs/rhystic-study.webp"
+    "file": "/cards/frogs/rhystic-study.webp?v=a7d036df8d"
    },
    "print": "043b2d30-a40f-4d47-933b-80544512f9c2",
    "img": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg"
@@ -830,7 +830,7 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/f/7/f71320ed-2f30-49ce-bcb0-19aebba3f0e8.jpg",
     "link": "https://scryfall.com/card/f71320ed-2f30-49ce-bcb0-19aebba3f0e8",
-    "file": "/cards/frogs/birds-of-paradise.webp"
+    "file": "/cards/frogs/birds-of-paradise.webp?v=9ac315dc04"
    },
    "print": "3ffe931c-9f19-4ea5-bc24-041eb00a5862",
    "img": "https://cards.scryfall.io/normal/front/4/c/4c72e177-d95d-41df-91b3-4e489175b6aa.jpg"
@@ -849,7 +849,7 @@
     "set": "CMR",
     "crop": "https://cards.scryfall.io/art_crop/front/d/c/dcffbea4-0126-483d-87da-b20e3c0b88a7.jpg",
     "link": "https://scryfall.com/card/dcffbea4-0126-483d-87da-b20e3c0b88a7",
-    "file": "/cards/frogs/roaming-throne.webp"
+    "file": "/cards/frogs/roaming-throne.webp?v=9f8e1572e0"
    },
    "print": "32fd8b7c-baf3-4d3d-be6f-044a917b11a0",
    "img": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg"
@@ -863,7 +863,7 @@
     "set": "ULG",
     "crop": "https://cards.scryfall.io/art_crop/front/9/6/9686f1a8-035e-415e-9a06-933d6ce1cd5c.jpg",
     "link": "https://scryfall.com/card/9686f1a8-035e-415e-9a06-933d6ce1cd5c",
-    "file": "/cards/frogs/champion-of-lambholt.webp"
+    "file": "/cards/frogs/champion-of-lambholt.webp?v=dfb11e501d"
    },
    "print": "46eff31d-f460-48f2-aab7-8b9b89cd87fe",
    "img": "https://cards.scryfall.io/normal/front/4/6/46eff31d-f460-48f2-aab7-8b9b89cd87fe.jpg"
@@ -877,7 +877,7 @@
     "set": "BLC",
     "crop": "https://cards.scryfall.io/art_crop/front/f/9/f916e752-af10-4073-af6a-b137c0b4139a.jpg",
     "link": "https://scryfall.com/card/f916e752-af10-4073-af6a-b137c0b4139a",
-    "file": "/cards/frogs/beast-whisperer.webp"
+    "file": "/cards/frogs/beast-whisperer.webp?v=2cbf1e4374"
    },
    "print": "e08be63d-8e8e-4b7a-a5ad-f4df45ca6070",
    "img": "https://cards.scryfall.io/normal/front/e/0/e08be63d-8e8e-4b7a-a5ad-f4df45ca6070.jpg"
@@ -891,7 +891,7 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/8/5/8599e2dd-9164-4da3-814f-adccef3b9497.jpg",
     "link": "https://scryfall.com/card/8599e2dd-9164-4da3-814f-adccef3b9497",
-    "file": "/cards/frogs/counterspell.webp"
+    "file": "/cards/frogs/counterspell.webp?v=d60cf9bd41"
    },
    "print": "83390164-f00b-4be1-9cec-5de088c9debc",
    "img": "https://cards.scryfall.io/normal/front/8/3/83390164-f00b-4be1-9cec-5de088c9debc.jpg"
@@ -905,7 +905,7 @@
     "set": "SOC",
     "crop": "https://cards.scryfall.io/art_crop/front/b/6/b6ca755c-4b17-450b-b995-bfec8a55396f.jpg",
     "link": "https://scryfall.com/card/b6ca755c-4b17-450b-b995-bfec8a55396f",
-    "file": "/cards/frogs/cyclonic-rift.webp"
+    "file": "/cards/frogs/cyclonic-rift.webp?v=1ad2aa06c6"
    },
    "print": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
    "img": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg"
@@ -919,7 +919,7 @@
     "set": "BLC",
     "crop": "https://cards.scryfall.io/art_crop/front/b/b/bb27bd6f-dec5-4e05-b228-d606a03380ad.jpg",
     "link": "https://scryfall.com/card/bb27bd6f-dec5-4e05-b228-d606a03380ad",
-    "file": "/cards/frogs/panharmonicon.webp"
+    "file": "/cards/frogs/panharmonicon.webp?v=a2db4d4138"
    },
    "print": "9d7903ff-359b-49f5-8782-c9dd789c2da6",
    "img": "https://cards.scryfall.io/normal/front/9/d/9d7903ff-359b-49f5-8782-c9dd789c2da6.jpg"
@@ -933,7 +933,7 @@
     "set": "BLB",
     "crop": "https://cards.scryfall.io/art_crop/front/7/6/768ef947-85fc-4fb2-bda9-e0e446cd8886.jpg",
     "link": "https://scryfall.com/card/768ef947-85fc-4fb2-bda9-e0e446cd8886",
-    "file": "/cards/frogs/kindred-discovery.webp"
+    "file": "/cards/frogs/kindred-discovery.webp?v=4094433db7"
    },
    "print": "8d264ad1-10a3-41ba-9740-48f2c07a0ec3",
    "img": "https://cards.scryfall.io/normal/front/8/d/8d264ad1-10a3-41ba-9740-48f2c07a0ec3.jpg"
@@ -947,7 +947,7 @@
     "set": "MIC",
     "crop": "https://cards.scryfall.io/art_crop/front/1/5/15947810-9a38-417f-84dc-5a83446deb81.jpg",
     "link": "https://scryfall.com/card/15947810-9a38-417f-84dc-5a83446deb81",
-    "file": "/cards/frogs/reflections-of-littjara.webp"
+    "file": "/cards/frogs/reflections-of-littjara.webp?v=66b7f9a0db"
    },
    "print": "d7689217-6124-4b2c-ab8b-7067de7f6e22",
    "img": "https://cards.scryfall.io/normal/front/d/9/d9e1c4c1-17d7-4a33-8c88-e1091a23efc1.jpg"
@@ -965,7 +965,7 @@
     "set": "TOR",
     "crop": "https://cards.scryfall.io/art_crop/front/2/1/21a21190-3c05-40fe-9310-493ed0f9e42e.jpg",
     "link": "https://scryfall.com/card/21a21190-3c05-40fe-9310-493ed0f9e42e",
-    "file": "/cards/frogs/beast-token.webp"
+    "file": "/cards/frogs/beast-token.webp?v=a7088299a2"
    },
    "img": "https://cards.scryfall.io/normal/front/d/9/d93d0098-2147-4e84-af15-91dec8b98d21.jpg"
   },
@@ -986,7 +986,7 @@
     "set": "TDSC",
     "crop": "https://cards.scryfall.io/art_crop/front/0/5/05386ae8-7b94-4820-9e2a-b9da41edd8f0.jpg",
     "link": "https://scryfall.com/card/05386ae8-7b94-4820-9e2a-b9da41edd8f0",
-    "file": "/cards/frogs/copy-token.webp"
+    "file": "/cards/frogs/copy-token.webp?v=5502791b40"
    },
    "img": "https://cards.scryfall.io/normal/front/d/b/db388be3-ff31-4415-bc4b-de62f7223b1f.jpg"
   },
@@ -1004,7 +1004,7 @@
     "kind": "pasted",
     "artist": "Elvira Shakirova",
     "from": "Four Fat Frogs, Sorcery: Contested Realm",
-    "file": "/cards/frogs/fractal-token.webp"
+    "file": "/cards/frogs/fractal-token.webp?v=1f221eda5e"
    },
    "img": "https://cards.scryfall.io/normal/front/0/5/05386ae8-7b94-4820-9e2a-b9da41edd8f0.jpg"
   },
@@ -1019,7 +1019,7 @@
     "set": "SOS",
     "crop": "https://cards.scryfall.io/art_crop/front/3/a/3a028306-c5d7-4f8f-b6f4-0d103fd47000.jpg",
     "link": "https://scryfall.com/card/3a028306-c5d7-4f8f-b6f4-0d103fd47000",
-    "file": "/cards/frogs/frog-lizard-token.webp"
+    "file": "/cards/frogs/frog-lizard-token.webp?v=f14c64eb49"
    },
    "img": "https://cards.scryfall.io/normal/front/4/2/42e98a20-325e-476f-8297-cbe8e09d85b2.jpg"
   },
@@ -1034,7 +1034,7 @@
     "set": "MKM",
     "crop": "https://cards.scryfall.io/art_crop/front/6/b/6b863ee0-d9f3-4b1e-993d-5212731d9353.jpg",
     "link": "https://scryfall.com/card/6b863ee0-d9f3-4b1e-993d-5212731d9353",
-    "file": "/cards/frogs/octopus-token.webp"
+    "file": "/cards/frogs/octopus-token.webp?v=1ba1e213a8"
    },
    "img": "https://cards.scryfall.io/normal/front/9/f/9fc10475-5eaf-47ea-a45c-3948a632f365.jpg"
   },
@@ -1067,7 +1067,7 @@
        "set": "STX",
        "crop": "https://cards.scryfall.io/art_crop/front/6/0/6040c573-cd8c-4593-8ade-d9922482035c.jpg",
        "link": "https://scryfall.com/card/6040c573-cd8c-4593-8ade-d9922482035c",
-       "file": "/cards/frogs/aether-channeler.webp"
+       "file": "/cards/frogs/aether-channeler.webp?v=3fa0a0880b"
       },
       "print": "213df60e-5ada-41ff-98e6-0ba094a6bed2",
       "img": "https://cards.scryfall.io/normal/front/2/1/213df60e-5ada-41ff-98e6-0ba094a6bed2.jpg"
@@ -1081,7 +1081,7 @@
        "set": "BLC",
        "crop": "https://cards.scryfall.io/art_crop/front/f/9/f916e752-af10-4073-af6a-b137c0b4139a.jpg",
        "link": "https://scryfall.com/card/f916e752-af10-4073-af6a-b137c0b4139a",
-       "file": "/cards/frogs/beast-whisperer.webp"
+       "file": "/cards/frogs/beast-whisperer.webp?v=2cbf1e4374"
       },
       "print": "e08be63d-8e8e-4b7a-a5ad-f4df45ca6070",
       "img": "https://cards.scryfall.io/normal/front/e/0/e08be63d-8e8e-4b7a-a5ad-f4df45ca6070.jpg"
@@ -1100,7 +1100,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/f/7/f71320ed-2f30-49ce-bcb0-19aebba3f0e8.jpg",
        "link": "https://scryfall.com/card/f71320ed-2f30-49ce-bcb0-19aebba3f0e8",
-       "file": "/cards/frogs/birds-of-paradise.webp"
+       "file": "/cards/frogs/birds-of-paradise.webp?v=9ac315dc04"
       },
       "print": "3ffe931c-9f19-4ea5-bc24-041eb00a5862",
       "img": "https://cards.scryfall.io/normal/front/4/c/4c72e177-d95d-41df-91b3-4e489175b6aa.jpg"
@@ -1114,7 +1114,7 @@
        "set": "ULG",
        "crop": "https://cards.scryfall.io/art_crop/front/9/6/9686f1a8-035e-415e-9a06-933d6ce1cd5c.jpg",
        "link": "https://scryfall.com/card/9686f1a8-035e-415e-9a06-933d6ce1cd5c",
-       "file": "/cards/frogs/champion-of-lambholt.webp"
+       "file": "/cards/frogs/champion-of-lambholt.webp?v=dfb11e501d"
       },
       "print": "46eff31d-f460-48f2-aab7-8b9b89cd87fe",
       "img": "https://cards.scryfall.io/normal/front/4/6/46eff31d-f460-48f2-aab7-8b9b89cd87fe.jpg"
@@ -1143,7 +1143,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/4/0/40339715-22d0-4f99-822b-a00d9824f27a.jpg",
        "link": "https://scryfall.com/card/40339715-22d0-4f99-822b-a00d9824f27a",
-       "file": "/cards/frogs/coiling-oracle.webp"
+       "file": "/cards/frogs/coiling-oracle.webp?v=c91840e65c"
       },
       "print": "9cfb4080-0f31-4352-b47a-a36955b68a18",
       "img": "https://cards.scryfall.io/normal/front/9/c/9cfb4080-0f31-4352-b47a-a36955b68a18.jpg"
@@ -1165,7 +1165,7 @@
        "artist": "Benjamin Goutte",
        "from": "\"Sodi, the Shaman Frog\", ArtStation",
        "link": "https://www.artstation.com/artwork/2Q6lg",
-       "file": "/cards/frogs/eternal-witness.webp"
+       "file": "/cards/frogs/eternal-witness.webp?v=ab49b1bc4b"
       },
       "print": "f13553a6-d565-4c18-a60d-20021bc813e7",
       "img": "https://cards.scryfall.io/normal/front/f/1/f13553a6-d565-4c18-a60d-20021bc813e7.jpg"
@@ -1179,7 +1179,7 @@
        "set": "BLC",
        "crop": "https://cards.scryfall.io/art_crop/front/4/1/41e58eb8-e5b9-4ef6-be1f-00e28cebb998.jpg",
        "link": "https://scryfall.com/card/41e58eb8-e5b9-4ef6-be1f-00e28cebb998",
-       "file": "/cards/frogs/frog-butler.webp"
+       "file": "/cards/frogs/frog-butler.webp?v=af36531d2c"
       },
       "print": "d1a72d09-9cfc-463a-a9ec-3359003d54da",
       "img": "https://cards.scryfall.io/normal/front/d/1/d1a72d09-9cfc-463a-a9ec-3359003d54da.jpg"
@@ -1193,7 +1193,7 @@
        "set": "M15",
        "crop": "https://cards.scryfall.io/art_crop/front/8/c/8c9f3b3b-de16-4ae5-844e-1373e0f84469.jpg",
        "link": "https://scryfall.com/card/8c9f3b3b-de16-4ae5-844e-1373e0f84469",
-       "file": "/cards/frogs/froghemoth.webp"
+       "file": "/cards/frogs/froghemoth.webp?v=e10d73a1e8"
       },
       "print": "728e9567-2585-4c03-99a5-3e84fd8044d2",
       "img": "https://cards.scryfall.io/normal/front/7/2/728e9567-2585-4c03-99a5-3e84fd8044d2.jpg"
@@ -1212,7 +1212,7 @@
        "set": "ZNR",
        "crop": "https://cards.scryfall.io/art_crop/front/4/2/42914fd9-e56e-4c3e-a445-fdfa45a45178.jpg",
        "link": "https://scryfall.com/card/42914fd9-e56e-4c3e-a445-fdfa45a45178",
-       "file": "/cards/frogs/galloping-lizrog.webp"
+       "file": "/cards/frogs/galloping-lizrog.webp?v=a5098fc76f"
       },
       "print": "cc2b7cfe-4696-4448-93d2-33be596e32d9",
       "img": "https://cards.scryfall.io/normal/front/c/c/cc2b7cfe-4696-4448-93d2-33be596e32d9.jpg"
@@ -1226,7 +1226,7 @@
        "set": "IKO",
        "crop": "https://cards.scryfall.io/art_crop/front/7/7/77adf375-e7d7-4ebd-8c86-ad7e822a5483.jpg",
        "link": "https://scryfall.com/card/77adf375-e7d7-4ebd-8c86-ad7e822a5483",
-       "file": "/cards/frogs/gigantoad.webp"
+       "file": "/cards/frogs/gigantoad.webp?v=da08db70ff"
       },
       "print": "bc10d648-4053-460f-bc52-9c20477bf6de",
       "img": "https://cards.scryfall.io/normal/front/b/c/bc10d648-4053-460f-bc52-9c20477bf6de.jpg"
@@ -1245,7 +1245,7 @@
        "set": "SOS",
        "crop": "https://cards.scryfall.io/art_crop/front/9/5/95d5b0a8-2b66-418e-9e5e-ecf7b304c31e.jpg",
        "link": "https://scryfall.com/card/95d5b0a8-2b66-418e-9e5e-ecf7b304c31e",
-       "file": "/cards/frogs/haze-frog.webp"
+       "file": "/cards/frogs/haze-frog.webp?v=f92ad0d2d8"
       },
       "print": "72d8e000-5b4c-4340-ab85-7522107ab589",
       "img": "https://cards.scryfall.io/normal/front/7/2/72d8e000-5b4c-4340-ab85-7522107ab589.jpg"
@@ -1309,7 +1309,7 @@
        "set": "SOI",
        "crop": "https://cards.scryfall.io/art_crop/front/5/7/5790dd89-2be5-4a77-9450-2d3c1422bfc9.jpg",
        "link": "https://scryfall.com/card/5790dd89-2be5-4a77-9450-2d3c1422bfc9",
-       "file": "/cards/frogs/rampant-frogantua.webp"
+       "file": "/cards/frogs/rampant-frogantua.webp?v=322e9aa695"
       },
       "print": "40dd0261-2b45-4ac5-9b95-8769bcb91d0b",
       "img": "https://cards.scryfall.io/normal/front/4/0/40dd0261-2b45-4ac5-9b95-8769bcb91d0b.jpg"
@@ -1321,7 +1321,7 @@
        "artist": "Florian Fiedler",
        "from": "ArtStation",
        "link": "https://www.artstation.com/artwork/0lvLv8",
-       "file": "/cards/frogs/reclamation-sage.webp"
+       "file": "/cards/frogs/reclamation-sage.webp?v=b0052404e7"
       },
       "print": "1918ea65-ab7f-4d40-97fd-a656c892a2a1",
       "img": "https://cards.scryfall.io/normal/front/1/9/1918ea65-ab7f-4d40-97fd-a656c892a2a1.jpg"
@@ -1335,7 +1335,7 @@
        "set": "NEO",
        "crop": "https://cards.scryfall.io/art_crop/front/7/1/71f10049-8fd2-48f4-9319-d747546cf22d.jpg",
        "link": "https://scryfall.com/card/71f10049-8fd2-48f4-9319-d747546cf22d",
-       "file": "/cards/frogs/seedborn-muse.webp"
+       "file": "/cards/frogs/seedborn-muse.webp?v=6b6bad68de"
       },
       "print": "f4a9cb46-d4e0-46f2-973f-09275ba0d99c",
       "img": "https://cards.scryfall.io/normal/front/f/4/f4a9cb46-d4e0-46f2-973f-09275ba0d99c.jpg"
@@ -1389,7 +1389,7 @@
        "set": "MBC",
        "crop": "https://cards.scryfall.io/art_crop/front/9/c/9c2239e5-cdbd-4d3d-81a1-5e18174f1209.jpg",
        "link": "https://scryfall.com/card/9c2239e5-cdbd-4d3d-81a1-5e18174f1209",
-       "file": "/cards/frogs/trollbred-guardian.webp"
+       "file": "/cards/frogs/trollbred-guardian.webp?v=651cfed456"
       },
       "print": "8e3e51f6-7091-4cf3-86a3-b8c5946f3796",
       "img": "https://cards.scryfall.io/normal/front/8/e/8e3e51f6-7091-4cf3-86a3-b8c5946f3796.jpg"
@@ -1424,7 +1424,7 @@
        "set": "OGW",
        "crop": "https://cards.scryfall.io/art_crop/front/3/f/3f9c87f4-4fa5-4c97-9654-c4acd250f850.jpg",
        "link": "https://scryfall.com/card/3f9c87f4-4fa5-4c97-9654-c4acd250f850",
-       "file": "/cards/frogs/beast-within.webp"
+       "file": "/cards/frogs/beast-within.webp?v=cda541c92d"
       },
       "print": "15d24a9b-05a0-4759-80eb-22743ed5c228",
       "img": "https://cards.scryfall.io/normal/front/6/0/601c59cf-f3df-4003-9ae9-613a1d4a620b.jpg"
@@ -1438,7 +1438,7 @@
        "set": "BLC",
        "crop": "https://cards.scryfall.io/art_crop/front/2/d/2d378437-4fc1-4004-a49a-98d7bac36ef5.jpg",
        "link": "https://scryfall.com/card/2d378437-4fc1-4004-a49a-98d7bac36ef5",
-       "file": "/cards/frogs/growth-spiral.webp"
+       "file": "/cards/frogs/growth-spiral.webp?v=07da98880a"
       },
       "print": "1e10e2b4-9639-41ae-8b8e-253224d3d513",
       "img": "https://cards.scryfall.io/normal/front/1/e/1e10e2b4-9639-41ae-8b8e-253224d3d513.jpg"
@@ -1452,7 +1452,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/0/7/079e979f-b618-4625-989c-e0ea5b61ed8a.jpg",
        "link": "https://scryfall.com/card/079e979f-b618-4625-989c-e0ea5b61ed8a",
-       "file": "/cards/frogs/heroic-intervention.webp"
+       "file": "/cards/frogs/heroic-intervention.webp?v=ed2f78b9dd"
       },
       "print": "e32c67d1-187f-40df-b3b3-6036f5c92834",
       "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
@@ -1476,7 +1476,7 @@
        "set": "SOS",
        "crop": "https://cards.scryfall.io/art_crop/front/7/a/7a42f51a-3377-47bb-b6fb-c0515bf1dcfb.jpg",
        "link": "https://scryfall.com/card/7a42f51a-3377-47bb-b6fb-c0515bf1dcfb",
-       "file": "/cards/frogs/polliwallop.webp"
+       "file": "/cards/frogs/polliwallop.webp?v=5a8667c076"
       },
       "print": "6bc4963c-d90b-4588-bdb7-85956e42a623",
       "img": "https://cards.scryfall.io/normal/front/6/b/6bc4963c-d90b-4588-bdb7-85956e42a623.jpg"
@@ -1495,7 +1495,7 @@
        "set": "OTJ",
        "crop": "https://cards.scryfall.io/art_crop/front/b/6/b6822d12-1a25-42e7-94cc-71bd29daed93.jpg",
        "link": "https://scryfall.com/card/b6822d12-1a25-42e7-94cc-71bd29daed93",
-       "file": "/cards/frogs/rapid-hybridization.webp"
+       "file": "/cards/frogs/rapid-hybridization.webp?v=6a58df91d5"
       },
       "print": "213bdaac-8044-4af3-b568-2859e3087082",
       "img": "https://cards.scryfall.io/normal/front/2/1/213bdaac-8044-4af3-b568-2859e3087082.jpg"
@@ -1509,7 +1509,7 @@
        "set": "MOM",
        "crop": "https://cards.scryfall.io/art_crop/front/e/0/e07baeb1-c873-42c2-8f1e-757f13572079.jpg",
        "link": "https://scryfall.com/card/e07baeb1-c873-42c2-8f1e-757f13572079",
-       "file": "/cards/frogs/turn-to-frog.webp"
+       "file": "/cards/frogs/turn-to-frog.webp?v=fffb4b9fc9"
       },
       "print": "5c2410cc-4094-48c4-a219-b4fc385b3746",
       "img": "https://cards.scryfall.io/normal/front/5/c/5c2410cc-4094-48c4-a219-b4fc385b3746.jpg"
@@ -1534,7 +1534,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/4/3/43b3be4a-973d-4aeb-a94e-37e2710ac178.jpg",
        "link": "https://scryfall.com/card/43b3be4a-973d-4aeb-a94e-37e2710ac178",
-       "file": "/cards/frogs/explore.webp"
+       "file": "/cards/frogs/explore.webp?v=135681438f"
       },
       "print": "18e5fdee-1ec4-44a2-b84c-35897f1d2912",
       "img": "https://cards.scryfall.io/normal/front/1/8/18e5fdee-1ec4-44a2-b84c-35897f1d2912.jpg"
@@ -1564,7 +1564,7 @@
        "set": "FUT",
        "crop": "https://cards.scryfall.io/art_crop/front/7/a/7a7c98b0-d64d-4d0a-b284-1187a8e7095e.jpg",
        "link": "https://scryfall.com/card/7a7c98b0-d64d-4d0a-b284-1187a8e7095e",
-       "file": "/cards/frogs/arcane-signet.webp"
+       "file": "/cards/frogs/arcane-signet.webp?v=ea68f2c04c"
       },
       "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
       "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
@@ -1575,7 +1575,7 @@
        "kind": "pasted",
        "artist": "Bryon Wackwitz",
        "from": "Wormelow Tump, Sorcery: Contested Realm",
-       "file": "/cards/frogs/door-of-destinies.webp"
+       "file": "/cards/frogs/door-of-destinies.webp?v=b0e9759bb5"
       },
       "print": "ac4800be-5f77-42f5-914c-2a8e647e3af5",
       "img": "https://cards.scryfall.io/normal/front/a/c/ac4800be-5f77-42f5-914c-2a8e647e3af5.jpg"
@@ -1589,7 +1589,7 @@
        "set": "GRN",
        "crop": "https://cards.scryfall.io/art_crop/front/2/e/2e415a03-f7f8-4fca-954a-ef21b4a2c60f.jpg",
        "link": "https://scryfall.com/card/2e415a03-f7f8-4fca-954a-ef21b4a2c60f",
-       "file": "/cards/frogs/lightning-greaves.webp"
+       "file": "/cards/frogs/lightning-greaves.webp?v=66cbf5b060"
       },
       "print": "da9da49d-e319-4897-9ab6-57c7c69478a6",
       "img": "https://cards.scryfall.io/normal/front/0/8/08005be9-fbf4-43e6-a742-b1fb8196c4a5.jpg"
@@ -1603,7 +1603,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/1/0/10125dab-fe82-4796-b5db-3bd6ad389e1d.jpg",
        "link": "https://scryfall.com/card/10125dab-fe82-4796-b5db-3bd6ad389e1d",
-       "file": "/cards/frogs/patchwork-banner.webp"
+       "file": "/cards/frogs/patchwork-banner.webp?v=b582a4762e"
       },
       "print": "a8a982c8-bc08-44ba-b3ed-9e4b124615d6",
       "img": "https://cards.scryfall.io/normal/front/a/8/a8a982c8-bc08-44ba-b3ed-9e4b124615d6.jpg"
@@ -1617,7 +1617,7 @@
        "set": "OVNT",
        "crop": "https://cards.scryfall.io/art_crop/front/1/1/11e5a2c6-dcc4-4ad3-a4b5-b9095d77c4f8.jpg",
        "link": "https://scryfall.com/card/11e5a2c6-dcc4-4ad3-a4b5-b9095d77c4f8",
-       "file": "/cards/frogs/simic-signet.webp"
+       "file": "/cards/frogs/simic-signet.webp?v=244279afa7"
       },
       "print": "bf222c78-f12e-4857-93da-fade99c740b8",
       "img": "https://cards.scryfall.io/normal/front/b/f/bf222c78-f12e-4857-93da-fade99c740b8.jpg"
@@ -1631,7 +1631,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/1/0/106a5332-0104-4ec9-9e1f-806381ae4cad.jpg",
        "link": "https://scryfall.com/card/106a5332-0104-4ec9-9e1f-806381ae4cad",
-       "file": "/cards/frogs/sol-ring.webp"
+       "file": "/cards/frogs/sol-ring.webp?v=8ea8b14cc0"
       },
       "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
       "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
@@ -1651,7 +1651,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/5/f/5fb6618b-276b-4ce1-873f-eace471fafde.jpg",
        "link": "https://scryfall.com/card/5fb6618b-276b-4ce1-873f-eace471fafde",
-       "file": "/cards/frogs/amphibian-downpour.webp"
+       "file": "/cards/frogs/amphibian-downpour.webp?v=ab83bc7584"
       },
       "print": "2d8aeca5-622a-45be-8168-07e7c00e3092",
       "img": "https://cards.scryfall.io/normal/front/2/d/2d8aeca5-622a-45be-8168-07e7c00e3092.jpg"
@@ -1665,7 +1665,7 @@
        "set": "STX",
        "crop": "https://cards.scryfall.io/art_crop/front/3/0/30448144-639a-43c7-a408-bd6ed543c231.jpg",
        "link": "https://scryfall.com/card/30448144-639a-43c7-a408-bd6ed543c231",
-       "file": "/cards/frogs/frogify.webp"
+       "file": "/cards/frogs/frogify.webp?v=0ecf875d3b"
       },
       "print": "d89be5f5-75d4-42a0-81e9-5da5bf868e73",
       "img": "https://cards.scryfall.io/normal/front/b/6/b69cbb20-3c4e-480b-a330-9c6d6b39d12f.jpg"
@@ -1695,7 +1695,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/6/1/6125ffe3-4e48-4e0f-8390-7462446fc8bf.jpg",
        "link": "https://scryfall.com/card/6125ffe3-4e48-4e0f-8390-7462446fc8bf",
-       "file": "/cards/frogs/breeding-pool.webp"
+       "file": "/cards/frogs/breeding-pool.webp?v=76224ed5c2"
       },
       "print": "bb54233c-0844-4965-9cde-e8a4ef3e11b8",
       "img": "https://cards.scryfall.io/normal/front/3/c/3c750d5a-f743-41ff-b5ba-02025ca0bec2.jpg"
@@ -1709,7 +1709,7 @@
        "set": "M21",
        "crop": "https://cards.scryfall.io/art_crop/front/8/0/80b2fb65-5868-4cab-b45d-e103558ce7dc.jpg",
        "link": "https://scryfall.com/card/80b2fb65-5868-4cab-b45d-e103558ce7dc",
-       "file": "/cards/frogs/command-tower.webp"
+       "file": "/cards/frogs/command-tower.webp?v=d0798fa668"
       },
       "print": "63a39996-48b7-42bb-9759-a42382ee0468",
       "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
@@ -1723,7 +1723,7 @@
        "set": "WOE",
        "crop": "https://cards.scryfall.io/art_crop/front/6/2/6245d2f8-8ef0-4d2a-9abb-99839dc3abf0.jpg",
        "link": "https://scryfall.com/card/6245d2f8-8ef0-4d2a-9abb-99839dc3abf0",
-       "file": "/cards/frogs/dreamroot-cascade.webp"
+       "file": "/cards/frogs/dreamroot-cascade.webp?v=0af4d25728"
       },
       "print": "ef662b92-5a7f-48c9-bcc1-14b55e091aef",
       "img": "https://cards.scryfall.io/normal/front/e/f/ef662b92-5a7f-48c9-bcc1-14b55e091aef.jpg"
@@ -1737,7 +1737,7 @@
        "set": "LRW",
        "crop": "https://cards.scryfall.io/art_crop/front/d/7/d714d196-8cbc-4b53-8219-21044a017bce.jpg",
        "link": "https://scryfall.com/card/d714d196-8cbc-4b53-8219-21044a017bce",
-       "file": "/cards/frogs/flooded-grove.webp"
+       "file": "/cards/frogs/flooded-grove.webp?v=1af41bbe9b"
       },
       "print": "f2017e4f-8f1e-4e4e-b7d4-23760c8de084",
       "img": "https://cards.scryfall.io/normal/front/f/2/f2017e4f-8f1e-4e4e-b7d4-23760c8de084.jpg"
@@ -1785,7 +1785,7 @@
        "kind": "pasted",
        "artist": "Drew Tucker",
        "from": "Croaking Swamp, Sorcery: Contested Realm",
-       "file": "/cards/frogs/path-of-ancestry.webp"
+       "file": "/cards/frogs/path-of-ancestry.webp?v=31198d5ae8"
       },
       "print": "821cb722-146d-447e-907d-dc97baa5bc4f",
       "img": "https://cards.scryfall.io/normal/front/8/2/821cb722-146d-447e-907d-dc97baa5bc4f.jpg"
@@ -1796,7 +1796,7 @@
        "kind": "pasted",
        "artist": "Sam McKinnon",
        "from": "Pond, Sorcery: Contested Realm",
-       "file": "/cards/frogs/rejuvenating-springs.webp"
+       "file": "/cards/frogs/rejuvenating-springs.webp?v=681947b3a5"
       },
       "print": "455be293-80cf-4bc6-8904-8dd21a2b9d19",
       "img": "https://cards.scryfall.io/normal/front/4/5/455be293-80cf-4bc6-8904-8dd21a2b9d19.jpg"
@@ -1810,7 +1810,7 @@
        "set": "CMM",
        "crop": "https://cards.scryfall.io/art_crop/front/d/f/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b.jpg",
        "link": "https://scryfall.com/card/df2370ea-9bb8-496f-aaf5-f0bb3bb55f9b",
-       "file": "/cards/frogs/reliquary-tower.webp"
+       "file": "/cards/frogs/reliquary-tower.webp?v=223d93afd1"
       },
       "print": "c4bb10b5-13ee-43b9-8d5f-4ef812373d20",
       "img": "https://cards.scryfall.io/normal/front/c/4/c4bb10b5-13ee-43b9-8d5f-4ef812373d20.jpg"
@@ -1824,7 +1824,7 @@
        "set": "WOE",
        "crop": "https://cards.scryfall.io/art_crop/front/e/c/ecd6d8fb-780c-446c-a8bf-93386b22fe95.jpg",
        "link": "https://scryfall.com/card/ecd6d8fb-780c-446c-a8bf-93386b22fe95",
-       "file": "/cards/frogs/simic-growth-chamber.webp"
+       "file": "/cards/frogs/simic-growth-chamber.webp?v=4b9ec19ff1"
       },
       "print": "212d97c5-c144-483b-b42e-00623477e928",
       "img": "https://cards.scryfall.io/normal/front/2/1/212d97c5-c144-483b-b42e-00623477e928.jpg"
@@ -1838,7 +1838,7 @@
        "set": "DMU",
        "crop": "https://cards.scryfall.io/art_crop/front/1/a/1a1b6004-6dda-4495-85f7-eb8fa29873e9.jpg",
        "link": "https://scryfall.com/card/1a1b6004-6dda-4495-85f7-eb8fa29873e9",
-       "file": "/cards/frogs/three-tree-city.webp"
+       "file": "/cards/frogs/three-tree-city.webp?v=60ec3fef05"
       },
       "print": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
       "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
@@ -1867,7 +1867,7 @@
      "set": "BLC",
      "crop": "https://cards.scryfall.io/art_crop/front/3/6/36459b89-b273-43c9-aeab-86bcd60edfd1.jpg",
      "link": "https://scryfall.com/card/36459b89-b273-43c9-aeab-86bcd60edfd1",
-     "file": "/cards/frogs/leyline-of-abundance.webp"
+     "file": "/cards/frogs/leyline-of-abundance.webp?v=634bfcc994"
     },
     "print": "c68e8342-78d2-4826-a287-64c371b97d19",
     "img": "https://cards.scryfall.io/normal/front/c/6/c68e8342-78d2-4826-a287-64c371b97d19.jpg"
@@ -1881,7 +1881,7 @@
      "set": "SOS",
      "crop": "https://cards.scryfall.io/art_crop/front/3/e/3e4f9d23-1a17-4188-ac91-f8ddea46a1c4.jpg",
      "link": "https://scryfall.com/card/3e4f9d23-1a17-4188-ac91-f8ddea46a1c4",
-     "file": "/cards/frogs/rhystic-study.webp"
+     "file": "/cards/frogs/rhystic-study.webp?v=a7d036df8d"
     },
     "print": "043b2d30-a40f-4d47-933b-80544512f9c2",
     "img": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg"
@@ -1895,7 +1895,7 @@
      "set": "CMR",
      "crop": "https://cards.scryfall.io/art_crop/front/d/c/dcffbea4-0126-483d-87da-b20e3c0b88a7.jpg",
      "link": "https://scryfall.com/card/dcffbea4-0126-483d-87da-b20e3c0b88a7",
-     "file": "/cards/frogs/roaming-throne.webp"
+     "file": "/cards/frogs/roaming-throne.webp?v=9f8e1572e0"
     },
     "print": "32fd8b7c-baf3-4d3d-be6f-044a917b11a0",
     "img": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg"
@@ -1909,7 +1909,7 @@
      "set": "BLB",
      "crop": "https://cards.scryfall.io/art_crop/front/8/5/8599e2dd-9164-4da3-814f-adccef3b9497.jpg",
      "link": "https://scryfall.com/card/8599e2dd-9164-4da3-814f-adccef3b9497",
-     "file": "/cards/frogs/counterspell.webp"
+     "file": "/cards/frogs/counterspell.webp?v=d60cf9bd41"
     },
     "print": "83390164-f00b-4be1-9cec-5de088c9debc",
     "img": "https://cards.scryfall.io/normal/front/8/3/83390164-f00b-4be1-9cec-5de088c9debc.jpg"
@@ -1923,7 +1923,7 @@
      "set": "SOC",
      "crop": "https://cards.scryfall.io/art_crop/front/b/6/b6ca755c-4b17-450b-b995-bfec8a55396f.jpg",
      "link": "https://scryfall.com/card/b6ca755c-4b17-450b-b995-bfec8a55396f",
-     "file": "/cards/frogs/cyclonic-rift.webp"
+     "file": "/cards/frogs/cyclonic-rift.webp?v=1ad2aa06c6"
     },
     "print": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
     "img": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg"
@@ -1937,7 +1937,7 @@
      "set": "BLC",
      "crop": "https://cards.scryfall.io/art_crop/front/b/b/bb27bd6f-dec5-4e05-b228-d606a03380ad.jpg",
      "link": "https://scryfall.com/card/bb27bd6f-dec5-4e05-b228-d606a03380ad",
-     "file": "/cards/frogs/panharmonicon.webp"
+     "file": "/cards/frogs/panharmonicon.webp?v=a2db4d4138"
     },
     "print": "9d7903ff-359b-49f5-8782-c9dd789c2da6",
     "img": "https://cards.scryfall.io/normal/front/9/d/9d7903ff-359b-49f5-8782-c9dd789c2da6.jpg"
@@ -1951,7 +1951,7 @@
      "set": "BLB",
      "crop": "https://cards.scryfall.io/art_crop/front/7/6/768ef947-85fc-4fb2-bda9-e0e446cd8886.jpg",
      "link": "https://scryfall.com/card/768ef947-85fc-4fb2-bda9-e0e446cd8886",
-     "file": "/cards/frogs/kindred-discovery.webp"
+     "file": "/cards/frogs/kindred-discovery.webp?v=4094433db7"
     },
     "print": "8d264ad1-10a3-41ba-9740-48f2c07a0ec3",
     "img": "https://cards.scryfall.io/normal/front/8/d/8d264ad1-10a3-41ba-9740-48f2c07a0ec3.jpg"
@@ -1965,7 +1965,7 @@
      "set": "MIC",
      "crop": "https://cards.scryfall.io/art_crop/front/1/5/15947810-9a38-417f-84dc-5a83446deb81.jpg",
      "link": "https://scryfall.com/card/15947810-9a38-417f-84dc-5a83446deb81",
-     "file": "/cards/frogs/reflections-of-littjara.webp"
+     "file": "/cards/frogs/reflections-of-littjara.webp?v=66b7f9a0db"
     },
     "print": "d7689217-6124-4b2c-ab8b-7067de7f6e22",
     "img": "https://cards.scryfall.io/normal/front/d/9/d9e1c4c1-17d7-4a33-8c88-e1091a23efc1.jpg"
@@ -1979,7 +1979,7 @@
      "set": "BLB",
      "crop": "https://cards.scryfall.io/art_crop/front/f/f/ffc70b2d-5a3a-49ea-97db-175a62248302.jpg",
      "link": "https://scryfall.com/card/ffc70b2d-5a3a-49ea-97db-175a62248302",
-     "file": "/cards/frogs/barrin-tolarian-archmage.webp"
+     "file": "/cards/frogs/barrin-tolarian-archmage.webp?v=4208295703"
     },
     "print": "1ba45332-1231-41be-ae79-454674b70ff4",
     "img": "https://cards.scryfall.io/normal/front/1/b/1ba45332-1231-41be-ae79-454674b70ff4.jpg"

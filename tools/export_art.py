@@ -94,5 +94,14 @@ if stored:
         assert im.size == (488, 680), (src, im.size)
         im.save(out, "WEBP", quality=84, method=6)
         size += os.path.getsize(out)
+    # The pictures are cached for a week under their names (static/_headers), and a repainted card keeps its name, so a
+    # browser went on showing the old picture (found 2 December 2026, the foxes' kitsune). Each address now ends with a
+    # short hash of the picture, so a changed picture is a new address.
+    import hashlib
+    for deck in art.values():
+        for e in deck.values():
+            if "file" in e:
+                h = hashlib.sha1(open(os.path.join(ROOT, "static", e["file"].lstrip("/")), "rb").read()).hexdigest()[:10]
+                e["file"] += "?v=" + h
     print(f"{len(stored)} cards as printed in static/cards/, {size / 1e6:.1f} MB; {len(every) - len(stored)} kept back")
 json.dump(art, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

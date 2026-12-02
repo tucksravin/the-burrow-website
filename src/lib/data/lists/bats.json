@@ -30,7 +30,7 @@
       "set": "TBIG",
       "crop": "https://cards.scryfall.io/art_crop/front/5/9/59f138e5-501d-486f-b9a0-3f37640398a0.jpg",
       "link": "https://scryfall.com/card/59f138e5-501d-486f-b9a0-3f37640398a0",
-      "file": "/cards/bats/bat-whisperer.webp"
+      "file": "/cards/bats/bat-whisperer.webp?v=762a4a5e2e"
      },
      "print": "4412c901-0ec8-437a-9d1e-ce318bbe2b03",
      "img": "https://cards.scryfall.io/normal/front/4/4/4412c901-0ec8-437a-9d1e-ce318bbe2b03.jpg"
@@ -44,7 +44,7 @@
       "set": "LCI",
       "crop": "https://cards.scryfall.io/art_crop/front/1/c/1c02134c-ec9f-4090-820e-8ba7ae4a8c2b.jpg",
       "link": "https://scryfall.com/card/1c02134c-ec9f-4090-820e-8ba7ae4a8c2b",
-      "file": "/cards/bats/belfry-spirit.webp"
+      "file": "/cards/bats/belfry-spirit.webp?v=5d52d3c934"
      },
      "print": "f2d2a19b-169a-456f-9fbc-7820aa2ada20",
      "img": "https://cards.scryfall.io/normal/front/c/1/c1f5854d-63cf-419f-990c-6f473e181a68.jpg"
@@ -98,7 +98,7 @@
       "set": "LEG",
       "crop": "https://cards.scryfall.io/art_crop/front/6/a/6a6a6f50-7b86-461e-80a7-e35d0e7cf52f.jpg",
       "link": "https://scryfall.com/card/6a6a6f50-7b86-461e-80a7-e35d0e7cf52f",
-      "file": "/cards/bats/dementia-bat.webp"
+      "file": "/cards/bats/dementia-bat.webp?v=d3b9fbf1e6"
      },
      "print": "72ae22c3-2dea-463e-894a-188657849909",
      "img": "https://cards.scryfall.io/normal/front/7/2/72ae22c3-2dea-463e-894a-188657849909.jpg"
@@ -132,7 +132,7 @@
       "set": "YLCI",
       "crop": "https://cards.scryfall.io/art_crop/front/d/b/db029f31-23b5-4129-930a-1b614e8be125.jpg",
       "link": "https://scryfall.com/card/db029f31-23b5-4129-930a-1b614e8be125",
-      "file": "/cards/bats/eyetwitch.webp"
+      "file": "/cards/bats/eyetwitch.webp?v=052f1494da"
      },
      "print": "1f4d1bb6-cb8f-4d01-9879-0b3a0585cbf4",
      "img": "https://cards.scryfall.io/normal/front/1/f/1f4d1bb6-cb8f-4d01-9879-0b3a0585cbf4.jpg"
@@ -181,7 +181,7 @@
       "set": "TTSR",
       "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c532e0f-8934-4ad3-bb1a-640abe946e10.jpg",
       "link": "https://scryfall.com/card/4c532e0f-8934-4ad3-bb1a-640abe946e10",
-      "file": "/cards/bats/leering-onlooker.webp"
+      "file": "/cards/bats/leering-onlooker.webp?v=e2c392e4b2"
      },
      "print": "dc687588-9c57-411d-b666-b9699949d48f",
      "img": "https://cards.scryfall.io/normal/front/d/c/dc687588-9c57-411d-b666-b9699949d48f.jpg"
@@ -205,7 +205,7 @@
       "set": "IKO",
       "crop": "https://cards.scryfall.io/art_crop/front/b/e/bef6998d-bda7-4847-b3d6-30e1596bf730.jpg",
       "link": "https://scryfall.com/card/bef6998d-bda7-4847-b3d6-30e1596bf730",
-      "file": "/cards/bats/marrow-bats.webp"
+      "file": "/cards/bats/marrow-bats.webp?v=b65f9dbdea"
      },
      "print": "a469e9a9-2498-4651-89fb-a86729d8c978",
      "img": "https://cards.scryfall.io/normal/front/a/4/a469e9a9-2498-4651-89fb-a86729d8c978.jpg"
@@ -224,7 +224,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg",
       "link": "https://scryfall.com/card/34690573-d8d6-471e-9878-cf5d931d9f55",
-      "file": "/cards/bats/moonstone-eulogist.webp"
+      "file": "/cards/bats/moonstone-eulogist.webp?v=44d8a8d7bc"
      },
      "print": "13158f3b-9d85-4689-9afa-7d9a8a2d1b09",
      "img": "https://cards.scryfall.io/normal/front/1/3/13158f3b-9d85-4689-9afa-7d9a8a2d1b09.jpg"
@@ -243,7 +243,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/8/e/8e9abfd1-59ba-46f4-ad1d-cf0e125dd4b9.jpg",
       "link": "https://scryfall.com/card/8e9abfd1-59ba-46f4-ad1d-cf0e125dd4b9",
-      "file": "/cards/bats/regal-bloodlord.webp"
+      "file": "/cards/bats/regal-bloodlord.webp?v=51aa80630b"
      },
      "print": "65a75d3a-58cb-4ee0-88d3-52099cb57ac3",
      "img": "https://cards.scryfall.io/normal/front/6/5/65a75d3a-58cb-4ee0-88d3-52099cb57ac3.jpg"
@@ -257,7 +257,7 @@
       "set": "YBLB",
       "crop": "https://cards.scryfall.io/art_crop/front/0/e/0ecb5bde-285c-473c-83da-f305374bd8f8.jpg",
       "link": "https://scryfall.com/card/0ecb5bde-285c-473c-83da-f305374bd8f8",
-      "file": "/cards/bats/sanguine-evangelist.webp"
+      "file": "/cards/bats/sanguine-evangelist.webp?v=bbc2923a65"
      },
      "print": "269ddd84-fdc4-4c94-b183-32ecec56967c",
      "img": "https://cards.scryfall.io/normal/front/2/6/269ddd84-fdc4-4c94-b183-32ecec56967c.jpg"
@@ -281,7 +281,7 @@
       "set": "TMMA",
       "crop": "https://cards.scryfall.io/art_crop/front/8/9/89d7ed94-564b-415c-b590-d89c972384a1.jpg",
       "link": "https://scryfall.com/card/89d7ed94-564b-415c-b590-d89c972384a1",
-      "file": "/cards/bats/skeletal-vampire.webp"
+      "file": "/cards/bats/skeletal-vampire.webp?v=d51df4dcc5"
      },
      "print": "ae4c16a5-993d-4f4f-a702-7c71923abae2",
      "img": "https://cards.scryfall.io/normal/front/3/2/327096bb-78d3-444f-a017-4c504d18203a.jpg"
@@ -295,7 +295,7 @@
       "set": "YBLB",
       "crop": "https://cards.scryfall.io/art_crop/front/a/3/a3d25f25-1c9b-4d3d-9bdb-3b0764e3199a.jpg",
       "link": "https://scryfall.com/card/a3d25f25-1c9b-4d3d-9bdb-3b0764e3199a",
-      "file": "/cards/bats/soul-warden.webp"
+      "file": "/cards/bats/soul-warden.webp?v=d29a3625f8"
      },
      "print": "d96266b3-a7cb-40ce-a328-ac13719fe5f0",
      "img": "https://cards.scryfall.io/normal/front/d/9/d96266b3-a7cb-40ce-a328-ac13719fe5f0.jpg"
@@ -324,7 +324,7 @@
       "set": "LCI",
       "crop": "https://cards.scryfall.io/art_crop/front/2/7/2796fffa-8cbf-4ec9-91a8-7b6f39fd50ec.jpg",
       "link": "https://scryfall.com/card/2796fffa-8cbf-4ec9-91a8-7b6f39fd50ec",
-      "file": "/cards/bats/stirge.webp"
+      "file": "/cards/bats/stirge.webp?v=c7df2819a6"
      },
      "print": "4b1d59fb-c3ff-4995-a695-51f2a4dae404",
      "img": "https://cards.scryfall.io/normal/front/4/b/4b1d59fb-c3ff-4995-a695-51f2a4dae404.jpg"
@@ -359,7 +359,7 @@
       "set": "PCY",
       "crop": "https://cards.scryfall.io/art_crop/front/5/9/59e66be1-f18a-433f-8504-aa1e85e22023.jpg",
       "link": "https://scryfall.com/card/59e66be1-f18a-433f-8504-aa1e85e22023",
-      "file": "/cards/bats/batwing-brume.webp"
+      "file": "/cards/bats/batwing-brume.webp?v=68e63049e0"
      },
      "print": "279450ca-29df-430d-b803-7ce18196260e",
      "img": "https://cards.scryfall.io/normal/front/1/6/165960f2-b26a-4204-8234-9c00a98a8b34.jpg"
@@ -378,7 +378,7 @@
       "set": "TLCI",
       "crop": "https://cards.scryfall.io/art_crop/front/0/0/00841e4b-0995-4fb5-93d6-e177beba4934.jpg",
       "link": "https://scryfall.com/card/00841e4b-0995-4fb5-93d6-e177beba4934",
-      "file": "/cards/bats/mortify.webp"
+      "file": "/cards/bats/mortify.webp?v=cfb2534cde"
      },
      "print": "88e85619-3a7d-48c2-b9b0-20718c913696",
      "img": "https://cards.scryfall.io/normal/front/8/8/88e85619-3a7d-48c2-b9b0-20718c913696.jpg"
@@ -428,7 +428,7 @@
       "set": "YECL",
       "crop": "https://cards.scryfall.io/art_crop/front/d/7/d79ce6f1-b9d1-4b0d-a098-4ac0a7c741f2.jpg",
       "link": "https://scryfall.com/card/d79ce6f1-b9d1-4b0d-a098-4ac0a7c741f2",
-      "file": "/cards/bats/stargaze.webp"
+      "file": "/cards/bats/stargaze.webp?v=2ea1effc95"
      },
      "print": "777fc599-8de7-44d2-8fdd-9bddf5948a0c",
      "img": "https://cards.scryfall.io/normal/front/7/7/777fc599-8de7-44d2-8fdd-9bddf5948a0c.jpg"
@@ -448,7 +448,7 @@
       "set": "LCI",
       "crop": "https://cards.scryfall.io/art_crop/front/0/2/02d68a38-2e0b-401b-b67d-a55e2af5b18d.jpg",
       "link": "https://scryfall.com/card/02d68a38-2e0b-401b-b67d-a55e2af5b18d",
-      "file": "/cards/bats/cloak-of-the-bat.webp"
+      "file": "/cards/bats/cloak-of-the-bat.webp?v=38a150f2a1"
      },
      "print": "2f508a65-ff32-480a-b9c6-075074d0c3c3",
      "img": "https://cards.scryfall.io/normal/front/2/f/2f508a65-ff32-480a-b9c6-075074d0c3c3.jpg"
@@ -472,7 +472,7 @@
       "set": "LCI",
       "crop": "https://cards.scryfall.io/art_crop/front/9/5/95775b13-2761-424e-9828-2275ec987368.jpg",
       "link": "https://scryfall.com/card/95775b13-2761-424e-9828-2275ec987368",
-      "file": "/cards/bats/talisman-of-hierarchy.webp"
+      "file": "/cards/bats/talisman-of-hierarchy.webp?v=64094bcb1a"
      },
      "print": "0c959368-2f58-48de-b7a5-2bab408652b5",
      "img": "https://cards.scryfall.io/normal/front/0/c/0c959368-2f58-48de-b7a5-2bab408652b5.jpg"
@@ -582,7 +582,7 @@
     "set": "LCI",
     "crop": "https://cards.scryfall.io/art_crop/front/4/4/444190a9-5ad7-4132-aae4-247ad3d9ea01.jpg",
     "link": "https://scryfall.com/card/444190a9-5ad7-4132-aae4-247ad3d9ea01",
-    "file": "/cards/bats/elas-il-kor-sadistic-pilgrim.webp"
+    "file": "/cards/bats/elas-il-kor-sadistic-pilgrim.webp?v=9a4cf74452"
    },
    "print": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019",
    "img": "https://cards.scryfall.io/normal/front/1/c/1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019.jpg"
@@ -596,7 +596,7 @@
     "set": "HML",
     "crop": "https://cards.scryfall.io/art_crop/front/2/d/2ddb981a-d9e3-4efe-a383-5c98ee3b0b84.jpg",
     "link": "https://scryfall.com/card/2ddb981a-d9e3-4efe-a383-5c98ee3b0b84",
-    "file": "/cards/bats/marauding-blight-priest.webp"
+    "file": "/cards/bats/marauding-blight-priest.webp?v=b2194f4a91"
    },
    "print": "5f70dafc-c638-4ec0-ab5b-62998f752720",
    "img": "https://cards.scryfall.io/normal/front/5/f/5f70dafc-c638-4ec0-ab5b-62998f752720.jpg"
@@ -625,7 +625,7 @@
     "set": "TMID",
     "crop": "https://cards.scryfall.io/art_crop/front/e/5/e5c0f400-41be-488b-be84-b07289b1ef62.jpg",
     "link": "https://scryfall.com/card/e5c0f400-41be-488b-be84-b07289b1ef62",
-    "file": "/cards/bats/vito-thorn-of-the-dusk-rose.webp"
+    "file": "/cards/bats/vito-thorn-of-the-dusk-rose.webp?v=3bdf57fd65"
    },
    "print": "5deb74ff-15df-4894-b074-9a98731bd2c0",
    "img": "https://cards.scryfall.io/normal/front/5/d/5deb74ff-15df-4894-b074-9a98731bd2c0.jpg"
@@ -639,7 +639,7 @@
     "set": "TMKM",
     "crop": "https://cards.scryfall.io/art_crop/front/6/7/677bd8b5-d751-4d17-9e6f-55eb2c30c3ed.jpg",
     "link": "https://scryfall.com/card/677bd8b5-d751-4d17-9e6f-55eb2c30c3ed",
-    "file": "/cards/bats/exsanguinate.webp"
+    "file": "/cards/bats/exsanguinate.webp?v=a3d8b79f6e"
    },
    "print": "0a5352af-e275-4186-a265-2fd3c2c47c6a",
    "img": "https://cards.scryfall.io/normal/front/9/0/909a52bc-53f6-4654-9db7-e8f48333d765.jpg"
@@ -688,7 +688,7 @@
      "set": "LCI",
      "crop": "https://cards.scryfall.io/art_crop/front/4/4/444190a9-5ad7-4132-aae4-247ad3d9ea01.jpg",
      "link": "https://scryfall.com/card/444190a9-5ad7-4132-aae4-247ad3d9ea01",
-     "file": "/cards/bats/elas-il-kor-sadistic-pilgrim.webp"
+     "file": "/cards/bats/elas-il-kor-sadistic-pilgrim.webp?v=9a4cf74452"
     },
     "print": "1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019",
     "img": "https://cards.scryfall.io/normal/front/1/c/1c3f0ffe-cf51-4c30-8cd5-9e3c7e92c019.jpg"
@@ -718,7 +718,7 @@
        "set": "TBIG",
        "crop": "https://cards.scryfall.io/art_crop/front/5/9/59f138e5-501d-486f-b9a0-3f37640398a0.jpg",
        "link": "https://scryfall.com/card/59f138e5-501d-486f-b9a0-3f37640398a0",
-       "file": "/cards/bats/bat-whisperer.webp"
+       "file": "/cards/bats/bat-whisperer.webp?v=762a4a5e2e"
       },
       "print": "4412c901-0ec8-437a-9d1e-ce318bbe2b03",
       "img": "https://cards.scryfall.io/normal/front/4/4/4412c901-0ec8-437a-9d1e-ce318bbe2b03.jpg"
@@ -732,7 +732,7 @@
        "set": "LCI",
        "crop": "https://cards.scryfall.io/art_crop/front/1/c/1c02134c-ec9f-4090-820e-8ba7ae4a8c2b.jpg",
        "link": "https://scryfall.com/card/1c02134c-ec9f-4090-820e-8ba7ae4a8c2b",
-       "file": "/cards/bats/belfry-spirit.webp"
+       "file": "/cards/bats/belfry-spirit.webp?v=5d52d3c934"
       },
       "print": "f2d2a19b-169a-456f-9fbc-7820aa2ada20",
       "img": "https://cards.scryfall.io/normal/front/c/1/c1f5854d-63cf-419f-990c-6f473e181a68.jpg"
@@ -786,7 +786,7 @@
        "set": "LEG",
        "crop": "https://cards.scryfall.io/art_crop/front/6/a/6a6a6f50-7b86-461e-80a7-e35d0e7cf52f.jpg",
        "link": "https://scryfall.com/card/6a6a6f50-7b86-461e-80a7-e35d0e7cf52f",
-       "file": "/cards/bats/dementia-bat.webp"
+       "file": "/cards/bats/dementia-bat.webp?v=d3b9fbf1e6"
       },
       "print": "72ae22c3-2dea-463e-894a-188657849909",
       "img": "https://cards.scryfall.io/normal/front/7/2/72ae22c3-2dea-463e-894a-188657849909.jpg"
@@ -820,7 +820,7 @@
        "set": "YLCI",
        "crop": "https://cards.scryfall.io/art_crop/front/d/b/db029f31-23b5-4129-930a-1b614e8be125.jpg",
        "link": "https://scryfall.com/card/db029f31-23b5-4129-930a-1b614e8be125",
-       "file": "/cards/bats/eyetwitch.webp"
+       "file": "/cards/bats/eyetwitch.webp?v=052f1494da"
       },
       "print": "1f4d1bb6-cb8f-4d01-9879-0b3a0585cbf4",
       "img": "https://cards.scryfall.io/normal/front/1/f/1f4d1bb6-cb8f-4d01-9879-0b3a0585cbf4.jpg"
@@ -869,7 +869,7 @@
        "set": "TTSR",
        "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c532e0f-8934-4ad3-bb1a-640abe946e10.jpg",
        "link": "https://scryfall.com/card/4c532e0f-8934-4ad3-bb1a-640abe946e10",
-       "file": "/cards/bats/leering-onlooker.webp"
+       "file": "/cards/bats/leering-onlooker.webp?v=e2c392e4b2"
       },
       "print": "dc687588-9c57-411d-b666-b9699949d48f",
       "img": "https://cards.scryfall.io/normal/front/d/c/dc687588-9c57-411d-b666-b9699949d48f.jpg"
@@ -893,7 +893,7 @@
        "set": "HML",
        "crop": "https://cards.scryfall.io/art_crop/front/2/d/2ddb981a-d9e3-4efe-a383-5c98ee3b0b84.jpg",
        "link": "https://scryfall.com/card/2ddb981a-d9e3-4efe-a383-5c98ee3b0b84",
-       "file": "/cards/bats/marauding-blight-priest.webp"
+       "file": "/cards/bats/marauding-blight-priest.webp?v=b2194f4a91"
       },
       "print": "5f70dafc-c638-4ec0-ab5b-62998f752720",
       "img": "https://cards.scryfall.io/normal/front/5/f/5f70dafc-c638-4ec0-ab5b-62998f752720.jpg"
@@ -912,7 +912,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/3/4/34690573-d8d6-471e-9878-cf5d931d9f55.jpg",
        "link": "https://scryfall.com/card/34690573-d8d6-471e-9878-cf5d931d9f55",
-       "file": "/cards/bats/moonstone-eulogist.webp"
+       "file": "/cards/bats/moonstone-eulogist.webp?v=44d8a8d7bc"
       },
       "print": "13158f3b-9d85-4689-9afa-7d9a8a2d1b09",
       "img": "https://cards.scryfall.io/normal/front/1/3/13158f3b-9d85-4689-9afa-7d9a8a2d1b09.jpg"
@@ -931,7 +931,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/8/e/8e9abfd1-59ba-46f4-ad1d-cf0e125dd4b9.jpg",
        "link": "https://scryfall.com/card/8e9abfd1-59ba-46f4-ad1d-cf0e125dd4b9",
-       "file": "/cards/bats/regal-bloodlord.webp"
+       "file": "/cards/bats/regal-bloodlord.webp?v=51aa80630b"
       },
       "print": "65a75d3a-58cb-4ee0-88d3-52099cb57ac3",
       "img": "https://cards.scryfall.io/normal/front/6/5/65a75d3a-58cb-4ee0-88d3-52099cb57ac3.jpg"
@@ -945,7 +945,7 @@
        "set": "YBLB",
        "crop": "https://cards.scryfall.io/art_crop/front/0/e/0ecb5bde-285c-473c-83da-f305374bd8f8.jpg",
        "link": "https://scryfall.com/card/0ecb5bde-285c-473c-83da-f305374bd8f8",
-       "file": "/cards/bats/sanguine-evangelist.webp"
+       "file": "/cards/bats/sanguine-evangelist.webp?v=bbc2923a65"
       },
       "print": "269ddd84-fdc4-4c94-b183-32ecec56967c",
       "img": "https://cards.scryfall.io/normal/front/2/6/269ddd84-fdc4-4c94-b183-32ecec56967c.jpg"
@@ -969,7 +969,7 @@
        "set": "TMMA",
        "crop": "https://cards.scryfall.io/art_crop/front/8/9/89d7ed94-564b-415c-b590-d89c972384a1.jpg",
        "link": "https://scryfall.com/card/89d7ed94-564b-415c-b590-d89c972384a1",
-       "file": "/cards/bats/skeletal-vampire.webp"
+       "file": "/cards/bats/skeletal-vampire.webp?v=d51df4dcc5"
       },
       "print": "ae4c16a5-993d-4f4f-a702-7c71923abae2",
       "img": "https://cards.scryfall.io/normal/front/3/2/327096bb-78d3-444f-a017-4c504d18203a.jpg"
@@ -998,7 +998,7 @@
        "set": "LCI",
        "crop": "https://cards.scryfall.io/art_crop/front/2/7/2796fffa-8cbf-4ec9-91a8-7b6f39fd50ec.jpg",
        "link": "https://scryfall.com/card/2796fffa-8cbf-4ec9-91a8-7b6f39fd50ec",
-       "file": "/cards/bats/stirge.webp"
+       "file": "/cards/bats/stirge.webp?v=c7df2819a6"
       },
       "print": "4b1d59fb-c3ff-4995-a695-51f2a4dae404",
       "img": "https://cards.scryfall.io/normal/front/4/b/4b1d59fb-c3ff-4995-a695-51f2a4dae404.jpg"
@@ -1038,7 +1038,7 @@
        "set": "PCY",
        "crop": "https://cards.scryfall.io/art_crop/front/5/9/59e66be1-f18a-433f-8504-aa1e85e22023.jpg",
        "link": "https://scryfall.com/card/59e66be1-f18a-433f-8504-aa1e85e22023",
-       "file": "/cards/bats/batwing-brume.webp"
+       "file": "/cards/bats/batwing-brume.webp?v=68e63049e0"
       },
       "print": "279450ca-29df-430d-b803-7ce18196260e",
       "img": "https://cards.scryfall.io/normal/front/1/6/165960f2-b26a-4204-8234-9c00a98a8b34.jpg"
@@ -1057,7 +1057,7 @@
        "set": "TLCI",
        "crop": "https://cards.scryfall.io/art_crop/front/0/0/00841e4b-0995-4fb5-93d6-e177beba4934.jpg",
        "link": "https://scryfall.com/card/00841e4b-0995-4fb5-93d6-e177beba4934",
-       "file": "/cards/bats/mortify.webp"
+       "file": "/cards/bats/mortify.webp?v=cfb2534cde"
       },
       "print": "88e85619-3a7d-48c2-b9b0-20718c913696",
       "img": "https://cards.scryfall.io/normal/front/8/8/88e85619-3a7d-48c2-b9b0-20718c913696.jpg"
@@ -1107,7 +1107,7 @@
        "set": "YECL",
        "crop": "https://cards.scryfall.io/art_crop/front/d/7/d79ce6f1-b9d1-4b0d-a098-4ac0a7c741f2.jpg",
        "link": "https://scryfall.com/card/d79ce6f1-b9d1-4b0d-a098-4ac0a7c741f2",
-       "file": "/cards/bats/stargaze.webp"
+       "file": "/cards/bats/stargaze.webp?v=2ea1effc95"
       },
       "print": "777fc599-8de7-44d2-8fdd-9bddf5948a0c",
       "img": "https://cards.scryfall.io/normal/front/7/7/777fc599-8de7-44d2-8fdd-9bddf5948a0c.jpg"
@@ -1127,7 +1127,7 @@
        "set": "LCI",
        "crop": "https://cards.scryfall.io/art_crop/front/0/2/02d68a38-2e0b-401b-b67d-a55e2af5b18d.jpg",
        "link": "https://scryfall.com/card/02d68a38-2e0b-401b-b67d-a55e2af5b18d",
-       "file": "/cards/bats/cloak-of-the-bat.webp"
+       "file": "/cards/bats/cloak-of-the-bat.webp?v=38a150f2a1"
       },
       "print": "2f508a65-ff32-480a-b9c6-075074d0c3c3",
       "img": "https://cards.scryfall.io/normal/front/2/f/2f508a65-ff32-480a-b9c6-075074d0c3c3.jpg"
@@ -1151,7 +1151,7 @@
        "set": "LCI",
        "crop": "https://cards.scryfall.io/art_crop/front/9/5/95775b13-2761-424e-9828-2275ec987368.jpg",
        "link": "https://scryfall.com/card/95775b13-2761-424e-9828-2275ec987368",
-       "file": "/cards/bats/talisman-of-hierarchy.webp"
+       "file": "/cards/bats/talisman-of-hierarchy.webp?v=64094bcb1a"
       },
       "print": "0c959368-2f58-48de-b7a5-2bab408652b5",
       "img": "https://cards.scryfall.io/normal/front/0/c/0c959368-2f58-48de-b7a5-2bab408652b5.jpg"
@@ -1276,7 +1276,7 @@
      "set": "TMID",
      "crop": "https://cards.scryfall.io/art_crop/front/e/5/e5c0f400-41be-488b-be84-b07289b1ef62.jpg",
      "link": "https://scryfall.com/card/e5c0f400-41be-488b-be84-b07289b1ef62",
-     "file": "/cards/bats/vito-thorn-of-the-dusk-rose.webp"
+     "file": "/cards/bats/vito-thorn-of-the-dusk-rose.webp?v=3bdf57fd65"
     },
     "print": "5deb74ff-15df-4894-b074-9a98731bd2c0",
     "img": "https://cards.scryfall.io/normal/front/5/d/5deb74ff-15df-4894-b074-9a98731bd2c0.jpg"
@@ -1290,7 +1290,7 @@
      "set": "TMKM",
      "crop": "https://cards.scryfall.io/art_crop/front/6/7/677bd8b5-d751-4d17-9e6f-55eb2c30c3ed.jpg",
      "link": "https://scryfall.com/card/677bd8b5-d751-4d17-9e6f-55eb2c30c3ed",
-     "file": "/cards/bats/exsanguinate.webp"
+     "file": "/cards/bats/exsanguinate.webp?v=a3d8b79f6e"
     },
     "print": "0a5352af-e275-4186-a265-2fd3c2c47c6a",
     "img": "https://cards.scryfall.io/normal/front/9/0/909a52bc-53f6-4654-9db7-e8f48333d765.jpg"
@@ -1304,7 +1304,7 @@
      "set": "YBLB",
      "crop": "https://cards.scryfall.io/art_crop/front/a/3/a3d25f25-1c9b-4d3d-9bdb-3b0764e3199a.jpg",
      "link": "https://scryfall.com/card/a3d25f25-1c9b-4d3d-9bdb-3b0764e3199a",
-     "file": "/cards/bats/soul-warden.webp"
+     "file": "/cards/bats/soul-warden.webp?v=d29a3625f8"
     },
     "print": "d96266b3-a7cb-40ce-a328-ac13719fe5f0",
     "img": "https://cards.scryfall.io/normal/front/d/9/d96266b3-a7cb-40ce-a328-ac13719fe5f0.jpg"
@@ -1318,7 +1318,7 @@
      "set": "IKO",
      "crop": "https://cards.scryfall.io/art_crop/front/b/e/bef6998d-bda7-4847-b3d6-30e1596bf730.jpg",
      "link": "https://scryfall.com/card/bef6998d-bda7-4847-b3d6-30e1596bf730",
-     "file": "/cards/bats/marrow-bats.webp"
+     "file": "/cards/bats/marrow-bats.webp?v=b65f9dbdea"
     },
     "print": "a469e9a9-2498-4651-89fb-a86729d8c978",
     "img": "https://cards.scryfall.io/normal/front/a/4/a469e9a9-2498-4651-89fb-a86729d8c978.jpg"

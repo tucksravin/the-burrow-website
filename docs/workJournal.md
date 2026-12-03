@@ -2,6 +2,11 @@
 
 Newest first. Times in PT.
 
+## 2 December 2026, 7:20pm PT: every card at one size in the large view (branch `gallery-same-size`)
+
+- The operator: "why are some cards different sizes than others in the inspect/lightbox area". The large view showed each picture at its own size: the cards as printed are 488 x 680 (`static/cards/`), Scryfall's large pictures 672 x 936, so on a big screen ours were smaller. `.gallery .stage img` now sets the height (the screen's, at most 936px) with the card's shape, so every card fills the same box. Ours are drawn up from 488 wide, so a little softer at full size.
+- Checked: `npm run check` and `npm run build` pass. In Chromium, both sizes of picture came out 672 x 936 at 1600 x 1100 and 374 x 521 on a 390-wide phone.
+
 ## 2 December 2026, 6:05pm PT: the trial packages' cards in the sideboards; the mice's second commander takes `wide` (branch `package-cards-sideboard`)
 
 - The operator: "for now throw all these into the sideboard and put them on the website, edit the alt commander decklists based on what the runs have found so far". Every card the nine trial packages add is in its deck's sideboard (workspace `added.json`): the mice 38, the lizards 31, the otters 32. They carry his art picks. Three mice cards that only the losing `counters` package used came out, so print order one fits 612 (his pick).

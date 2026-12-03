@@ -1090,6 +1090,15 @@
   },
   {
    "name": "Roaming Throne",
+   "art": {
+    "kind": "pasted",
+    "artist": "Igor Kieryluk",
+    "from": "Throne of Makindi",
+    "set": "ZNR",
+    "crop": "https://cards.scryfall.io/art_crop/front/d/5/d5a0563e-c83b-40df-abf6-51c83bf6792d.jpg",
+    "link": "https://scryfall.com/card/d5a0563e-c83b-40df-abf6-51c83bf6792d",
+    "file": "/cards/otters/roaming-throne.webp?v=8e740614ee"
+   },
    "img": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg"
   },
   {
@@ -2392,6 +2401,15 @@
    },
    {
     "name": "Roaming Throne",
+    "art": {
+     "kind": "pasted",
+     "artist": "Igor Kieryluk",
+     "from": "Throne of Makindi",
+     "set": "ZNR",
+     "crop": "https://cards.scryfall.io/art_crop/front/d/5/d5a0563e-c83b-40df-abf6-51c83bf6792d.jpg",
+     "link": "https://scryfall.com/card/d5a0563e-c83b-40df-abf6-51c83bf6792d",
+     "file": "/cards/otters/roaming-throne.webp?v=8e740614ee"
+    },
     "img": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg"
    },
    {

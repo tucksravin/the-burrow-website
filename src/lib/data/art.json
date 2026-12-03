@@ -5311,6 +5311,15 @@
    "link": "https://scryfall.com/card/8bd05fa7-6e75-43a6-87b8-7c0e5229aa1a",
    "file": "/cards/otters/rhystic-study.webp?v=cab488ec8d"
   },
+  "Roaming Throne": {
+   "kind": "pasted",
+   "artist": "Igor Kieryluk",
+   "from": "Throne of Makindi",
+   "set": "ZNR",
+   "crop": "https://cards.scryfall.io/art_crop/front/d/5/d5a0563e-c83b-40df-abf6-51c83bf6792d.jpg",
+   "link": "https://scryfall.com/card/d5a0563e-c83b-40df-abf6-51c83bf6792d",
+   "file": "/cards/otters/roaming-throne.webp?v=8e740614ee"
+  },
   "Rockface Village": {
    "kind": "pasted",
    "artist": "Sam Wood",

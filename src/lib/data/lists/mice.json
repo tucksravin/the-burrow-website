@@ -926,7 +926,7 @@
     "link": "https://scryfall.com/card/97bdfb00-7773-4af6-895c-c90088a96b07",
     "file": "/cards/mice/door-of-destinies.webp?v=e3644a8b9a"
    },
-   "print": "ac4800be-5f77-42f5-914c-2a8e647e3af5",
+   "print": "d4ab817e-11d4-4444-b9e1-322624501619",
    "img": "https://cards.scryfall.io/normal/front/a/c/ac4800be-5f77-42f5-914c-2a8e647e3af5.jpg"
   },
   {
@@ -973,6 +973,15 @@
   },
   {
    "name": "Enchanted Carriage",
+   "art": {
+    "kind": "pasted",
+    "artist": "Heikala",
+    "from": "Esika's Chariot",
+    "set": "SLD",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/f/bf333864-1299-43a4-a03f-5df98b7498e8.jpg",
+    "link": "https://scryfall.com/card/bf333864-1299-43a4-a03f-5df98b7498e8",
+    "file": "/cards/mice/enchanted-carriage.webp?v=f470066eba"
+   },
    "print": "0057c2ae-ea4f-404a-ab95-f3979efd1b3b",
    "img": "https://cards.scryfall.io/normal/front/0/0/0057c2ae-ea4f-404a-ab95-f3979efd1b3b.jpg"
   },
@@ -1158,6 +1167,114 @@
     "file": "/cards/mice/harvestrite-host.webp?v=c90d2b255c"
    },
    "img": "https://cards.scryfall.io/normal/front/4/1/41762689-0c13-4d45-9d81-ba2afad980f8.jpg"
+  },
+  {
+   "name": "Caretaker's Talent",
+   "art": {
+    "kind": "pasted",
+    "artist": "Jakob Eirich",
+    "from": "Tempt with Discovery",
+    "set": "BLC",
+    "crop": "https://cards.scryfall.io/art_crop/front/5/8/580bbd5b-795e-41fe-b061-579c42218670.jpg",
+    "link": "https://scryfall.com/card/580bbd5b-795e-41fe-b061-579c42218670",
+    "file": "/cards/mice/caretaker-s-talent.webp?v=42d6c2fe34"
+   },
+   "img": "https://cards.scryfall.io/normal/front/a/d/ad5ea98a-e36e-4ab9-b4da-cc572f3777db.jpg"
+  },
+  {
+   "name": "Carrot Cake",
+   "art": {
+    "kind": "pasted",
+    "artist": "Roger Raupp",
+    "from": "Jandor's Saddlebags",
+    "set": "5ED",
+    "crop": "https://cards.scryfall.io/art_crop/front/2/5/252a9b1d-4046-484c-add9-567b3303cc98.jpg",
+    "link": "https://scryfall.com/card/252a9b1d-4046-484c-add9-567b3303cc98",
+    "file": "/cards/mice/carrot-cake.webp?v=c46d268916"
+   },
+   "img": "https://cards.scryfall.io/normal/front/e/b/eb03bb4f-8b4b-417e-bfc6-294cd2186b2e.jpg"
+  },
+  {
+   "name": "Cathars' Crusade",
+   "art": {
+    "kind": "pasted",
+    "artist": "Airi Yoshihisa",
+    "from": "Mabel, Heir to Cragflame",
+    "set": "BLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/c/f/cfbdaae3-acba-44e1-bdd6-9c7066143d33.jpg",
+    "link": "https://scryfall.com/card/cfbdaae3-acba-44e1-bdd6-9c7066143d33",
+    "file": "/cards/mice/cathars-crusade.webp?v=0dace92c2a"
+   },
+   "img": "https://cards.scryfall.io/normal/front/5/2/5296e353-2efc-4d72-a877-7957eff630b9.jpg"
+  },
+  {
+   "name": "Felidar Retreat",
+   "print": "d442c32d-457d-4fef-bba2-33a07bf23125",
+   "img": "https://cards.scryfall.io/normal/front/d/4/d442c32d-457d-4fef-bba2-33a07bf23125.jpg"
+  },
+  {
+   "name": "Jacked Rabbit",
+   "art": {
+    "kind": "pasted",
+    "artist": "Serena Malyon",
+    "from": "Longstalk Brawl",
+    "set": "BLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/c/7/c7ef748c-b5e5-4e7d-bf2e-d3e6c08edb42.jpg",
+    "link": "https://scryfall.com/card/c7ef748c-b5e5-4e7d-bf2e-d3e6c08edb42",
+    "file": "/cards/mice/jacked-rabbit.webp?v=36a45f7024"
+   },
+   "img": "https://cards.scryfall.io/normal/front/2/c/2c695df6-6bf2-4e6b-8500-e3116137ca27.jpg"
+  },
+  {
+   "name": "Karn's Bastion",
+   "print": "b9d895af-7e8c-419f-bc5d-5596083fbfb6",
+   "img": "https://cards.scryfall.io/normal/front/b/9/b9d895af-7e8c-419f-bc5d-5596083fbfb6.jpg"
+  },
+  {
+   "name": "Prideful Parent",
+   "art": {
+    "kind": "pasted",
+    "artist": "Chuck Grieb",
+    "from": "Helpful Hunter",
+    "set": "SLD",
+    "crop": "https://cards.scryfall.io/art_crop/front/0/a/0a09344c-e869-4a8e-9be6-a29f1a5b6df6.jpg",
+    "link": "https://scryfall.com/card/0a09344c-e869-4a8e-9be6-a29f1a5b6df6",
+    "file": "/cards/mice/prideful-parent.webp?v=0a817cbd22"
+   },
+   "img": "https://cards.scryfall.io/normal/front/b/7/b742117a-8a72-43b9-b05d-274829d138a2.jpg"
+  },
+  {
+   "name": "Proud Pack-Rhino",
+   "print": "0821e622-88b8-4b82-a696-954da1dde915",
+   "img": "https://cards.scryfall.io/normal/front/0/8/0821e622-88b8-4b82-a696-954da1dde915.jpg"
+  },
+  {
+   "name": "Regal Caracal",
+   "print": "cc05783c-fd85-4fb2-bddc-2eef72513cf0",
+   "img": "https://cards.scryfall.io/normal/front/c/c/cc05783c-fd85-4fb2-bddc-2eef72513cf0.jpg"
+  },
+  {
+   "name": "Sword of Truth and Justice",
+   "print": "2be8d24e-1370-4e85-90f2-66b6d6e9c4a4",
+   "img": "https://cards.scryfall.io/normal/front/2/b/2be8d24e-1370-4e85-90f2-66b6d6e9c4a4.jpg"
+  },
+  {
+   "name": "Tempt with Bunnies",
+   "art": {
+    "kind": "pasted",
+    "artist": "Serena Malyon",
+    "from": "Second Harvest",
+    "set": "BLC",
+    "crop": "https://cards.scryfall.io/art_crop/front/1/e/1ee78a73-10af-461a-9fd3-962fc1f0ccb0.jpg",
+    "link": "https://scryfall.com/card/1ee78a73-10af-461a-9fd3-962fc1f0ccb0",
+    "file": "/cards/mice/tempt-with-bunnies.webp?v=ccb8577b73"
+   },
+   "img": "https://cards.scryfall.io/normal/front/3/4/34fb2206-241a-46c6-9f48-af72119ee8bd.jpg"
+  },
+  {
+   "name": "Volt Charge",
+   "print": "aa88011c-a19d-4faa-8da6-86b9980cd571",
+   "img": "https://cards.scryfall.io/normal/front/a/a/aa88011c-a19d-4faa-8da6-86b9980cd571.jpg"
   }
  ],
  "tokens": [
@@ -1311,7 +1428,7 @@
   "groups": [
    {
     "name": "Creatures",
-    "count": 26,
+    "count": 29,
     "cards": [
      {
       "name": "Armory Mice",
@@ -1389,6 +1506,19 @@
       "img": "https://cards.scryfall.io/normal/front/4/d/4d70b99d-c8bf-4a56-8957-cf587fe60b81.jpg"
      },
      {
+      "name": "Jacked Rabbit",
+      "art": {
+       "kind": "pasted",
+       "artist": "Serena Malyon",
+       "from": "Longstalk Brawl",
+       "set": "BLB",
+       "crop": "https://cards.scryfall.io/art_crop/front/c/7/c7ef748c-b5e5-4e7d-bf2e-d3e6c08edb42.jpg",
+       "link": "https://scryfall.com/card/c7ef748c-b5e5-4e7d-bf2e-d3e6c08edb42",
+       "file": "/cards/mice/jacked-rabbit.webp?v=36a45f7024"
+      },
+      "img": "https://cards.scryfall.io/normal/front/2/c/2c695df6-6bf2-4e6b-8500-e3116137ca27.jpg"
+     },
+     {
       "name": "Mabel, Heir to Cragflame",
       "print": "be6627fd-729d-44f2-b6bf-5299f49d1e3d",
       "img": "https://cards.scryfall.io/normal/front/b/e/be6627fd-729d-44f2-b6bf-5299f49d1e3d.jpg"
@@ -1414,6 +1544,19 @@
       "img": "https://cards.scryfall.io/normal/front/5/6/5671c2a0-51e8-4d5e-8409-87abd6c0a8ab.jpg"
      },
      {
+      "name": "Prideful Parent",
+      "art": {
+       "kind": "pasted",
+       "artist": "Chuck Grieb",
+       "from": "Helpful Hunter",
+       "set": "SLD",
+       "crop": "https://cards.scryfall.io/art_crop/front/0/a/0a09344c-e869-4a8e-9be6-a29f1a5b6df6.jpg",
+       "link": "https://scryfall.com/card/0a09344c-e869-4a8e-9be6-a29f1a5b6df6",
+       "file": "/cards/mice/prideful-parent.webp?v=0a817cbd22"
+      },
+      "img": "https://cards.scryfall.io/normal/front/b/7/b742117a-8a72-43b9-b05d-274829d138a2.jpg"
+     },
+     {
       "name": "Raging Battle Mouse",
       "art": {
        "kind": "pasted",
@@ -1426,6 +1569,11 @@
       },
       "print": "4d0ab162-540e-4999-902c-9dacd6687aca",
       "img": "https://cards.scryfall.io/normal/front/4/d/4d0ab162-540e-4999-902c-9dacd6687aca.jpg"
+     },
+     {
+      "name": "Regal Caracal",
+      "print": "cc05783c-fd85-4fb2-bddc-2eef72513cf0",
+      "img": "https://cards.scryfall.io/normal/front/c/c/cc05783c-fd85-4fb2-bddc-2eef72513cf0.jpg"
      },
      {
       "name": "Roughshod Duo",
@@ -1592,7 +1740,7 @@
    },
    {
     "name": "Sorceries",
-    "count": 5,
+    "count": 6,
     "cards": [
      {
       "name": "Blasphemous Act",
@@ -1635,12 +1783,25 @@
       },
       "print": "2aea38e6-ec58-4091-b27c-2761bdd12b13",
       "img": "https://cards.scryfall.io/normal/front/2/a/2aea38e6-ec58-4091-b27c-2761bdd12b13.jpg"
+     },
+     {
+      "name": "Tempt with Bunnies",
+      "art": {
+       "kind": "pasted",
+       "artist": "Serena Malyon",
+       "from": "Second Harvest",
+       "set": "BLC",
+       "crop": "https://cards.scryfall.io/art_crop/front/1/e/1ee78a73-10af-461a-9fd3-962fc1f0ccb0.jpg",
+       "link": "https://scryfall.com/card/1ee78a73-10af-461a-9fd3-962fc1f0ccb0",
+       "file": "/cards/mice/tempt-with-bunnies.webp?v=ccb8577b73"
+      },
+      "img": "https://cards.scryfall.io/normal/front/3/4/34fb2206-241a-46c6-9f48-af72119ee8bd.jpg"
      }
     ]
    },
    {
     "name": "Artifacts",
-    "count": 16,
+    "count": 14,
     "cards": [
      {
       "name": "Arcane Signet",
@@ -1659,17 +1820,6 @@
       "img": "https://cards.scryfall.io/normal/front/a/1/a14c16c0-4053-46b0-8fa6-be8b4a7a1c8a.jpg"
      },
      {
-      "name": "Basilisk Collar",
-      "art": {
-       "kind": "pasted",
-       "artist": "Séverine Pineaux",
-       "from": "Amulet of Niniane, Sorcery: Contested Realm",
-       "file": "/cards/mice/basilisk-collar.webp?v=45184b9468"
-      },
-      "print": "cd35c8ca-a456-45b5-b018-98027a56c719",
-      "img": "https://cards.scryfall.io/normal/front/c/d/cd35c8ca-a456-45b5-b018-98027a56c719.jpg"
-     },
-     {
       "name": "Boros Signet",
       "art": {
        "kind": "pasted",
@@ -1682,6 +1832,19 @@
       },
       "print": "03c9e279-861a-416b-99fb-68f752882ac2",
       "img": "https://cards.scryfall.io/normal/front/0/3/03c9e279-861a-416b-99fb-68f752882ac2.jpg"
+     },
+     {
+      "name": "Carrot Cake",
+      "art": {
+       "kind": "pasted",
+       "artist": "Roger Raupp",
+       "from": "Jandor's Saddlebags",
+       "set": "5ED",
+       "crop": "https://cards.scryfall.io/art_crop/front/2/5/252a9b1d-4046-484c-add9-567b3303cc98.jpg",
+       "link": "https://scryfall.com/card/252a9b1d-4046-484c-add9-567b3303cc98",
+       "file": "/cards/mice/carrot-cake.webp?v=c46d268916"
+      },
+      "img": "https://cards.scryfall.io/normal/front/e/b/eb03bb4f-8b4b-417e-bfc6-294cd2186b2e.jpg"
      },
      {
       "name": "Embercleave",
@@ -1698,18 +1861,18 @@
       "img": "https://cards.scryfall.io/normal/front/a/a/aaae15dd-11b6-4421-99e9-365c7fe4a5d6.jpg"
      },
      {
-      "name": "Herald's Horn",
+      "name": "Enchanted Carriage",
       "art": {
        "kind": "pasted",
-       "artist": "Irina Nordsol",
-       "from": "Season of Gathering",
-       "set": "BLB",
-       "crop": "https://cards.scryfall.io/art_crop/front/6/e/6e99fa55-2594-434b-9396-95b8f661bd0d.jpg",
-       "link": "https://scryfall.com/card/6e99fa55-2594-434b-9396-95b8f661bd0d",
-       "file": "/cards/mice/herald-s-horn.webp?v=fa213ffa80"
+       "artist": "Heikala",
+       "from": "Esika's Chariot",
+       "set": "SLD",
+       "crop": "https://cards.scryfall.io/art_crop/front/b/f/bf333864-1299-43a4-a03f-5df98b7498e8.jpg",
+       "link": "https://scryfall.com/card/bf333864-1299-43a4-a03f-5df98b7498e8",
+       "file": "/cards/mice/enchanted-carriage.webp?v=f470066eba"
       },
-      "print": "d5ba6786-c812-4744-bb2e-f180010b18b7",
-      "img": "https://cards.scryfall.io/normal/front/d/5/d5ba6786-c812-4744-bb2e-f180010b18b7.jpg"
+      "print": "0057c2ae-ea4f-404a-ab95-f3979efd1b3b",
+      "img": "https://cards.scryfall.io/normal/front/0/0/0057c2ae-ea4f-404a-ab95-f3979efd1b3b.jpg"
      },
      {
       "name": "Lightning Greaves",
@@ -1784,34 +1947,6 @@
       "img": "https://cards.scryfall.io/normal/front/2/6/2626d4c9-fcef-4057-a154-7d987a4a4b84.jpg"
      },
      {
-      "name": "Sword of Light and Shadow",
-      "art": {
-       "kind": "pasted",
-       "artist": "Bruce Brenneise",
-       "from": "Sword of Light and Shadow",
-       "set": "ACR",
-       "crop": "https://cards.scryfall.io/art_crop/front/e/7/e7736bed-b0db-435d-86b3-fa860dbf55f0.jpg",
-       "link": "https://scryfall.com/card/e7736bed-b0db-435d-86b3-fa860dbf55f0",
-       "file": "/cards/mice/sword-of-light-and-shadow.webp?v=3bf74b577e"
-      },
-      "print": "b378c8bf-85ed-4d28-aec9-4925d12bca4a",
-      "img": "https://cards.scryfall.io/normal/front/b/3/b378c8bf-85ed-4d28-aec9-4925d12bca4a.jpg"
-     },
-     {
-      "name": "Sword of War and Peace",
-      "art": {
-       "kind": "pasted",
-       "artist": "Jason A. Engle",
-       "from": "Ramosian Greatsword",
-       "set": "MOM",
-       "crop": "https://cards.scryfall.io/art_crop/front/e/f/efd6f04e-e83d-4580-ae3f-583ada848868.jpg",
-       "link": "https://scryfall.com/card/efd6f04e-e83d-4580-ae3f-583ada848868",
-       "file": "/cards/mice/sword-of-war-and-peace.webp?v=805d90cf5e"
-      },
-      "print": "46e6f50b-4b18-4aab-a7b0-869f25bc4c40",
-      "img": "https://cards.scryfall.io/normal/front/4/6/46e6f50b-4b18-4aab-a7b0-869f25bc4c40.jpg"
-     },
-     {
       "name": "Sword of the Squeak",
       "print": "a3f4d41d-69a5-412f-aa25-f1acc5cacab2",
       "img": "https://cards.scryfall.io/normal/front/a/3/a3f4d41d-69a5-412f-aa25-f1acc5cacab2.jpg"
@@ -1825,49 +1960,20 @@
    },
    {
     "name": "Enchantments",
-    "count": 6,
+    "count": 4,
     "cards": [
      {
-      "name": "All That Glitters",
+      "name": "Caretaker's Talent",
       "art": {
        "kind": "pasted",
-       "artist": "Samuel Perin",
-       "from": "Bounty: Squeakers the Sly // Wanted!",
-       "set": "TOTC",
-       "crop": "https://cards.scryfall.io/art_crop/front/2/5/25a24ce6-ad4d-46f7-9705-42318d1f41ff.jpg",
-       "link": "https://scryfall.com/card/25a24ce6-ad4d-46f7-9705-42318d1f41ff",
-       "file": "/cards/mice/all-that-glitters.webp?v=05715fa3eb"
-      },
-      "print": "d9713032-2956-4564-b5f5-2dd16245a4e6",
-      "img": "https://cards.scryfall.io/normal/front/d/9/d9713032-2956-4564-b5f5-2dd16245a4e6.jpg"
-     },
-     {
-      "name": "Flowering of the White Tree",
-      "art": {
-       "kind": "pasted",
-       "artist": "Donato Giancola",
-       "from": "Forest",
-       "set": "BLB",
-       "crop": "https://cards.scryfall.io/art_crop/front/b/d/bddc66f7-4e94-4857-ba7d-6b0083d0bfa0.jpg",
-       "link": "https://scryfall.com/card/bddc66f7-4e94-4857-ba7d-6b0083d0bfa0",
-       "file": "/cards/mice/flowering-of-the-white-tree.webp?v=fa5958de9e"
-      },
-      "print": "2203b2cd-48e5-471a-85fe-dc81012e5d61",
-      "img": "https://cards.scryfall.io/normal/front/2/2/2203b2cd-48e5-471a-85fe-dc81012e5d61.jpg"
-     },
-     {
-      "name": "Rally the Ranks",
-      "art": {
-       "kind": "pasted",
-       "artist": "Ben Wootten",
-       "from": "Tempt with Bunnies",
+       "artist": "Jakob Eirich",
+       "from": "Tempt with Discovery",
        "set": "BLC",
-       "crop": "https://cards.scryfall.io/art_crop/front/9/0/90cc0369-dc9b-4e75-8e3c-ec0783fa13a9.jpg",
-       "link": "https://scryfall.com/card/90cc0369-dc9b-4e75-8e3c-ec0783fa13a9",
-       "file": "/cards/mice/rally-the-ranks.webp?v=638426219f"
+       "crop": "https://cards.scryfall.io/art_crop/front/5/8/580bbd5b-795e-41fe-b061-579c42218670.jpg",
+       "link": "https://scryfall.com/card/580bbd5b-795e-41fe-b061-579c42218670",
+       "file": "/cards/mice/caretaker-s-talent.webp?v=42d6c2fe34"
       },
-      "print": "03595195-3be2-4d18-b5c0-43b2dcc1c0f5",
-      "img": "https://cards.scryfall.io/normal/front/0/3/03595195-3be2-4d18-b5c0-43b2dcc1c0f5.jpg"
+      "img": "https://cards.scryfall.io/normal/front/a/d/ad5ea98a-e36e-4ab9-b4da-cc572f3777db.jpg"
      },
      {
       "name": "Shared Animosity",
@@ -2177,9 +2283,37 @@
     "img": "https://cards.scryfall.io/normal/front/9/f/9fb41503-8632-4bf1-9bfe-6d9b9993c337.jpg"
    },
    {
+    "name": "Rally the Ranks",
+    "art": {
+     "kind": "pasted",
+     "artist": "Ben Wootten",
+     "from": "Tempt with Bunnies",
+     "set": "BLC",
+     "crop": "https://cards.scryfall.io/art_crop/front/9/0/90cc0369-dc9b-4e75-8e3c-ec0783fa13a9.jpg",
+     "link": "https://scryfall.com/card/90cc0369-dc9b-4e75-8e3c-ec0783fa13a9",
+     "file": "/cards/mice/rally-the-ranks.webp?v=638426219f"
+    },
+    "print": "03595195-3be2-4d18-b5c0-43b2dcc1c0f5",
+    "img": "https://cards.scryfall.io/normal/front/0/3/03595195-3be2-4d18-b5c0-43b2dcc1c0f5.jpg"
+   },
+   {
     "name": "Spear of Heliod",
     "print": "34ef01da-d311-4d4f-9f7b-328e7bb17db4",
     "img": "https://cards.scryfall.io/normal/front/3/4/34ef01da-d311-4d4f-9f7b-328e7bb17db4.jpg"
+   },
+   {
+    "name": "Flowering of the White Tree",
+    "art": {
+     "kind": "pasted",
+     "artist": "Donato Giancola",
+     "from": "Forest",
+     "set": "BLB",
+     "crop": "https://cards.scryfall.io/art_crop/front/b/d/bddc66f7-4e94-4857-ba7d-6b0083d0bfa0.jpg",
+     "link": "https://scryfall.com/card/bddc66f7-4e94-4857-ba7d-6b0083d0bfa0",
+     "file": "/cards/mice/flowering-of-the-white-tree.webp?v=fa5958de9e"
+    },
+    "print": "2203b2cd-48e5-471a-85fe-dc81012e5d61",
+    "img": "https://cards.scryfall.io/normal/front/2/2/2203b2cd-48e5-471a-85fe-dc81012e5d61.jpg"
    },
    {
     "name": "Always Watching",
@@ -2206,7 +2340,7 @@
      "link": "https://scryfall.com/card/97bdfb00-7773-4af6-895c-c90088a96b07",
      "file": "/cards/mice/door-of-destinies.webp?v=e3644a8b9a"
     },
-    "print": "ac4800be-5f77-42f5-914c-2a8e647e3af5",
+    "print": "d4ab817e-11d4-4444-b9e1-322624501619",
     "img": "https://cards.scryfall.io/normal/front/a/c/ac4800be-5f77-42f5-914c-2a8e647e3af5.jpg"
    },
    {
@@ -2224,6 +2358,20 @@
     "img": "https://cards.scryfall.io/normal/front/8/e/8eae5f95-909e-4de7-b767-8a16bdba5ede.jpg"
    },
    {
+    "name": "Herald's Horn",
+    "art": {
+     "kind": "pasted",
+     "artist": "Irina Nordsol",
+     "from": "Season of Gathering",
+     "set": "BLB",
+     "crop": "https://cards.scryfall.io/art_crop/front/6/e/6e99fa55-2594-434b-9396-95b8f661bd0d.jpg",
+     "link": "https://scryfall.com/card/6e99fa55-2594-434b-9396-95b8f661bd0d",
+     "file": "/cards/mice/herald-s-horn.webp?v=fa213ffa80"
+    },
+    "print": "d5ba6786-c812-4744-bb2e-f180010b18b7",
+    "img": "https://cards.scryfall.io/normal/front/d/5/d5ba6786-c812-4744-bb2e-f180010b18b7.jpg"
+   },
+   {
     "name": "Adaptive Automaton",
     "art": {
      "kind": "pasted",
@@ -2236,11 +2384,6 @@
     },
     "print": "0955a8e9-05ea-4747-a148-8d86a800d850",
     "img": "https://cards.scryfall.io/normal/front/e/3/e35e614c-51a9-4d5c-b7fa-1a0a87108785.jpg"
-   },
-   {
-    "name": "Enchanted Carriage",
-    "print": "0057c2ae-ea4f-404a-ab95-f3979efd1b3b",
-    "img": "https://cards.scryfall.io/normal/front/0/0/0057c2ae-ea4f-404a-ab95-f3979efd1b3b.jpg"
    },
    {
     "name": "Akiri, Fearless Voyager",
@@ -2374,6 +2517,44 @@
     "img": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg"
    },
    {
+    "name": "Cathars' Crusade",
+    "art": {
+     "kind": "pasted",
+     "artist": "Airi Yoshihisa",
+     "from": "Mabel, Heir to Cragflame",
+     "set": "BLB",
+     "crop": "https://cards.scryfall.io/art_crop/front/c/f/cfbdaae3-acba-44e1-bdd6-9c7066143d33.jpg",
+     "link": "https://scryfall.com/card/cfbdaae3-acba-44e1-bdd6-9c7066143d33",
+     "file": "/cards/mice/cathars-crusade.webp?v=0dace92c2a"
+    },
+    "img": "https://cards.scryfall.io/normal/front/5/2/5296e353-2efc-4d72-a877-7957eff630b9.jpg"
+   },
+   {
+    "name": "Felidar Retreat",
+    "print": "d442c32d-457d-4fef-bba2-33a07bf23125",
+    "img": "https://cards.scryfall.io/normal/front/d/4/d442c32d-457d-4fef-bba2-33a07bf23125.jpg"
+   },
+   {
+    "name": "Karn's Bastion",
+    "print": "b9d895af-7e8c-419f-bc5d-5596083fbfb6",
+    "img": "https://cards.scryfall.io/normal/front/b/9/b9d895af-7e8c-419f-bc5d-5596083fbfb6.jpg"
+   },
+   {
+    "name": "Proud Pack-Rhino",
+    "print": "0821e622-88b8-4b82-a696-954da1dde915",
+    "img": "https://cards.scryfall.io/normal/front/0/8/0821e622-88b8-4b82-a696-954da1dde915.jpg"
+   },
+   {
+    "name": "Sword of Truth and Justice",
+    "print": "2be8d24e-1370-4e85-90f2-66b6d6e9c4a4",
+    "img": "https://cards.scryfall.io/normal/front/2/b/2be8d24e-1370-4e85-90f2-66b6d6e9c4a4.jpg"
+   },
+   {
+    "name": "Volt Charge",
+    "print": "aa88011c-a19d-4faa-8da6-86b9980cd571",
+    "img": "https://cards.scryfall.io/normal/front/a/a/aa88011c-a19d-4faa-8da6-86b9980cd571.jpg"
+   },
+   {
     "name": "Colossus Hammer",
     "art": {
      "kind": "pasted",
@@ -2460,10 +2641,63 @@
     },
     "print": "1ffe5f80-a2ac-41b8-8fce-fd3485643557",
     "img": "https://cards.scryfall.io/normal/front/1/f/1ffe5f80-a2ac-41b8-8fce-fd3485643557.jpg"
+   },
+   {
+    "name": "Sword of Light and Shadow",
+    "art": {
+     "kind": "pasted",
+     "artist": "Bruce Brenneise",
+     "from": "Sword of Light and Shadow",
+     "set": "ACR",
+     "crop": "https://cards.scryfall.io/art_crop/front/e/7/e7736bed-b0db-435d-86b3-fa860dbf55f0.jpg",
+     "link": "https://scryfall.com/card/e7736bed-b0db-435d-86b3-fa860dbf55f0",
+     "file": "/cards/mice/sword-of-light-and-shadow.webp?v=3bf74b577e"
+    },
+    "print": "b378c8bf-85ed-4d28-aec9-4925d12bca4a",
+    "img": "https://cards.scryfall.io/normal/front/b/3/b378c8bf-85ed-4d28-aec9-4925d12bca4a.jpg"
+   },
+   {
+    "name": "Sword of War and Peace",
+    "art": {
+     "kind": "pasted",
+     "artist": "Jason A. Engle",
+     "from": "Ramosian Greatsword",
+     "set": "MOM",
+     "crop": "https://cards.scryfall.io/art_crop/front/e/f/efd6f04e-e83d-4580-ae3f-583ada848868.jpg",
+     "link": "https://scryfall.com/card/efd6f04e-e83d-4580-ae3f-583ada848868",
+     "file": "/cards/mice/sword-of-war-and-peace.webp?v=805d90cf5e"
+    },
+    "print": "46e6f50b-4b18-4aab-a7b0-869f25bc4c40",
+    "img": "https://cards.scryfall.io/normal/front/4/6/46e6f50b-4b18-4aab-a7b0-869f25bc4c40.jpg"
+   },
+   {
+    "name": "Basilisk Collar",
+    "art": {
+     "kind": "pasted",
+     "artist": "Séverine Pineaux",
+     "from": "Amulet of Niniane, Sorcery: Contested Realm",
+     "file": "/cards/mice/basilisk-collar.webp?v=45184b9468"
+    },
+    "print": "cd35c8ca-a456-45b5-b018-98027a56c719",
+    "img": "https://cards.scryfall.io/normal/front/c/d/cd35c8ca-a456-45b5-b018-98027a56c719.jpg"
+   },
+   {
+    "name": "All That Glitters",
+    "art": {
+     "kind": "pasted",
+     "artist": "Samuel Perin",
+     "from": "Bounty: Squeakers the Sly // Wanted!",
+     "set": "TOTC",
+     "crop": "https://cards.scryfall.io/art_crop/front/2/5/25a24ce6-ad4d-46f7-9705-42318d1f41ff.jpg",
+     "link": "https://scryfall.com/card/25a24ce6-ad4d-46f7-9705-42318d1f41ff",
+     "file": "/cards/mice/all-that-glitters.webp?v=05715fa3eb"
+    },
+    "print": "d9713032-2956-4564-b5f5-2dd16245a4e6",
+    "img": "https://cards.scryfall.io/normal/front/d/9/d9713032-2956-4564-b5f5-2dd16245a4e6.jpg"
    }
   ],
   "plan": "Whenever a creature of yours enters, put a +1/+1 counter on a creature that entered this turn. Make several creatures and tokens each turn and grow them.",
-  "why": "Go wide: the Equipment-only cards out, token makers and lords in. The four new prints are Bloomburrow rabbits (no red-white mouse is left unused).",
+  "why": "Go wide: every card in makes bodies or pays off for them. Token makers and bodies (Jacked Rabbit, Tempt with Bunnies, Regal Caracal and Enchanted Carriage make two to five at once), Caretaker's Talent to draw off them and Shared Animosity to swing with them. Six come from the mice's sideboard; six need new pictures. Rabbits, cats and mice; no people in the art. Measured in mabel1 (423 games, 2 December): 29% against 24% for the package before it, the best of the four, though inside the error; the printed mice won 38%.",
   "out": [
    "Colossus Hammer",
    "Blackblade Reforged",
@@ -2472,17 +2706,25 @@
    "Forge Anew",
    "Sigarda's Aid",
    "Blacksmith's Talent",
-   "Sword of Body and Mind"
+   "Sword of Body and Mind",
+   "Sword of Light and Shadow",
+   "Sword of War and Peace",
+   "Basilisk Collar",
+   "All That Glitters"
   ],
   "in": [
-   "Rally the Ranks",
-   "Flowering of the White Tree",
-   "Herald's Horn",
-   "Shared Animosity",
    "Hop to It",
    "Warren Warleader",
    "Intrepid Rabbit",
-   "Harvestrite Host"
+   "Harvestrite Host",
+   "Shared Animosity",
+   "Jacked Rabbit",
+   "Carrot Cake",
+   "Tempt with Bunnies",
+   "Caretaker's Talent",
+   "Prideful Parent",
+   "Regal Caracal",
+   "Enchanted Carriage"
   ]
  }
 }

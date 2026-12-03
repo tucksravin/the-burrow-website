@@ -843,12 +843,12 @@
    "name": "Rhystic Study",
    "art": {
     "kind": "pasted",
-    "artist": "Victor Harmatiuk",
-    "from": "Arcane Encyclopedia",
-    "set": "CLB",
-    "crop": "https://cards.scryfall.io/art_crop/front/0/0/00ff4cb8-a0e0-4527-a77d-03394065ffe0.jpg",
-    "link": "https://scryfall.com/card/00ff4cb8-a0e0-4527-a77d-03394065ffe0",
-    "file": "/cards/otters/rhystic-study.webp?v=3f8e05d0be"
+    "artist": "SimzArt",
+    "from": "Wayfarer's Bauble",
+    "set": "SLD",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/b/8bd05fa7-6e75-43a6-87b8-7c0e5229aa1a.jpg",
+    "link": "https://scryfall.com/card/8bd05fa7-6e75-43a6-87b8-7c0e5229aa1a",
+    "file": "/cards/otters/rhystic-study.webp?v=cab488ec8d"
    },
    "print": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b",
    "img": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg"
@@ -892,7 +892,7 @@
     "link": "https://scryfall.com/card/ef7f3579-452d-4531-a00a-ee74c67a79e3",
     "file": "/cards/otters/cyclonic-rift.webp?v=0b66285fd7"
    },
-   "print": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
+   "print": "205c4689-8b02-4d40-9274-3c1fcafa8b82",
    "img": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg"
   },
   {
@@ -913,12 +913,12 @@
    "name": "Jeska's Will",
    "art": {
     "kind": "pasted",
-    "artist": "Edgar Sánchez Hidalgo",
-    "from": "Campfire",
-    "set": "CLB",
-    "crop": "https://cards.scryfall.io/art_crop/front/b/a/ba581225-0966-4ff0-be04-1ad11f37937f.jpg",
-    "link": "https://scryfall.com/card/ba581225-0966-4ff0-be04-1ad11f37937f",
-    "file": "/cards/otters/jeska-s-will.webp?v=8dfc1ad11f"
+    "artist": "Mariah Tekulve",
+    "from": "Artistic Process",
+    "set": "SOS",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/c/bce9d933-be58-4301-beb4-07b04d0b69f0.jpg",
+    "link": "https://scryfall.com/card/bce9d933-be58-4301-beb4-07b04d0b69f0",
+    "file": "/cards/otters/jeska-s-will.webp?v=c82a8df462"
    },
    "print": "99e0c371-1024-4432-9fd9-3bc29c8d38e4",
    "img": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg"
@@ -950,6 +950,248 @@
    },
    "print": "76c48a67-1410-40f1-9b93-0172d85e4688",
    "img": "https://cards.scryfall.io/normal/front/7/6/76c48a67-1410-40f1-9b93-0172d85e4688.jpg"
+  },
+  {
+   "name": "Agate Assault",
+   "art": {
+    "kind": "pasted",
+    "artist": "Chad Weatherford",
+    "from": "Meteor Crater",
+    "set": "EOS",
+    "crop": "https://cards.scryfall.io/art_crop/front/c/c/cc67cb3d-76ae-4394-9f45-41865b12edf5.jpg",
+    "link": "https://scryfall.com/card/cc67cb3d-76ae-4394-9f45-41865b12edf5",
+    "file": "/cards/otters/agate-assault.webp?v=403ce4f022"
+   },
+   "img": "https://cards.scryfall.io/normal/front/7/d/7dd9946b-515e-4e0d-9da2-711e126e9fa6.jpg"
+  },
+  {
+   "name": "Calamitous Tide",
+   "print": "178bc8b2-ffa0-4549-aead-aacb3db3cf19",
+   "img": "https://cards.scryfall.io/normal/front/1/7/178bc8b2-ffa0-4549-aead-aacb3db3cf19.jpg"
+  },
+  {
+   "name": "Clockwork Fox",
+   "art": {
+    "kind": "pasted",
+    "artist": "Ryan Alexander Lee",
+    "from": "Verdant Automaton",
+    "set": "AER",
+    "crop": "https://cards.scryfall.io/art_crop/front/5/2/52c66c5a-0b1b-4936-9e07-2d169f16c1a6.jpg",
+    "link": "https://scryfall.com/card/52c66c5a-0b1b-4936-9e07-2d169f16c1a6",
+    "file": "/cards/otters/clockwork-fox.webp?v=d1a939495b"
+   },
+   "img": "https://cards.scryfall.io/normal/front/8/f/8fbb37d7-7053-4b1f-b899-91695f88f7e0.jpg"
+  },
+  {
+   "name": "Conduct Electricity",
+   "art": {
+    "kind": "pasted",
+    "artist": "Iain McCaig",
+    "from": "Thundertrap Trainer",
+    "set": "BLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/5/4/54ec3510-c168-4acc-aee8-65529d0f5ad7.jpg",
+    "link": "https://scryfall.com/card/54ec3510-c168-4acc-aee8-65529d0f5ad7",
+    "file": "/cards/otters/conduct-electricity.webp?v=2f8642eb1f"
+   },
+   "img": "https://cards.scryfall.io/normal/front/2/f/2f373dd6-2412-453c-85ba-10230dfe473a.jpg"
+  },
+  {
+   "name": "Consecrated Sphinx",
+   "print": "d4397224-5e64-4615-8c53-e6672655f2ad",
+   "img": "https://cards.scryfall.io/normal/front/d/4/d4397224-5e64-4615-8c53-e6672655f2ad.jpg"
+  },
+  {
+   "name": "Faerie Mastermind",
+   "art": {
+    "kind": "pasted",
+    "artist": "Cory Godbey",
+    "from": "Calmwater Mentor",
+    "set": "NAU",
+    "crop": "https://cards.scryfall.io/art_crop/front/b/e/beda376e-c0d4-47ba-b097-b05bc406d862.jpg",
+    "link": "https://scryfall.com/card/beda376e-c0d4-47ba-b097-b05bc406d862",
+    "file": "/cards/otters/faerie-mastermind.webp?v=7115bde396"
+   },
+   "img": "https://cards.scryfall.io/normal/front/b/c/bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f.jpg"
+  },
+  {
+   "name": "Flame Lash",
+   "art": {
+    "kind": "pasted",
+    "artist": "Jinho Bae",
+    "from": "Lavaclaw Reaches",
+    "set": "EOS",
+    "crop": "https://cards.scryfall.io/art_crop/front/5/7/5766b7ed-eb92-4c53-a5ad-577b5466ff6f.jpg",
+    "link": "https://scryfall.com/card/5766b7ed-eb92-4c53-a5ad-577b5466ff6f",
+    "file": "/cards/otters/flame-lash.webp?v=b29c2536bb"
+   },
+   "img": "https://cards.scryfall.io/normal/front/c/6/c6440439-7178-4a97-9e18-7fdef4b02678.jpg"
+  },
+  {
+   "name": "Herald's Horn",
+   "print": "f1817508-e2bd-440e-98e2-f4282b40d713",
+   "img": "https://cards.scryfall.io/normal/front/f/1/f1817508-e2bd-440e-98e2-f4282b40d713.jpg"
+  },
+  {
+   "name": "Long River's Pull",
+   "art": {
+    "kind": "pasted",
+    "artist": "Sergey Glushakov",
+    "from": "Island",
+    "set": "SOS",
+    "crop": "https://cards.scryfall.io/art_crop/front/7/7/77b88bb8-6bd9-4632-b937-89468fcb5e6a.jpg",
+    "link": "https://scryfall.com/card/77b88bb8-6bd9-4632-b937-89468fcb5e6a",
+    "file": "/cards/otters/long-river-s-pull.webp?v=add01cdbae"
+   },
+   "img": "https://cards.scryfall.io/normal/front/1/c/1c81d0fa-81a1-4f9b-a5fd-5a648fd01dea.jpg"
+  },
+  {
+   "name": "Mind Spiral",
+   "art": {
+    "kind": "pasted",
+    "artist": "Sergey Glushakov",
+    "from": "Turbulent Springs",
+    "set": "SOC",
+    "crop": "https://cards.scryfall.io/art_crop/front/a/2/a25cb813-aa6d-469c-aa29-61ffa32267f2.jpg",
+    "link": "https://scryfall.com/card/a25cb813-aa6d-469c-aa29-61ffa32267f2",
+    "file": "/cards/otters/mind-spiral.webp?v=05b116eaa5"
+   },
+   "img": "https://cards.scryfall.io/normal/front/7/e/7e24fe6a-607b-49b8-9fca-cecb1e40de7f.jpg"
+  },
+  {
+   "name": "Mind's Eye",
+   "art": {
+    "kind": "pasted",
+    "artist": "Allen Panakal",
+    "from": "Crucible of Worlds",
+    "set": "NAC",
+    "crop": "https://cards.scryfall.io/art_crop/front/f/2/f2c62162-5080-45a0-ab48-c1591553b636.jpg",
+    "link": "https://scryfall.com/card/f2c62162-5080-45a0-ab48-c1591553b636",
+    "file": "/cards/otters/mind-s-eye.webp?v=ec8a95486a"
+   },
+   "img": "https://cards.scryfall.io/normal/front/5/a/5a0e1ef4-fdb1-42bd-8e46-ba84cf850939.jpg"
+  },
+  {
+   "name": "Mistwalker",
+   "art": {
+    "kind": "pasted",
+    "artist": "Maxime Minard",
+    "from": "Baleful Strix",
+    "set": "BLC",
+    "crop": "https://cards.scryfall.io/art_crop/front/7/2/7204e5b5-fdd1-4831-8dfa-d4d02ccaaf4d.jpg",
+    "link": "https://scryfall.com/card/7204e5b5-fdd1-4831-8dfa-d4d02ccaaf4d",
+    "file": "/cards/otters/mistwalker.webp?v=c5a0d68299"
+   },
+   "img": "https://cards.scryfall.io/normal/front/9/2/92f64b49-327c-473b-a492-f020a322aed7.jpg"
+  },
+  {
+   "name": "Omni-Changeling",
+   "print": "f29ce8f9-42a3-43fa-8197-666cc26e2c76",
+   "img": "https://cards.scryfall.io/normal/front/f/2/f29ce8f9-42a3-43fa-8197-666cc26e2c76.jpg"
+  },
+  {
+   "name": "Roaming Throne",
+   "img": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg"
+  },
+  {
+   "name": "Scrawling Crawler",
+   "print": "a1176dcf-40ee-4342-aa74-791b8352e99a",
+   "img": "https://cards.scryfall.io/normal/front/a/1/a1176dcf-40ee-4342-aa74-791b8352e99a.jpg"
+  },
+  {
+   "name": "Season of Weaving",
+   "art": {
+    "kind": "pasted",
+    "artist": "Sergey Glushakov",
+    "from": "Turbulent Moor",
+    "set": "SOC",
+    "crop": "https://cards.scryfall.io/art_crop/front/d/a/da54562d-8c09-4728-bb2b-ae8d464106b8.jpg",
+    "link": "https://scryfall.com/card/da54562d-8c09-4728-bb2b-ae8d464106b8",
+    "file": "/cards/otters/season-of-weaving.webp?v=c9d70c877a"
+   },
+   "img": "https://cards.scryfall.io/normal/front/f/5/f5713bb4-bdd9-4253-b6b9-e590532ed773.jpg"
+  },
+  {
+   "name": "Sizzling Changeling",
+   "art": {
+    "kind": "pasted",
+    "artist": "Lius Lasahido",
+    "from": "Sojourner's Companion",
+    "set": "MH2",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/c/8c6af084-eee7-4259-a58b-a866e0cf171b.jpg",
+    "link": "https://scryfall.com/card/8c6af084-eee7-4259-a58b-a866e0cf171b",
+    "file": "/cards/otters/sizzling-changeling.webp?v=f6c638d79f"
+   },
+   "img": "https://cards.scryfall.io/normal/front/e/5/e58f0722-9ad1-4952-9aee-ea8137c58911.jpg"
+  },
+  {
+   "name": "Splash Portal",
+   "art": {
+    "kind": "pasted",
+    "artist": "Piotr Dura",
+    "from": "Turbulent Wetlands",
+    "set": "FRC",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/d/8d86f7f8-492d-4e19-8b61-39084c6299ac.jpg",
+    "link": "https://scryfall.com/card/8d86f7f8-492d-4e19-8b61-39084c6299ac",
+    "file": "/cards/otters/splash-portal.webp?v=7f8bba04a0"
+   },
+   "img": "https://cards.scryfall.io/normal/front/a/d/adbaa356-28ba-487f-930a-a957d9960ab0.jpg"
+  },
+  {
+   "name": "Stolen by the Fae",
+   "art": {
+    "kind": "pasted",
+    "artist": "Iris Compiet",
+    "from": "Valley Floodcaller",
+    "set": "BLB",
+    "crop": "https://cards.scryfall.io/art_crop/front/1/c/1c744764-3b54-49a0-aa68-1fb22d8162a9.jpg",
+    "link": "https://scryfall.com/card/1c744764-3b54-49a0-aa68-1fb22d8162a9",
+    "file": "/cards/otters/stolen-by-the-fae.webp?v=30d3c3cc89"
+   },
+   "img": "https://cards.scryfall.io/normal/front/8/5/85d4af60-a143-42d1-a580-b4ba197ca1ea.jpg"
+  },
+  {
+   "name": "Taurean Mauler",
+   "print": "d50b5df1-b658-4df0-900e-79c44599b93e",
+   "img": "https://cards.scryfall.io/normal/front/d/5/d50b5df1-b658-4df0-900e-79c44599b93e.jpg"
+  },
+  {
+   "name": "Three Tree Mascot",
+   "art": {
+    "kind": "pasted",
+    "artist": "Anthony S. Waters",
+    "from": "Treetop Village",
+    "set": "ULG",
+    "crop": "https://cards.scryfall.io/art_crop/front/0/2/02212bd8-0c0f-4e8e-99f1-a8477476c03a.jpg",
+    "link": "https://scryfall.com/card/02212bd8-0c0f-4e8e-99f1-a8477476c03a",
+    "file": "/cards/otters/three-tree-mascot.webp?v=63cc74708b"
+   },
+   "img": "https://cards.scryfall.io/normal/front/4/0/40b8bf3a-1cb5-4ce2-ac25-9410f17130de.jpg"
+  },
+  {
+   "name": "Wildfire Howl",
+   "art": {
+    "kind": "pasted",
+    "artist": "Mathias Kollros",
+    "from": "Cleansing Wildfire",
+    "set": "ZNR",
+    "crop": "https://cards.scryfall.io/art_crop/front/4/9/492d77e5-acc6-41b8-8930-f39d69234919.jpg",
+    "link": "https://scryfall.com/card/492d77e5-acc6-41b8-8930-f39d69234919",
+    "file": "/cards/otters/wildfire-howl.webp?v=3129326a3f"
+   },
+   "img": "https://cards.scryfall.io/normal/front/7/3/7392d397-9836-4df2-944d-c930c9566811.jpg"
+  },
+  {
+   "name": "Zurzoth, Chaos Rider",
+   "art": {
+    "kind": "pasted",
+    "artist": "Borja Pindado",
+    "from": "Howler's Heavy",
+    "set": "DFT",
+    "crop": "https://cards.scryfall.io/art_crop/front/8/b/8bbd7758-59c7-4ae1-9af8-c3580f4aa958.jpg",
+    "link": "https://scryfall.com/card/8bbd7758-59c7-4ae1-9af8-c3580f4aa958",
+    "file": "/cards/otters/zurzoth-chaos-rider.webp?v=23e3803fe8"
+   },
+   "img": "https://cards.scryfall.io/normal/front/c/6/c62990d7-a337-4fc3-859c-63bc1dade1b9.jpg"
   }
  ],
  "tokens": [
@@ -1931,12 +2173,12 @@
     "name": "Rhystic Study",
     "art": {
      "kind": "pasted",
-     "artist": "Victor Harmatiuk",
-     "from": "Arcane Encyclopedia",
-     "set": "CLB",
-     "crop": "https://cards.scryfall.io/art_crop/front/0/0/00ff4cb8-a0e0-4527-a77d-03394065ffe0.jpg",
-     "link": "https://scryfall.com/card/00ff4cb8-a0e0-4527-a77d-03394065ffe0",
-     "file": "/cards/otters/rhystic-study.webp?v=3f8e05d0be"
+     "artist": "SimzArt",
+     "from": "Wayfarer's Bauble",
+     "set": "SLD",
+     "crop": "https://cards.scryfall.io/art_crop/front/8/b/8bd05fa7-6e75-43a6-87b8-7c0e5229aa1a.jpg",
+     "link": "https://scryfall.com/card/8bd05fa7-6e75-43a6-87b8-7c0e5229aa1a",
+     "file": "/cards/otters/rhystic-study.webp?v=cab488ec8d"
     },
     "print": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b",
     "img": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg"
@@ -1952,7 +2194,7 @@
      "link": "https://scryfall.com/card/ef7f3579-452d-4531-a00a-ee74c67a79e3",
      "file": "/cards/otters/cyclonic-rift.webp?v=0b66285fd7"
     },
-    "print": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
+    "print": "205c4689-8b02-4d40-9274-3c1fcafa8b82",
     "img": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg"
    },
    {
@@ -1973,12 +2215,12 @@
     "name": "Jeska's Will",
     "art": {
      "kind": "pasted",
-     "artist": "Edgar Sánchez Hidalgo",
-     "from": "Campfire",
-     "set": "CLB",
-     "crop": "https://cards.scryfall.io/art_crop/front/b/a/ba581225-0966-4ff0-be04-1ad11f37937f.jpg",
-     "link": "https://scryfall.com/card/ba581225-0966-4ff0-be04-1ad11f37937f",
-     "file": "/cards/otters/jeska-s-will.webp?v=8dfc1ad11f"
+     "artist": "Mariah Tekulve",
+     "from": "Artistic Process",
+     "set": "SOS",
+     "crop": "https://cards.scryfall.io/art_crop/front/b/c/bce9d933-be58-4301-beb4-07b04d0b69f0.jpg",
+     "link": "https://scryfall.com/card/bce9d933-be58-4301-beb4-07b04d0b69f0",
+     "file": "/cards/otters/jeska-s-will.webp?v=c82a8df462"
     },
     "print": "99e0c371-1024-4432-9fd9-3bc29c8d38e4",
     "img": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg"
@@ -2010,6 +2252,248 @@
     },
     "print": "76c48a67-1410-40f1-9b93-0172d85e4688",
     "img": "https://cards.scryfall.io/normal/front/7/6/76c48a67-1410-40f1-9b93-0172d85e4688.jpg"
+   },
+   {
+    "name": "Agate Assault",
+    "art": {
+     "kind": "pasted",
+     "artist": "Chad Weatherford",
+     "from": "Meteor Crater",
+     "set": "EOS",
+     "crop": "https://cards.scryfall.io/art_crop/front/c/c/cc67cb3d-76ae-4394-9f45-41865b12edf5.jpg",
+     "link": "https://scryfall.com/card/cc67cb3d-76ae-4394-9f45-41865b12edf5",
+     "file": "/cards/otters/agate-assault.webp?v=403ce4f022"
+    },
+    "img": "https://cards.scryfall.io/normal/front/7/d/7dd9946b-515e-4e0d-9da2-711e126e9fa6.jpg"
+   },
+   {
+    "name": "Calamitous Tide",
+    "print": "178bc8b2-ffa0-4549-aead-aacb3db3cf19",
+    "img": "https://cards.scryfall.io/normal/front/1/7/178bc8b2-ffa0-4549-aead-aacb3db3cf19.jpg"
+   },
+   {
+    "name": "Clockwork Fox",
+    "art": {
+     "kind": "pasted",
+     "artist": "Ryan Alexander Lee",
+     "from": "Verdant Automaton",
+     "set": "AER",
+     "crop": "https://cards.scryfall.io/art_crop/front/5/2/52c66c5a-0b1b-4936-9e07-2d169f16c1a6.jpg",
+     "link": "https://scryfall.com/card/52c66c5a-0b1b-4936-9e07-2d169f16c1a6",
+     "file": "/cards/otters/clockwork-fox.webp?v=d1a939495b"
+    },
+    "img": "https://cards.scryfall.io/normal/front/8/f/8fbb37d7-7053-4b1f-b899-91695f88f7e0.jpg"
+   },
+   {
+    "name": "Conduct Electricity",
+    "art": {
+     "kind": "pasted",
+     "artist": "Iain McCaig",
+     "from": "Thundertrap Trainer",
+     "set": "BLB",
+     "crop": "https://cards.scryfall.io/art_crop/front/5/4/54ec3510-c168-4acc-aee8-65529d0f5ad7.jpg",
+     "link": "https://scryfall.com/card/54ec3510-c168-4acc-aee8-65529d0f5ad7",
+     "file": "/cards/otters/conduct-electricity.webp?v=2f8642eb1f"
+    },
+    "img": "https://cards.scryfall.io/normal/front/2/f/2f373dd6-2412-453c-85ba-10230dfe473a.jpg"
+   },
+   {
+    "name": "Consecrated Sphinx",
+    "print": "d4397224-5e64-4615-8c53-e6672655f2ad",
+    "img": "https://cards.scryfall.io/normal/front/d/4/d4397224-5e64-4615-8c53-e6672655f2ad.jpg"
+   },
+   {
+    "name": "Faerie Mastermind",
+    "art": {
+     "kind": "pasted",
+     "artist": "Cory Godbey",
+     "from": "Calmwater Mentor",
+     "set": "NAU",
+     "crop": "https://cards.scryfall.io/art_crop/front/b/e/beda376e-c0d4-47ba-b097-b05bc406d862.jpg",
+     "link": "https://scryfall.com/card/beda376e-c0d4-47ba-b097-b05bc406d862",
+     "file": "/cards/otters/faerie-mastermind.webp?v=7115bde396"
+    },
+    "img": "https://cards.scryfall.io/normal/front/b/c/bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f.jpg"
+   },
+   {
+    "name": "Flame Lash",
+    "art": {
+     "kind": "pasted",
+     "artist": "Jinho Bae",
+     "from": "Lavaclaw Reaches",
+     "set": "EOS",
+     "crop": "https://cards.scryfall.io/art_crop/front/5/7/5766b7ed-eb92-4c53-a5ad-577b5466ff6f.jpg",
+     "link": "https://scryfall.com/card/5766b7ed-eb92-4c53-a5ad-577b5466ff6f",
+     "file": "/cards/otters/flame-lash.webp?v=b29c2536bb"
+    },
+    "img": "https://cards.scryfall.io/normal/front/c/6/c6440439-7178-4a97-9e18-7fdef4b02678.jpg"
+   },
+   {
+    "name": "Herald's Horn",
+    "print": "f1817508-e2bd-440e-98e2-f4282b40d713",
+    "img": "https://cards.scryfall.io/normal/front/f/1/f1817508-e2bd-440e-98e2-f4282b40d713.jpg"
+   },
+   {
+    "name": "Long River's Pull",
+    "art": {
+     "kind": "pasted",
+     "artist": "Sergey Glushakov",
+     "from": "Island",
+     "set": "SOS",
+     "crop": "https://cards.scryfall.io/art_crop/front/7/7/77b88bb8-6bd9-4632-b937-89468fcb5e6a.jpg",
+     "link": "https://scryfall.com/card/77b88bb8-6bd9-4632-b937-89468fcb5e6a",
+     "file": "/cards/otters/long-river-s-pull.webp?v=add01cdbae"
+    },
+    "img": "https://cards.scryfall.io/normal/front/1/c/1c81d0fa-81a1-4f9b-a5fd-5a648fd01dea.jpg"
+   },
+   {
+    "name": "Mind Spiral",
+    "art": {
+     "kind": "pasted",
+     "artist": "Sergey Glushakov",
+     "from": "Turbulent Springs",
+     "set": "SOC",
+     "crop": "https://cards.scryfall.io/art_crop/front/a/2/a25cb813-aa6d-469c-aa29-61ffa32267f2.jpg",
+     "link": "https://scryfall.com/card/a25cb813-aa6d-469c-aa29-61ffa32267f2",
+     "file": "/cards/otters/mind-spiral.webp?v=05b116eaa5"
+    },
+    "img": "https://cards.scryfall.io/normal/front/7/e/7e24fe6a-607b-49b8-9fca-cecb1e40de7f.jpg"
+   },
+   {
+    "name": "Mind's Eye",
+    "art": {
+     "kind": "pasted",
+     "artist": "Allen Panakal",
+     "from": "Crucible of Worlds",
+     "set": "NAC",
+     "crop": "https://cards.scryfall.io/art_crop/front/f/2/f2c62162-5080-45a0-ab48-c1591553b636.jpg",
+     "link": "https://scryfall.com/card/f2c62162-5080-45a0-ab48-c1591553b636",
+     "file": "/cards/otters/mind-s-eye.webp?v=ec8a95486a"
+    },
+    "img": "https://cards.scryfall.io/normal/front/5/a/5a0e1ef4-fdb1-42bd-8e46-ba84cf850939.jpg"
+   },
+   {
+    "name": "Mistwalker",
+    "art": {
+     "kind": "pasted",
+     "artist": "Maxime Minard",
+     "from": "Baleful Strix",
+     "set": "BLC",
+     "crop": "https://cards.scryfall.io/art_crop/front/7/2/7204e5b5-fdd1-4831-8dfa-d4d02ccaaf4d.jpg",
+     "link": "https://scryfall.com/card/7204e5b5-fdd1-4831-8dfa-d4d02ccaaf4d",
+     "file": "/cards/otters/mistwalker.webp?v=c5a0d68299"
+    },
+    "img": "https://cards.scryfall.io/normal/front/9/2/92f64b49-327c-473b-a492-f020a322aed7.jpg"
+   },
+   {
+    "name": "Omni-Changeling",
+    "print": "f29ce8f9-42a3-43fa-8197-666cc26e2c76",
+    "img": "https://cards.scryfall.io/normal/front/f/2/f29ce8f9-42a3-43fa-8197-666cc26e2c76.jpg"
+   },
+   {
+    "name": "Roaming Throne",
+    "img": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg"
+   },
+   {
+    "name": "Scrawling Crawler",
+    "print": "a1176dcf-40ee-4342-aa74-791b8352e99a",
+    "img": "https://cards.scryfall.io/normal/front/a/1/a1176dcf-40ee-4342-aa74-791b8352e99a.jpg"
+   },
+   {
+    "name": "Season of Weaving",
+    "art": {
+     "kind": "pasted",
+     "artist": "Sergey Glushakov",
+     "from": "Turbulent Moor",
+     "set": "SOC",
+     "crop": "https://cards.scryfall.io/art_crop/front/d/a/da54562d-8c09-4728-bb2b-ae8d464106b8.jpg",
+     "link": "https://scryfall.com/card/da54562d-8c09-4728-bb2b-ae8d464106b8",
+     "file": "/cards/otters/season-of-weaving.webp?v=c9d70c877a"
+    },
+    "img": "https://cards.scryfall.io/normal/front/f/5/f5713bb4-bdd9-4253-b6b9-e590532ed773.jpg"
+   },
+   {
+    "name": "Sizzling Changeling",
+    "art": {
+     "kind": "pasted",
+     "artist": "Lius Lasahido",
+     "from": "Sojourner's Companion",
+     "set": "MH2",
+     "crop": "https://cards.scryfall.io/art_crop/front/8/c/8c6af084-eee7-4259-a58b-a866e0cf171b.jpg",
+     "link": "https://scryfall.com/card/8c6af084-eee7-4259-a58b-a866e0cf171b",
+     "file": "/cards/otters/sizzling-changeling.webp?v=f6c638d79f"
+    },
+    "img": "https://cards.scryfall.io/normal/front/e/5/e58f0722-9ad1-4952-9aee-ea8137c58911.jpg"
+   },
+   {
+    "name": "Splash Portal",
+    "art": {
+     "kind": "pasted",
+     "artist": "Piotr Dura",
+     "from": "Turbulent Wetlands",
+     "set": "FRC",
+     "crop": "https://cards.scryfall.io/art_crop/front/8/d/8d86f7f8-492d-4e19-8b61-39084c6299ac.jpg",
+     "link": "https://scryfall.com/card/8d86f7f8-492d-4e19-8b61-39084c6299ac",
+     "file": "/cards/otters/splash-portal.webp?v=7f8bba04a0"
+    },
+    "img": "https://cards.scryfall.io/normal/front/a/d/adbaa356-28ba-487f-930a-a957d9960ab0.jpg"
+   },
+   {
+    "name": "Stolen by the Fae",
+    "art": {
+     "kind": "pasted",
+     "artist": "Iris Compiet",
+     "from": "Valley Floodcaller",
+     "set": "BLB",
+     "crop": "https://cards.scryfall.io/art_crop/front/1/c/1c744764-3b54-49a0-aa68-1fb22d8162a9.jpg",
+     "link": "https://scryfall.com/card/1c744764-3b54-49a0-aa68-1fb22d8162a9",
+     "file": "/cards/otters/stolen-by-the-fae.webp?v=30d3c3cc89"
+    },
+    "img": "https://cards.scryfall.io/normal/front/8/5/85d4af60-a143-42d1-a580-b4ba197ca1ea.jpg"
+   },
+   {
+    "name": "Taurean Mauler",
+    "print": "d50b5df1-b658-4df0-900e-79c44599b93e",
+    "img": "https://cards.scryfall.io/normal/front/d/5/d50b5df1-b658-4df0-900e-79c44599b93e.jpg"
+   },
+   {
+    "name": "Three Tree Mascot",
+    "art": {
+     "kind": "pasted",
+     "artist": "Anthony S. Waters",
+     "from": "Treetop Village",
+     "set": "ULG",
+     "crop": "https://cards.scryfall.io/art_crop/front/0/2/02212bd8-0c0f-4e8e-99f1-a8477476c03a.jpg",
+     "link": "https://scryfall.com/card/02212bd8-0c0f-4e8e-99f1-a8477476c03a",
+     "file": "/cards/otters/three-tree-mascot.webp?v=63cc74708b"
+    },
+    "img": "https://cards.scryfall.io/normal/front/4/0/40b8bf3a-1cb5-4ce2-ac25-9410f17130de.jpg"
+   },
+   {
+    "name": "Wildfire Howl",
+    "art": {
+     "kind": "pasted",
+     "artist": "Mathias Kollros",
+     "from": "Cleansing Wildfire",
+     "set": "ZNR",
+     "crop": "https://cards.scryfall.io/art_crop/front/4/9/492d77e5-acc6-41b8-8930-f39d69234919.jpg",
+     "link": "https://scryfall.com/card/492d77e5-acc6-41b8-8930-f39d69234919",
+     "file": "/cards/otters/wildfire-howl.webp?v=3129326a3f"
+    },
+    "img": "https://cards.scryfall.io/normal/front/7/3/7392d397-9836-4df2-944d-c930c9566811.jpg"
+   },
+   {
+    "name": "Zurzoth, Chaos Rider",
+    "art": {
+     "kind": "pasted",
+     "artist": "Borja Pindado",
+     "from": "Howler's Heavy",
+     "set": "DFT",
+     "crop": "https://cards.scryfall.io/art_crop/front/8/b/8bbd7758-59c7-4ae1-9af8-c3580f4aa958.jpg",
+     "link": "https://scryfall.com/card/8bbd7758-59c7-4ae1-9af8-c3580f4aa958",
+     "file": "/cards/otters/zurzoth-chaos-rider.webp?v=23e3803fe8"
+    },
+    "img": "https://cards.scryfall.io/normal/front/c/6/c62990d7-a337-4fc3-859c-63bc1dade1b9.jpg"
    },
    {
     "name": "Crash Through",

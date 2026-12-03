@@ -19,7 +19,7 @@
 	<a class="lidlink" href="/decks/{deck.slug}" tabindex="-1" aria-hidden="true"><Lid {deck} />{#if deck.cut}<span class="tag">set aside</span>{:else if deck.later}<span class="tag">later add</span>{/if}</a>
 	<div class="deck-text">
 		<h3><a href="/decks/{deck.slug}">{deck.name}</a></h3>
-		<p class="tagline">{deck.tagline}</p>
+		<p class="tagline" style="--n: {deck.tagline.length}">{deck.tagline}</p>
 		<p class="who">led by {deck.commander}</p>
 		<p class="meta">
 			<span class="orbs" role="img" aria-label={colours}>

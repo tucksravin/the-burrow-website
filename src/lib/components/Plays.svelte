@@ -64,7 +64,7 @@
 					<div class="plays-text">
 						<p class="eyebrow">How it plays</p>
 						<h2 id="plays-name">{deck.name}</h2>
-						<p class="tagline">{leading && deck.secondTagline ? deck.secondTagline : deck.tagline}</p>
+						<p class="tagline" style="--n: {(leading && deck.secondTagline ? deck.secondTagline : deck.tagline).length}">{leading && deck.secondTagline ? deck.secondTagline : deck.tagline}</p>
 						<p class="meta">
 							<span class="orbs" role="img" aria-label={colourNames(deck)}>
 								{#each deck.colours as colour}<Orb {colour} />{/each}

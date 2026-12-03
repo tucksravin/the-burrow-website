@@ -7,6 +7,7 @@ Newest first. Times in PT.
 - Also on this branch: the fox's second line read as if the foxes had 40 life (the operator: "rune-tail, summary line reads like it gives fox creatures 40 life"). Now: "You start at 40 life, so Rune-Tail flips at once and no damage can touch your creatures."
 
 - The operator: "why are some cards different sizes than others in the inspect/lightbox area". The large view showed each picture at its own size: the cards as printed are 488 x 680 (`static/cards/`), Scryfall's large pictures 672 x 936, so on a big screen ours were smaller. `.gallery .stage img` now sets the height (the screen's, at most 936px) with the card's shape, so every card fills the same box. Ours are drawn up from 488 wide, so a little softer at full size.
+- Also: the lizards' tagline ran into the turtles' column on the home page (his screenshot). Each tagline now carries its length (`--n`), and its size is the column's width over that length, so a long line shrinks to fit. Checked 51 taglines on the home page and four deck pages at 1440, 1024 and 390 wide: none passes its column.
 - Checked: `npm run check` and `npm run build` pass. In Chromium, both sizes of picture came out 672 x 936 at 1600 x 1100 and 374 x 521 on a 390-wide phone.
 
 ## 2 December 2026, 6:05pm PT: the trial packages' cards in the sideboards; the mice's second commander takes `wide` (branch `package-cards-sideboard`)

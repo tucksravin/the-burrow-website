@@ -352,10 +352,10 @@ img.flipped { transform: rotate(180deg); }
 .gbtn.close { right: 10px; top: calc(10px + env(safe-area-inset-top, 0px)); font-size: 26px; }
 @media (max-width: 600px) { .gallery .stage { padding: 64px 8px 0 8px; } .gallery .stage img { height: min(calc(100dvh - 190px), calc((100vw - 16px) * 936 / 672), 936px); } .gcap { font-size: 15px; } }
 
-/* a few words under a deck's name. They stay on one line: the size comes from the width of the column, so the longest just fits. */
+/* a few words under a deck's name. They stay on one line: the size comes from the width of the column and the line's own length (--n, its characters), so a long one shrinks to fit. */
 .deck-text, .deckhero .hero-text { container-type: inline-size; }
-.tagline { font-family: var(--display); font-style: italic; font-size: clamp(12px, 7.3cqi, 19px); font-weight: 350; white-space: nowrap; line-height: 1.25; color: var(--ember); margin: 4px 0 2px 0; }
-.deckhero .tagline { font-size: clamp(14px, 7.3cqi, 30px); color: var(--gilt-pale); margin: 14px 0 0 0; }
+.tagline { font-family: var(--display); font-style: italic; font-size: clamp(11px, calc(205cqi / max(var(--n, 28), 28)), 19px); font-weight: 350; white-space: nowrap; line-height: 1.25; color: var(--ember); margin: 4px 0 2px 0; }
+.deckhero .tagline { font-size: clamp(14px, calc(205cqi / max(var(--n, 28), 28)), 30px); color: var(--gilt-pale); margin: 14px 0 0 0; }
 .decks.cut .tagline { color: var(--ink-soft); }
 /* a deck's result */
 .numbers.results { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 10px 0 24px 0; }

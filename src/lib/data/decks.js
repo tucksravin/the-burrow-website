@@ -116,7 +116,7 @@ const SECOND_TAGLINE = Object.fromEntries(Object.entries(taglines).filter(([k, v
 // drafts written for the site from each second commander's plan (second.json), in the lines' voice, for him to approve.
 const SECOND_LINE = {
 	bello: 'Every raccoon is mana for Muerra, and big turns pay you back.',
-	fox: 'You start at 40 life, so Rune-Tail flips at once and nothing can hurt your foxes.',
+	fox: 'You start at 40 life, so Rune-Tail flips at once and no damage can touch your creatures.',
 	frogs: 'Big spells grow Berta, and she turns the spare mana into Fractals.',
 	mice: 'A crowd of mice arriving at once, and Mabel grows each one.',
 	otters: 'The first spell of each kind is cast twice, if an opponent draws for it.',

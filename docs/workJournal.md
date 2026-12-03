@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 2 December 2026, 6:05pm PT: the trial packages' cards in the sideboards; the mice's second commander takes `wide` (branch `package-cards-sideboard`)
+
+- The operator: "for now throw all these into the sideboard and put them on the website, edit the alt commander decklists based on what the runs have found so far". Every card the nine trial packages add is in its deck's sideboard (workspace `added.json`): the mice 38, the lizards 31, the otters 32. They carry his art picks. Three mice cards that only the losing `counters` package used came out, so print order one fits 612 (his pick).
+- Mabel, Valley Hero (the mice) now leads with `wide`, the best of four in `mabel1`. The lizards and otters keep their packages until `jasper1` and `alania1` are on the workspace's `main`.
+- 884 cards as printed, 65 from outside Magic. Checked: `npm run check` and `npm run build` pass. Merged at his word.
+
 ## 2 December 2026: changed card pictures load fresh; the foxes as they now print (branch `fresh-card-pictures`)
 
 - The operator saw the foxes' old kitsune on the site after the people pass had gone live. The cause: the files in `static/cards/` are cached for a week under their names (`static/_headers`), and a repainted card keeps its name. `export_art.py` now ends each picture's address with `?v=` and a short hash of the picture, so a changed picture is a new address. The live files themselves were right.

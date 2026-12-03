@@ -1226,11 +1226,6 @@
    "img": "https://cards.scryfall.io/normal/front/2/c/2c695df6-6bf2-4e6b-8500-e3116137ca27.jpg"
   },
   {
-   "name": "Karn's Bastion",
-   "print": "b9d895af-7e8c-419f-bc5d-5596083fbfb6",
-   "img": "https://cards.scryfall.io/normal/front/b/9/b9d895af-7e8c-419f-bc5d-5596083fbfb6.jpg"
-  },
-  {
    "name": "Prideful Parent",
    "art": {
     "kind": "pasted",
@@ -1254,11 +1249,6 @@
    "img": "https://cards.scryfall.io/normal/front/c/c/cc05783c-fd85-4fb2-bddc-2eef72513cf0.jpg"
   },
   {
-   "name": "Sword of Truth and Justice",
-   "print": "2be8d24e-1370-4e85-90f2-66b6d6e9c4a4",
-   "img": "https://cards.scryfall.io/normal/front/2/b/2be8d24e-1370-4e85-90f2-66b6d6e9c4a4.jpg"
-  },
-  {
    "name": "Tempt with Bunnies",
    "art": {
     "kind": "pasted",
@@ -1270,11 +1260,6 @@
     "file": "/cards/mice/tempt-with-bunnies.webp?v=ccb8577b73"
    },
    "img": "https://cards.scryfall.io/normal/front/3/4/34fb2206-241a-46c6-9f48-af72119ee8bd.jpg"
-  },
-  {
-   "name": "Volt Charge",
-   "print": "aa88011c-a19d-4faa-8da6-86b9980cd571",
-   "img": "https://cards.scryfall.io/normal/front/a/a/aa88011c-a19d-4faa-8da6-86b9980cd571.jpg"
   }
  ],
  "tokens": [
@@ -2535,24 +2520,9 @@
     "img": "https://cards.scryfall.io/normal/front/d/4/d442c32d-457d-4fef-bba2-33a07bf23125.jpg"
    },
    {
-    "name": "Karn's Bastion",
-    "print": "b9d895af-7e8c-419f-bc5d-5596083fbfb6",
-    "img": "https://cards.scryfall.io/normal/front/b/9/b9d895af-7e8c-419f-bc5d-5596083fbfb6.jpg"
-   },
-   {
     "name": "Proud Pack-Rhino",
     "print": "0821e622-88b8-4b82-a696-954da1dde915",
     "img": "https://cards.scryfall.io/normal/front/0/8/0821e622-88b8-4b82-a696-954da1dde915.jpg"
-   },
-   {
-    "name": "Sword of Truth and Justice",
-    "print": "2be8d24e-1370-4e85-90f2-66b6d6e9c4a4",
-    "img": "https://cards.scryfall.io/normal/front/2/b/2be8d24e-1370-4e85-90f2-66b6d6e9c4a4.jpg"
-   },
-   {
-    "name": "Volt Charge",
-    "print": "aa88011c-a19d-4faa-8da6-86b9980cd571",
-    "img": "https://cards.scryfall.io/normal/front/a/a/aa88011c-a19d-4faa-8da6-86b9980cd571.jpg"
    },
    {
     "name": "Colossus Hammer",

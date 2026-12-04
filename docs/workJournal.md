@@ -2,11 +2,20 @@
 
 Newest first. Times in PT.
 
+## 3 December 2026, 10:20pm PT: How to play, a second five-lens review (branch `how-to-play-2`)
+
+- The operator, as the first version merged: "do another 5 lens review". Five new reviewers, the same lenses. Fixed here:
+- **Rules:** the commander's return said "put it there instead" (the hand or deck, backwards); commander damage now plainly comes off your life too; sorceries are main-phase only, and so are creatures, artifacts and enchantments; planeswalkers can be attacked and blocked for; you lose at 0 life or below; the hundred allows cards that say any number.
+- **A beginner's reading:** which basic land makes which colour; attackers stay tapped, so keep someone home; cast, library and exile defined; "fight" (a game word of its own) no longer used for combat; both hands face up, said the same on both pages; life as a clock put plainly.
+- **The example:** turn 3 draws; attacks name their opponent; Mabel has haste, said, and why she waited anyway; equip, target and the Hero's counter each get a sentence; her unblocked 5 counts as commander damage; Command Tower and Cragflame shown on turn 3.
+- **Sources:** each guide cited by its own name (Verhey, Duke, Tiernan, Irving, EDHREC by article), with EDHREC's rules and threat articles added where the tips come from; the stack, land and second-game lines no stronger than their sources; Verhey's "know your audience", details as they ask, assume they know nothing, celebrate small wins and keep the same deck added.
+- **Code:** the menu's labels shorten on a phone ("Decks", "Play" …) with their full names for screen readers; the header link inks on paper; an unknown symbol stops the build instead of showing braces; the last CSS override and dead classes gone; README covers the pages and `static/symbols/`; this journal's dates.
+
 ## 3 December 2026, 9:10pm PT: How to play, and How to teach it (branch `how-to-play`)
 
 - The operator: "add a 'how to play magic' page, look up references and resources for how others teach it and stay on them". He chose two pages, one for the new player and one for the friend who teaches, the worked example on the mice, and a short list of outside guides (workspace `decisions/2026-12-04-1822-burrow-how-to-play-page.md`).
 - `/how-to-play` follows, close to, the order Wizards' own teaching uses (Gavin Verhey, How to Teach Magic, 2017): the goal, mana, the kinds of card, starting a game, a turn, combat, then the commander, the mice's first four turns with their cards (`src/lib/data/learn.js`), the stack and threats for a second game, table manners, and six guides. The reference cards open large where each topic comes up.
-- `/how-to-teach` gathers what Verhey, EDHREC, Star City Games, Card Kingdom, Wizards' "Ten Beginner Mistakes" and PlayGroup say; each tip names its guide, and one with none is the Burrow's own. Nine guides at the end, each loaded and read on 4 December. The Command Zone and Tolarian videos were not loaded, so they are left out.
+- `/how-to-teach` gathers what Verhey, EDHREC, Star City Games, Card Kingdom, Wizards' "Ten Beginner Mistakes" and PlayGroup say; each tip names its guide, and one with none is the Burrow's own. Nine guides at the end, each loaded and read that evening. The Command Zone and Tolarian videos were not loaded, so they are left out.
 - **A five-lens review** at his word (rules, the worked example, the sources, a beginner's reading, the code): fixed before the merge. Turn 4 no longer says Mabel needs haste (she waited a turn); blocking is only of creatures attacking you; the end of a turn discards to seven; a commander's return covers hand and deck; {2} is paid with any mana; the mulligan is in plain steps; setup comes before the turn; game length is PlayGroup's hour, not "one to two hours"; the Verhey pieces are cited once; an unsupported citation is gone; the header link on the teaching page is readable; "How to play" shortens to "Play" on a phone so the menu fits; the new CSS no longer overrides older rules; lands show the sleeve's printing; symbols read aloud in words.
 - "How to play" is in the menu, and the home page's "Your first game" links to it. `{R}` joined the symbols.
 
@@ -18,9 +27,8 @@ Newest first. Times in PT.
 
 ## 2 December 2026, 7:20pm PT: every card at one size in the large view (branch `gallery-same-size`)
 
-- Also on this branch: the fox's second line read as if the foxes had 40 life (the operator: "rune-tail, summary line reads like it gives fox creatures 40 life"). Now: "You start at 40 life, so Rune-Tail flips at once and no damage can touch your creatures."
-
 - The operator: "why are some cards different sizes than others in the inspect/lightbox area". The large view showed each picture at its own size: the cards as printed are 488 x 680 (`static/cards/`), Scryfall's large pictures 672 x 936, so on a big screen ours were smaller. `.gallery .stage img` now sets the height (the screen's, at most 936px) with the card's shape, so every card fills the same box. Ours are drawn up from 488 wide, so a little softer at full size.
+- Also: the fox's second line read as if the foxes had 40 life (the operator: "rune-tail, summary line reads like it gives fox creatures 40 life"). Now: "You start at 40 life, so Rune-Tail flips at once and no damage can touch your creatures."
 - Also: the lizards' tagline ran into the turtles' column on the home page (his screenshot). Each tagline now carries its length (`--n`), and its size is the column's width over that length, so a long line shrinks to fit. Checked 51 taglines on the home page and four deck pages at 1440, 1024 and 390 wide: none passes its column.
 - Checked: `npm run check` and `npm run build` pass. In Chromium, both sizes of picture came out 672 x 936 at 1600 x 1100 and 374 x 521 on a 390-wide phone.
 

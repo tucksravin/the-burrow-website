@@ -12,9 +12,10 @@ const SCRY = (id, size) => `https://cards.scryfall.io/${size}/front/${id[0]}/${i
  * A mice card's or token's picture as the deck prints it: as printed where the site keeps that, a basic land in the
  * sleeve's own printing, else the official printing. size is Scryfall's: 'normal' for the page, 'large' for the gallery.
  */
+const ALL = [...mice.commanders, ...mice.groups.flatMap((g) => g.cards), ...mice.sideboard, ...(mice.tokens ?? [])];
+
 export function pic(name, size = 'normal') {
-	const all = [...mice.commanders, ...mice.groups.flatMap((g) => g.cards), ...mice.sideboard, ...(mice.tokens ?? [])];
-	const c = all.find((x) => x.name === name);
+	const c = ALL.find((x) => x.name === name);
 	if (!c) throw new Error(`not in the mice's list: ${name}`);
 	if (c.art?.file) return c.art.file;
 	if (c.lands?.length) return SCRY(c.lands[0].print, size);
@@ -50,23 +51,25 @@ export const turns = [
 	},
 	{
 		title: 'Turn 3',
-		cards: ['Mabel, Heir to Cragflame', 'Cragflame'],
+		cards: ['Command Tower', 'Mabel, Heir to Cragflame', 'Cragflame'],
 		text: [
-			'Play Command Tower: it taps for either of your colours. Three lands pay {1}{R}{W}: cast Mabel from the command zone.',
-			'Her card makes your other mice bigger: Heartfire Hero is a 2/2 now, Nettle Guard a 4/2. She also makes Cragflame, an Equipment token. Attack with the Hero and the Guard; nobody blocks, so that’s 6 damage. Mabel is new, so she waits.'
+			'Draw, then play Command Tower: it taps for either of your colours. Three lands pay {1}{R}{W}: cast Mabel from the command zone.',
+			'Her card makes your other mice bigger: Heartfire Hero is a 2/2 now, Nettle Guard a 4/2. She also makes Cragflame, an Equipment token. Attack the player across from you with the Hero and the Guard; nobody blocks, so they take 6. Mabel is new, so she waits.'
 		]
 	},
 	{
 		title: 'Turn 4',
 		cards: ["Mabel's Mettle", 'Heartfire Hero'],
 		text: [
-			'Draw a second Mountain and play it. Mabel waited last turn, so she can attack now. Tap the two Mountains for {2} and equip Cragflame to her: she is a 4/4 with trample, and vigilance, so attacking won’t tap her. Keep the Plains and Command Tower untapped.',
-			'Attack with Mabel and Heartfire Hero; Nettle Guard stays home to block. An opponent blocks the Hero with a 3/3. Now, after blockers are chosen and before damage, cast Mabel’s Mettle, an instant, for {1}{W}. The Hero gets +2/+2, and being targeted gives it a +1/+1 counter, which stays. Its second target is Mabel, for +1/+1. The Hero hits as a 5/5, wins the fight and lives.'
+			'Draw a second Mountain and play it. Cragflame’s card says “equip {2}”: pay that in your main phase to attach it to a creature. Tap the two Mountains and attach it to Mabel. She is a 4/4 now, with vigilance (attacking won’t tap her), trample and haste. She waited last turn, so she could attack anyway; haste would have let her go on turn 3, had there been mana left to equip.',
+			'Keep the Plains and Command Tower untapped. Attack the same player with Mabel and Heartfire Hero; Nettle Guard stays home to block. They block the Hero with a 3/3.',
+			'Now, after blockers are chosen and before damage, cast Mabel’s Mettle, an instant, for {1}{W}. It targets, or picks out, two of your creatures: the Hero gets +2/+2, and Mabel +1/+1. The Hero’s own card adds a +1/+1 counter the first time each turn one of your spells targets it. A counter is a marker, and it stays.',
+			'The Hero deals 5 to the blocker and takes 3, so the blocker dies and the Hero lives. Mabel, a 5/5 now, isn’t blocked: that player loses 5, and those 5 count as commander damage too.'
 		]
 	}
 ];
 
-/** Further reading for the new player, each loaded and read on 4 December 2026. [title, by, address, what it is] */
+/** Further reading for the new player, each loaded and read on 3 December 2026 (PT). [title, by, address, what it is] */
 export const reading = [
 	['How to Play', 'Wizards of the Coast', 'https://magic.wizards.com/en/how-to-play', 'The official basics in four steps: setting up, casting spells, a turn, combat.'],
 	['Commander', 'Wizards of the Coast', 'https://magic.wizards.com/en/formats/commander', 'The official page for the way these decks play: the command zone, 40 life, commander damage.'],
@@ -78,13 +81,16 @@ export const reading = [
 
 /** For the friend who teaches: the guides the teaching page draws on. [cited as, title, by, address, what it is] */
 export const teaching = [
-	['Verhey', 'How to Teach Magic', 'Gavin Verhey, Wizards of the Coast, 2017', 'https://magic.wizards.com/en/news/feature/how-teach-magic-2017-08-31', 'The order to teach in, open hands, and why the stack can wait. His 2018 “5 Tips for Teaching Magic” is the short version.'],
-	['EDHREC', 'An Educator’s Guide to Teaching Magic', 'EDHREC', 'https://edhrec.com/articles/an-educators-guide-to-teaching-magic-the-gathering/', 'A staged path from the basics to Commander; tell the table someone is learning.'],
-	['EDHREC', 'How to Be a Veteran Commander Player Around Newbies', 'EDHREC', 'https://edhrec.com/articles/how-to-be-a-veteran-commander-player-around-newbies', 'What the experienced players at the table can do.'],
-	['Star City Games', 'Teaching Magic', 'Reid Duke, Star City Games', 'https://articles.starcitygames.com/articles/teaching-magic/', 'Patience, small tips, praise, and not playing their turn for them.'],
-	['Card Kingdom', '5 Tips for Teaching Magic', 'Card Kingdom', 'https://blog.cardkingdom.com/five-tips-for-teaching-magic/', 'Permission to be confused, and finding what they enjoy.'],
-	['Wizards, 2007', 'Ten Beginner Mistakes', 'Wizards of the Coast, 2007', 'https://magic.wizards.com/en/news/feature/ten-beginner-mistakes-2007-07-14', 'What new players get wrong, from not attacking to blocking too much.'],
-	['Star City Games', 'Manners Matters', 'Star City Games', 'https://articles.starcitygames.com/articles/manners-matters/', 'The talk before a game about what kind of game everyone wants.'],
-	['Wizards', 'Introducing Commander Brackets', 'Wizards of the Coast', 'https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta', 'Words for how strong the decks at a table are.'],
+	['Verhey', 'How to Teach Magic', 'Gavin Verhey, Wizards of the Coast, 2017', 'https://magic.wizards.com/en/news/feature/how-teach-magic-2017-08-31', 'The order to teach in, open hands, and why the stack can wait.'],
+	['Verhey, 2018', '5 Tips for Teaching Magic', 'Gavin Verhey, Wizards Play Network, 2018', 'https://wpn.wizards.com/en/news/gavin-verhey-5-tips-teaching-magic', 'The short version of the same method.'],
+	['EDHREC, teaching', 'An Educator’s Guide to Teaching Magic', 'EDHREC', 'https://edhrec.com/articles/an-educators-guide-to-teaching-magic-the-gathering/', 'A staged path from the basics to Commander; tell the table someone is learning.'],
+	['EDHREC, veterans', 'How to Be a Veteran Commander Player Around Newbies', 'EDHREC', 'https://edhrec.com/articles/how-to-be-a-veteran-commander-player-around-newbies', 'What the experienced players at the table can do.'],
+	['EDHREC, rules', 'EDH Rules: How to Play Commander', 'EDHREC', 'https://edhrec.com/articles/edh-rules-how-to-play-commander', 'The Commander rules in plain words.'],
+	['EDHREC, threats', 'How to Be New at Threat Assessment', 'EDHREC', 'https://edhrec.com/articles/how-to-be-new-at-threat-assessment-in-commander', 'Why life totals mislead.'],
+	['Duke', 'Teaching Magic', 'Reid Duke, Star City Games', 'https://articles.starcitygames.com/articles/teaching-magic/', 'Patience, small tips, praise, and not playing their turn for them.'],
+	['Tiernan', 'Manners Matters', 'Erik Tiernan, Star City Games, 2016', 'https://articles.starcitygames.com/articles/manners-matters/', 'The talk before a game about what kind of game everyone wants.'],
+	['Irving', '5 Tips for Teaching Magic', 'Simon Irving, Card Kingdom, 2018', 'https://blog.cardkingdom.com/five-tips-for-teaching-magic/', 'Permission to be confused, and finding what they enjoy.'],
+	['Wizards, 2007', 'Ten Beginner Mistakes', 'Wizards of the Coast, 2007', 'https://magic.wizards.com/en/news/feature/ten-beginner-mistakes-2007-07-14', 'What new players get wrong, from not attacking enough to chump-blocking too much.'],
+	['Brackets', 'Introducing Commander Brackets', 'Wizards of the Coast', 'https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta', 'Words for how strong the decks at a table are.'],
 	['PlayGroup', 'How to Play Commander: Rules and Your First Game', 'PlayGroup', 'https://playgroup.gg/commander/how-to-play', 'Turn order, commander damage, and how long games take, from games logged with its own tools.']
 ];

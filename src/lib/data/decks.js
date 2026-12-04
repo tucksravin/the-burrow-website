@@ -141,9 +141,9 @@ function plays(h) {
 	return {
 		commander: curly(h.commander),
 		plan: curly(h.plan),
-		eachTurn: h.each_turn.map((t) => curly(t)),
+		eachTurn: h.each_turn.map(curly),
 		lookFor: h.look_for.map(({ card, why }) => ({ card: curly(card), why: curly(why) })),
-		remember: h.remember.map((t) => curly(t)),
+		remember: h.remember.map(curly),
 		words: h.words.map(({ word, means }) => ({ word, means: curly(means) }))
 	};
 }

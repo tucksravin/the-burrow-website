@@ -52,24 +52,25 @@
 						<b>Show them the rules card</b> before the first turn, and their deck’s how-to card.
 					</li>
 					<li>
-						<b>Tell the table someone is learning,</b> so everyone plays plainly and explains their plays as they make
-						them (EDHREC).
+						<b>Tell the table someone is learning,</b> so the others explain their plays as they make them (EDHREC,
+						teaching).
 					</li>
 				</ul>
 			</div>
 			<div class="prose">
 				<ul class="facts">
 					<li>
-						<b>Talk before you play</b> about what kind of game everyone wants (Star City Games); Wizards’ brackets give
-						the words for it. The Burrow decks are built to be even against one another, so the talk can be short.
+						<b>Talk before you play</b> about what kind of game everyone wants (Tiernan); Wizards’ brackets give the
+						words for it (Brackets). The Burrow decks are built to be even against one another, so the talk can be short.
 					</li>
 					<li>
 						<b>Allow an evening.</b> A four-player game takes about an hour by PlayGroup’s count. With someone learning,
 						plan on more.
 					</li>
 					<li>
-						Commander isn’t the easiest way into Magic, and EDHREC says so. These decks are built for it, so keep the first
-						game gentle.
+						<b>Keep the first game gentle.</b> Commander isn’t the easiest way into Magic (EDHREC, teaching), and these decks
+						are built for it. Be nice to the new player (EDHREC, veterans); letting them win is optional, letting them play is
+						not (Duke).
 					</li>
 				</ul>
 			</div>
@@ -84,27 +85,28 @@
 		<div class="split plan">
 			<div class="prose">
 				<h3>In this order (Verhey)</h3>
-				<ol class="steps">
+				<ol>
 					<li><b>The goal.</b> Everything else hangs on it.</li>
 					<li><b>Mana, before you deal:</b> lands, tapping, one land a turn, reading a cost.</li>
 					<li><b>The kinds of card:</b> the ones that stay, and the ones that happen once.</li>
 					<li><b>Deal, and start playing.</b> Explain the turn as it comes; there is no need for every step at once.</li>
 					<li><b>Combat when their first creature can attack.</b> Say plainly that creatures attack players.</li>
-					<li><b>The stack when it first comes up,</b> and not in the first game if you can help it (and EDHREC).</li>
+					<li><b>The stack once they have the gist of casting spells,</b> not at the start. Not all the hard rules in one night (EDHREC, teaching).</li>
 				</ol>
 			</div>
 			<div class="prose">
 				<ul class="facts">
 					<li><b>Play the first game with both hands open,</b> so you can see what they could do (Verhey).</li>
-					<li><b>One or two tips at a time.</b> Too much at once is what makes people want to quit (Star City Games; Verhey).</li>
+					<li><b>Know who you are teaching,</b> and explain only what the decks in front of you need; give details as they ask (Verhey).</li>
+					<li><b>Assume they know nothing,</b> and give one or two tips at a time; too much at once can make them want to quit (Duke; Verhey).</li>
 					<li>
 						<b>Ask, don’t tell.</b> “What do you want to do?” If a play is a bad idea, say what would happen, then let
 						them choose (Verhey).
 					</li>
 					<li><b>Allow take-backs,</b> and let them redraw a hand with no lands (Verhey).</li>
-					<li><b>Say your own plays aloud,</b> and ask them to say theirs (EDHREC).</li>
-					<li><b>Praise the basics, and never berate a mistake</b> (Star City Games).</li>
-					<li><b>Tell them confusion is normal,</b> and share a mistake of your own (Card Kingdom).</li>
+					<li><b>Say your own plays aloud,</b> and ask them to say theirs (EDHREC, teaching).</li>
+					<li><b>Praise the basics, and never berate a mistake</b> (Duke). Celebrate small wins (EDHREC, teaching).</li>
+					<li><b>Tell them confusion is normal,</b> and share a mistake of your own (Irving).</li>
 				</ul>
 			</div>
 		</div>
@@ -120,17 +122,17 @@
 				<ul class="facts">
 					<li>Thinking creatures attack other creatures (Verhey).</li>
 					<li><Mana text={'Attacking or using {T} with a creature cast this turn.'} /></li>
-					<li>Not attacking enough, and blocking when they don’t need to (Wizards, 2007).</li>
-					<li>Reading a hand with too few or too many lands as a bad deck. It is the shuffle (Star City Games).</li>
+					<li>Not attacking enough, and chump-blocking too much: throwing a creature away to stop damage they could take (Wizards, 2007).</li>
+					<li>Taking a hand with too few or too many lands to heart. It happens, and it is part of the game (Duke).</li>
 				</ul>
 			</div>
 			<div class="prose">
 				<h3>Commander rules worth saying aloud</h3>
 				<ul class="facts">
-					<li><Mana text={'The extra {2} is only for a commander cast from the command zone (EDHREC).'} /></li>
+					<li><Mana text={'The extra {2} is only for a commander cast from the command zone (EDHREC, rules).'} /></li>
 					<li>Gained life doesn’t undo commander damage (PlayGroup).</li>
-					<li>The biggest threat is what is on the table, not the lowest life (EDHREC).</li>
-					<li>Weigh where the new player stands before you attack them (EDHREC).</li>
+					<li>The biggest threat is what is on the table, not the lowest life (EDHREC, threats).</li>
+					<li>Weigh where the new player stands before you attack them (EDHREC, veterans).</li>
 				</ul>
 			</div>
 		</div>
@@ -141,11 +143,12 @@
 	<section class="wrap" id="after">
 		<p class="eyebrow">After</p>
 		<h2>The second game</h2>
-		<div class="prose narrow">
+		<div class="prose">
 			<p>
-				Talk about the turn that decided it. Then play again with hands closed, and let them play their own game: help
-				only when they ask (Verhey). Let them find their favourite deck, and never tell them a card they like is bad
-				(Card Kingdom). If Magic isn’t for them, that’s fine too (Card Kingdom).
+				Talk about the turn that decided it. Then play again, offering to let them play on their own: help only when
+				they ask (Verhey). Let them keep the same deck for a few games (EDHREC, teaching). Ask what they have enjoyed
+				most, and never tell them a card they like isn’t good (Irving). If Magic isn’t for them, that’s fine too
+				(Irving).
 			</p>
 		</div>
 	</section>

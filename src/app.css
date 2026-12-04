@@ -260,7 +260,7 @@ footer .sign .stump { color: var(--gilt-pale); width: 64px; height: 64px; }
   nav.site li a { padding: 6px 0 8px 0; }
   html { scroll-padding-top: 84px; }
 }
-/* on a phone the menu's longer labels shorten, so the row fits without sliding */
+/* on a phone the menu's labels shorten ("Decks", "Play" …), so the row fits without sliding down to 320 wide */
 @media (max-width: 520px) { nav.site li .long { display: none; } nav.site li .short { display: inline; } }
 @media (max-width: 380px) {
   nav.site .say { font-size: 13px; padding: 6px 9px 0 9px; }
@@ -712,7 +712,7 @@ form.studded { background-color: var(--paper); }
 @media print {
   nav.site, .thoughts, .gallery, .preview, .viewrow, .copyrow, .actions, .turn, .parade, .ccontrols { display: none; }
   .hero, .deckhero, .deckhero.cut, footer { background: none; color: var(--ink); }
-  .hero h1, .hero .eyebrow, .lead, .status, .crumb, .crumb a, .deckhero .who, .deckhero .colours, .deckhero .tagline, footer .sign, footer .credit { color: var(--ink); text-shadow: none; }
+  .hero h1, .hero .eyebrow, .lead, .status, .crumb, .crumb a, .deckhero .who, .deckhero .colours, .deckhero .tagline, footer .sign, footer .credit, .hero .status a { color: var(--ink); text-shadow: none; }
   body { background: #fff; font-size: 12pt; }
   section.wrap { padding-block: 24px; }
   details::details-content { content-visibility: visible; display: block; }
@@ -837,8 +837,7 @@ dialog.plays::backdrop { background: rgba(21, 16, 10, 0.86); }
 img.ms { display: inline-block; width: 1.05em; height: 1.05em; vertical-align: -0.18em; margin: 0 0.05em; }
 
 /* the how-to-play and how-to-teach pages (the operator, 3 December 2026) */
-.learn .prose.narrow { max-width: 40em; }
-.hero .status a { color: var(--gilt-pale); }
+@media screen { .hero .status a { color: var(--gilt-pale); } }   /* on paper the print rule inks it */
 button.linkish { display: inline; padding: 0; margin: 0; border: 0; background: none; font: inherit; color: var(--ember); text-decoration: underline; text-underline-offset: 0.15em; cursor: zoom-in; }
 button.linkish:hover { color: var(--ink); }
 .learn figure.refcard { margin: 0 auto; max-width: 300px; }

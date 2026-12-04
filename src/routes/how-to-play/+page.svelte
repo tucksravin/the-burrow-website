@@ -43,8 +43,8 @@
 			<p class="eyebrow">If you have never played</p>
 			<h1>How to play</h1>
 			<p class="lead">
-				Magic close to the order its makers teach it: what you’re trying to do, then mana, then the cards, then a turn,
-				then a fight.
+				What you’re trying to do, how you pay for things, the kinds of card, a turn, and combat: close to the order
+				Magic’s makers teach it in.
 			</p>
 			<p class="status">
 				Read it once, then play. Nobody learns Magic from a page: you learn it at the table, with someone who knows the
@@ -69,11 +69,11 @@
 			<div class="prose">
 				<h3>The usual ways out</h3>
 				<ul class="facts">
-					<li>Your life reaches 0.</li>
+					<li>Your life drops to 0 or below.</li>
 					<li>You have to draw a card and your deck is empty.</li>
-					<li>One commander, the card that leads a deck (part 7), hits you with 21 or more in combat, over the whole game.</li>
+					<li>Commanders, the cards that lead each deck, add one more way: part 7.</li>
 				</ul>
-				<p class="aside">A few cards add other ways, like ten poison counters. The card will say.</p>
+				<p class="aside">A few cards add other ways. The card will say.</p>
 			</div>
 		</div>
 	</section>
@@ -91,6 +91,7 @@
 				</p>
 				<ul class="facts">
 					<li><b>One land a turn</b>, on your own turn.</li>
+					<li>A basic land makes one colour: Plains white, Island blue, Swamp black, Mountain red, Forest green. Other lands say what they make.</li>
 					<li>
 						<Mana text={'Turn a land sideways to tap it: that is {T}, and it gives its mana. It turns back at the start of your next turn.'} />
 					</li>
@@ -135,18 +136,18 @@
 					<dt>Lands</dt>
 					<dd>They pay for everything else.</dd>
 				</dl>
-				<p class="aside">Anything on the table is a <i>permanent</i>.</p>
+				<p class="aside">To <i>cast</i> a card is to pay its cost and play it from your hand. Anything on the table is a <i>permanent</i>.</p>
 			</div>
 			<div class="prose">
 				<h3>They happen, then go to your graveyard</h3>
 				<dl class="terms">
 					<dt>Sorceries</dt>
-					<dd>Only on your own turn, when nothing else is going on.</dd>
+					<dd>Only in your own main phase (part 5), when nothing else is waiting to happen. Creatures, artifacts and enchantments are cast at the same times.</dd>
 					<dt>Instants</dt>
-					<dd>Any time, even on someone else’s turn, even in the middle of a fight.</dd>
+					<dd>Any time, even on someone else’s turn, even in the middle of combat.</dd>
 				</dl>
 				<p class="aside">
-					Your <i>graveyard</i> is your discard pile, face up. A <i>token</i> is a creature or object a card makes; the
+					Your <i>graveyard</i> is your discard pile, face up; cards call your deck your <i>library</i>; <i>exile</i> means set aside, out of the game. A <i>token</i> is a creature or object a card makes; the
 					box has cards for them, and when one leaves the table it is gone.
 				</p>
 			</div>
@@ -174,8 +175,8 @@
 				<ul class="facts">
 					<li>Roll a die to see who goes first. Turns go round to the left.</li>
 					<li>With four players, everyone draws on their first turn, even whoever goes first.</li>
-					<li>Keep your life with a die or a pen, and note any commander’s damage to you apart from the rest.</li>
-					<li>In your first game your teacher may ask to see your hand. That is how they help.</li>
+					<li>Keep your life with two dice or a pen. A commander’s damage comes off your life like any other; also keep a separate count for each commander that hits you.</li>
+					<li>In your first game, you and your teacher play with your hands face up, so they can help.</li>
 				</ul>
 			</div>
 		</div>
@@ -185,16 +186,16 @@
 
 	<section class="wrap" id="turn">
 		<p class="eyebrow">5 · A turn</p>
-		<h2>Untap, draw, play, fight, play, pass</h2>
+		<h2>Untap, draw, play, attack, play, pass</h2>
 		<div class="split plan">
 			<div class="prose">
-				<ol class="steps">
-					<li><b>Untap</b> everything of yours.</li>
+				<ol>
+					<li><b>Untap:</b> turn everything of yours back upright.</li>
 					<li><b>Upkeep:</b> anything that says “at the beginning of your upkeep” happens.</li>
 					<li><b>Draw</b> a card.</li>
 					<li><b>Main phase:</b> play your land, cast creatures and anything else.</li>
 					<li><b>Combat:</b> attack, if you want to.</li>
-					<li><b>A second main phase:</b> the same as the first, after the fight.</li>
+					<li><b>A second main phase:</b> the same as the first, after combat.</li>
 					<li>
 						<b>End:</b> anything that says “at the beginning of the end step” happens. Holding more than seven cards?
 						Discard down to seven. Say you’re done; the player on your left goes next.
@@ -220,13 +221,14 @@
 		<div class="split plan">
 			<div class="prose">
 				<ul class="facts">
-					<li><b>Attack:</b> tap the creatures you send, and say which opponent each one goes at.</li>
+					<li><b>Attack:</b> tap the creatures you send, and say which opponent each one goes at, or which of their planeswalkers.</li>
 					<li>
-						<b>Block:</b> if creatures attack you, you may put your untapped creatures in their way. Each blocks one
-						attacker; several can block the same one. You can’t block for someone else.
+						<b>Block:</b> if creatures attack you or your planeswalkers, you may put your untapped creatures in their way.
+						Each blocks one attacker; several can block the same one. You can’t block for someone else.
 					</li>
 					<li><b>Damage:</b> a blocked attacker and its blockers hit each other; an unblocked one hits the player, who loses that much life.</li>
 					<li>Damage on a creature that survives wears off at the end of the turn.</li>
+					<li><b>Attacking leaves you open:</b> your attackers stay tapped, so they can’t block until your next turn. Three players can attack you, so keep someone home.</li>
 				</ul>
 			</div>
 			<div class="prose">
@@ -251,7 +253,7 @@
 		<div class="split plan">
 			<div class="prose">
 				<p>
-					Every deck is a hundred cards, no two alike except the basic lands. One is your <b>commander</b>: a
+					Every deck is a hundred cards, no two alike except basic lands and the odd card that says you may have any number of it. One is your <b>commander</b>: a
 					legendary creature, one of a kind, that leads the deck. Every Burrow deck’s commander is its animal’s hero,
 					and the deck uses only its colours.
 				</p>
@@ -262,9 +264,9 @@
 			</div>
 			<div class="prose">
 				<ul class="facts">
-					<li>If it dies or is exiled, you may move it back to the command zone. If it would go to your hand or into your deck, you may put it there instead.</li>
+					<li>If it dies or is exiled, you may move it back to the command zone. If it would go to your hand or into your deck, you may put it back in the command zone instead.</li>
 					<li><Mana text={'Each time you cast it from the command zone, it costs {2} more than the time before.'} /></li>
-					<li>Its combat damage to each player is counted on its own: 21 from one commander puts a player out.</li>
+					<li>Its combat damage comes off a player’s life, and is also counted on its own: 21 from one commander puts a player out.</li>
 				</ul>
 			</div>
 		</div>
@@ -276,7 +278,7 @@
 		<p class="eyebrow">8 · An example</p>
 		<h2>The mice’s first four turns</h2>
 		<p class="sub">One way the start of a game could go, playing the mice. Tap a card to see it large.</p>
-		<ol class="turns">
+		<ol class="turns" role="list">
 			{#each turns as t}
 				<li>
 					<h3>{t.title}</h3>
@@ -313,8 +315,7 @@
 			<div class="prose">
 				<h3>Who to worry about</h3>
 				<p>
-					Life is a clock, not a score: the biggest threat is the player whose cards will win soonest, whatever their
-					life. Players make deals, like “leave me alone this turn”. They aren’t binding, so don’t take a broken one to
+					Low life doesn’t make someone the biggest danger. Watch the player whose cards could win soonest. Players make deals, like “leave me alone this turn”. They aren’t binding, so don’t take a broken one to
 					heart.
 				</p>
 			</div>
@@ -326,11 +327,11 @@
 	<section class="wrap" id="table">
 		<p class="eyebrow">10 · At the table</p>
 		<h2>Four players, one table</h2>
-		<div class="prose narrow">
+		<div class="prose">
 			<ul class="facts">
 				<li><b>Say what you are doing</b> as you do it: what you cast, what it targets, who you attack.</li>
 				<li><b>Ask anything.</b> What a card on the table does is never a secret.</li>
-				<li><b>Wait a beat</b> before moving on, in case someone wants to answer with an instant.</li>
+				<li><b>Wait a beat</b> before moving on. Someone may want to play an instant.</li>
 				<li><b>Out early?</b> Stay and watch: it is the best way to learn the other decks.</li>
 			</ul>
 		</div>

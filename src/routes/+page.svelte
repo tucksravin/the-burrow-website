@@ -172,6 +172,7 @@
 					<li><b>Nothing to bring.</b> Each box holds its deck, its sideboard and its tokens. Bring dice, or a pen, to count life.</li>
 					<li><b>Plan on an evening.</b> A first game is slow, and that is fine.</li>
 				</ul>
+				<p class="listlink"><a class="btn dark" href="/how-to-play">How to play, from the start</a></p>
 			</div>
 			<div class="prose">
 				<h3>Words you’ll see</h3>

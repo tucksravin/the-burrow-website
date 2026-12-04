@@ -14,6 +14,7 @@
 
 	const links = [
 		['/#decks', 'The decks', (p) => p.startsWith('/decks')],
+		['/how-to-play', 'How to play', (p) => p.startsWith('/how-to')],
 		['/#cards', 'The cards', () => false],
 		['/box', 'The box', (p) => p.startsWith('/box')],
 		['/data', 'The data', (p) => p === '/data']

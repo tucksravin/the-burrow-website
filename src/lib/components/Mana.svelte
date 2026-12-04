@@ -5,7 +5,7 @@
 	 * "please do the symbols everywhere". A symbol with no picture stays as text.
 	 */
 	let { text } = $props();
-	const HAVE = new Set(['1', '2', 'B', 'C', 'G', 'T', 'U', 'W']);
+	const HAVE = new Set(['1', '2', 'B', 'C', 'G', 'R', 'T', 'U', 'W']);
 	const parts = $derived(text.split(/(\{[0-9WUBRGCTX]{1,2}\})/));
 </script>
 

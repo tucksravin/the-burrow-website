@@ -2,6 +2,14 @@
 
 Newest first. Times in PT.
 
+## 3 December 2026: How to play, and How to teach it (branch `how-to-play`)
+
+- The operator: "add a 'how to play magic' page, look up references and resources for how others teach it and stay on them". He chose two pages, one for the new player and one for the friend who teaches, the worked example on the mice, and a short list of outside guides (workspace `decisions/2026-12-04-1822-burrow-how-to-play-page.md`).
+- `/how-to-play` follows the order Wizards' own teaching material uses (How to Play; Gavin Verhey's tips; "How to Teach Magic", 2017): the goal, the deck and commander, mana, the kinds of card, a turn, combat, then the mice's first four turns with their cards (`src/lib/data/learn.js`), starting a game, the stack last, table manners, and six guides. The reference cards open large where each topic comes up.
+- `/how-to-teach` gathers what Wizards, EDHREC, Star City Games, Card Kingdom and PlayGroup agree on, each line naming its source, with the eight guides at the end. Every guide listed was loaded and read on 4 December; the Command Zone and Tolarian videos were not, so they are left out.
+- "How to play" is in the menu, and the home page's "Your first game" links to it. `{R}` joined the symbols.
+- Checked: `npm run check` and `npm run build` pass. Both pages at 1280 and 390 wide in Chromium: no sideways scroll, every card picture loads.
+
 ## 3 December 2026: mana and tap symbols drawn as the card prints them (branch `mana-symbols`)
 
 - The operator: "please do the symbols everywhere", after the print path's help cards got them (workspace 05dc1c3). The page used to say mana in words ("2 mana plus green"). Now `Mana.svelte` draws each {2}, {G}, {T} and the rest as its symbol, from `static/symbols/` (Scryfall's card-symbol pictures, copied from the workspace's `tools/commander-print/howto/symbols/`). Used in the plan, each turn, remember, cards to look for and words on each deck's page and in the carousel, and in the tokens' text under each list. `decks.js` no longer turns symbols into words.

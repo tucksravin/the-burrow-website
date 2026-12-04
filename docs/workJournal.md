@@ -2,6 +2,12 @@
 
 Newest first. Times in PT.
 
+## 3 December 2026: mana and tap symbols drawn as the card prints them (branch `mana-symbols`)
+
+- The operator: "please do the symbols everywhere", after the print path's help cards got them (workspace 05dc1c3). The page used to say mana in words ("2 mana plus green"). Now `Mana.svelte` draws each {2}, {G}, {T} and the rest as its symbol, from `static/symbols/` (Scryfall's card-symbol pictures, copied from the workspace's `tools/commander-print/howto/symbols/`). Used in the plan, each turn, remember, cards to look for and words on each deck's page and in the carousel, and in the tokens' text under each list. `decks.js` no longer turns symbols into words.
+- The pictures of the printed how-to and reference cards on the site are copies of the print files, so they show the symbols once the laptop redraws them and they are copied again.
+- Checked: `npm run check` and `npm run build` pass. The built squirrels page carries the symbols, and none of the text in braces is left. A test page in Chromium drew them at text height.
+
 ## 2 December 2026, 7:20pm PT: every card at one size in the large view (branch `gallery-same-size`)
 
 - Also on this branch: the fox's second line read as if the foxes had 40 life (the operator: "rune-tail, summary line reads like it gives fox creatures 40 life"). Now: "You start at 40 life, so Rune-Tail flips at once and no damage can touch your creatures."

@@ -1,4 +1,5 @@
 <script>
+	import Mana from '#lib/components/Mana.svelte';
 	// A deck’s full list: the hundred cards by type, the sideboard, the tokens, and a button to copy the list.
 	// With pictures on, the list reads as names, and pointing at one (or tapping it) shows the card; a switch turns
 	// the whole list into pictures. The choice is remembered in this browser.
@@ -227,7 +228,7 @@
 		{:else if tokens.length}
 			<ul class="tokens">
 				{#each tokens as token}
-					<li><b>{@render name(token)}</b> <span class="q">× {token.copies}</span><span class="what">{curly(token.what.replaceAll('.; ', '. '))}</span></li>
+					<li><b>{@render name(token)}</b> <span class="q">× {token.copies}</span><span class="what"><Mana text={curly(token.what.replaceAll('.; ', '. '))} /></span></li>
 				{/each}
 			</ul>
 		{:else}

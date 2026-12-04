@@ -1,4 +1,5 @@
 <script>
+	import Mana from '#lib/components/Mana.svelte';
 	// How a deck plays, opened over the front page: its plan, what to do each turn, and its how-to card.
 	// Before and Next (or the arrow keys, or a swipe) page through the decks, round and round;
 	// Escape, the close button or a click outside closes it. The controls are the carousel's.
@@ -77,10 +78,10 @@
 								<button type="button" aria-pressed={leading === 1} onclick={() => (plays.lead = 1)}><span>Second</span>{names[1]}</button>
 							</p>
 						{/if}
-						<p class="plan">{how.plan}</p>
+						<p class="plan"><Mana text={how.plan} /></p>
 						<h3 class="slug">Each turn</h3>
 						<ol>
-							{#each how.eachTurn as turn}<li>{turn}</li>{/each}
+							{#each how.eachTurn as turn}<li><Mana text={turn} /></li>{/each}
 						</ol>
 						<p class="pairnote"><a href="/decks/{deck.slug}{leading ? '#second' : ''}" aria-label="{deck.name}: its own page">The deck’s own page</a></p>
 						<p class="pairnote"><a href="/decks/{deck.slug}#list" aria-label="{deck.name}: the full list of a hundred cards">The full list of a hundred cards</a></p>

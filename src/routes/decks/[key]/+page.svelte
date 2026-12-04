@@ -1,4 +1,5 @@
 <script>
+	import Mana from '#lib/components/Mana.svelte';
 	import { everyDeck, CARD_PICTURES, colourNames, curly, deck as find, switchNames } from '#lib/data/decks.js';
 	import { about, day, inSleeve, label, pct, pEven, points, pText, resultsFor, se, sleeveMeasured } from '#lib/data/sim.js';
 	import Rule from '#lib/components/Rule.svelte';
@@ -164,17 +165,17 @@
 		{#if second}<p class="sub">With {leader} leading.</p>{/if}
 		<div class="split plan">
 			<div class="prose">
-				<p class="big">{onlyLine ? curly(second.plan) : how.plan}</p>
+				<p class="big"><Mana text={onlyLine ? curly(second.plan) : how.plan} /></p>
 				{#if onlyLine}
 					<p class="aside">The rest of this plan is {curly(firstName)}’s, the first commander’s, from the deck’s how-to card.</p>
 				{/if}
 				<h3>Each turn</h3>
 				<ol>
-					{#each how.eachTurn as step}<li>{step}</li>{/each}
+					{#each how.eachTurn as step}<li><Mana text={step} /></li>{/each}
 				</ol>
 				<h3>Remember</h3>
 				<ul class="facts">
-					{#each how.remember as thing}<li>{thing}</li>{/each}
+					{#each how.remember as thing}<li><Mana text={thing} /></li>{/each}
 				</ul>
 			</div>
 			<div class="prose">
@@ -182,14 +183,14 @@
 				<dl class="terms">
 					{#each how.lookFor as { card, why }}
 						<dt>{card}</dt>
-						<dd>{why}</dd>
+						<dd><Mana text={why} /></dd>
 					{/each}
 				</dl>
 				<h3>Words on its cards</h3>
 				<dl class="terms">
 					{#each how.words as { word, means }}
 						<dt>{word}</dt>
-						<dd>{means}</dd>
+						<dd><Mana text={means} /></dd>
 					{/each}
 				</dl>
 			</div>

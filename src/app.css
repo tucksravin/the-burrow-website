@@ -830,3 +830,6 @@ dialog.plays::backdrop { background: rgba(21, 16, 10, 0.86); }
 @media (max-width: 560px) { .plays .cmdswitch { width: 100%; } }
 @media (prefers-reduced-motion: reduce) { dialog.plays { transition: none; } }
 @media print { dialog.plays { display: none; } }
+
+/* a mana or tap symbol in running text, drawn as the card prints it (Mana.svelte; the operator, 3 December 2026: "please do the symbols everywhere") */
+img.ms { display: inline-block; width: 1.05em; height: 1.05em; vertical-align: -0.18em; margin: 0 0.05em; }

@@ -91,20 +91,6 @@ function lid(key, later) {
 	};
 }
 
-/**
- * The how-to cards write mana as symbols; the page says it in words.
- * {2} is "2 mana", {B} is "black mana", {W}{B} is "white and black mana", {1}{G}{W} is "1 mana plus green and white".
- */
-function mana(text) {
-	return text.replace(/(?:\{[0-9WUBRG]\})+/g, (run) => {
-		const symbols = [...run.matchAll(/\{(.)\}/g)].map((m) => m[1]);
-		const generic = symbols.filter((s) => /\d/.test(s)).join('');
-		const colours = symbols.filter((s) => COLOURS[s]).map((s) => COLOURS[s]).join(' and ');
-		if (generic && colours) return `${generic} mana plus ${colours}`;
-		return generic ? `${generic} mana` : `${colours} mana`;
-	});
-}
-
 // A few words for each deck, under its name, and the second commander's, shown while the second leads its page: from
 // taglines.json. The operator's own words where he gave them (28 November and 2 December 2026); the rest are drafts he
 // approved on 1 December. Every deck with a second commander has both.
@@ -150,15 +136,15 @@ export const curly = (text) =>
 		.replace(/(?<=[\p{L}\p{N}.,!?])"/gu, '”')
 		.replace(/"/g, '“');
 
-/** A commander's plan as the page shows it: the how-to card's fields, with mana in words and quotes curled. */
+/** A commander's plan as the page shows it: the how-to card's fields, quotes curled. Mana stays as {2}, {G}, {T}: Mana.svelte draws the symbols. */
 function plays(h) {
 	return {
 		commander: curly(h.commander),
-		plan: curly(mana(h.plan)),
-		eachTurn: h.each_turn.map((t) => curly(mana(t))),
-		lookFor: h.look_for.map(({ card, why }) => ({ card: curly(card), why: curly(mana(why)) })),
-		remember: h.remember.map((t) => curly(mana(t))),
-		words: h.words.map(({ word, means }) => ({ word, means: curly(mana(means)) }))
+		plan: curly(h.plan),
+		eachTurn: h.each_turn.map((t) => curly(t)),
+		lookFor: h.look_for.map(({ card, why }) => ({ card: curly(card), why: curly(why) })),
+		remember: h.remember.map((t) => curly(t)),
+		words: h.words.map(({ word, means }) => ({ word, means: curly(means) }))
 	};
 }
 

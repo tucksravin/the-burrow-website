@@ -8,7 +8,7 @@
 
 	const title = 'How to teach it · The Burrow';
 	const description =
-		'For the friend who sits in on someone’s first game of Magic: what the people who teach it for a living say works.';
+		'For the friend who sits in on someone’s first game of Magic: what Wizards’ Gavin Verhey and the Commander writers say works.';
 </script>
 
 <svelte:head>
@@ -28,8 +28,8 @@
 				You are the one who sits in. Teach by playing, a little at a time, and let them make their own choices.
 			</p>
 			<p class="status">
-				This page gathers what Wizards’ own teachers and the Commander writers agree on. Each part names where it comes
-				from; the list is at the end. Send the new player
+				What Wizards’ Gavin Verhey and the Commander writers agree on. Each tip names its guide in brackets; the list is at
+				the end, and a tip with none is the Burrow’s own. Send the new player
 				<a href="/how-to-play">the other page</a> first.
 			</p>
 		</div>
@@ -45,22 +45,32 @@
 			<div class="prose">
 				<ul class="facts">
 					<li>
-						<b>Give them a deck with a clear plan.</b> Simple decks teach best: creatures that attack, cheap spells, plenty
-						of lands (Verhey; Wizards 2017; EDHREC). Every Burrow deck has a how-to card that says its plan.
+						<b>Give them a deck with a clear plan:</b> creatures that attack, cheap spells, plenty of lands (Verhey). Give
+						them the mice: the other page walks through the mice’s first four turns, so theirs will look familiar.
 					</li>
 					<li>
-						<b>Tell the table someone is learning,</b> so the others explain their own plays as they make them (EDHREC).
+						<b>Show them the rules card</b> before the first turn, and their deck’s how-to card.
+					</li>
+					<li>
+						<b>Tell the table someone is learning,</b> so everyone plays plainly and explains their plays as they make
+						them (EDHREC).
 					</li>
 				</ul>
 			</div>
 			<div class="prose">
 				<ul class="facts">
 					<li>
-						<b>Talk before you play.</b> Commander players agree what kind of game they want before it starts; Wizards’
-						brackets give the words for it. The Burrow decks are built to be even against one another, so the talk can
-						be short.
+						<b>Talk before you play</b> about what kind of game everyone wants (Star City Games); Wizards’ brackets give
+						the words for it. The Burrow decks are built to be even against one another, so the talk can be short.
 					</li>
-					<li><b>Allow an evening.</b> A four-player game runs one to two hours, and a first one longer (PlayGroup).</li>
+					<li>
+						<b>Allow an evening.</b> A four-player game takes about an hour by PlayGroup’s count. With someone learning,
+						plan on more.
+					</li>
+					<li>
+						Commander isn’t the easiest way into Magic, and EDHREC says so. These decks are built for it, so keep the first
+						game gentle.
+					</li>
 				</ul>
 			</div>
 		</div>
@@ -73,20 +83,27 @@
 		<h2>Teach by playing</h2>
 		<div class="split plan">
 			<div class="prose">
+				<h3>In this order (Verhey)</h3>
 				<ol class="steps">
-					<li><b>The goal first.</b> Everything else hangs on it (Verhey).</li>
-					<li><b>Then mana,</b> on their first turn: a land, tapping it, paying a cost (Verhey; Wizards 2017).</li>
-					<li><b>Combat when their first creature can attack,</b> not before. Say plainly that creatures attack players (Verhey; Wizards 2017).</li>
-					<li><b>The stack when it first comes up,</b> and not in the first game if you can help it (Wizards 2017; EDHREC).</li>
+					<li><b>The goal.</b> Everything else hangs on it.</li>
+					<li><b>Mana, before you deal:</b> lands, tapping, one land a turn, reading a cost.</li>
+					<li><b>The kinds of card:</b> the ones that stay, and the ones that happen once.</li>
+					<li><b>Deal, and start playing.</b> Explain the turn as it comes; there is no need for every step at once.</li>
+					<li><b>Combat when their first creature can attack.</b> Say plainly that creatures attack players.</li>
+					<li><b>The stack when it first comes up,</b> and not in the first game if you can help it (and EDHREC).</li>
 				</ol>
 			</div>
 			<div class="prose">
 				<ul class="facts">
-					<li><b>Play the first game with their hand open,</b> so you can see what they could do (Verhey; Wizards 2017).</li>
-					<li><b>One or two tips at a time.</b> Too much at once is what makes people give up (Star City Games; Wizards 2017).</li>
-					<li><b>Ask, don’t tell.</b> “What do you want to do?” Then let them do it, even when it isn’t what you would do (Wizards 2017; Star City Games).</li>
-					<li><b>Allow take-backs,</b> and an extra mulligan, in early games (Verhey; Wizards 2017).</li>
-					<li><b>Say your own plays aloud,</b> and what you thought about first (EDHREC).</li>
+					<li><b>Play the first game with both hands open,</b> so you can see what they could do (Verhey).</li>
+					<li><b>One or two tips at a time.</b> Too much at once is what makes people want to quit (Star City Games; Verhey).</li>
+					<li>
+						<b>Ask, don’t tell.</b> “What do you want to do?” If a play is a bad idea, say what would happen, then let
+						them choose (Verhey).
+					</li>
+					<li><b>Allow take-backs,</b> and let them redraw a hand with no lands (Verhey).</li>
+					<li><b>Say your own plays aloud,</b> and ask them to say theirs (EDHREC).</li>
+					<li><b>Praise the basics, and never berate a mistake</b> (Star City Games).</li>
 					<li><b>Tell them confusion is normal,</b> and share a mistake of your own (Card Kingdom).</li>
 				</ul>
 			</div>
@@ -101,20 +118,19 @@
 		<div class="split plan">
 			<div class="prose">
 				<ul class="facts">
-					<li>Thinking creatures attack other creatures (Wizards 2017; Verhey).</li>
+					<li>Thinking creatures attack other creatures (Verhey).</li>
 					<li><Mana text={'Attacking or using {T} with a creature cast this turn.'} /></li>
-					<li>Passing too fast, then remembering an instant or a trigger they meant to use (EDHREC; Card Kingdom).</li>
-					<li>Not attacking enough, and blocking when they don’t need to (Wizards’ “Ten beginner mistakes”).</li>
-					<li>Reading a hand with too few or too many lands as a bad deck. It is the shuffle (Star City Games; Wizards 2017).</li>
+					<li>Not attacking enough, and blocking when they don’t need to (Wizards, 2007).</li>
+					<li>Reading a hand with too few or too many lands as a bad deck. It is the shuffle (Star City Games).</li>
 				</ul>
 			</div>
 			<div class="prose">
-				<h3>In Commander</h3>
+				<h3>Commander rules worth saying aloud</h3>
 				<ul class="facts">
-					<li><Mana text={'Paying the extra {2} for a commander cast from the hand. The tax is only for the command zone (EDHREC).'} /></li>
-					<li>Thinking gained life undoes commander damage. It doesn’t (PlayGroup).</li>
-					<li>Judging the biggest threat by life total instead of by what is on the table (EDHREC).</li>
-					<li>Everyone turning on the new player. Weigh where they stand before you attack them (EDHREC).</li>
+					<li><Mana text={'The extra {2} is only for a commander cast from the command zone (EDHREC).'} /></li>
+					<li>Gained life doesn’t undo commander damage (PlayGroup).</li>
+					<li>The biggest threat is what is on the table, not the lowest life (EDHREC).</li>
+					<li>Weigh where the new player stands before you attack them (EDHREC).</li>
 				</ul>
 			</div>
 		</div>
@@ -128,8 +144,8 @@
 		<div class="prose narrow">
 			<p>
 				Talk about the turn that decided it. Then play again with hands closed, and let them play their own game: help
-				only when they ask (Wizards 2017). Let them find their favourite deck; it may not be the one you would pick
-				(Card Kingdom).
+				only when they ask (Verhey). Let them find their favourite deck, and never tell them a card they like is bad
+				(Card Kingdom). If Magic isn’t for them, that’s fine too (Card Kingdom).
 			</p>
 		</div>
 	</section>
@@ -140,13 +156,9 @@
 		<p class="eyebrow">Where this comes from</p>
 		<h2>The guides</h2>
 		<ul class="reading">
-			{#each teaching as [name, who, href, what]}
-				<li><a {href} rel="noopener">{name}</a> <span class="who">{who}</span><span class="what">{what}</span></li>
+			{#each teaching as [cited, name, by, href, what]}
+				<li><a {href} rel="noopener">{name}</a> <span class="by">{by}{cited !== by ? ` · cited as ${cited}` : ''}</span><span class="what">{what}</span></li>
 			{/each}
-			<li>
-				<a href="https://playgroup.gg/commander/how-to-play" rel="noopener">Commander: getting started</a>
-				<span class="who">PlayGroup</span><span class="what">Turn order, commander damage and how long a game takes.</span>
-			</li>
 		</ul>
 		<p class="listlink"><a class="btn dark" href="/how-to-play">The page for the new player</a></p>
 	</section>

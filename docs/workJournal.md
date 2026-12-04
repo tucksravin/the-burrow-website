@@ -2,13 +2,13 @@
 
 Newest first. Times in PT.
 
-## 3 December 2026: How to play, and How to teach it (branch `how-to-play`)
+## 3 December 2026, 9:10pm PT: How to play, and How to teach it (branch `how-to-play`)
 
 - The operator: "add a 'how to play magic' page, look up references and resources for how others teach it and stay on them". He chose two pages, one for the new player and one for the friend who teaches, the worked example on the mice, and a short list of outside guides (workspace `decisions/2026-12-04-1822-burrow-how-to-play-page.md`).
-- `/how-to-play` follows the order Wizards' own teaching material uses (How to Play; Gavin Verhey's tips; "How to Teach Magic", 2017): the goal, the deck and commander, mana, the kinds of card, a turn, combat, then the mice's first four turns with their cards (`src/lib/data/learn.js`), starting a game, the stack last, table manners, and six guides. The reference cards open large where each topic comes up.
-- `/how-to-teach` gathers what Wizards, EDHREC, Star City Games, Card Kingdom and PlayGroup agree on, each line naming its source, with the eight guides at the end. Every guide listed was loaded and read on 4 December; the Command Zone and Tolarian videos were not, so they are left out.
+- `/how-to-play` follows, close to, the order Wizards' own teaching uses (Gavin Verhey, How to Teach Magic, 2017): the goal, mana, the kinds of card, starting a game, a turn, combat, then the commander, the mice's first four turns with their cards (`src/lib/data/learn.js`), the stack and threats for a second game, table manners, and six guides. The reference cards open large where each topic comes up.
+- `/how-to-teach` gathers what Verhey, EDHREC, Star City Games, Card Kingdom, Wizards' "Ten Beginner Mistakes" and PlayGroup say; each tip names its guide, and one with none is the Burrow's own. Nine guides at the end, each loaded and read on 4 December. The Command Zone and Tolarian videos were not loaded, so they are left out.
+- **A five-lens review** at his word (rules, the worked example, the sources, a beginner's reading, the code): fixed before the merge. Turn 4 no longer says Mabel needs haste (she waited a turn); blocking is only of creatures attacking you; the end of a turn discards to seven; a commander's return covers hand and deck; {2} is paid with any mana; the mulligan is in plain steps; setup comes before the turn; game length is PlayGroup's hour, not "one to two hours"; the Verhey pieces are cited once; an unsupported citation is gone; the header link on the teaching page is readable; "How to play" shortens to "Play" on a phone so the menu fits; the new CSS no longer overrides older rules; lands show the sleeve's printing; symbols read aloud in words.
 - "How to play" is in the menu, and the home page's "Your first game" links to it. `{R}` joined the symbols.
-- Checked: `npm run check` and `npm run build` pass. Both pages at 1280 and 390 wide in Chromium: no sideways scroll, every card picture loads.
 
 ## 3 December 2026: mana and tap symbols drawn as the card prints them (branch `mana-symbols`)
 

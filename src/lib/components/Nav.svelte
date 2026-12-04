@@ -14,7 +14,7 @@
 
 	const links = [
 		['/#decks', 'The decks', (p) => p.startsWith('/decks')],
-		['/how-to-play', 'How to play', (p) => p.startsWith('/how-to')],
+		['/how-to-play', 'How to play', (p) => p.startsWith('/how-to'), 'Play'],
 		['/#cards', 'The cards', () => false],
 		['/box', 'The box', (p) => p.startsWith('/box')],
 		['/data', 'The data', (p) => p === '/data']
@@ -29,8 +29,8 @@
 			<Stump /><span>The Burrow</span>
 		</a>
 		<ul>
-			{#each links as [href, label, here]}
-				<li><a {href} aria-current={here(page.url.pathname) ? 'page' : undefined}>{label}</a></li>
+			{#each links as [href, label, here, short]}
+				<li><a {href} aria-current={here(page.url.pathname) ? 'page' : undefined}>{#if short}<span class="long">{label}</span><span class="short">{short}</span>{:else}{label}{/if}</a></li>
 			{/each}
 		</ul>
 		<a class="say" href="/#thoughts"><span class="long">Tell me what you think</span><span class="short">Your thoughts</span></a>

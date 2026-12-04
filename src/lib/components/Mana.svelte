@@ -6,7 +6,10 @@
 	 */
 	let { text } = $props();
 	const HAVE = new Set(['1', '2', 'B', 'C', 'G', 'R', 'T', 'U', 'W']);
+	// what a screen reader says for each symbol
+	const SAY = { W: 'white mana', U: 'blue mana', B: 'black mana', R: 'red mana', G: 'green mana', C: 'colourless mana', T: 'tap' };
+	const say = (s) => SAY[s] ?? `${s} mana`;
 	const parts = $derived(text.split(/(\{[0-9WUBRGCTX]{1,2}\})/));
 </script>
 
-{#each parts as part}{#if /^\{.{1,2}\}$/.test(part) && HAVE.has(part.slice(1, -1))}<img class="ms" src="/symbols/{part.slice(1, -1)}.svg" alt={part} width="16" height="16" />{:else}{part}{/if}{/each}
+{#each parts as part}{#if /^\{.{1,2}\}$/.test(part) && HAVE.has(part.slice(1, -1))}<img class="ms" src="/symbols/{part.slice(1, -1)}.svg" alt=" {say(part.slice(1, -1))} " width="16" height="16" />{:else}{part}{/if}{/each}

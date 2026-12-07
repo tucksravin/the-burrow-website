@@ -9,7 +9,7 @@
     "set": "TDM",
     "crop": "https://cards.scryfall.io/art_crop/front/c/7/c74d4a57-0f66-4965-9ed7-f88a08aa1d15.jpg",
     "link": "https://scryfall.com/card/c74d4a57-0f66-4965-9ed7-f88a08aa1d15",
-    "file": "/cards/turtles/the-pride-of-hull-clade.webp?v=c69622cab7"
+    "file": "/cards/turtles/the-pride-of-hull-clade.webp?v=83822df22d"
    },
    "print": "edb40ab9-e552-4eb5-9c35-09094136dd4f",
    "img": "https://cards.scryfall.io/normal/front/e/d/edb40ab9-e552-4eb5-9c35-09094136dd4f.jpg"
@@ -18,7 +18,7 @@
  "groups": [
   {
    "name": "Creatures",
-   "count": 38,
+   "count": 37,
    "cards": [
     {
      "name": "Abzan Beastmaster",
@@ -29,7 +29,7 @@
       "set": "OTJ",
       "crop": "https://cards.scryfall.io/art_crop/front/b/4/b41a2bf7-248c-4f8b-92ec-3010d276cb59.jpg",
       "link": "https://scryfall.com/card/b41a2bf7-248c-4f8b-92ec-3010d276cb59",
-      "file": "/cards/turtles/abzan-beastmaster.webp?v=64d9ed6cd9"
+      "file": "/cards/turtles/abzan-beastmaster.webp?v=fc89290fad"
      },
      "print": "219c4ab2-1f7c-469b-a72a-d435213f130c",
      "img": "https://cards.scryfall.io/normal/front/2/1/219c4ab2-1f7c-469b-a72a-d435213f130c.jpg"
@@ -53,7 +53,7 @@
       "set": "FIN",
       "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff.jpg",
       "link": "https://scryfall.com/card/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff",
-      "file": "/cards/turtles/ancient-crab.webp?v=2a81b12622"
+      "file": "/cards/turtles/ancient-crab.webp?v=b464169bf7"
      },
      "print": "7c2ca68b-15fb-4691-b549-268df92ca413",
      "img": "https://cards.scryfall.io/normal/front/7/c/7c2ca68b-15fb-4691-b549-268df92ca413.jpg"
@@ -72,7 +72,7 @@
       "set": "SLD",
       "crop": "https://cards.scryfall.io/art_crop/front/1/c/1ce8a4de-02ea-4efd-873d-8d936d5b6893.jpg",
       "link": "https://scryfall.com/card/1ce8a4de-02ea-4efd-873d-8d936d5b6893",
-      "file": "/cards/turtles/arbor-adherent.webp?v=2ac9a20c92"
+      "file": "/cards/turtles/arbor-adherent.webp?v=ba282274c5"
      },
      "print": "57d0502f-5ae8-40b6-9f2b-cd4418016219",
      "img": "https://cards.scryfall.io/normal/front/5/7/57d0502f-5ae8-40b6-9f2b-cd4418016219.jpg"
@@ -86,7 +86,7 @@
       "set": "MH1",
       "crop": "https://cards.scryfall.io/art_crop/front/d/8/d84b1444-a609-4c23-935d-fa25aef16179.jpg",
       "link": "https://scryfall.com/card/d84b1444-a609-4c23-935d-fa25aef16179",
-      "file": "/cards/turtles/armored-cancrix.webp?v=8cf94b05e4"
+      "file": "/cards/turtles/armored-cancrix.webp?v=bde87c0c64"
      },
      "print": "3b455b0f-a69c-43b4-bbf5-605ed41f10e0",
      "img": "https://cards.scryfall.io/normal/front/3/b/3b455b0f-a69c-43b4-bbf5-605ed41f10e0.jpg"
@@ -105,7 +105,7 @@
       "set": "CSP",
       "crop": "https://cards.scryfall.io/art_crop/front/7/7/77697b16-7faa-400d-a865-732c8b0d3d41.jpg",
       "link": "https://scryfall.com/card/77697b16-7faa-400d-a865-732c8b0d3d41",
-      "file": "/cards/turtles/bedrock-tortoise.webp?v=afda93f0db"
+      "file": "/cards/turtles/bedrock-tortoise.webp?v=850265469e"
      },
      "print": "701bd623-3100-44dc-adec-53fa3a95ab19",
      "img": "https://cards.scryfall.io/normal/front/7/0/701bd623-3100-44dc-adec-53fa3a95ab19.jpg"
@@ -124,7 +124,7 @@
       "set": "ELD",
       "crop": "https://cards.scryfall.io/art_crop/front/9/1/91d0e54d-6e18-44a5-adc2-d875d5b6784f.jpg",
       "link": "https://scryfall.com/card/91d0e54d-6e18-44a5-adc2-d875d5b6784f",
-      "file": "/cards/turtles/charix-the-raging-isle.webp?v=91e2dcec89"
+      "file": "/cards/turtles/charix-the-raging-isle.webp?v=4ec5173690"
      },
      "print": "e83a6804-1e3c-428c-af5e-1d56ba11c108",
      "img": "https://cards.scryfall.io/normal/front/e/8/e83a6804-1e3c-428c-af5e-1d56ba11c108.jpg"
@@ -148,7 +148,7 @@
       "set": "J25",
       "crop": "https://cards.scryfall.io/art_crop/front/3/c/3c28ae5c-e773-43bd-a328-c3d6046d24be.jpg",
       "link": "https://scryfall.com/card/3c28ae5c-e773-43bd-a328-c3d6046d24be",
-      "file": "/cards/turtles/crystacean.webp?v=fb3a90bf80"
+      "file": "/cards/turtles/crystacean.webp?v=bf4f85095c"
      },
      "print": "ae28d812-aa1e-4580-afdc-2359c31fece0",
      "img": "https://cards.scryfall.io/normal/front/a/e/ae28d812-aa1e-4580-afdc-2359c31fece0.jpg"
@@ -162,7 +162,7 @@
       "set": "KLD",
       "crop": "https://cards.scryfall.io/art_crop/front/6/1/61a112a3-ae4e-4aba-86ac-74a8960a6326.jpg",
       "link": "https://scryfall.com/card/61a112a3-ae4e-4aba-86ac-74a8960a6326",
-      "file": "/cards/turtles/dragon-turtle.webp?v=440c2f09e1"
+      "file": "/cards/turtles/dragon-turtle.webp?v=0b7bc1c570"
      },
      "print": "d436ba80-386f-40ad-b0ca-a98cc50de964",
      "img": "https://cards.scryfall.io/normal/front/d/4/d436ba80-386f-40ad-b0ca-a98cc50de964.jpg"
@@ -176,7 +176,7 @@
       "set": "WOE",
       "crop": "https://cards.scryfall.io/art_crop/front/7/8/7811a45d-6bfb-4c2a-b5a2-cccbd8cff186.jpg",
       "link": "https://scryfall.com/card/7811a45d-6bfb-4c2a-b5a2-cccbd8cff186",
-      "file": "/cards/turtles/fecund-greenshell.webp?v=5c5424870c"
+      "file": "/cards/turtles/fecund-greenshell.webp?v=b9998e4f5d"
      },
      "print": "80b3e815-0e2e-4325-b1d5-5531b7b92da6",
      "img": "https://cards.scryfall.io/normal/front/8/0/80b3e815-0e2e-4325-b1d5-5531b7b92da6.jpg"
@@ -190,15 +190,10 @@
       "set": "MH3",
       "crop": "https://cards.scryfall.io/art_crop/front/9/1/9185371c-2dde-48ad-ab27-08be04b3c522.jpg",
       "link": "https://scryfall.com/card/9185371c-2dde-48ad-ab27-08be04b3c522",
-      "file": "/cards/turtles/fortress-crab.webp?v=6d6a63178e"
+      "file": "/cards/turtles/fortress-crab.webp?v=ae3423473b"
      },
      "print": "324681da-a28e-47ec-9810-5678de53e494",
      "img": "https://cards.scryfall.io/normal/front/3/2/324681da-a28e-47ec-9810-5678de53e494.jpg"
-    },
-    {
-     "name": "Giant Tortoise",
-     "print": "5124c4bd-d9a4-4f17-80fc-c64d4a77a614",
-     "img": "https://cards.scryfall.io/normal/front/5/1/5124c4bd-d9a4-4f17-80fc-c64d4a77a614.jpg"
     },
     {
      "name": "Giant Turtle",
@@ -209,7 +204,7 @@
       "set": "PCY",
       "crop": "https://cards.scryfall.io/art_crop/front/f/d/fd0fb30e-e4d0-4271-a712-db40fa7650c3.jpg",
       "link": "https://scryfall.com/card/fd0fb30e-e4d0-4271-a712-db40fa7650c3",
-      "file": "/cards/turtles/giant-turtle.webp?v=2000d7e510"
+      "file": "/cards/turtles/giant-turtle.webp?v=80b90e522b"
      },
      "print": "87e5fc19-3b10-476f-9a73-e8bf4b5fbec0",
      "img": "https://cards.scryfall.io/normal/front/8/7/87e5fc19-3b10-476f-9a73-e8bf4b5fbec0.jpg"
@@ -230,6 +225,20 @@
      "img": "https://cards.scryfall.io/normal/front/a/8/a8097e6e-c04e-4266-a8f4-07e5fb0638d4.jpg"
     },
     {
+     "name": "King Crab",
+     "art": {
+      "kind": "pasted",
+      "artist": "Simon Dominic",
+      "from": "Ruin Crab",
+      "set": "ZNR",
+      "crop": "https://cards.scryfall.io/art_crop/front/7/3/738ce273-c938-42d2-83b2-c4f5f4000b0b.jpg",
+      "link": "https://scryfall.com/card/738ce273-c938-42d2-83b2-c4f5f4000b0b",
+      "file": "/cards/turtles/king-crab.webp?v=edd2a8e60f"
+     },
+     "print": "aedea953-b5f1-4ec7-bd9f-b7827f9d40fe",
+     "img": "https://cards.scryfall.io/normal/front/a/e/aedea953-b5f1-4ec7-bd9f-b7827f9d40fe.jpg"
+    },
+    {
      "name": "Kraken Hatchling",
      "art": {
       "kind": "pasted",
@@ -238,7 +247,7 @@
       "set": "TLA",
       "crop": "https://cards.scryfall.io/art_crop/front/a/e/aefcd734-3916-4c77-9d98-3ea2c2795658.jpg",
       "link": "https://scryfall.com/card/aefcd734-3916-4c77-9d98-3ea2c2795658",
-      "file": "/cards/turtles/kraken-hatchling.webp?v=af5b1a2138"
+      "file": "/cards/turtles/kraken-hatchling.webp?v=e380f90071"
      },
      "print": "cc1f65c8-4941-41ac-9340-f741725ec71c",
      "img": "https://cards.scryfall.io/normal/front/c/c/cc1f65c8-4941-41ac-9340-f741725ec71c.jpg"
@@ -267,7 +276,7 @@
       "set": "VOW",
       "crop": "https://cards.scryfall.io/art_crop/front/2/2/22264087-bac4-4746-b6ce-0d44cce163e6.jpg",
       "link": "https://scryfall.com/card/22264087-bac4-4746-b6ce-0d44cce163e6",
-      "file": "/cards/turtles/redwood-treefolk.webp?v=2ff8eaf383"
+      "file": "/cards/turtles/redwood-treefolk.webp?v=fa1226ceec"
      },
      "print": "0274e162-33e4-4604-a6ea-51fc1a5c6a04",
      "img": "https://cards.scryfall.io/normal/front/f/b/fb172a6d-0f4f-42bf-8add-bec0e00e8a66.jpg"
@@ -296,24 +305,10 @@
       "set": "DMU",
       "crop": "https://cards.scryfall.io/art_crop/front/a/c/acd5a635-bcf5-4a05-b00b-bf40322823fe.jpg",
       "link": "https://scryfall.com/card/acd5a635-bcf5-4a05-b00b-bf40322823fe",
-      "file": "/cards/turtles/steelbane-hydra.webp?v=01daa97e1c"
+      "file": "/cards/turtles/steelbane-hydra.webp?v=8341a408d1"
      },
      "print": "c9889a59-519c-4adb-9002-dbed400a0d33",
      "img": "https://cards.scryfall.io/normal/front/9/1/91d0e54d-6e18-44a5-adc2-d875d5b6784f.jpg"
-    },
-    {
-     "name": "Sylvan Caryatid",
-     "art": {
-      "kind": "pasted",
-      "artist": "Dan Murayama Scott",
-      "from": "Archelos, Lagoon Mystic",
-      "set": "CMR",
-      "crop": "https://cards.scryfall.io/art_crop/front/e/a/eafb8740-1bab-4f5e-96d1-79f1f04cc0d8.jpg",
-      "link": "https://scryfall.com/card/eafb8740-1bab-4f5e-96d1-79f1f04cc0d8",
-      "file": "/cards/turtles/sylvan-caryatid.webp?v=a0958b99a1"
-     },
-     "print": "2662837c-3837-4da9-80b4-79edb0b6c289",
-     "img": "https://cards.scryfall.io/normal/front/d/4/d40b65c1-b24d-492d-81b9-d8474ebdc08c.jpg"
     },
     {
      "name": "Thunderous Snapper",
@@ -324,7 +319,7 @@
       "set": "CLB",
       "crop": "https://cards.scryfall.io/art_crop/front/d/1/d175a716-5b69-401b-9902-684a30810288.jpg",
       "link": "https://scryfall.com/card/d175a716-5b69-401b-9902-684a30810288",
-      "file": "/cards/turtles/thunderous-snapper.webp?v=cca4d51be6"
+      "file": "/cards/turtles/thunderous-snapper.webp?v=539d25b82b"
      },
      "print": "9576d4f1-47bb-45e0-803c-93fa2cdacbe5",
      "img": "https://cards.scryfall.io/normal/front/9/5/9576d4f1-47bb-45e0-803c-93fa2cdacbe5.jpg"
@@ -343,7 +338,7 @@
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/4/2/4216656e-90e8-45fc-a0f6-0d0d79d0a021.jpg",
       "link": "https://scryfall.com/card/4216656e-90e8-45fc-a0f6-0d0d79d0a021",
-      "file": "/cards/turtles/towering-titan.webp?v=8ba8ebe6d0"
+      "file": "/cards/turtles/towering-titan.webp?v=a36db49f0e"
      },
      "print": "2f75be32-0e5a-4d4f-93b4-149892df381c",
      "img": "https://cards.scryfall.io/normal/front/a/2/a2c3eac5-3354-44ce-97c2-bafce78433ca.jpg"
@@ -357,7 +352,7 @@
       "set": "TMP",
       "crop": "https://cards.scryfall.io/art_crop/front/e/2/e2f85205-3c4f-4411-b09c-d1271be56dde.jpg",
       "link": "https://scryfall.com/card/e2f85205-3c4f-4411-b09c-d1271be56dde",
-      "file": "/cards/turtles/vine-trellis.webp?v=6b094dc6b6"
+      "file": "/cards/turtles/vine-trellis.webp?v=779711a07a"
      },
      "print": "4683fa31-da33-4313-82b5-0ed91f33e8d3",
      "img": "https://cards.scryfall.io/normal/front/4/6/4683fa31-da33-4313-82b5-0ed91f33e8d3.jpg"
@@ -371,7 +366,7 @@
       "set": "WTH",
       "crop": "https://cards.scryfall.io/art_crop/front/2/f/2f944ad9-c9ce-47b2-80fa-d0f7fcf0fd5d.jpg",
       "link": "https://scryfall.com/card/2f944ad9-c9ce-47b2-80fa-d0f7fcf0fd5d",
-      "file": "/cards/turtles/wall-of-blossoms.webp?v=2f74ade5dc"
+      "file": "/cards/turtles/wall-of-blossoms.webp?v=97bdbd055d"
      },
      "print": "df901113-e273-4fe0-a264-8e9e26e70905",
      "img": "https://cards.scryfall.io/normal/front/f/8/f836b155-8829-460b-91f8-4cd00b988196.jpg"
@@ -385,7 +380,7 @@
       "set": "AFR",
       "crop": "https://cards.scryfall.io/art_crop/front/f/9/f9f70431-12c9-4530-b51b-d85c38746989.jpg",
       "link": "https://scryfall.com/card/f9f70431-12c9-4530-b51b-d85c38746989",
-      "file": "/cards/turtles/wishcoin-crab.webp?v=1a71bff51d"
+      "file": "/cards/turtles/wishcoin-crab.webp?v=7d2116f8ca"
      },
      "print": "348955a0-e988-48d7-a6a0-a8045fcffd25",
      "img": "https://cards.scryfall.io/normal/front/3/4/348955a0-e988-48d7-a6a0-a8045fcffd25.jpg"
@@ -394,7 +389,7 @@
   },
   {
    "name": "Instants",
-   "count": 8,
+   "count": 9,
    "cards": [
     {
      "name": "Aetherize",
@@ -405,7 +400,7 @@
       "set": "THS",
       "crop": "https://cards.scryfall.io/art_crop/front/f/5/f52b325b-3ea9-4a99-ae99-9d158560e45b.jpg",
       "link": "https://scryfall.com/card/f52b325b-3ea9-4a99-ae99-9d158560e45b",
-      "file": "/cards/turtles/aetherize.webp?v=6f5799433d"
+      "file": "/cards/turtles/aetherize.webp?v=048d07d4db"
      },
      "print": "55c94e96-6563-43d5-8787-17868846e010",
      "img": "https://cards.scryfall.io/normal/front/4/6/468aeb4d-d970-4332-8e8b-a3d57cb661a9.jpg"
@@ -419,7 +414,7 @@
       "set": "PCY",
       "crop": "https://cards.scryfall.io/art_crop/front/8/9/897edf01-fc6f-4835-b025-c137d921ce09.jpg",
       "link": "https://scryfall.com/card/897edf01-fc6f-4835-b025-c137d921ce09",
-      "file": "/cards/turtles/beast-within.webp?v=a38c7e0c0e"
+      "file": "/cards/turtles/beast-within.webp?v=6f21fd3167"
      },
      "print": "15d24a9b-05a0-4759-80eb-22743ed5c228",
      "img": "https://cards.scryfall.io/normal/front/6/0/601c59cf-f3df-4003-9ae9-613a1d4a620b.jpg"
@@ -433,7 +428,7 @@
       "set": "PANA",
       "crop": "https://cards.scryfall.io/art_crop/front/b/2/b2fba3ad-4c61-484b-a788-8468dcdb7345.jpg",
       "link": "https://scryfall.com/card/b2fba3ad-4c61-484b-a788-8468dcdb7345",
-      "file": "/cards/turtles/dive-down.webp?v=8cba0ad574"
+      "file": "/cards/turtles/dive-down.webp?v=a0133f811f"
      },
      "print": "65d5cff9-a3ec-432d-9ce5-68949e524279",
      "img": "https://cards.scryfall.io/normal/front/6/5/65d5cff9-a3ec-432d-9ce5-68949e524279.jpg"
@@ -447,10 +442,24 @@
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/a/7/a72b078e-e324-4775-9d38-08943017a48e.jpg",
       "link": "https://scryfall.com/card/a72b078e-e324-4775-9d38-08943017a48e",
-      "file": "/cards/turtles/heroic-intervention.webp?v=fe77799be4"
+      "file": "/cards/turtles/heroic-intervention.webp?v=e768cff8bc"
      },
      "print": "e32c67d1-187f-40df-b3b3-6036f5c92834",
      "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
+    },
+    {
+     "name": "Nature's Claim",
+     "art": {
+      "kind": "pasted",
+      "artist": "Jeff Miracola",
+      "from": "Naturalize",
+      "set": "9ED",
+      "crop": "https://cards.scryfall.io/art_crop/front/5/9/595f1019-2608-4d00-8b9b-7f22e87acd0d.jpg",
+      "link": "https://scryfall.com/card/595f1019-2608-4d00-8b9b-7f22e87acd0d",
+      "file": "/cards/turtles/nature-s-claim.webp?v=50587b0a1a"
+     },
+     "print": "51027197-55da-45a3-901b-5ccb204095e9",
+     "img": "https://cards.scryfall.io/normal/front/d/2/d24b6640-ef2f-4c92-beb3-afdf78f9c2d5.jpg"
     },
     {
      "name": "Pongify",
@@ -461,7 +470,7 @@
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/5/9/59a118d1-30b8-42c0-ac42-6fba0778200a.jpg",
       "link": "https://scryfall.com/card/59a118d1-30b8-42c0-ac42-6fba0778200a",
-      "file": "/cards/turtles/pongify.webp?v=766a3b372f"
+      "file": "/cards/turtles/pongify.webp?v=cf582c1144"
      },
      "print": "cb504714-b034-4938-93ad-7cb2ae320829",
      "img": "https://cards.scryfall.io/normal/front/c/b/cb504714-b034-4938-93ad-7cb2ae320829.jpg"
@@ -473,7 +482,7 @@
       "artist": "Sowerby and Lear",
       "from": "Emys spinosa (1872)",
       "link": "https://www.biodiversitylibrary.org/page/2948321",
-      "file": "/cards/turtles/rapid-hybridization.webp?v=4b273255ec"
+      "file": "/cards/turtles/rapid-hybridization.webp?v=b363d650ed"
      },
      "print": "213bdaac-8044-4af3-b568-2859e3087082",
      "img": "https://cards.scryfall.io/normal/front/2/1/213bdaac-8044-4af3-b568-2859e3087082.jpg"
@@ -492,7 +501,7 @@
       "set": "IKO",
       "crop": "https://cards.scryfall.io/art_crop/front/9/6/9679442a-ecd4-4220-aae4-01b95dc18486.jpg",
       "link": "https://scryfall.com/card/9679442a-ecd4-4220-aae4-01b95dc18486",
-      "file": "/cards/turtles/tower-defense.webp?v=06715aad92"
+      "file": "/cards/turtles/tower-defense.webp?v=8bddb122b1"
      },
      "print": "adacc68a-0bc5-49ee-b5f8-d61024952ce9",
      "img": "https://cards.scryfall.io/normal/front/1/9/195e94a4-a698-4c66-9428-5cc8a40d42c6.jpg"
@@ -512,7 +521,7 @@
       "set": "XLN",
       "crop": "https://cards.scryfall.io/art_crop/front/3/9/398ee871-7b30-4e8c-b0d0-b85e0a37d3b1.jpg",
       "link": "https://scryfall.com/card/398ee871-7b30-4e8c-b0d0-b85e0a37d3b1",
-      "file": "/cards/turtles/harmonize.webp?v=85a97b236e"
+      "file": "/cards/turtles/harmonize.webp?v=6214aa93bb"
      },
      "print": "fdcb8138-0d0c-43bd-a3d3-1a57c0a19764",
      "img": "https://cards.scryfall.io/normal/front/b/b/bb27bd6f-dec5-4e05-b228-d606a03380ad.jpg"
@@ -532,7 +541,7 @@
       "set": "ALL",
       "crop": "https://cards.scryfall.io/art_crop/front/c/4/c4242dda-6078-481d-a068-e7b10c873b89.jpg",
       "link": "https://scryfall.com/card/c4242dda-6078-481d-a068-e7b10c873b89",
-      "file": "/cards/turtles/arcane-signet.webp?v=ec95e47566"
+      "file": "/cards/turtles/arcane-signet.webp?v=51f65a66f1"
      },
      "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
      "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
@@ -551,7 +560,7 @@
       "set": "TMP",
       "crop": "https://cards.scryfall.io/art_crop/front/b/2/b2348ce1-6305-42a7-8061-64275f6dc5c6.jpg",
       "link": "https://scryfall.com/card/b2348ce1-6305-42a7-8061-64275f6dc5c6",
-      "file": "/cards/turtles/lightning-greaves.webp?v=24009d41de"
+      "file": "/cards/turtles/lightning-greaves.webp?v=97ab4debb3"
      },
      "print": "da9da49d-e319-4897-9ab6-57c7c69478a6",
      "img": "https://cards.scryfall.io/normal/front/0/8/08005be9-fbf4-43e6-a742-b1fb8196c4a5.jpg"
@@ -565,7 +574,7 @@
       "set": "HML",
       "crop": "https://cards.scryfall.io/art_crop/front/f/8/f8045d23-e6e6-474c-a3e7-ddfc6121657a.jpg",
       "link": "https://scryfall.com/card/f8045d23-e6e6-474c-a3e7-ddfc6121657a",
-      "file": "/cards/turtles/simic-signet.webp?v=f0f7f09831"
+      "file": "/cards/turtles/simic-signet.webp?v=6b15242bb0"
      },
      "print": "bf222c78-f12e-4857-93da-fade99c740b8",
      "img": "https://cards.scryfall.io/normal/front/b/f/bf222c78-f12e-4857-93da-fade99c740b8.jpg"
@@ -579,7 +588,7 @@
       "set": "CHK",
       "crop": "https://cards.scryfall.io/art_crop/front/4/d/4d80f3e7-c3f0-462f-8ae9-8b27a7c15fcd.jpg",
       "link": "https://scryfall.com/card/4d80f3e7-c3f0-462f-8ae9-8b27a7c15fcd",
-      "file": "/cards/turtles/slagwurm-armor.webp?v=e0ea27e66c"
+      "file": "/cards/turtles/slagwurm-armor.webp?v=c97e69cc95"
      },
      "print": "684a6e3f-909a-4ca0-a6aa-7354b9476df2",
      "img": "https://cards.scryfall.io/normal/front/6/8/684a6e3f-909a-4ca0-a6aa-7354b9476df2.jpg"
@@ -593,7 +602,7 @@
       "set": "SHM",
       "crop": "https://cards.scryfall.io/art_crop/front/6/4/64b36993-666c-40d0-b61a-1d162bd06dcc.jpg",
       "link": "https://scryfall.com/card/64b36993-666c-40d0-b61a-1d162bd06dcc",
-      "file": "/cards/turtles/sol-ring.webp?v=698737092d"
+      "file": "/cards/turtles/sol-ring.webp?v=629dc3788f"
      },
      "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
      "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
@@ -607,7 +616,7 @@
       "set": "OTJ",
       "crop": "https://cards.scryfall.io/art_crop/front/0/0/0020c31b-002a-4121-bc61-2c2c16e9afc8.jpg",
       "link": "https://scryfall.com/card/0020c31b-002a-4121-bc61-2c2c16e9afc8",
-      "file": "/cards/turtles/swiftfoot-boots.webp?v=6dcb2b1f1a"
+      "file": "/cards/turtles/swiftfoot-boots.webp?v=2cacc85732"
      },
      "print": "e7ad7dbd-fff5-4af9-a823-f9a09fa3dfd4",
      "img": "https://cards.scryfall.io/normal/front/7/0/70161846-6582-49f0-a466-083f1283e85d.jpg"
@@ -621,7 +630,7 @@
       "set": "LCI",
       "crop": "https://cards.scryfall.io/art_crop/front/5/4/545503f8-a8c6-4518-9ad6-76e4996397fc.jpg",
       "link": "https://scryfall.com/card/545503f8-a8c6-4518-9ad6-76e4996397fc",
-      "file": "/cards/turtles/talisman-of-curiosity.webp?v=eab5efe844"
+      "file": "/cards/turtles/talisman-of-curiosity.webp?v=52cc0eded9"
      },
      "print": "40bccd95-acd9-48d1-817c-b07f95234427",
      "img": "https://cards.scryfall.io/normal/front/4/0/40bccd95-acd9-48d1-817c-b07f95234427.jpg"
@@ -635,7 +644,7 @@
       "set": "CLB",
       "crop": "https://cards.scryfall.io/art_crop/front/9/1/914b42b3-03af-4945-9f1f-46c09a1a2314.jpg",
       "link": "https://scryfall.com/card/914b42b3-03af-4945-9f1f-46c09a1a2314",
-      "file": "/cards/turtles/thought-vessel.webp?v=76a0e415ef"
+      "file": "/cards/turtles/thought-vessel.webp?v=29c126539c"
      },
      "print": "b7a24bfc-bae0-4b21-9054-68723a1adeae",
      "img": "https://cards.scryfall.io/normal/front/b/7/b7a24bfc-bae0-4b21-9054-68723a1adeae.jpg"
@@ -649,7 +658,7 @@
       "set": "MBC",
       "crop": "https://cards.scryfall.io/art_crop/front/d/9/d9934129-11b4-4e91-b81c-9d8e5bb14523.jpg",
       "link": "https://scryfall.com/card/d9934129-11b4-4e91-b81c-9d8e5bb14523",
-      "file": "/cards/turtles/whispersilk-cloak.webp?v=0cbb4a5feb"
+      "file": "/cards/turtles/whispersilk-cloak.webp?v=b1966bdec5"
      },
      "print": "5a12bfaf-7481-4e6a-98c8-6308d075382b",
      "img": "https://cards.scryfall.io/normal/front/5/a/5a12bfaf-7481-4e6a-98c8-6308d075382b.jpg"
@@ -669,7 +678,7 @@
       "set": "JUD",
       "crop": "https://cards.scryfall.io/art_crop/front/4/8/48404362-7579-4896-a71a-8eb40e5ac416.jpg",
       "link": "https://scryfall.com/card/48404362-7579-4896-a71a-8eb40e5ac416",
-      "file": "/cards/turtles/aqueous-form.webp?v=cac1379614"
+      "file": "/cards/turtles/aqueous-form.webp?v=f367c49bb8"
      },
      "print": "c859f7cb-ac12-490e-b769-6f019791f2a5",
      "img": "https://cards.scryfall.io/normal/front/c/8/c859f7cb-ac12-490e-b769-6f019791f2a5.jpg"
@@ -683,7 +692,7 @@
       "set": "YWOE",
       "crop": "https://cards.scryfall.io/art_crop/front/9/2/92d1c20b-e3c4-4dd1-bb41-10bebfe228f8.jpg",
       "link": "https://scryfall.com/card/92d1c20b-e3c4-4dd1-bb41-10bebfe228f8",
-      "file": "/cards/turtles/assault-formation.webp?v=b6f45254c7"
+      "file": "/cards/turtles/assault-formation.webp?v=498a969570"
      },
      "print": "40452217-9d8c-48e7-b5b4-2740b97bea2a",
      "img": "https://cards.scryfall.io/normal/front/6/b/6bf261c8-98e4-491e-9e51-a9058ff2c03a.jpg"
@@ -697,7 +706,7 @@
       "set": "TLA",
       "crop": "https://cards.scryfall.io/art_crop/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg",
       "link": "https://scryfall.com/card/8da5dab3-4505-40d9-8d81-f653cd77e491",
-      "file": "/cards/turtles/kenrith-s-transformation.webp?v=b45d91c720"
+      "file": "/cards/turtles/kenrith-s-transformation.webp?v=c271c9ff96"
      },
      "print": "f265caeb-d1d2-4d95-ba38-9425482746e7",
      "img": "https://cards.scryfall.io/normal/front/a/3/a34add4e-5d5e-489c-a3b4-daef05a2bb0f.jpg"
@@ -711,7 +720,7 @@
       "set": "STX",
       "crop": "https://cards.scryfall.io/art_crop/front/e/3/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5.jpg",
       "link": "https://scryfall.com/card/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5",
-      "file": "/cards/turtles/spidersilk-armor.webp?v=6c269e21be"
+      "file": "/cards/turtles/spidersilk-armor.webp?v=5d08a352cc"
      },
      "print": "e55202a1-c246-4b5b-94d6-43c86a69d61a",
      "img": "https://cards.scryfall.io/normal/front/e/5/e55202a1-c246-4b5b-94d6-43c86a69d61a.jpg"
@@ -725,14 +734,23 @@
       "set": "DMU",
       "crop": "https://cards.scryfall.io/art_crop/front/3/9/390fd5d1-3ce9-456e-b130-30ad0557f4cf.jpg",
       "link": "https://scryfall.com/card/390fd5d1-3ce9-456e-b130-30ad0557f4cf",
-      "file": "/cards/turtles/treefolk-umbra.webp?v=583c77d533"
+      "file": "/cards/turtles/treefolk-umbra.webp?v=d327490867"
      },
      "print": "677166cf-4e1e-43ac-a67b-afaf33c0d14e",
      "img": "https://cards.scryfall.io/normal/front/6/7/677166cf-4e1e-43ac-a67b-afaf33c0d14e.jpg"
     },
     {
      "name": "Utopia Sprawl",
-     "print": "6cca7aa4-10b8-4618-b0f8-8a13d2c9e3fc",
+     "art": {
+      "kind": "pasted",
+      "artist": "Yeong-Hao Han",
+      "from": "Utopia Sprawl",
+      "set": "PF26",
+      "crop": "https://cards.scryfall.io/art_crop/front/6/c/6cca7aa4-10b8-4618-b0f8-8a13d2c9e3fc.jpg",
+      "link": "https://scryfall.com/card/6cca7aa4-10b8-4618-b0f8-8a13d2c9e3fc",
+      "file": "/cards/turtles/utopia-sprawl.webp?v=d1d7730d1e"
+     },
+     "print": "612c2a10-b978-4000-894b-12d5f14afc97",
      "img": "https://cards.scryfall.io/normal/front/6/1/612c2a10-b978-4000-894b-12d5f14afc97.jpg"
     }
    ]
@@ -750,7 +768,7 @@
       "set": "LRW",
       "crop": "https://cards.scryfall.io/art_crop/front/2/4/24ffadeb-cf20-4da9-a140-1fdcc7484c7a.jpg",
       "link": "https://scryfall.com/card/24ffadeb-cf20-4da9-a140-1fdcc7484c7a",
-      "file": "/cards/turtles/botanical-sanctum.webp?v=c45b9f4ee3"
+      "file": "/cards/turtles/botanical-sanctum.webp?v=ffff949208"
      },
      "print": "cc18d5f4-a56a-4f7d-9f56-ccc92cbfb7f7",
      "img": "https://cards.scryfall.io/normal/front/c/c/cc18d5f4-a56a-4f7d-9f56-ccc92cbfb7f7.jpg"
@@ -764,7 +782,7 @@
       "set": "CLB",
       "crop": "https://cards.scryfall.io/art_crop/front/b/b/bbc8841a-0f6e-4078-a0b9-a4bda642182e.jpg",
       "link": "https://scryfall.com/card/bbc8841a-0f6e-4078-a0b9-a4bda642182e",
-      "file": "/cards/turtles/breeding-pool.webp?v=c2924bf060"
+      "file": "/cards/turtles/breeding-pool.webp?v=2539562312"
      },
      "print": "3c750d5a-f743-41ff-b5ba-02025ca0bec2",
      "img": "https://cards.scryfall.io/normal/front/3/c/3c750d5a-f743-41ff-b5ba-02025ca0bec2.jpg"
@@ -778,7 +796,7 @@
       "set": "FRA",
       "crop": "https://cards.scryfall.io/art_crop/front/7/9/790dcf48-ab51-4b10-9933-6b7e3baf0f52.jpg",
       "link": "https://scryfall.com/card/790dcf48-ab51-4b10-9933-6b7e3baf0f52",
-      "file": "/cards/turtles/command-tower.webp?v=11f5e44b40"
+      "file": "/cards/turtles/command-tower.webp?v=f52cce6e40"
      },
      "print": "63a39996-48b7-42bb-9759-a42382ee0468",
      "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
@@ -832,7 +850,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/4/6/46848fc2-ba58-4738-b4ce-0399d9053f48.jpg",
       "link": "https://scryfall.com/card/46848fc2-ba58-4738-b4ce-0399d9053f48",
-      "file": "/cards/turtles/rejuvenating-springs.webp?v=6267e9555e"
+      "file": "/cards/turtles/rejuvenating-springs.webp?v=aebdc06fe9"
      },
      "print": "455be293-80cf-4bc6-8904-8dd21a2b9d19",
      "img": "https://cards.scryfall.io/normal/front/4/5/455be293-80cf-4bc6-8904-8dd21a2b9d19.jpg"
@@ -846,7 +864,7 @@
       "set": "10E",
       "crop": "https://cards.scryfall.io/art_crop/front/5/e/5efb8c9c-3108-4a06-8ad9-a0dbe3cc5c02.jpg",
       "link": "https://scryfall.com/card/5efb8c9c-3108-4a06-8ad9-a0dbe3cc5c02",
-      "file": "/cards/turtles/reliquary-tower.webp?v=25a29fba93"
+      "file": "/cards/turtles/reliquary-tower.webp?v=54eef49d32"
      },
      "print": "c4bb10b5-13ee-43b9-8d5f-4ef812373d20",
      "img": "https://cards.scryfall.io/normal/front/c/4/c4bb10b5-13ee-43b9-8d5f-4ef812373d20.jpg"
@@ -860,7 +878,7 @@
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/1/d/1d4ad89a-3a00-4bf4-a357-4a8a089d4a82.jpg",
       "link": "https://scryfall.com/card/1d4ad89a-3a00-4bf4-a357-4a8a089d4a82",
-      "file": "/cards/turtles/rogue-s-passage.webp?v=9dbb942c33"
+      "file": "/cards/turtles/rogue-s-passage.webp?v=f57c6d3d1f"
      },
      "print": "2e38a5d6-9e99-4ace-ad2b-8dced251a0f2",
      "img": "https://cards.scryfall.io/normal/front/2/e/2e38a5d6-9e99-4ace-ad2b-8dced251a0f2.jpg"
@@ -884,7 +902,7 @@
       "set": "ELD",
       "crop": "https://cards.scryfall.io/art_crop/front/7/7/772b4f6b-dc2b-4247-8f55-f37608d75725.jpg",
       "link": "https://scryfall.com/card/772b4f6b-dc2b-4247-8f55-f37608d75725",
-      "file": "/cards/turtles/vineglimmer-snarl.webp?v=d6649a5cc7"
+      "file": "/cards/turtles/vineglimmer-snarl.webp?v=2cc29690a8"
      },
      "print": "445bd162-b523-45f4-83d0-ffc702fc1fac",
      "img": "https://cards.scryfall.io/normal/front/4/4/445bd162-b523-45f4-83d0-ffc702fc1fac.jpg"
@@ -903,7 +921,7 @@
       "set": "SHM",
       "crop": "https://cards.scryfall.io/art_crop/front/9/8/98d84005-faac-4e02-9fea-40757b43cf03.jpg",
       "link": "https://scryfall.com/card/98d84005-faac-4e02-9fea-40757b43cf03",
-      "file": "/cards/turtles/willowrush-verge.webp?v=54a0491625"
+      "file": "/cards/turtles/willowrush-verge.webp?v=fb83a00f6d"
      },
      "print": "758d93d5-3f66-4395-a928-000485396c87",
      "img": "https://cards.scryfall.io/normal/front/7/5/758d93d5-3f66-4395-a928-000485396c87.jpg"
@@ -932,24 +950,10 @@
     "set": "SLD",
     "crop": "https://cards.scryfall.io/art_crop/front/a/c/acf037a6-9004-49a3-b4a2-2c814fc63d1c.jpg",
     "link": "https://scryfall.com/card/acf037a6-9004-49a3-b4a2-2c814fc63d1c",
-    "file": "/cards/turtles/quandrix-cultivator.webp?v=2411956b92"
+    "file": "/cards/turtles/quandrix-cultivator.webp?v=4a35040a48"
    },
    "print": "e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5",
    "img": "https://cards.scryfall.io/normal/front/e/3/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5.jpg"
-  },
-  {
-   "name": "King Crab",
-   "art": {
-    "kind": "pasted",
-    "artist": "Simon Dominic",
-    "from": "Ruin Crab",
-    "set": "ZNR",
-    "crop": "https://cards.scryfall.io/art_crop/front/7/3/738ce273-c938-42d2-83b2-c4f5f4000b0b.jpg",
-    "link": "https://scryfall.com/card/738ce273-c938-42d2-83b2-c4f5f4000b0b",
-    "file": "/cards/turtles/king-crab.webp?v=e546fec82b"
-   },
-   "print": "aedea953-b5f1-4ec7-bd9f-b7827f9d40fe",
-   "img": "https://cards.scryfall.io/normal/front/a/e/aedea953-b5f1-4ec7-bd9f-b7827f9d40fe.jpg"
   },
   {
    "name": "Giant Crab",
@@ -972,7 +976,7 @@
     "artist": "Sowerby and Lear",
     "from": "Tortoises, Terrapins, and Turtles (1872)",
     "link": "https://www.biodiversitylibrary.org/page/2948297",
-    "file": "/cards/turtles/purple-crystal-crab.webp?v=a62e9251e1"
+    "file": "/cards/turtles/purple-crystal-crab.webp?v=bb682e70ab"
    },
    "print": "e26c576d-94c8-4f63-9f54-732fb1eade12",
    "img": "https://cards.scryfall.io/normal/front/f/2/f2da0ce0-799b-40dc-af28-b3d9da968b4f.jpg"
@@ -980,7 +984,7 @@
   {
    "name": "Sigiled Starfish",
    "print": "85a61f99-44f8-4a2b-b7f2-7899a694552d",
-   "img": "https://cards.scryfall.io/normal/front/8/5/85a61f99-44f8-4a2b-b7f2-7899a694552d.jpg"
+   "img": "https://cards.scryfall.io/normal/front/9/7/97de7445-1790-4a6c-95ec-889c80e92701.jpg"
   },
   {
    "name": "Glacial Wall",
@@ -993,20 +997,6 @@
    "img": "https://cards.scryfall.io/normal/front/0/e/0edd614b-f85f-476c-bf55-ad2db5c30cd7.jpg"
   },
   {
-   "name": "Nature's Claim",
-   "art": {
-    "kind": "pasted",
-    "artist": "Jeff Miracola",
-    "from": "Naturalize",
-    "set": "9ED",
-    "crop": "https://cards.scryfall.io/art_crop/front/5/9/595f1019-2608-4d00-8b9b-7f22e87acd0d.jpg",
-    "link": "https://scryfall.com/card/595f1019-2608-4d00-8b9b-7f22e87acd0d",
-    "file": "/cards/turtles/nature-s-claim.webp?v=efe1cdb843"
-   },
-   "print": "51027197-55da-45a3-901b-5ccb204095e9",
-   "img": "https://cards.scryfall.io/normal/front/5/1/51027197-55da-45a3-901b-5ccb204095e9.jpg"
-  },
-  {
    "name": "Gretchen Titchwillow",
    "art": {
     "kind": "pasted",
@@ -1015,9 +1005,29 @@
     "set": "SOS",
     "crop": "https://cards.scryfall.io/art_crop/front/8/5/85629088-2007-4db5-9397-bac12a3d7498.jpg",
     "link": "https://scryfall.com/card/85629088-2007-4db5-9397-bac12a3d7498",
-    "file": "/cards/turtles/gretchen-titchwillow.webp?v=cd99c28539"
+    "file": "/cards/turtles/gretchen-titchwillow.webp?v=007212c607"
    },
+   "print": "3c8b248e-1460-4650-9721-85c134c21b89",
    "img": "https://cards.scryfall.io/normal/front/3/c/3c8b248e-1460-4650-9721-85c134c21b89.jpg"
+  },
+  {
+   "name": "Giant Tortoise",
+   "print": "5124c4bd-d9a4-4f17-80fc-c64d4a77a614",
+   "img": "https://cards.scryfall.io/normal/front/5/1/5124c4bd-d9a4-4f17-80fc-c64d4a77a614.jpg"
+  },
+  {
+   "name": "Sylvan Caryatid",
+   "art": {
+    "kind": "pasted",
+    "artist": "Dan Murayama Scott",
+    "from": "Archelos, Lagoon Mystic",
+    "set": "CMR",
+    "crop": "https://cards.scryfall.io/art_crop/front/e/a/eafb8740-1bab-4f5e-96d1-79f1f04cc0d8.jpg",
+    "link": "https://scryfall.com/card/eafb8740-1bab-4f5e-96d1-79f1f04cc0d8",
+    "file": "/cards/turtles/sylvan-caryatid.webp?v=119819eded"
+   },
+   "print": "2662837c-3837-4da9-80b4-79edb0b6c289",
+   "img": "https://cards.scryfall.io/normal/front/d/4/d40b65c1-b24d-492d-81b9-d8474ebdc08c.jpg"
   }
  ],
  "tokens": [
@@ -1032,7 +1042,7 @@
     "set": "TEOC",
     "crop": "https://cards.scryfall.io/art_crop/front/e/b/eb243b20-85e6-4eba-9403-42272975e8a5.jpg",
     "link": "https://scryfall.com/card/eb243b20-85e6-4eba-9403-42272975e8a5",
-    "file": "/cards/turtles/beast-token.webp?v=9f6ec716dd"
+    "file": "/cards/turtles/beast-token.webp?v=c33fb0ac73"
    },
    "img": "https://cards.scryfall.io/normal/front/d/9/d93d0098-2147-4e84-af15-91dec8b98d21.jpg"
   },
@@ -1047,7 +1057,7 @@
     "set": "J22",
     "crop": "https://cards.scryfall.io/art_crop/front/8/b/8b71345a-c3e8-4b35-beb7-6347e41d7626.jpg",
     "link": "https://scryfall.com/card/8b71345a-c3e8-4b35-beb7-6347e41d7626",
-    "file": "/cards/turtles/ape-token.webp?v=5daab7ba18"
+    "file": "/cards/turtles/ape-token.webp?v=926c63aa5d"
    },
    "img": "https://cards.scryfall.io/normal/front/0/7/07b28aff-eb3d-4e8c-8837-e32b482d10a0.jpg"
   },
@@ -1062,7 +1072,7 @@
     "set": "ARN",
     "crop": "https://cards.scryfall.io/art_crop/front/0/9/096f7ac8-c639-4347-9767-7305eaf490ba.jpg",
     "link": "https://scryfall.com/card/096f7ac8-c639-4347-9767-7305eaf490ba",
-    "file": "/cards/turtles/frog-lizard-token.webp?v=7fbda0a244"
+    "file": "/cards/turtles/frog-lizard-token.webp?v=1589b2dcfd"
    },
    "img": "https://cards.scryfall.io/normal/front/4/2/42e98a20-325e-476f-8297-cbe8e09d85b2.jpg"
   }
@@ -1078,15 +1088,16 @@
      "set": "SOS",
      "crop": "https://cards.scryfall.io/art_crop/front/8/5/85629088-2007-4db5-9397-bac12a3d7498.jpg",
      "link": "https://scryfall.com/card/85629088-2007-4db5-9397-bac12a3d7498",
-     "file": "/cards/turtles/gretchen-titchwillow.webp?v=cd99c28539"
+     "file": "/cards/turtles/gretchen-titchwillow.webp?v=007212c607"
     },
+    "print": "3c8b248e-1460-4650-9721-85c134c21b89",
     "img": "https://cards.scryfall.io/normal/front/3/c/3c8b248e-1460-4650-9721-85c134c21b89.jpg"
    }
   ],
   "groups": [
    {
     "name": "Creatures",
-    "count": 39,
+    "count": 38,
     "cards": [
      {
       "name": "Abzan Beastmaster",
@@ -1097,7 +1108,7 @@
        "set": "OTJ",
        "crop": "https://cards.scryfall.io/art_crop/front/b/4/b41a2bf7-248c-4f8b-92ec-3010d276cb59.jpg",
        "link": "https://scryfall.com/card/b41a2bf7-248c-4f8b-92ec-3010d276cb59",
-       "file": "/cards/turtles/abzan-beastmaster.webp?v=64d9ed6cd9"
+       "file": "/cards/turtles/abzan-beastmaster.webp?v=fc89290fad"
       },
       "print": "219c4ab2-1f7c-469b-a72a-d435213f130c",
       "img": "https://cards.scryfall.io/normal/front/2/1/219c4ab2-1f7c-469b-a72a-d435213f130c.jpg"
@@ -1121,7 +1132,7 @@
        "set": "FIN",
        "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff.jpg",
        "link": "https://scryfall.com/card/4c139f30-5ecd-48fd-ae7c-ec2cc98889ff",
-       "file": "/cards/turtles/ancient-crab.webp?v=2a81b12622"
+       "file": "/cards/turtles/ancient-crab.webp?v=b464169bf7"
       },
       "print": "7c2ca68b-15fb-4691-b549-268df92ca413",
       "img": "https://cards.scryfall.io/normal/front/7/c/7c2ca68b-15fb-4691-b549-268df92ca413.jpg"
@@ -1140,7 +1151,7 @@
        "set": "SLD",
        "crop": "https://cards.scryfall.io/art_crop/front/1/c/1ce8a4de-02ea-4efd-873d-8d936d5b6893.jpg",
        "link": "https://scryfall.com/card/1ce8a4de-02ea-4efd-873d-8d936d5b6893",
-       "file": "/cards/turtles/arbor-adherent.webp?v=2ac9a20c92"
+       "file": "/cards/turtles/arbor-adherent.webp?v=ba282274c5"
       },
       "print": "57d0502f-5ae8-40b6-9f2b-cd4418016219",
       "img": "https://cards.scryfall.io/normal/front/5/7/57d0502f-5ae8-40b6-9f2b-cd4418016219.jpg"
@@ -1154,7 +1165,7 @@
        "set": "MH1",
        "crop": "https://cards.scryfall.io/art_crop/front/d/8/d84b1444-a609-4c23-935d-fa25aef16179.jpg",
        "link": "https://scryfall.com/card/d84b1444-a609-4c23-935d-fa25aef16179",
-       "file": "/cards/turtles/armored-cancrix.webp?v=8cf94b05e4"
+       "file": "/cards/turtles/armored-cancrix.webp?v=bde87c0c64"
       },
       "print": "3b455b0f-a69c-43b4-bbf5-605ed41f10e0",
       "img": "https://cards.scryfall.io/normal/front/3/b/3b455b0f-a69c-43b4-bbf5-605ed41f10e0.jpg"
@@ -1168,7 +1179,7 @@
        "set": "CSP",
        "crop": "https://cards.scryfall.io/art_crop/front/7/7/77697b16-7faa-400d-a865-732c8b0d3d41.jpg",
        "link": "https://scryfall.com/card/77697b16-7faa-400d-a865-732c8b0d3d41",
-       "file": "/cards/turtles/bedrock-tortoise.webp?v=afda93f0db"
+       "file": "/cards/turtles/bedrock-tortoise.webp?v=850265469e"
       },
       "print": "701bd623-3100-44dc-adec-53fa3a95ab19",
       "img": "https://cards.scryfall.io/normal/front/7/0/701bd623-3100-44dc-adec-53fa3a95ab19.jpg"
@@ -1187,7 +1198,7 @@
        "set": "ELD",
        "crop": "https://cards.scryfall.io/art_crop/front/9/1/91d0e54d-6e18-44a5-adc2-d875d5b6784f.jpg",
        "link": "https://scryfall.com/card/91d0e54d-6e18-44a5-adc2-d875d5b6784f",
-       "file": "/cards/turtles/charix-the-raging-isle.webp?v=91e2dcec89"
+       "file": "/cards/turtles/charix-the-raging-isle.webp?v=4ec5173690"
       },
       "print": "e83a6804-1e3c-428c-af5e-1d56ba11c108",
       "img": "https://cards.scryfall.io/normal/front/e/8/e83a6804-1e3c-428c-af5e-1d56ba11c108.jpg"
@@ -1211,7 +1222,7 @@
        "set": "J25",
        "crop": "https://cards.scryfall.io/art_crop/front/3/c/3c28ae5c-e773-43bd-a328-c3d6046d24be.jpg",
        "link": "https://scryfall.com/card/3c28ae5c-e773-43bd-a328-c3d6046d24be",
-       "file": "/cards/turtles/crystacean.webp?v=fb3a90bf80"
+       "file": "/cards/turtles/crystacean.webp?v=bf4f85095c"
       },
       "print": "ae28d812-aa1e-4580-afdc-2359c31fece0",
       "img": "https://cards.scryfall.io/normal/front/a/e/ae28d812-aa1e-4580-afdc-2359c31fece0.jpg"
@@ -1225,7 +1236,7 @@
        "set": "KLD",
        "crop": "https://cards.scryfall.io/art_crop/front/6/1/61a112a3-ae4e-4aba-86ac-74a8960a6326.jpg",
        "link": "https://scryfall.com/card/61a112a3-ae4e-4aba-86ac-74a8960a6326",
-       "file": "/cards/turtles/dragon-turtle.webp?v=440c2f09e1"
+       "file": "/cards/turtles/dragon-turtle.webp?v=0b7bc1c570"
       },
       "print": "d436ba80-386f-40ad-b0ca-a98cc50de964",
       "img": "https://cards.scryfall.io/normal/front/d/4/d436ba80-386f-40ad-b0ca-a98cc50de964.jpg"
@@ -1239,7 +1250,7 @@
        "set": "WOE",
        "crop": "https://cards.scryfall.io/art_crop/front/7/8/7811a45d-6bfb-4c2a-b5a2-cccbd8cff186.jpg",
        "link": "https://scryfall.com/card/7811a45d-6bfb-4c2a-b5a2-cccbd8cff186",
-       "file": "/cards/turtles/fecund-greenshell.webp?v=5c5424870c"
+       "file": "/cards/turtles/fecund-greenshell.webp?v=b9998e4f5d"
       },
       "print": "80b3e815-0e2e-4325-b1d5-5531b7b92da6",
       "img": "https://cards.scryfall.io/normal/front/8/0/80b3e815-0e2e-4325-b1d5-5531b7b92da6.jpg"
@@ -1253,15 +1264,10 @@
        "set": "MH3",
        "crop": "https://cards.scryfall.io/art_crop/front/9/1/9185371c-2dde-48ad-ab27-08be04b3c522.jpg",
        "link": "https://scryfall.com/card/9185371c-2dde-48ad-ab27-08be04b3c522",
-       "file": "/cards/turtles/fortress-crab.webp?v=6d6a63178e"
+       "file": "/cards/turtles/fortress-crab.webp?v=ae3423473b"
       },
       "print": "324681da-a28e-47ec-9810-5678de53e494",
       "img": "https://cards.scryfall.io/normal/front/3/2/324681da-a28e-47ec-9810-5678de53e494.jpg"
-     },
-     {
-      "name": "Giant Tortoise",
-      "print": "5124c4bd-d9a4-4f17-80fc-c64d4a77a614",
-      "img": "https://cards.scryfall.io/normal/front/5/1/5124c4bd-d9a4-4f17-80fc-c64d4a77a614.jpg"
      },
      {
       "name": "Giant Turtle",
@@ -1272,7 +1278,7 @@
        "set": "PCY",
        "crop": "https://cards.scryfall.io/art_crop/front/f/d/fd0fb30e-e4d0-4271-a712-db40fa7650c3.jpg",
        "link": "https://scryfall.com/card/fd0fb30e-e4d0-4271-a712-db40fa7650c3",
-       "file": "/cards/turtles/giant-turtle.webp?v=2000d7e510"
+       "file": "/cards/turtles/giant-turtle.webp?v=80b90e522b"
       },
       "print": "87e5fc19-3b10-476f-9a73-e8bf4b5fbec0",
       "img": "https://cards.scryfall.io/normal/front/8/7/87e5fc19-3b10-476f-9a73-e8bf4b5fbec0.jpg"
@@ -1291,6 +1297,20 @@
       "name": "Jungle Barrier",
       "print": "8be6060c-f6df-451d-86cd-c4e2564095ba",
       "img": "https://cards.scryfall.io/normal/front/a/8/a8097e6e-c04e-4266-a8f4-07e5fb0638d4.jpg"
+     },
+     {
+      "name": "King Crab",
+      "art": {
+       "kind": "pasted",
+       "artist": "Simon Dominic",
+       "from": "Ruin Crab",
+       "set": "ZNR",
+       "crop": "https://cards.scryfall.io/art_crop/front/7/3/738ce273-c938-42d2-83b2-c4f5f4000b0b.jpg",
+       "link": "https://scryfall.com/card/738ce273-c938-42d2-83b2-c4f5f4000b0b",
+       "file": "/cards/turtles/king-crab.webp?v=edd2a8e60f"
+      },
+      "print": "aedea953-b5f1-4ec7-bd9f-b7827f9d40fe",
+      "img": "https://cards.scryfall.io/normal/front/a/e/aedea953-b5f1-4ec7-bd9f-b7827f9d40fe.jpg"
      },
      {
       "name": "Meandering Towershell",
@@ -1314,7 +1334,7 @@
        "artist": "Sowerby and Lear",
        "from": "Tortoises, Terrapins, and Turtles (1872)",
        "link": "https://www.biodiversitylibrary.org/page/2948297",
-       "file": "/cards/turtles/purple-crystal-crab.webp?v=a62e9251e1"
+       "file": "/cards/turtles/purple-crystal-crab.webp?v=bb682e70ab"
       },
       "print": "e26c576d-94c8-4f63-9f54-732fb1eade12",
       "img": "https://cards.scryfall.io/normal/front/f/2/f2da0ce0-799b-40dc-af28-b3d9da968b4f.jpg"
@@ -1328,7 +1348,7 @@
        "set": "VOW",
        "crop": "https://cards.scryfall.io/art_crop/front/2/2/22264087-bac4-4746-b6ce-0d44cce163e6.jpg",
        "link": "https://scryfall.com/card/22264087-bac4-4746-b6ce-0d44cce163e6",
-       "file": "/cards/turtles/redwood-treefolk.webp?v=2ff8eaf383"
+       "file": "/cards/turtles/redwood-treefolk.webp?v=fa1226ceec"
       },
       "print": "0274e162-33e4-4604-a6ea-51fc1a5c6a04",
       "img": "https://cards.scryfall.io/normal/front/f/b/fb172a6d-0f4f-42bf-8add-bec0e00e8a66.jpg"
@@ -1362,24 +1382,10 @@
        "set": "DMU",
        "crop": "https://cards.scryfall.io/art_crop/front/a/c/acd5a635-bcf5-4a05-b00b-bf40322823fe.jpg",
        "link": "https://scryfall.com/card/acd5a635-bcf5-4a05-b00b-bf40322823fe",
-       "file": "/cards/turtles/steelbane-hydra.webp?v=01daa97e1c"
+       "file": "/cards/turtles/steelbane-hydra.webp?v=8341a408d1"
       },
       "print": "c9889a59-519c-4adb-9002-dbed400a0d33",
       "img": "https://cards.scryfall.io/normal/front/9/1/91d0e54d-6e18-44a5-adc2-d875d5b6784f.jpg"
-     },
-     {
-      "name": "Sylvan Caryatid",
-      "art": {
-       "kind": "pasted",
-       "artist": "Dan Murayama Scott",
-       "from": "Archelos, Lagoon Mystic",
-       "set": "CMR",
-       "crop": "https://cards.scryfall.io/art_crop/front/e/a/eafb8740-1bab-4f5e-96d1-79f1f04cc0d8.jpg",
-       "link": "https://scryfall.com/card/eafb8740-1bab-4f5e-96d1-79f1f04cc0d8",
-       "file": "/cards/turtles/sylvan-caryatid.webp?v=a0958b99a1"
-      },
-      "print": "2662837c-3837-4da9-80b4-79edb0b6c289",
-      "img": "https://cards.scryfall.io/normal/front/d/4/d40b65c1-b24d-492d-81b9-d8474ebdc08c.jpg"
      },
      {
       "name": "The Pride of Hull Clade",
@@ -1390,7 +1396,7 @@
        "set": "TDM",
        "crop": "https://cards.scryfall.io/art_crop/front/c/7/c74d4a57-0f66-4965-9ed7-f88a08aa1d15.jpg",
        "link": "https://scryfall.com/card/c74d4a57-0f66-4965-9ed7-f88a08aa1d15",
-       "file": "/cards/turtles/the-pride-of-hull-clade.webp?v=c69622cab7"
+       "file": "/cards/turtles/the-pride-of-hull-clade.webp?v=83822df22d"
       },
       "print": "edb40ab9-e552-4eb5-9c35-09094136dd4f",
       "img": "https://cards.scryfall.io/normal/front/e/d/edb40ab9-e552-4eb5-9c35-09094136dd4f.jpg"
@@ -1404,7 +1410,7 @@
        "set": "CLB",
        "crop": "https://cards.scryfall.io/art_crop/front/d/1/d175a716-5b69-401b-9902-684a30810288.jpg",
        "link": "https://scryfall.com/card/d175a716-5b69-401b-9902-684a30810288",
-       "file": "/cards/turtles/thunderous-snapper.webp?v=cca4d51be6"
+       "file": "/cards/turtles/thunderous-snapper.webp?v=539d25b82b"
       },
       "print": "9576d4f1-47bb-45e0-803c-93fa2cdacbe5",
       "img": "https://cards.scryfall.io/normal/front/9/5/9576d4f1-47bb-45e0-803c-93fa2cdacbe5.jpg"
@@ -1423,7 +1429,7 @@
        "set": "LRW",
        "crop": "https://cards.scryfall.io/art_crop/front/4/2/4216656e-90e8-45fc-a0f6-0d0d79d0a021.jpg",
        "link": "https://scryfall.com/card/4216656e-90e8-45fc-a0f6-0d0d79d0a021",
-       "file": "/cards/turtles/towering-titan.webp?v=8ba8ebe6d0"
+       "file": "/cards/turtles/towering-titan.webp?v=a36db49f0e"
       },
       "print": "2f75be32-0e5a-4d4f-93b4-149892df381c",
       "img": "https://cards.scryfall.io/normal/front/a/2/a2c3eac5-3354-44ce-97c2-bafce78433ca.jpg"
@@ -1437,7 +1443,7 @@
        "set": "TMP",
        "crop": "https://cards.scryfall.io/art_crop/front/e/2/e2f85205-3c4f-4411-b09c-d1271be56dde.jpg",
        "link": "https://scryfall.com/card/e2f85205-3c4f-4411-b09c-d1271be56dde",
-       "file": "/cards/turtles/vine-trellis.webp?v=6b094dc6b6"
+       "file": "/cards/turtles/vine-trellis.webp?v=779711a07a"
       },
       "print": "4683fa31-da33-4313-82b5-0ed91f33e8d3",
       "img": "https://cards.scryfall.io/normal/front/4/6/4683fa31-da33-4313-82b5-0ed91f33e8d3.jpg"
@@ -1451,7 +1457,7 @@
        "set": "WTH",
        "crop": "https://cards.scryfall.io/art_crop/front/2/f/2f944ad9-c9ce-47b2-80fa-d0f7fcf0fd5d.jpg",
        "link": "https://scryfall.com/card/2f944ad9-c9ce-47b2-80fa-d0f7fcf0fd5d",
-       "file": "/cards/turtles/wall-of-blossoms.webp?v=2f74ade5dc"
+       "file": "/cards/turtles/wall-of-blossoms.webp?v=97bdbd055d"
       },
       "print": "df901113-e273-4fe0-a264-8e9e26e70905",
       "img": "https://cards.scryfall.io/normal/front/f/8/f836b155-8829-460b-91f8-4cd00b988196.jpg"
@@ -1465,7 +1471,7 @@
        "set": "AFR",
        "crop": "https://cards.scryfall.io/art_crop/front/f/9/f9f70431-12c9-4530-b51b-d85c38746989.jpg",
        "link": "https://scryfall.com/card/f9f70431-12c9-4530-b51b-d85c38746989",
-       "file": "/cards/turtles/wishcoin-crab.webp?v=1a71bff51d"
+       "file": "/cards/turtles/wishcoin-crab.webp?v=7d2116f8ca"
       },
       "print": "348955a0-e988-48d7-a6a0-a8045fcffd25",
       "img": "https://cards.scryfall.io/normal/front/3/4/348955a0-e988-48d7-a6a0-a8045fcffd25.jpg"
@@ -1474,7 +1480,7 @@
    },
    {
     "name": "Instants",
-    "count": 8,
+    "count": 9,
     "cards": [
      {
       "name": "Aetherize",
@@ -1485,7 +1491,7 @@
        "set": "THS",
        "crop": "https://cards.scryfall.io/art_crop/front/f/5/f52b325b-3ea9-4a99-ae99-9d158560e45b.jpg",
        "link": "https://scryfall.com/card/f52b325b-3ea9-4a99-ae99-9d158560e45b",
-       "file": "/cards/turtles/aetherize.webp?v=6f5799433d"
+       "file": "/cards/turtles/aetherize.webp?v=048d07d4db"
       },
       "print": "55c94e96-6563-43d5-8787-17868846e010",
       "img": "https://cards.scryfall.io/normal/front/4/6/468aeb4d-d970-4332-8e8b-a3d57cb661a9.jpg"
@@ -1499,7 +1505,7 @@
        "set": "PCY",
        "crop": "https://cards.scryfall.io/art_crop/front/8/9/897edf01-fc6f-4835-b025-c137d921ce09.jpg",
        "link": "https://scryfall.com/card/897edf01-fc6f-4835-b025-c137d921ce09",
-       "file": "/cards/turtles/beast-within.webp?v=a38c7e0c0e"
+       "file": "/cards/turtles/beast-within.webp?v=6f21fd3167"
       },
       "print": "15d24a9b-05a0-4759-80eb-22743ed5c228",
       "img": "https://cards.scryfall.io/normal/front/6/0/601c59cf-f3df-4003-9ae9-613a1d4a620b.jpg"
@@ -1513,7 +1519,7 @@
        "set": "PANA",
        "crop": "https://cards.scryfall.io/art_crop/front/b/2/b2fba3ad-4c61-484b-a788-8468dcdb7345.jpg",
        "link": "https://scryfall.com/card/b2fba3ad-4c61-484b-a788-8468dcdb7345",
-       "file": "/cards/turtles/dive-down.webp?v=8cba0ad574"
+       "file": "/cards/turtles/dive-down.webp?v=a0133f811f"
       },
       "print": "65d5cff9-a3ec-432d-9ce5-68949e524279",
       "img": "https://cards.scryfall.io/normal/front/6/5/65d5cff9-a3ec-432d-9ce5-68949e524279.jpg"
@@ -1527,10 +1533,24 @@
        "set": "LRW",
        "crop": "https://cards.scryfall.io/art_crop/front/a/7/a72b078e-e324-4775-9d38-08943017a48e.jpg",
        "link": "https://scryfall.com/card/a72b078e-e324-4775-9d38-08943017a48e",
-       "file": "/cards/turtles/heroic-intervention.webp?v=fe77799be4"
+       "file": "/cards/turtles/heroic-intervention.webp?v=e768cff8bc"
       },
       "print": "e32c67d1-187f-40df-b3b3-6036f5c92834",
       "img": "https://cards.scryfall.io/normal/front/e/3/e32c67d1-187f-40df-b3b3-6036f5c92834.jpg"
+     },
+     {
+      "name": "Nature's Claim",
+      "art": {
+       "kind": "pasted",
+       "artist": "Jeff Miracola",
+       "from": "Naturalize",
+       "set": "9ED",
+       "crop": "https://cards.scryfall.io/art_crop/front/5/9/595f1019-2608-4d00-8b9b-7f22e87acd0d.jpg",
+       "link": "https://scryfall.com/card/595f1019-2608-4d00-8b9b-7f22e87acd0d",
+       "file": "/cards/turtles/nature-s-claim.webp?v=50587b0a1a"
+      },
+      "print": "51027197-55da-45a3-901b-5ccb204095e9",
+      "img": "https://cards.scryfall.io/normal/front/d/2/d24b6640-ef2f-4c92-beb3-afdf78f9c2d5.jpg"
      },
      {
       "name": "Pongify",
@@ -1541,7 +1561,7 @@
        "set": "NEO",
        "crop": "https://cards.scryfall.io/art_crop/front/5/9/59a118d1-30b8-42c0-ac42-6fba0778200a.jpg",
        "link": "https://scryfall.com/card/59a118d1-30b8-42c0-ac42-6fba0778200a",
-       "file": "/cards/turtles/pongify.webp?v=766a3b372f"
+       "file": "/cards/turtles/pongify.webp?v=cf582c1144"
       },
       "print": "cb504714-b034-4938-93ad-7cb2ae320829",
       "img": "https://cards.scryfall.io/normal/front/c/b/cb504714-b034-4938-93ad-7cb2ae320829.jpg"
@@ -1553,7 +1573,7 @@
        "artist": "Sowerby and Lear",
        "from": "Emys spinosa (1872)",
        "link": "https://www.biodiversitylibrary.org/page/2948321",
-       "file": "/cards/turtles/rapid-hybridization.webp?v=4b273255ec"
+       "file": "/cards/turtles/rapid-hybridization.webp?v=b363d650ed"
       },
       "print": "213bdaac-8044-4af3-b568-2859e3087082",
       "img": "https://cards.scryfall.io/normal/front/2/1/213bdaac-8044-4af3-b568-2859e3087082.jpg"
@@ -1572,7 +1592,7 @@
        "set": "IKO",
        "crop": "https://cards.scryfall.io/art_crop/front/9/6/9679442a-ecd4-4220-aae4-01b95dc18486.jpg",
        "link": "https://scryfall.com/card/9679442a-ecd4-4220-aae4-01b95dc18486",
-       "file": "/cards/turtles/tower-defense.webp?v=06715aad92"
+       "file": "/cards/turtles/tower-defense.webp?v=8bddb122b1"
       },
       "print": "adacc68a-0bc5-49ee-b5f8-d61024952ce9",
       "img": "https://cards.scryfall.io/normal/front/1/9/195e94a4-a698-4c66-9428-5cc8a40d42c6.jpg"
@@ -1592,7 +1612,7 @@
        "set": "XLN",
        "crop": "https://cards.scryfall.io/art_crop/front/3/9/398ee871-7b30-4e8c-b0d0-b85e0a37d3b1.jpg",
        "link": "https://scryfall.com/card/398ee871-7b30-4e8c-b0d0-b85e0a37d3b1",
-       "file": "/cards/turtles/harmonize.webp?v=85a97b236e"
+       "file": "/cards/turtles/harmonize.webp?v=6214aa93bb"
       },
       "print": "fdcb8138-0d0c-43bd-a3d3-1a57c0a19764",
       "img": "https://cards.scryfall.io/normal/front/b/b/bb27bd6f-dec5-4e05-b228-d606a03380ad.jpg"
@@ -1612,7 +1632,7 @@
        "set": "ALL",
        "crop": "https://cards.scryfall.io/art_crop/front/c/4/c4242dda-6078-481d-a068-e7b10c873b89.jpg",
        "link": "https://scryfall.com/card/c4242dda-6078-481d-a068-e7b10c873b89",
-       "file": "/cards/turtles/arcane-signet.webp?v=ec95e47566"
+       "file": "/cards/turtles/arcane-signet.webp?v=51f65a66f1"
       },
       "print": "28180667-cc1e-4f64-9a69-00425ef85ba0",
       "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
@@ -1631,7 +1651,7 @@
        "set": "TMP",
        "crop": "https://cards.scryfall.io/art_crop/front/b/2/b2348ce1-6305-42a7-8061-64275f6dc5c6.jpg",
        "link": "https://scryfall.com/card/b2348ce1-6305-42a7-8061-64275f6dc5c6",
-       "file": "/cards/turtles/lightning-greaves.webp?v=24009d41de"
+       "file": "/cards/turtles/lightning-greaves.webp?v=97ab4debb3"
       },
       "print": "da9da49d-e319-4897-9ab6-57c7c69478a6",
       "img": "https://cards.scryfall.io/normal/front/0/8/08005be9-fbf4-43e6-a742-b1fb8196c4a5.jpg"
@@ -1645,7 +1665,7 @@
        "set": "HML",
        "crop": "https://cards.scryfall.io/art_crop/front/f/8/f8045d23-e6e6-474c-a3e7-ddfc6121657a.jpg",
        "link": "https://scryfall.com/card/f8045d23-e6e6-474c-a3e7-ddfc6121657a",
-       "file": "/cards/turtles/simic-signet.webp?v=f0f7f09831"
+       "file": "/cards/turtles/simic-signet.webp?v=6b15242bb0"
       },
       "print": "bf222c78-f12e-4857-93da-fade99c740b8",
       "img": "https://cards.scryfall.io/normal/front/b/f/bf222c78-f12e-4857-93da-fade99c740b8.jpg"
@@ -1659,7 +1679,7 @@
        "set": "CHK",
        "crop": "https://cards.scryfall.io/art_crop/front/4/d/4d80f3e7-c3f0-462f-8ae9-8b27a7c15fcd.jpg",
        "link": "https://scryfall.com/card/4d80f3e7-c3f0-462f-8ae9-8b27a7c15fcd",
-       "file": "/cards/turtles/slagwurm-armor.webp?v=e0ea27e66c"
+       "file": "/cards/turtles/slagwurm-armor.webp?v=c97e69cc95"
       },
       "print": "684a6e3f-909a-4ca0-a6aa-7354b9476df2",
       "img": "https://cards.scryfall.io/normal/front/6/8/684a6e3f-909a-4ca0-a6aa-7354b9476df2.jpg"
@@ -1673,7 +1693,7 @@
        "set": "SHM",
        "crop": "https://cards.scryfall.io/art_crop/front/6/4/64b36993-666c-40d0-b61a-1d162bd06dcc.jpg",
        "link": "https://scryfall.com/card/64b36993-666c-40d0-b61a-1d162bd06dcc",
-       "file": "/cards/turtles/sol-ring.webp?v=698737092d"
+       "file": "/cards/turtles/sol-ring.webp?v=629dc3788f"
       },
       "print": "fff440c0-7e6a-46c2-9989-f1b5af20fd44",
       "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
@@ -1687,7 +1707,7 @@
        "set": "OTJ",
        "crop": "https://cards.scryfall.io/art_crop/front/0/0/0020c31b-002a-4121-bc61-2c2c16e9afc8.jpg",
        "link": "https://scryfall.com/card/0020c31b-002a-4121-bc61-2c2c16e9afc8",
-       "file": "/cards/turtles/swiftfoot-boots.webp?v=6dcb2b1f1a"
+       "file": "/cards/turtles/swiftfoot-boots.webp?v=2cacc85732"
       },
       "print": "e7ad7dbd-fff5-4af9-a823-f9a09fa3dfd4",
       "img": "https://cards.scryfall.io/normal/front/7/0/70161846-6582-49f0-a466-083f1283e85d.jpg"
@@ -1701,7 +1721,7 @@
        "set": "LCI",
        "crop": "https://cards.scryfall.io/art_crop/front/5/4/545503f8-a8c6-4518-9ad6-76e4996397fc.jpg",
        "link": "https://scryfall.com/card/545503f8-a8c6-4518-9ad6-76e4996397fc",
-       "file": "/cards/turtles/talisman-of-curiosity.webp?v=eab5efe844"
+       "file": "/cards/turtles/talisman-of-curiosity.webp?v=52cc0eded9"
       },
       "print": "40bccd95-acd9-48d1-817c-b07f95234427",
       "img": "https://cards.scryfall.io/normal/front/4/0/40bccd95-acd9-48d1-817c-b07f95234427.jpg"
@@ -1715,7 +1735,7 @@
        "set": "CLB",
        "crop": "https://cards.scryfall.io/art_crop/front/9/1/914b42b3-03af-4945-9f1f-46c09a1a2314.jpg",
        "link": "https://scryfall.com/card/914b42b3-03af-4945-9f1f-46c09a1a2314",
-       "file": "/cards/turtles/thought-vessel.webp?v=76a0e415ef"
+       "file": "/cards/turtles/thought-vessel.webp?v=29c126539c"
       },
       "print": "b7a24bfc-bae0-4b21-9054-68723a1adeae",
       "img": "https://cards.scryfall.io/normal/front/b/7/b7a24bfc-bae0-4b21-9054-68723a1adeae.jpg"
@@ -1729,7 +1749,7 @@
        "set": "MBC",
        "crop": "https://cards.scryfall.io/art_crop/front/d/9/d9934129-11b4-4e91-b81c-9d8e5bb14523.jpg",
        "link": "https://scryfall.com/card/d9934129-11b4-4e91-b81c-9d8e5bb14523",
-       "file": "/cards/turtles/whispersilk-cloak.webp?v=0cbb4a5feb"
+       "file": "/cards/turtles/whispersilk-cloak.webp?v=b1966bdec5"
       },
       "print": "5a12bfaf-7481-4e6a-98c8-6308d075382b",
       "img": "https://cards.scryfall.io/normal/front/5/a/5a12bfaf-7481-4e6a-98c8-6308d075382b.jpg"
@@ -1749,7 +1769,7 @@
        "set": "YWOE",
        "crop": "https://cards.scryfall.io/art_crop/front/9/2/92d1c20b-e3c4-4dd1-bb41-10bebfe228f8.jpg",
        "link": "https://scryfall.com/card/92d1c20b-e3c4-4dd1-bb41-10bebfe228f8",
-       "file": "/cards/turtles/assault-formation.webp?v=b6f45254c7"
+       "file": "/cards/turtles/assault-formation.webp?v=498a969570"
       },
       "print": "40452217-9d8c-48e7-b5b4-2740b97bea2a",
       "img": "https://cards.scryfall.io/normal/front/6/b/6bf261c8-98e4-491e-9e51-a9058ff2c03a.jpg"
@@ -1763,7 +1783,7 @@
        "set": "TLA",
        "crop": "https://cards.scryfall.io/art_crop/front/8/d/8da5dab3-4505-40d9-8d81-f653cd77e491.jpg",
        "link": "https://scryfall.com/card/8da5dab3-4505-40d9-8d81-f653cd77e491",
-       "file": "/cards/turtles/kenrith-s-transformation.webp?v=b45d91c720"
+       "file": "/cards/turtles/kenrith-s-transformation.webp?v=c271c9ff96"
       },
       "print": "f265caeb-d1d2-4d95-ba38-9425482746e7",
       "img": "https://cards.scryfall.io/normal/front/a/3/a34add4e-5d5e-489c-a3b4-daef05a2bb0f.jpg"
@@ -1777,7 +1797,7 @@
        "set": "STX",
        "crop": "https://cards.scryfall.io/art_crop/front/e/3/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5.jpg",
        "link": "https://scryfall.com/card/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5",
-       "file": "/cards/turtles/spidersilk-armor.webp?v=6c269e21be"
+       "file": "/cards/turtles/spidersilk-armor.webp?v=5d08a352cc"
       },
       "print": "e55202a1-c246-4b5b-94d6-43c86a69d61a",
       "img": "https://cards.scryfall.io/normal/front/e/5/e55202a1-c246-4b5b-94d6-43c86a69d61a.jpg"
@@ -1791,14 +1811,23 @@
        "set": "DMU",
        "crop": "https://cards.scryfall.io/art_crop/front/3/9/390fd5d1-3ce9-456e-b130-30ad0557f4cf.jpg",
        "link": "https://scryfall.com/card/390fd5d1-3ce9-456e-b130-30ad0557f4cf",
-       "file": "/cards/turtles/treefolk-umbra.webp?v=583c77d533"
+       "file": "/cards/turtles/treefolk-umbra.webp?v=d327490867"
       },
       "print": "677166cf-4e1e-43ac-a67b-afaf33c0d14e",
       "img": "https://cards.scryfall.io/normal/front/6/7/677166cf-4e1e-43ac-a67b-afaf33c0d14e.jpg"
      },
      {
       "name": "Utopia Sprawl",
-      "print": "6cca7aa4-10b8-4618-b0f8-8a13d2c9e3fc",
+      "art": {
+       "kind": "pasted",
+       "artist": "Yeong-Hao Han",
+       "from": "Utopia Sprawl",
+       "set": "PF26",
+       "crop": "https://cards.scryfall.io/art_crop/front/6/c/6cca7aa4-10b8-4618-b0f8-8a13d2c9e3fc.jpg",
+       "link": "https://scryfall.com/card/6cca7aa4-10b8-4618-b0f8-8a13d2c9e3fc",
+       "file": "/cards/turtles/utopia-sprawl.webp?v=d1d7730d1e"
+      },
+      "print": "612c2a10-b978-4000-894b-12d5f14afc97",
       "img": "https://cards.scryfall.io/normal/front/6/1/612c2a10-b978-4000-894b-12d5f14afc97.jpg"
      }
     ]
@@ -1816,7 +1845,7 @@
        "set": "LRW",
        "crop": "https://cards.scryfall.io/art_crop/front/2/4/24ffadeb-cf20-4da9-a140-1fdcc7484c7a.jpg",
        "link": "https://scryfall.com/card/24ffadeb-cf20-4da9-a140-1fdcc7484c7a",
-       "file": "/cards/turtles/botanical-sanctum.webp?v=c45b9f4ee3"
+       "file": "/cards/turtles/botanical-sanctum.webp?v=ffff949208"
       },
       "print": "cc18d5f4-a56a-4f7d-9f56-ccc92cbfb7f7",
       "img": "https://cards.scryfall.io/normal/front/c/c/cc18d5f4-a56a-4f7d-9f56-ccc92cbfb7f7.jpg"
@@ -1830,7 +1859,7 @@
        "set": "CLB",
        "crop": "https://cards.scryfall.io/art_crop/front/b/b/bbc8841a-0f6e-4078-a0b9-a4bda642182e.jpg",
        "link": "https://scryfall.com/card/bbc8841a-0f6e-4078-a0b9-a4bda642182e",
-       "file": "/cards/turtles/breeding-pool.webp?v=c2924bf060"
+       "file": "/cards/turtles/breeding-pool.webp?v=2539562312"
       },
       "print": "3c750d5a-f743-41ff-b5ba-02025ca0bec2",
       "img": "https://cards.scryfall.io/normal/front/3/c/3c750d5a-f743-41ff-b5ba-02025ca0bec2.jpg"
@@ -1844,7 +1873,7 @@
        "set": "FRA",
        "crop": "https://cards.scryfall.io/art_crop/front/7/9/790dcf48-ab51-4b10-9933-6b7e3baf0f52.jpg",
        "link": "https://scryfall.com/card/790dcf48-ab51-4b10-9933-6b7e3baf0f52",
-       "file": "/cards/turtles/command-tower.webp?v=11f5e44b40"
+       "file": "/cards/turtles/command-tower.webp?v=f52cce6e40"
       },
       "print": "63a39996-48b7-42bb-9759-a42382ee0468",
       "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
@@ -1898,7 +1927,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/4/6/46848fc2-ba58-4738-b4ce-0399d9053f48.jpg",
        "link": "https://scryfall.com/card/46848fc2-ba58-4738-b4ce-0399d9053f48",
-       "file": "/cards/turtles/rejuvenating-springs.webp?v=6267e9555e"
+       "file": "/cards/turtles/rejuvenating-springs.webp?v=aebdc06fe9"
       },
       "print": "455be293-80cf-4bc6-8904-8dd21a2b9d19",
       "img": "https://cards.scryfall.io/normal/front/4/5/455be293-80cf-4bc6-8904-8dd21a2b9d19.jpg"
@@ -1912,7 +1941,7 @@
        "set": "10E",
        "crop": "https://cards.scryfall.io/art_crop/front/5/e/5efb8c9c-3108-4a06-8ad9-a0dbe3cc5c02.jpg",
        "link": "https://scryfall.com/card/5efb8c9c-3108-4a06-8ad9-a0dbe3cc5c02",
-       "file": "/cards/turtles/reliquary-tower.webp?v=25a29fba93"
+       "file": "/cards/turtles/reliquary-tower.webp?v=54eef49d32"
       },
       "print": "c4bb10b5-13ee-43b9-8d5f-4ef812373d20",
       "img": "https://cards.scryfall.io/normal/front/c/4/c4bb10b5-13ee-43b9-8d5f-4ef812373d20.jpg"
@@ -1926,7 +1955,7 @@
        "set": "NEO",
        "crop": "https://cards.scryfall.io/art_crop/front/1/d/1d4ad89a-3a00-4bf4-a357-4a8a089d4a82.jpg",
        "link": "https://scryfall.com/card/1d4ad89a-3a00-4bf4-a357-4a8a089d4a82",
-       "file": "/cards/turtles/rogue-s-passage.webp?v=9dbb942c33"
+       "file": "/cards/turtles/rogue-s-passage.webp?v=f57c6d3d1f"
       },
       "print": "2e38a5d6-9e99-4ace-ad2b-8dced251a0f2",
       "img": "https://cards.scryfall.io/normal/front/2/e/2e38a5d6-9e99-4ace-ad2b-8dced251a0f2.jpg"
@@ -1950,7 +1979,7 @@
        "set": "ELD",
        "crop": "https://cards.scryfall.io/art_crop/front/7/7/772b4f6b-dc2b-4247-8f55-f37608d75725.jpg",
        "link": "https://scryfall.com/card/772b4f6b-dc2b-4247-8f55-f37608d75725",
-       "file": "/cards/turtles/vineglimmer-snarl.webp?v=d6649a5cc7"
+       "file": "/cards/turtles/vineglimmer-snarl.webp?v=2cc29690a8"
       },
       "print": "445bd162-b523-45f4-83d0-ffc702fc1fac",
       "img": "https://cards.scryfall.io/normal/front/4/4/445bd162-b523-45f4-83d0-ffc702fc1fac.jpg"
@@ -1969,7 +1998,7 @@
        "set": "SHM",
        "crop": "https://cards.scryfall.io/art_crop/front/9/8/98d84005-faac-4e02-9fea-40757b43cf03.jpg",
        "link": "https://scryfall.com/card/98d84005-faac-4e02-9fea-40757b43cf03",
-       "file": "/cards/turtles/willowrush-verge.webp?v=54a0491625"
+       "file": "/cards/turtles/willowrush-verge.webp?v=fb83a00f6d"
       },
       "print": "758d93d5-3f66-4395-a928-000485396c87",
       "img": "https://cards.scryfall.io/normal/front/7/5/758d93d5-3f66-4395-a928-000485396c87.jpg"
@@ -1998,24 +2027,10 @@
      "set": "SLD",
      "crop": "https://cards.scryfall.io/art_crop/front/a/c/acf037a6-9004-49a3-b4a2-2c814fc63d1c.jpg",
      "link": "https://scryfall.com/card/acf037a6-9004-49a3-b4a2-2c814fc63d1c",
-     "file": "/cards/turtles/quandrix-cultivator.webp?v=2411956b92"
+     "file": "/cards/turtles/quandrix-cultivator.webp?v=4a35040a48"
     },
     "print": "e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5",
     "img": "https://cards.scryfall.io/normal/front/e/3/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5.jpg"
-   },
-   {
-    "name": "King Crab",
-    "art": {
-     "kind": "pasted",
-     "artist": "Simon Dominic",
-     "from": "Ruin Crab",
-     "set": "ZNR",
-     "crop": "https://cards.scryfall.io/art_crop/front/7/3/738ce273-c938-42d2-83b2-c4f5f4000b0b.jpg",
-     "link": "https://scryfall.com/card/738ce273-c938-42d2-83b2-c4f5f4000b0b",
-     "file": "/cards/turtles/king-crab.webp?v=e546fec82b"
-    },
-    "print": "aedea953-b5f1-4ec7-bd9f-b7827f9d40fe",
-    "img": "https://cards.scryfall.io/normal/front/a/e/aedea953-b5f1-4ec7-bd9f-b7827f9d40fe.jpg"
    },
    {
     "name": "Giant Crab",
@@ -2034,21 +2049,26 @@
    {
     "name": "Sigiled Starfish",
     "print": "85a61f99-44f8-4a2b-b7f2-7899a694552d",
-    "img": "https://cards.scryfall.io/normal/front/8/5/85a61f99-44f8-4a2b-b7f2-7899a694552d.jpg"
+    "img": "https://cards.scryfall.io/normal/front/9/7/97de7445-1790-4a6c-95ec-889c80e92701.jpg"
    },
    {
-    "name": "Nature's Claim",
+    "name": "Giant Tortoise",
+    "print": "5124c4bd-d9a4-4f17-80fc-c64d4a77a614",
+    "img": "https://cards.scryfall.io/normal/front/5/1/5124c4bd-d9a4-4f17-80fc-c64d4a77a614.jpg"
+   },
+   {
+    "name": "Sylvan Caryatid",
     "art": {
      "kind": "pasted",
-     "artist": "Jeff Miracola",
-     "from": "Naturalize",
-     "set": "9ED",
-     "crop": "https://cards.scryfall.io/art_crop/front/5/9/595f1019-2608-4d00-8b9b-7f22e87acd0d.jpg",
-     "link": "https://scryfall.com/card/595f1019-2608-4d00-8b9b-7f22e87acd0d",
-     "file": "/cards/turtles/nature-s-claim.webp?v=efe1cdb843"
+     "artist": "Dan Murayama Scott",
+     "from": "Archelos, Lagoon Mystic",
+     "set": "CMR",
+     "crop": "https://cards.scryfall.io/art_crop/front/e/a/eafb8740-1bab-4f5e-96d1-79f1f04cc0d8.jpg",
+     "link": "https://scryfall.com/card/eafb8740-1bab-4f5e-96d1-79f1f04cc0d8",
+     "file": "/cards/turtles/sylvan-caryatid.webp?v=119819eded"
     },
-    "print": "51027197-55da-45a3-901b-5ccb204095e9",
-    "img": "https://cards.scryfall.io/normal/front/5/1/51027197-55da-45a3-901b-5ccb204095e9.jpg"
+    "print": "2662837c-3837-4da9-80b4-79edb0b6c289",
+    "img": "https://cards.scryfall.io/normal/front/d/4/d40b65c1-b24d-492d-81b9-d8474ebdc08c.jpg"
    },
    {
     "name": "Aqueous Form",
@@ -2059,7 +2079,7 @@
      "set": "JUD",
      "crop": "https://cards.scryfall.io/art_crop/front/4/8/48404362-7579-4896-a71a-8eb40e5ac416.jpg",
      "link": "https://scryfall.com/card/48404362-7579-4896-a71a-8eb40e5ac416",
-     "file": "/cards/turtles/aqueous-form.webp?v=cac1379614"
+     "file": "/cards/turtles/aqueous-form.webp?v=f367c49bb8"
     },
     "print": "c859f7cb-ac12-490e-b769-6f019791f2a5",
     "img": "https://cards.scryfall.io/normal/front/c/8/c859f7cb-ac12-490e-b769-6f019791f2a5.jpg"
@@ -2083,7 +2103,7 @@
      "set": "TLA",
      "crop": "https://cards.scryfall.io/art_crop/front/a/e/aefcd734-3916-4c77-9d98-3ea2c2795658.jpg",
      "link": "https://scryfall.com/card/aefcd734-3916-4c77-9d98-3ea2c2795658",
-     "file": "/cards/turtles/kraken-hatchling.webp?v=af5b1a2138"
+     "file": "/cards/turtles/kraken-hatchling.webp?v=e380f90071"
     },
     "print": "cc1f65c8-4941-41ac-9340-f741725ec71c",
     "img": "https://cards.scryfall.io/normal/front/c/c/cc1f65c8-4941-41ac-9340-f741725ec71c.jpg"

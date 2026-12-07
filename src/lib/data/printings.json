@@ -879,6 +879,11 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
+"Adaptive Automaton": {
+"id": "e35e614c-51a9-4d5c-b7fa-1a0a87108785",
+"set": "fdn",
+"set_name": "Foundations"
+},
 "Akroma's Memorial": {
 "id": "950ee61d-0bc1-4d7b-ba68-157061aa98eb",
 "set": "tsr",
@@ -1004,11 +1009,6 @@
 "set": "cmm",
 "set_name": "Commander Masters"
 },
-"Delighted Halfling": {
-"id": "9158f904-bf34-4cc0-9a6c-34893da29f22",
-"set": "hoc",
-"set_name": "The Hobbit Eternal"
-},
 "Eidolon of Blossoms": {
 "id": "586c639e-9050-4f45-aa65-0947a2d2a57a",
 "set": "woc",
@@ -1028,11 +1028,6 @@
 "id": "e6d8d98d-29b2-4ca2-bbda-4db2e8f6ae0b",
 "set": "blc",
 "set_name": "Bloomburrow Commander"
-},
-"Fanatic of Rhonas": {
-"id": "1f9fb33a-3b39-4aff-93b8-aedafe0ea694",
-"set": "mh3",
-"set_name": "Modern Horizons 3"
 },
 "Fellwar Stone": {
 "id": "e99c4fec-eb21-4288-a12f-1c58c4946bae",
@@ -1074,16 +1069,6 @@
 "set": "vow",
 "set_name": "Innistrad: Crimson Vow"
 },
-"Goblin Anarchomancer": {
-"id": "633a3423-501d-4b22-95a6-743233be521e",
-"set": "mh2",
-"set_name": "Modern Horizons 2"
-},
-"Gratuitous Violence": {
-"id": "bab5985d-636e-41e3-8138-3e108eef8221",
-"set": "blc",
-"set_name": "Bloomburrow Commander"
-},
 "Greater Good": {
 "id": "debe9258-209a-44cb-99e9-49affd02aa32",
 "set": "blc",
@@ -1098,16 +1083,6 @@
 "id": "32a29fdf-12f0-4932-9a41-faa18cd56b44",
 "set": "blc",
 "set_name": "Bloomburrow Commander"
-},
-"Gruul War Chant": {
-"id": "2003fb65-26ee-481f-a38d-7d3fe55878f3",
-"set": "mm3",
-"set_name": "Modern Masters 2017"
-},
-"Guardian Project": {
-"id": "2c523ef7-d6c4-4887-9a4e-0c2bc6f63676",
-"set": "rvr",
-"set_name": "Ravnica Remastered"
 },
 "Hedron Archive": {
 "id": "228ce785-033c-4973-89c7-4616a5b9c9d2",
@@ -1159,6 +1134,11 @@
 "set": "shm",
 "set_name": "Shadowmoor"
 },
+"Masked Vandal": {
+"id": "f0a9c72a-e450-41e3-80e5-06f2f1171245",
+"set": "khm",
+"set_name": "Kaldheim"
+},
 "Mind Stone": {
 "id": "5cf95476-27ed-487d-8459-c97a921bb808",
 "set": "blc",
@@ -1199,11 +1179,6 @@
 "set": "ths",
 "set_name": "Theros"
 },
-"Overlord of the Boilerbilges": {
-"id": "d58d3545-043a-457a-8324-facc3c2363ec",
-"set": "dsk",
-"set_name": "Duskmourn: House of Horror"
-},
 "Overlord of the Hauntwoods": {
 "id": "05d08ff1-edcc-4c76-96e0-683b3da36ebb",
 "set": "dsk",
@@ -1233,6 +1208,11 @@
 "id": "da09a99b-af20-4294-a4a6-cb000dae9d73",
 "set": "blc",
 "set_name": "Bloomburrow Commander"
+},
+"Realmwalker": {
+"id": "52733829-27b7-40ec-a897-cabab35b3729",
+"set": "ecc",
+"set_name": "Lorwyn Eclipsed Commander"
 },
 "Reliquary Tower": {
 "id": "c4bb10b5-13ee-43b9-8d5f-4ef812373d20",
@@ -1324,6 +1304,11 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
+"Sylvan Scavenging": {
+"id": "c35b683c-d3b2-46a1-876a-81b34e8ba2fc",
+"set": "fdn",
+"set_name": "Foundations"
+},
 "Talisman of Impulse": {
 "id": "ce42eaf0-dfb5-45b6-9ae9-3a73275fcbbb",
 "set": "blc",
@@ -1374,6 +1359,16 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
+"Three Tree City": {
+"id": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
+"Three Tree Mascot": {
+"id": "aaced75b-6e07-457c-8ea2-f74d99710d15",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Trailtracker Scout": {
 "id": "36ee967a-3cac-4fff-b616-ec2557c676f2",
 "set": "blc",
@@ -1393,6 +1388,16 @@
 "id": "612c2a10-b978-4000-894b-12d5f14afc97",
 "set": "woc",
 "set_name": "Wilds of Eldraine Commander"
+},
+"Valley Flamecaller": {
+"id": "a0812db4-b7d1-4cf7-aaa5-9c0e784079a1",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
+"Vanquisher's Banner": {
+"id": "8eae5f95-909e-4de7-b767-8a16bdba5ede",
+"set": "fdc",
+"set_name": "Foundations Commander"
 },
 "Wandertale Mentor": {
 "id": "8c399a55-d02e-41ed-b827-8784b738c118",
@@ -3239,30 +3244,10 @@
 "set": "woc",
 "set_name": "Wilds of Eldraine Commander"
 },
-"Angelic Gift": {
-"id": "84d56684-644f-443b-937d-356d6c648644",
-"set": "j25",
-"set_name": "Foundations Jumpstart"
-},
 "Arcane Signet": {
 "id": "7bdf4615-7a08-40fe-9e04-cdbe10a62e06",
 "set": "nec",
 "set_name": "Neon Dynasty Commander"
-},
-"Armored Ascension": {
-"id": "f66dc28a-3d52-49cf-b1b3-0a1d335d0f5c",
-"set": "shm",
-"set_name": "Shadowmoor"
-},
-"Battle Mastery": {
-"id": "79e234ce-6d61-4d62-a8cd-fa985a6aba60",
-"set": "lrw",
-"set_name": "Lorwyn"
-},
-"Benevolent Blessing": {
-"id": "0d5c2401-da2c-46f9-b850-f37edcbb85cd",
-"set": "cmr",
-"set_name": "Commander Legends"
 },
 "Blacksmith's Skill": {
 "id": "31506792-d0ab-4c13-9ab8-6fa433220dbf",
@@ -3274,10 +3259,10 @@
 "set": "neo",
 "set_name": "Kamigawa: Neon Dynasty"
 },
-"Chains of Custody": {
-"id": "3484b0bb-f305-404b-b4a9-430296061365",
-"set": "soc",
-"set_name": "Secrets of Strixhaven Commander"
+"Carrot Cake": {
+"id": "eb03bb4f-8b4b-417e-bfc6-294cd2186b2e",
+"set": "blb",
+"set_name": "Bloomburrow"
 },
 "Clockwork Fox": {
 "id": "8fbb37d7-7053-4b1f-b899-91695f88f7e0",
@@ -3323,6 +3308,11 @@
 "id": "33965c48-a7ce-4a04-8251-8eeb2d908c0b",
 "set": "soc",
 "set_name": "Secrets of Strixhaven Commander"
+},
+"Essence Channeler": {
+"id": "5aaf7e4c-4d5d-4acc-a834-e6c4a7629408",
+"set": "blb",
+"set_name": "Bloomburrow"
 },
 "Ethereal Armor": {
 "id": "19557197-521d-4900-a260-1a21e49113f5",
@@ -3434,10 +3424,20 @@
 "set": "woc",
 "set_name": "Wilds of Eldraine Commander"
 },
+"Lifecreed Duo": {
+"id": "ca543405-5e12-48a0-9a77-082ac9bcb2f2",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Light of Promise": {
 "id": "d5f80411-0a95-4e0a-b7a8-af23ddf385cc",
 "set": "m21",
 "set_name": "Core Set 2021"
+},
+"Light-Paws, Emperor's Voice": {
+"id": "39555a72-a57b-45ee-9222-ce3b9e8de126",
+"set": "neo",
+"set_name": "Kamigawa: Neon Dynasty"
 },
 "Loran's Escape": {
 "id": "3765610d-a0c1-4de9-a81b-ffa3eb06454b",
@@ -3578,16 +3578,6 @@
 "id": "8e8a5cfe-1b3f-4414-b9a4-078bdb4072a7",
 "set": "soc",
 "set_name": "Secrets of Strixhaven Commander"
-},
-"Shield of Duty and Reason": {
-"id": "4ddf4ee0-75d6-48a5-955c-97faf73b899f",
-"set": "apc",
-"set_name": "Apocalypse"
-},
-"Sigarda's Aid": {
-"id": "531da950-dc96-4050-94a8-e01b73ddd965",
-"set": "cmr",
-"set_name": "Commander Legends"
 },
 "Sigil of the Empty Throne": {
 "id": "6875be24-1515-488f-a899-929c8e480dfd",
@@ -3881,20 +3871,10 @@
 "set": "dsc",
 "set_name": "Duskmourn: House of Horror Commander"
 },
-"Guardian Project": {
-"id": "2c523ef7-d6c4-4887-9a4e-0c2bc6f63676",
-"set": "rvr",
-"set_name": "Ravnica Remastered"
-},
 "Haze Frog": {
 "id": "72d8e000-5b4c-4340-ab85-7522107ab589",
 "set": "roe",
 "set_name": "Rise of the Eldrazi"
-},
-"Herald's Horn": {
-"id": "d5ba6786-c812-4744-bb2e-f180010b18b7",
-"set": "fdc",
-"set_name": "Foundations Commander"
 },
 "Heroic Intervention": {
 "id": "e32c67d1-187f-40df-b3b3-6036f5c92834",
@@ -3965,11 +3945,6 @@
 "id": "3de308cc-14ac-407e-99e7-568572ecd0e7",
 "set": "ecc",
 "set_name": "Lorwyn Eclipsed Commander"
-},
-"Mystic Snake": {
-"id": "2d4bacd1-b602-4bcc-9aea-1229949a7d20",
-"set": "a25",
-"set_name": "Masters 25"
 },
 "Oakhollow Village": {
 "id": "0d49b016-b02b-459f-85e9-c04f6bdcb94e",
@@ -4233,6 +4208,11 @@
 "set": "ecc",
 "set_name": "Lorwyn Eclipsed Commander"
 },
+"Champion's Helm": {
+"id": "c6548a30-577a-47e7-aa6e-8f6db1f7b78e",
+"set": "cmm",
+"set_name": "Commander Masters"
+},
 "Cindering Cutthroat": {
 "id": "b2ea10dd-21ea-4622-be27-79d03a802b85",
 "set": "blb",
@@ -4242,6 +4222,11 @@
 "id": "63a39996-48b7-42bb-9759-a42382ee0468",
 "set": "blc",
 "set_name": "Bloomburrow Commander"
+},
+"Cruelclaw's Heist": {
+"id": "cab4539a-0157-4cbe-b50f-6e2575df74e9",
+"set": "blb",
+"set_name": "Bloomburrow"
 },
 "Dagger Caster": {
 "id": "fde4b3c2-00fd-4911-a52c-9c8247287cfd",
@@ -4263,6 +4248,11 @@
 "set": "ecc",
 "set_name": "Lorwyn Eclipsed Commander"
 },
+"Early Winter": {
+"id": "5030e6ac-211d-4145-8c87-998a8351a467",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Feed the Swarm": {
 "id": "e66d4541-160c-4137-98e7-0eaa692c7d7a",
 "set": "fdn",
@@ -4277,6 +4267,11 @@
 "id": "e99c4fec-eb21-4288-a12f-1c58c4946bae",
 "set": "blc",
 "set_name": "Bloomburrow Commander"
+},
+"Fire-Belly Changeling": {
+"id": "d4732342-71a4-4079-b549-f4454945273a",
+"set": "lrw",
+"set_name": "Lorwyn"
 },
 "Fireglass Mentor": {
 "id": "b78fbaa3-c580-4290-9c28-b74169aab2fc",
@@ -4298,6 +4293,16 @@
 "set": "blb",
 "set_name": "Bloomburrow"
 },
+"Ghostly Changeling": {
+"id": "d7218726-dfa2-4d13-a210-5d54024e2d27",
+"set": "lrw",
+"set_name": "Lorwyn"
+},
+"Gleaming Barrier": {
+"id": "1b49b009-e6f2-494a-9235-f5c25c2d70a9",
+"set": "fdn",
+"set_name": "Foundations"
+},
 "Glidedive Duo": {
 "id": "4831e7ae-54e3-4bd9-b5af-52dc29f81715",
 "set": "blb",
@@ -4307,6 +4312,16 @@
 "id": "239015f1-02ba-49d0-b11e-1d9729e9d57e",
 "set": "fdc",
 "set_name": "Foundations Commander"
+},
+"Goldvein Pick": {
+"id": "a241317d-2277-467e-a8f9-aa71c944e244",
+"set": "fdn",
+"set_name": "Foundations"
+},
+"Graywater's Fixer": {
+"id": "958cef68-8417-40c1-8943-c816a3c8a2fd",
+"set": "otc",
+"set_name": "Outlaws of Thunder Junction Commander"
 },
 "Grotag Thrasher": {
 "id": "9275cb0a-e777-40f8-934a-a3f6e6071ec6",
@@ -4318,6 +4333,11 @@
 "set": "blb",
 "set_name": "Bloomburrow"
 },
+"Hellspur Posse Boss": {
+"id": "5f348c7e-7d72-40f1-a65f-ee7ff4b09412",
+"set": "otj",
+"set_name": "Outlaws of Thunder Junction"
+},
 "Hired Claw": {
 "id": "1ae41080-0d67-4719-adb2-49bf2a268b6c",
 "set": "blb",
@@ -4328,6 +4348,11 @@
 "set": "2x2",
 "set_name": "Double Masters 2022"
 },
+"Horned Stoneseeker": {
+"id": "5cd965a9-caa2-42a3-b2f9-e4f57341ac27",
+"set": "bro",
+"set_name": "The Brothers' War"
+},
 "Icon of Ancestry": {
 "id": "f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db",
 "set": "lcc",
@@ -4337,6 +4362,11 @@
 "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07",
 "set": "fdn",
 "set_name": "Foundations"
+},
+"Impulsive Pilferer": {
+"id": "0f020359-5ad1-43c4-8588-172be635cccc",
+"set": "otc",
+"set_name": "Outlaws of Thunder Junction Commander"
 },
 "Iridescent Vinelasher": {
 "id": "b2bc854c-4e72-48e0-a098-e3451d6e511d",
@@ -4373,6 +4403,16 @@
 "set": "otj",
 "set_name": "Outlaws of Thunder Junction"
 },
+"Maskwood Nexus": {
+"id": "9a8456d9-30dd-4acf-9255-e9540886df37",
+"set": "blc",
+"set_name": "Bloomburrow Commander"
+},
+"Mezzio Mugger": {
+"id": "768e84a3-41b9-4f54-ae29-e5c7ae109e9a",
+"set": "ncc",
+"set_name": "New Capenna Commander"
+},
 "Mind Stone": {
 "id": "5cf95476-27ed-487d-8459-c97a921bb808",
 "set": "blc",
@@ -4387,6 +4427,11 @@
 "id": "53ec4ad3-9cf0-4f1b-a9db-d63feee594ab",
 "set": "blb",
 "set_name": "Bloomburrow"
+},
+"Nezumi Linkbreaker": {
+"id": "6dd0095b-6136-4368-94cb-4c82621aaf37",
+"set": "otj",
+"set_name": "Outlaws of Thunder Junction"
 },
 "Night's Whisper": {
 "id": "c6627166-bf0e-49f2-9077-252cfb0fab4d",
@@ -4418,6 +4463,16 @@
 "set": "ddi",
 "set_name": "Duel Decks: Venser vs. Koth"
 },
+"Pyrotechnic Performer": {
+"id": "0fa5671b-2651-4944-a50a-c768ec70229e",
+"set": "mkm",
+"set_name": "Murders at Karlov Manor"
+},
+"Ragavan, Nimble Pilferer": {
+"id": "a9738cda-adb1-47fb-9f4c-ecd930228c4d",
+"set": "mh2",
+"set_name": "Modern Horizons 2"
+},
 "Rakdos Charm": {
 "id": "64b67170-1602-4050-80c0-ade2a6cac211",
 "set": "eoc",
@@ -4428,15 +4483,30 @@
 "set": "frc",
 "set_name": "Reality Fracture Commander"
 },
+"Rampart Crawler": {
+"id": "8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4",
+"set": "mmq",
+"set_name": "Mercadian Masques"
+},
 "Ravine Raider": {
 "id": "874510be-7ecd-4eff-abad-b9594eb4821a",
 "set": "blb",
 "set_name": "Bloomburrow"
 },
+"Reckless Lackey": {
+"id": "912fcd14-5e81-418c-997b-771f2f38f63d",
+"set": "otj",
+"set_name": "Outlaws of Thunder Junction"
+},
 "Reptilian Recruiter": {
 "id": "81dec453-c9d7-42cb-980a-c82f82bede76",
 "set": "blb",
 "set_name": "Bloomburrow"
+},
+"Riveteers Requisitioner": {
+"id": "8ab5152d-767a-47d5-acfc-f439810aaeea",
+"set": "snc",
+"set_name": "Streets of New Capenna"
 },
 "Rockface Village": {
 "id": "62799d24-39a6-4e66-8ac3-7cafa99e6e6d",
@@ -4473,6 +4543,11 @@
 "set": "mor",
 "set_name": "Morningtide"
 },
+"Short Bow": {
+"id": "51d8b72b-fa8f-48d3-bddc-d3ce9b8ba2ea",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Sigiled Skink": {
 "id": "37f84b4d-82db-4e3a-a099-2e438c0a6418",
 "set": "jou",
@@ -4487,6 +4562,11 @@
 "id": "2a15e06c-2608-4e7a-a16c-d35417669d86",
 "set": "blb",
 "set_name": "Bloomburrow"
+},
+"Skeletal Changeling": {
+"id": "6f1d8e26-304b-4571-9b33-7713265d9bbf",
+"set": "lrw",
+"set_name": "Lorwyn"
 },
 "Skitter of Lizards": {
 "id": "cbbf2caf-9c5f-48a7-8874-161da9de6c97",
@@ -4533,15 +4613,30 @@
 "set": "dsc",
 "set_name": "Duskmourn: House of Horror Commander"
 },
+"Taurean Mauler": {
+"id": "d50b5df1-b658-4df0-900e-79c44599b93e",
+"set": "mor",
+"set_name": "Morningtide"
+},
 "Terminate": {
 "id": "21f579c9-4b74-4461-8812-dcfd68fd2b97",
 "set": "ecc",
 "set_name": "Lorwyn Eclipsed Commander"
 },
+"The Infamous Cruelclaw": {
+"id": "dc6c9196-6d28-4cc2-9748-60e9632a502b",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Thorned Moloch": {
 "id": "01ab2615-5a02-4b59-b8bd-577b91a1a0e3",
 "set": "hou",
 "set_name": "Hour of Devastation"
+},
+"Thornplate Intimidator": {
+"id": "42f66c4a-feaa-4ba6-aa56-955b43329a9e",
+"set": "blb",
+"set_name": "Bloomburrow"
 },
 "Thought Vessel": {
 "id": "b7a24bfc-bae0-4b21-9054-68723a1adeae",
@@ -4563,6 +4658,11 @@
 "set": "a25",
 "set_name": "Masters 25"
 },
+"Uncharted Haven": {
+"id": "68b90f54-d629-4126-82cc-13b51d6c1c3e",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Valley Flamecaller": {
 "id": "a0812db4-b7d1-4cf7-aaa5-9c0e784079a1",
 "set": "blb",
@@ -4573,6 +4673,11 @@
 "set": "fdc",
 "set_name": "Foundations Commander"
 },
+"Venomous Changeling": {
+"id": "4c5a1d73-d102-469b-82ca-ec18f616375e",
+"set": "mh1",
+"set_name": "Modern Horizons"
+},
 "Viashino Fangtail": {
 "id": "2616dac9-bbcf-453a-9205-8e433a1c62aa",
 "set": "rav",
@@ -4582,6 +4687,26 @@
 "id": "9f52ada2-cabc-46a3-99df-271833a86909",
 "set": "fdn",
 "set_name": "Foundations"
+},
+"Viashino Racketeer": {
+"id": "bf4c2d22-9c36-42cc-854d-f96410bb5cf1",
+"set": "rtr",
+"set_name": "Return to Ravnica"
+},
+"War-Spike Changeling": {
+"id": "917081e0-8a5f-4edc-b5e9-9a7302bb5c06",
+"set": "mor",
+"set_name": "Morningtide"
+},
+"Weldfast Monitor": {
+"id": "75720c1b-8b04-4e45-ab47-018c04576e83",
+"set": "kld",
+"set_name": "Kaladesh"
+},
+"Wildfire Howl": {
+"id": "7392d397-9836-4df2-944d-c930c9566811",
+"set": "blb",
+"set_name": "Bloomburrow"
 }
 },
 "mice": {
@@ -4679,6 +4804,16 @@
 "id": "26b3938e-ebd7-4668-be3a-422c02ff5b08",
 "set": "znr",
 "set_name": "Zendikar Rising"
+},
+"Caretaker's Talent": {
+"id": "ad5ea98a-e36e-4ab9-b4da-cc572f3777db",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
+"Carrot Cake": {
+"id": "eb03bb4f-8b4b-417e-bfc6-294cd2186b2e",
+"set": "blb",
+"set_name": "Bloomburrow"
 },
 "Cheeky House-Mouse": {
 "id": "1f3013bf-9647-4bdb-a638-d299ae00f88e",
@@ -4785,15 +4920,10 @@
 "set": "lci",
 "set_name": "The Lost Caverns of Ixalan"
 },
-"Glorious Anthem": {
-"id": "17d154d3-7ae5-43ff-9978-d974285e2c89",
-"set": "m21",
-"set_name": "Core Set 2021"
-},
-"Hammer of Nazahn": {
-"id": "e77a8ac1-f40d-423e-a0b3-0a8e236a6c1e",
-"set": "cmm",
-"set_name": "Commander Masters"
+"Harvestrite Host": {
+"id": "41762689-0c13-4d45-9d81-ba2afad980f8",
+"set": "blb",
+"set_name": "Bloomburrow"
 },
 "Heartfire Hero": {
 "id": "48ace959-66b2-40c8-9bff-fd7ed9c99a82",
@@ -4805,10 +4935,25 @@
 "set": "fdc",
 "set_name": "Foundations Commander"
 },
+"Hop to It": {
+"id": "ee7207f8-5daa-42af-aeea-7a489047110b",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Inspiring Vantage": {
 "id": "85df6b6a-2dcf-4828-a4a8-e07d52e1fddd",
 "set": "otj",
 "set_name": "Outlaws of Thunder Junction"
+},
+"Intrepid Rabbit": {
+"id": "4d70b99d-c8bf-4a56-8957-cf587fe60b81",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
+"Jacked Rabbit": {
+"id": "2c695df6-6bf2-4e6b-8500-e3116137ca27",
+"set": "blc",
+"set_name": "Bloomburrow Commander"
 },
 "Jeska's Will": {
 "id": "99e0c371-1024-4432-9fd9-3bc29c8d38e4",
@@ -4849,11 +4994,6 @@
 "id": "db3832b5-e83f-4569-bd49-fb7b86fa2d47",
 "set": "blb",
 "set_name": "Bloomburrow"
-},
-"Metallic Mimic": {
-"id": "97021da6-7008-4271-a83b-459e5c9691fa",
-"set": "fdc",
-"set_name": "Foundations Commander"
 },
 "Might of the Meek": {
 "id": "509bf254-8a2b-4dfa-9ae5-386321b35e8b",
@@ -4910,6 +5050,11 @@
 "set": "blb",
 "set_name": "Bloomburrow"
 },
+"Prideful Parent": {
+"id": "b742117a-8a72-43b9-b05d-274829d138a2",
+"set": "fdn",
+"set_name": "Foundations"
+},
 "Puresteel Paladin": {
 "id": "d8f8a324-006d-4cb8-9816-620a603b4229",
 "set": "cmm",
@@ -4929,6 +5074,11 @@
 "id": "03595195-3be2-4d18-b5c0-43b2dcc1c0f5",
 "set": "khm",
 "set_name": "Kaldheim"
+},
+"Regal Caracal": {
+"id": "b6310a82-73db-40cb-ae64-6f07f869024c",
+"set": "fdn",
+"set_name": "Foundations"
 },
 "Repel Calamity": {
 "id": "d068192a-6270-4981-819d-4945fa4a2b83",
@@ -5090,6 +5240,11 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
+"Tempt with Bunnies": {
+"id": "90cc0369-dc9b-4e75-8e3c-ec0783fa13a9",
+"set": "blc",
+"set_name": "Bloomburrow Commander"
+},
 "Thistledown Players": {
 "id": "afa8d83f-8586-4127-8b55-9715e9547488",
 "set": "blb",
@@ -5135,6 +5290,11 @@
 "set": "blb",
 "set_name": "Bloomburrow"
 },
+"Warren Warleader": {
+"id": "eb5237a0-5ac3-4ded-9f92-5f782a7bbbd7",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Whiskerquill Scribe": {
 "id": "da653996-9bd4-40bd-afb4-48c7e070a269",
 "set": "blb",
@@ -5152,6 +5312,11 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
+"Agate Assault": {
+"id": "7dd9946b-515e-4e0d-9da2-711e126e9fa6",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Alania's Pathmaker": {
 "id": "d3871fe6-e26e-4ab4-bd81-7e3c7b8135c1",
 "set": "blb",
@@ -5166,11 +5331,6 @@
 "id": "b9ee82ee-4899-496e-80a6-e3403f6b364f",
 "set": "blc",
 "set_name": "Bloomburrow Commander"
-},
-"Arcane Denial": {
-"id": "0adf3b42-f959-4622-b2d5-c70323c30a7f",
-"set": "woc",
-"set_name": "Wilds of Eldraine Commander"
 },
 "Arcane Signet": {
 "id": "28180667-cc1e-4f64-9a69-00425ef85ba0",
@@ -5212,10 +5372,20 @@
 "set": "blc",
 "set_name": "Bloomburrow Commander"
 },
+"Clockwork Fox": {
+"id": "8fbb37d7-7053-4b1f-b899-91695f88f7e0",
+"set": "clb",
+"set_name": "Commander Legends: Battle for Baldur's Gate"
+},
 "Command Tower": {
 "id": "63a39996-48b7-42bb-9759-a42382ee0468",
 "set": "blc",
 "set_name": "Bloomburrow Commander"
+},
+"Consecrated Sphinx": {
+"id": "c9bd60fc-2777-44bc-b314-a792e8e48360",
+"set": "2x2",
+"set_name": "Double Masters 2022"
 },
 "Consider": {
 "id": "a8b4ab5e-aa83-448e-94b3-a4a643968804",
@@ -5226,11 +5396,6 @@
 "id": "dc2c1de0-6233-469a-be72-a050b97d2c8f",
 "set": "blb",
 "set_name": "Bloomburrow"
-},
-"Counterspell": {
-"id": "83390164-f00b-4be1-9cec-5de088c9debc",
-"set": "fdc",
-"set_name": "Foundations Commander"
 },
 "Crash Through": {
 "id": "9eb16918-6363-4849-8d74-e26822a0ddf7",
@@ -5272,6 +5437,11 @@
 "set": "soc",
 "set_name": "Secrets of Strixhaven Commander"
 },
+"Faerie Mastermind": {
+"id": "bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f",
+"set": "soc",
+"set_name": "Secrets of Strixhaven Commander"
+},
 "Faithless Looting": {
 "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c",
 "set": "soc",
@@ -5306,11 +5476,6 @@
 "id": "71808155-db49-4027-a2fc-76f53475ac05",
 "set": "otc",
 "set_name": "Outlaws of Thunder Junction Commander"
-},
-"Guttersnipe": {
-"id": "c7b6667f-e17f-475c-8f8c-0f89e50b05c2",
-"set": "j25",
-"set_name": "Foundations Jumpstart"
 },
 "Harnesser of Storms": {
 "id": "b56beeb6-88ca-475e-8654-1d4e8b4aa3c0",
@@ -5367,10 +5532,25 @@
 "set": "blb",
 "set_name": "Bloomburrow"
 },
+"Long River's Pull": {
+"id": "1c81d0fa-81a1-4f9b-a5fd-5a648fd01dea",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Lutri, the Spellchaser": {
 "id": "fb1189c9-7842-466e-8238-1e02677d8494",
 "set": "iko",
 "set_name": "Ikoria: Lair of Behemoths"
+},
+"Mind's Eye": {
+"id": "b3390599-8fa6-4962-b762-f558a75945cc",
+"set": "fdc",
+"set_name": "Foundations Commander"
+},
+"Mistwalker": {
+"id": "a397551c-5609-4353-aa43-504af1b27f5a",
+"set": "j22",
+"set_name": "Jumpstart 2022"
 },
 "Mizzix's Mastery": {
 "id": "4fa2d7f2-05b3-468f-9f2c-a61b46bad88e",
@@ -5391,11 +5571,6 @@
 "id": "170e792c-80d5-4775-ad95-37614574ab84",
 "set": "eld",
 "set_name": "Throne of Eldraine"
-},
-"Negate": {
-"id": "5a501252-e722-4ebf-bcf7-f53a42745fa7",
-"set": "mor",
-"set_name": "Morningtide"
 },
 "Opt": {
 "id": "015e9da6-c704-4b00-b717-8c07ba2b2ff7",
@@ -5477,10 +5652,10 @@
 "set": "blb",
 "set_name": "Bloomburrow"
 },
-"Seething Song": {
-"id": "3ba971e7-0b7a-4750-896f-7cf063e66b2a",
-"set": "sos",
-"set_name": "Secrets of Strixhaven"
+"Scrawling Crawler": {
+"id": "09565ec6-dbb0-4ec8-bd75-781400f0dbe0",
+"set": "fdc",
+"set_name": "Foundations Commander"
 },
 "Serum Visions": {
 "id": "5b75eb6b-d76c-4b92-b042-13493f9ef164",
@@ -5527,10 +5702,10 @@
 "set": "ecl",
 "set_name": "Lorwyn Eclipsed"
 },
-"Storm-Kiln Artist": {
-"id": "da7ae8e0-cb6b-4386-8a30-9527d1af9be5",
-"set": "soc",
-"set_name": "Secrets of Strixhaven Commander"
+"Stolen by the Fae": {
+"id": "40e3c160-3dff-4bf4-9be2-c2446f20a305",
+"set": "blc",
+"set_name": "Bloomburrow Commander"
 },
 "Stormcarved Coast": {
 "id": "bd3ae4fa-4c97-410a-8c0a-bd203342595d",
@@ -5607,6 +5782,11 @@
 "set": "fdn",
 "set_name": "Foundations"
 },
+"Three Tree Mascot": {
+"id": "aaced75b-6e07-457c-8ea2-f74d99710d15",
+"set": "blb",
+"set_name": "Bloomburrow"
+},
 "Thundertrap Trainer": {
 "id": "9cf3af94-b7c8-415c-a5a1-d89967fd0bba",
 "set": "blb",
@@ -5632,15 +5812,20 @@
 "set": "otc",
 "set_name": "Outlaws of Thunder Junction Commander"
 },
-"Veyran, Voice of Duality": {
-"id": "1cb06c70-7ff2-4c88-9931-1bfe8a3226d9",
-"set": "soc",
-"set_name": "Secrets of Strixhaven Commander"
+"Wildfire Howl": {
+"id": "7392d397-9836-4df2-944d-c930c9566811",
+"set": "blb",
+"set_name": "Bloomburrow"
 },
 "Young Pyromancer": {
 "id": "8afb19df-b96a-4736-81ab-3561e2767d2d",
 "set": "j25",
 "set_name": "Foundations Jumpstart"
+},
+"Zurzoth, Chaos Rider": {
+"id": "c62990d7-a337-4fc3-859c-63bc1dade1b9",
+"set": "ncc",
+"set_name": "New Capenna Commander"
 }
 },
 "rabbits": {
@@ -7045,6 +7230,11 @@
 "set": "m20",
 "set_name": "Core Set 2020"
 },
+"Giant Crab": {
+"id": "11c65a35-e219-4b60-ab95-ce7eff67d646",
+"set": "tmp",
+"set_name": "Tempest"
+},
 "Giant Tortoise": {
 "id": "5124c4bd-d9a4-4f17-80fc-c64d4a77a614",
 "set": "ema",
@@ -7105,6 +7295,11 @@
 "set": "woc",
 "set_name": "Wilds of Eldraine Commander"
 },
+"King Crab": {
+"id": "aedea953-b5f1-4ec7-bd9f-b7827f9d40fe",
+"set": "ulg",
+"set_name": "Urza's Legacy"
+},
 "Kraken Hatchling": {
 "id": "cc1f65c8-4941-41ac-9340-f741725ec71c",
 "set": "bbd",
@@ -7125,6 +7320,11 @@
 "set": "eld",
 "set_name": "Throne of Eldraine"
 },
+"Nature's Claim": {
+"id": "d24b6640-ef2f-4c92-beb3-afdf78f9c2d5",
+"set": "ima",
+"set_name": "Iconic Masters"
+},
 "Overgrown Battlement": {
 "id": "137852ce-3699-4dd0-8ead-9b267e9bb900",
 "set": "ncc",
@@ -7139,6 +7339,11 @@
 "id": "f2da0ce0-799b-40dc-af28-b3d9da968b4f",
 "set": "j25",
 "set_name": "Foundations Jumpstart"
+},
+"Quandrix Cultivator": {
+"id": "e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5",
+"set": "stx",
+"set_name": "Strixhaven: School of Mages"
 },
 "Rapid Hybridization": {
 "id": "213bdaac-8044-4af3-b568-2859e3087082",
@@ -7185,6 +7390,11 @@
 "set": "j25",
 "set_name": "Foundations Jumpstart"
 },
+"Sigiled Starfish": {
+"id": "97de7445-1790-4a6c-95ec-889c80e92701",
+"set": "j25",
+"set_name": "Foundations Jumpstart"
+},
 "Silklash Spider": {
 "id": "0edd614b-f85f-476c-bf55-ad2db5c30cd7",
 "set": "cma",
@@ -7209,6 +7419,11 @@
 "id": "e55202a1-c246-4b5b-94d6-43c86a69d61a",
 "set": "ddg",
 "set_name": "Duel Decks: Knights vs. Dragons"
+},
+"Spinewoods Armadillo": {
+"id": "f79d63e7-a8c6-4750-91c9-c575a4d0561b",
+"set": "otj",
+"set_name": "Outlaws of Thunder Junction"
 },
 "Steelbane Hydra": {
 "id": "91d0e54d-6e18-44a5-adc2-d875d5b6784f",

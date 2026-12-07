@@ -14,7 +14,7 @@ export const run = (name) => runs.find((r) => r.name === name);
 export const about = (name) => RUN_TEXT[name] ?? {};
 
 // what the lists are called in the sim, by the first word after the deck's key
-const VARIANT = { up: 'stronger list', down: 'toned-down list', sim: 'a measuring list, never printed', print: 'as it printed then' };
+const VARIANT = { up: 'stronger list', down: 'toned-down list', sim: 'a measuring list, never printed', print: 'as it printed then', bal: 'after its balancing trades' };
 
 /** A commander's short name: "Goreclaw, Terror of Qal Sisma" is Goreclaw. */
 export const shortName = (name) => name.split(',')[0];
@@ -32,7 +32,8 @@ export function label(row, runName) {
 	let variant;
 	if (named) variant = named;
 	else if (row.trades?.second) variant = `led by ${shortName(row.trades.second)}, its second commander`;
-	else if (suffix === 'art') variant = row.prints ? 'as it prints' : 'as it printed then';
+	else if (row.prints) variant = 'as it prints';
+	else if (suffix === 'art') variant = 'as it printed then';
 	else if (suffix === '') variant = d?.later ? 'its own list' : 'all-animal list';
 	else variant = VARIANT[suffix] ?? VARIANT[suffix.split('-')[0]] ?? `the “${suffix}” list`;
 	return { name: d?.name ?? row.list, variant, deck: d };
@@ -64,10 +65,11 @@ export const lifts = (run) =>
 		.map((r) => ({ r, b: run.rows.find((b) => b.list === r.base) }))
 		.sort((p, q) => q.r.rate - q.b.rate - (p.r.rate - p.b.rate));
 
-/** Each list led by its second commander beside its deck's own list in the same run, the strongest deck first. */
+/** Each list led by its second commander beside its deck's own list in the same run, the strongest deck first. A trial package
+ * for the second commander has no `was` (it is traded from the package before it) and is left out. */
 export const seconds = (run) =>
 	run.rows
-		.filter((r) => r.trades?.second && run.rows.some((b) => b.list === r.trades.against))
+		.filter((r) => r.trades?.second && r.trades.was && run.rows.some((b) => b.list === r.trades.against))
 		.map((r) => ({ r, b: run.rows.find((b) => b.list === r.trades.against) }))
 		.sort((p, q) => q.b.rate - p.b.rate);
 

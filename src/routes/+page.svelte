@@ -315,8 +315,8 @@
 			<div class="split">
 				<div class="prose">
 					<p>
-						I’m about to send all this to a printer, so now is when an opinion is most useful. Anything at all, and
-						especially:
+						The first eight decks went to the printer on 6 December. The later adds have not yet, and none of this is
+						finished until people have played it, so an opinion is still useful. Anything at all, and especially:
 					</p>
 					<ul class="facts">
 						<li>Which animal would you pick up first, and why?</li>

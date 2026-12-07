@@ -7,9 +7,9 @@
 // `names` says what to call a list in that run, where its name alone would mislead.
 // `title` is the run's heading, `when` when it played (PT), `for` one line on what it was for.
 
-// Where things stand, at the top of /data. From decisions/2026-12-01-1545-burrow-eight-to-print.md in workspace: the
-// question is the operator's to answer, and stays open here until he does. When he answers, put his answer in `answer`
-// (his words where he gave them); change nothing on the deck pages until the print path changes.
+// Where things stand, at the top of /data. The question was asked in decisions/2026-12-01-1545-burrow-eight-to-print.md
+// in workspace. For the eight he answered it on 3 December (tools/commander-sim/measure/balance1/README.md), and they
+// were ordered on 6 December; the later adds are still open. `answer` is his answer, in his words where he gave them.
 export const SO_FAR = {
 	question: 'How close to even should the sixteen decks be, under either commander, and how do we get them there?',
 	asked: '1 December 2026',
@@ -17,7 +17,8 @@ export const SO_FAR = {
 	// "perfect balance is the goal, experiencing magic from an easy baseline is".
 	goal: 'I want them to all be relatively balanced, but I’m ok if one alt is stronger than the other, and folks should have some flexibility in their decks. Perfect balance is [not] the goal; experiencing Magic from an easy baseline is.',
 	waiting: null,
-	answer: null,
+	answer:
+		'For the eight, on 3 December 2026, after one round of trades: “this balance is ok for me honestly, if the mice are a problem at a real table they’ll get focused down, and I think frogs are underperforming so much due to the way they’re played. no more rounds lets get the order in”. The eight were ordered on 6 December as that round left them. The eight later adds are not evened out yet.',
 	// how it will be settled: the working plan, step by step. The band is a working target, not his number.
 	plan: [
 		{
@@ -28,10 +29,11 @@ export const SO_FAR = {
 			]
 		},
 		{
-			title: 'The eight first: tonight’s league',
+			title: 'The eight first: done, and ordered',
 			points: [
-				'A league of the new eight as they print, about 413 games, is set to play on the laptop on the night of 1 December, with results about midnight PT. Beside them it plays the foxes toned down, the otters lifted and the frogs under Grolnok, each never at a table with its own deck.',
-				'Fitted from the three leagues of 30 November, the eight as they print are predicted to spread 26 points, from the foxes at 40% to the otters at 14%; with the foxes toned down and the otters lifted, 18 points. Tonight’s games test that.'
+				'A league of the eight as they printed on 1 December (theeight1, 417 games) spread 25 points, from the mice at 38% to the frogs at 13%. The foxes’ toned-down list went into their sleeve the next day.',
+				'On 2 December I set the rule for evening them out: “no new cards to be added, goal is to balance the lists against each other with the cards we’re going to be printing”. So every trade since then swaps a card in a deck’s hundred for one in its own sideboard.',
+				'One round of those trades (balance1, 567 games) brought the foxes, the squirrels and the raccoons to between 23% and 27%. The mice went up to 45%, and the turtles, otters and frogs moved little: 20%, 18% and 15%. I took it as it stands, and the eight were ordered on 6 December with those lists.'
 			]
 		},
 		{
@@ -45,8 +47,9 @@ export const SO_FAR = {
 			title: 'Both commanders, within the band, not equal',
 			points: [
 				'Each deck’s second-commander list plays beside its own list, never at the same table. One may be stronger than the other; that is fine, so long as both sit in the band.',
-				'So far, on 30 November: Goreclaw ran away with the bears (41% against 36%), and Mabel, Valley Hero fell flat for the mice (16% against 31%). The foxes, wolves and squirrels played much the same under either commander.',
-				'Eight second commanders have not been played yet: the lizards’ Laughing Jasper Flint, the turtles’ Gretchen Titchwillow, and those of the cats, rabbits, diggers, bats, birds and rats. Tonight’s league plays none of them, so they need a league of their own.'
+				'All eight second commanders of the eight have played in the field they print for (sixteen2, 3 December). Six came within 5 points of their deck’s first commander. Mabel, Valley Hero trails the mice’s first Mabel by 18 points (21% against 39%), and Muerra trails Bello by 7 (22% against 29%).',
+				'Three of them had their packages tried three ways on 2 December. Mabel, Valley Hero and Alania, Divergent Storm each took a new package; Laughing Jasper Flint kept the one he had.',
+				'Among the later adds, Goreclaw ran away with the bears on 30 November (41% against 36%), and the wolves played much the same under either commander. The second commanders of the cats, rabbits, diggers, bats, birds and rats have not been played yet.'
 			]
 		},
 		{
@@ -58,14 +61,15 @@ export const SO_FAR = {
 			]
 		}
 	],
-	// the leagues of the night of 30 November, read side by side; the last column is pick1's second commanders
-	columns: ['sixteen1', 'pool1', 'pick1'],
+	// the leagues read side by side: all sixteen (30 November), the eight under both commanders (3 December), and the
+	// eight as ordered. The table's last column is each deck's second commander in the newest league that played it.
+	columns: ['sixteen1', 'sixteen2', 'balance1'],
 	options: [],
 	// what the runs before the night of 30 November settled, newest first
 	settled: [
 		{
 			list: [
-				'Which eight (1 December, 11:09am PT). The raccoons, foxes, frogs, mice, otters, squirrels, lizards and turtles, in my words: “push bears and cats to later and replace them with lizards and turtles. That gives every deck a range of ways to be played.” The bears and cats became later adds, and the bats, birds and rats came back as later adds that morning. Whether the foxes’ toned-down list and the otters’ lifted list go into their sleeves is still open, and tonight’s league plays both.',
+				'Which eight (1 December, 11:09am PT). The raccoons, foxes, frogs, mice, otters, squirrels, lizards and turtles, in my words: “push bears and cats to later and replace them with lizards and turtles. That gives every deck a range of ways to be played.” The bears and cats became later adds, and the bats, birds and rats came back as later adds that morning. The foxes’ toned-down list went into their sleeve on 2 December. The otters’ lifted list did not: it needed twelve new cards, and on 2 December I ruled new cards out.',
 				'Which stronger lists work (lift1 and lift2, 27 and 28 November). The raccoons, foxes and bears gained most from theirs and played as those decks from then on; the squirrels’ lift held up on a second try; nothing helped the rats.',
 				'Which four were cut (28 November). The birds (40%, then 35%) and the bats (37%, then 31%) were too strong for a set where almost nothing else flies; the rats were weak and play like the squirrels; the circus was the least animal of the twelve, and the computer could not play it.',
 				'How the eight sit on their own (eight2 and eight3, 28 and 29 November). With the cut decks gone from the table, six of the eight sat between 25% and 31%; the frogs and otters trailed. The mice’s sleeve became the list with swords on 29 November.',
@@ -78,6 +82,159 @@ export const SO_FAR = {
 };
 
 export const RUN_TEXT = {
+	balance1: {
+		title: 'The eight, pulled toward even',
+		when: '3 December 2026, from 10:41am PT into the afternoon',
+		for: 'One round of trades between each deck’s hundred and its own sideboard, to pull the eight toward 25%. These are the lists that were ordered.',
+		why: [
+			'The league before this one had the eight spread over 28 points. That morning I said: “go ahead with the balancing swaps, but we don’t need commanders to be equal to eachother, just trying to pull everything towards that 25% for the default decks”.',
+			'My rule from the night before held: “no new cards to be added, goal is to balance the lists against each other with the cards we’re going to be printing”. So every trade swaps a card in a deck’s hundred for one in the same deck’s sideboard, and no card needed a new picture.'
+		],
+		played: [
+			'The eight, each under its first commander. Seven had trades: the mice 7, the foxes 4, the squirrels 3, the raccoons 2, the otters 6, the turtles 2 and the frogs 8. The lizards, in the middle already, played as they were.',
+			'A strong deck gave up generic power for the tricks and lighter cards in its sideboard; a weak one took the best of its sideboard. No trade touched a card that a second commander’s package takes out or brings in, so every second commander still builds on the new hundred.'
+		],
+		showed: [
+			'The foxes, the squirrels and the raccoons came down to between 23% and 27%: the foxes from 35% to 24%, the squirrels from 32% to 27%, the raccoons from 29% to 23%.',
+			'The mice went up, from 39% to 45%. Their engine is their equipment, which this round left alone because Mabel, Valley Hero’s package trades it out.',
+			'The turtles (20%), the otters (18%) and the frogs (15%) moved little. The lizards won 28%.',
+			'I took it as it stands: “this balance is ok for me honestly, if the mice are a problem at a real table they’ll get focused down, and I think frogs are underperforming so much due to the way they’re played. no more rounds lets get the order in”.'
+		],
+		next: ['These eight lists went into the print files that afternoon, and the cards were ordered on 6 December.']
+	},
+
+	sixteen2: {
+		title: 'The eight, under both commanders',
+		when: '3 December 2026, 12:07am to 7:43am PT',
+		for: 'Each of the eight as it printed, under its first commander and under its second, on one scale for the first time.',
+		why: [
+			'I asked for it the evening before: “the 8 main decks and 8 alts, the printed decks. and alts should never be in the same game as primary commander, testing only quads that can actually happen as printed”.',
+			'Until then the eight had played each other, and their second commanders had played each other, but the two had never shared a table. This league is the measure the balancing started from.'
+		],
+		played: [
+			'Sixteen lists: each of the eight under its first commander and under its second, as the cards printed that day. A table never had the same deck twice, so every table was one that four people with four of the boxes could sit down to.',
+			'The foxes’ first-commander list is the toned-down one, in their sleeve since the day before. Mabel, Valley Hero has her new package. Alania still has her old two-card package: her new one was chosen later that day.'
+		],
+		showed: [
+			'The spread was 28 points, from the mice under their first Mabel at 39% to the frogs under Clement at 11%.',
+			'Above an even share: the mice under their first Mabel, the foxes under either commander (35% and 36%) and the squirrels under either (32% both). Below it: the frogs under either (11% and 16%), the turtles under either (18% both) and the otters under Bria (20%).',
+			'Within a deck the two commanders mostly play alike: six of the eight are within 5 points of each other. The raccoons’ gap is 7 (Bello 29%, Muerra 22%). The mice’s is the only large one: 39% against 21% for Mabel, Valley Hero, who was cast in only 83% of her games.'
+		],
+		next: ['One round of trades to pull the eight’s first commanders toward 25%, played that morning.']
+	},
+
+	alania1: {
+		title: 'Three packages for Alania',
+		when: '2 December 2026, 6:59pm to 12:05am PT',
+		for: 'The otters under their second commander, Alania, Divergent Storm, with three new packages beside the one she had.',
+		why: [
+			'When the second commanders played each other, Alania’s otters won 7%. Reading the games showed why: the computer never used her. She copies a spell only if an opponent draws a card, and the computer never lets an opponent draw. Her trigger came up 1,325 times and was turned down 1,324 times.',
+			'So the computer was first taught to take the copy, giving the card to the opponent with the least life. Then three new packages were built for her.'
+		],
+		played: [
+			'The otters five ways: under Bria as they printed; under Alania with the two-card package she had; and under Alania with each new package. Around them, the other seven decks under their second commanders, as in the league before.',
+			{
+				list: [
+					'Gifts: cards that pay you back when an opponent draws the card each copy hands them.',
+					'Copies: spells worth more than a card when doubled, in place of the cheapest card draw.',
+					'Twins: changelings and other Otters, since the copy of an Otter spell is another Otter.'
+				]
+			}
+		],
+		showed: [
+			'All three new packages beat the old one: gifts 28%, copies 24%, twins 23%, against 17% for the package she had. The otters under Bria won 14% in this field.',
+			'Each package played about 120 games, so each rate is good to about ±8 points.'
+		],
+		next: ['On 3 December I chose gifts, and that is the package that printed. The sideboard cards only the other two packages used were left out of the order.'],
+		names: {
+			'otters-gifts': 'led by Alania, with the “gifts” package, which printed',
+			'otters-copies': 'led by Alania, with the “copies” package',
+			'otters-twins': 'led by Alania, with the “twins” package',
+			'otters-alt': 'led by Alania, with the package she had then'
+		}
+	},
+
+	jasper1: {
+		title: 'Three packages for Laughing Jasper Flint',
+		when: '2 December 2026, 2:52pm to 6:58pm PT',
+		for: 'The lizards under their second commander, Laughing Jasper Flint, with three reworked packages beside the one he had.',
+		played: [
+			'The lizards five ways: under Gev as they print; under Jasper with the package he had; and under Jasper with each of three reworks, named changelings, treasure and both. Around them, the other seven decks under their second commanders.'
+		],
+		showed: [
+			'None of the new packages beat the one he had: it won 29%, against 25% for both, 24% for treasure and 23% for changelings. The lizards under Gev won 28%.',
+			'Each of the five played about 90 games, so each rate is good to about ±9 points.'
+		],
+		next: ['Jasper kept his package.'],
+		names: {
+			'lizards-both': 'led by Jasper, with the “both” package',
+			'lizards-treasure': 'led by Jasper, with the “treasure” package',
+			'lizards-changelings': 'led by Jasper, with the “changelings” package',
+			'lizards-alt': 'led by Jasper, with the package he had, which he kept'
+		}
+	},
+
+	mabel1: {
+		title: 'Three packages for Mabel, Valley Hero',
+		when: '2 December 2026, 10:36am to 2:52pm PT',
+		for: 'The mice under their second commander, Mabel, Valley Hero, with three reworked packages beside the one she had.',
+		why: [
+			'Mabel, Valley Hero had fallen flat twice: 16% beside the mice’s 31% on 1 December, and 21% among the second commanders that night. I asked for a session “to help mabels package”.'
+		],
+		played: [
+			'The mice five ways: under their first Mabel as they printed; under Mabel, Valley Hero with the package she had; and under her with each of three reworks. Wide is token makers and bodies; counters is cards that put +1/+1 counters on everything; mix is the best bodies with two of the counters cards. Around them, the other seven decks as they printed, the foxes toned down.'
+		],
+		showed: [
+			'The mice as they printed won 38%. Under Mabel, Valley Hero: wide 29%, counters 26%, the package she had 24%, mix 23%.',
+			'She was cast in only 75 to 80% of her games, against 97 to 100% for every other commander.',
+			'Each of the five played about 85 games, so each rate is good to about ±10 points.'
+		],
+		next: ['Mabel, Valley Hero took the wide package.'],
+		names: {
+			'mice-wide': 'led by Mabel, Valley Hero, with the “wide” package, which she took',
+			'mice-counters': 'led by Mabel, Valley Hero, with the “counters” package',
+			'mice-mix': 'led by Mabel, Valley Hero, with the “mix” package',
+			'mice-alt': 'led by Mabel, Valley Hero, with the package she had then'
+		}
+	},
+
+	'alts-eight1': {
+		title: 'The eight’s second commanders',
+		when: '1 December 2026, 10:23pm to 1:58am PT',
+		for: 'Each of the eight led by its second commander, playing only each other.',
+		why: ['I asked that evening: “can you also try the alternative commanders (just run them all against themselves)”.'],
+		played: [
+			'Eight lists, each of the eight as its decklist card prints its second commander, with that commander’s package in. It was the first time Laughing Jasper Flint and Gretchen Titchwillow had been played.'
+		],
+		showed: [
+			'Rune-Tail’s foxes ran away with it at 46%. Muerra’s raccoons won 34% and Hazel’s squirrels 30%. Mabel, Valley Hero and Berta won 21% each, and Jasper and Gretchen 20% each.',
+			'Alania’s otters won 7%. The computer never used her: she copies a spell only if an opponent draws a card, and it never lets an opponent draw. The league of her packages, the next evening, fixed that first.'
+		],
+		next: ['Mabel, Valley Hero, Laughing Jasper Flint and Alania each had three reworked packages tried the next day.']
+	},
+
+	theeight1: {
+		title: 'The eight, as set on 1 December',
+		when: 'The night of 1 December 2026, ending 3:18am PT on the 2nd',
+		for: 'The eight with the lizards and turtles in, as they printed that day; beside them the foxes toned down, the otters lifted and the frogs under Grolnok.',
+		why: [
+			'That morning I had changed the eight: “push bears and cats to later and replace them with lizards and turtles. That gives every deck a range of ways to be played.” This was the first league of those eight together.',
+			'Two sleeves were still open: the foxes’ toned-down list and the otters’ lifted list. And the frogs had a second try under another commander, Grolnok, the Omnivore.'
+		],
+		played: [
+			'Eleven lists: the eight as they printed, and beside them the foxes toned down, the otters lifted and the frogs under Grolnok. Two versions of one deck never met at a table.',
+			'After 282 games it paused so that I could play the otters and the frogs myself. The frogs under Grolnok had won 11% of their 105 games, no better than under Clement, and I dropped them: “grolnok is too weak so we don’t need that deck”. The rest played on without them.'
+		],
+		showed: [
+			'The spread was 25 points. The mice won 38% and the foxes 37%; the raccoons 32%, the squirrels 31% and the lizards 28%; the turtles and the otters 15% each, and the frogs 13%.',
+			'Toned down, the foxes won 32%. Lifted, the otters won 19%.'
+		],
+		next: [
+			'The foxes’ toned-down list went into their sleeve on 2 December. The otters’ lifted list did not: it needed twelve new cards, and on 2 December I ruled new cards out.'
+		],
+		names: { 'otters-up': 'lifted list', 'frogs-grolnok': 'led by Grolnok, the Omnivore; dropped' }
+	},
+
 	pick1: {
 		title: 'The eight, beside their second commanders',
 		when: '1 December 2026, 3:39am to 7:50am PT',

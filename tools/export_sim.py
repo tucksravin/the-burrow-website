@@ -74,8 +74,9 @@ def deck_of(name):
 
 
 def read(run, name):
+    if not name: return None   # a league of second commanders only (alts-eight1) has no list of the deck's own to read
     p = os.path.join(MEASURE, run, "lists", name + ".txt")
-    return fetch.read_list(p) if name and os.path.exists(p) else None
+    return fetch.read_list(p) if os.path.exists(p) else None
 
 
 def card_in(deck, line):
@@ -102,16 +103,22 @@ def trades(names, run, name, deck):
     """What a list traded, against the list it came from."""
     if name.endswith("-alt"):
         # led by its second commander: read the package from the two lists, against the deck's own list in this run
-        main = next((n for n in names if deck_of(n) == deck and not n.endswith("-alt")), None)
+        # (the list as it prints where the run has one: alania1 also plays three trial packages for the otters' second)
+        own = [n for n in names if deck_of(n) == deck and not n.endswith("-alt")]
+        main = deck + "-art" if deck + "-art" in own else next(iter(own), None)
         a, b = read(run, name), read(run, main)
         if not (a and b): return dict(second=SECOND.get(deck))
         (ca, xa), (cb, xb) = hundred(a), hundred(b)
         return dict(second=ca, against=main, was=cb, out=sorted((xb - xa).elements()), into=sorted((xa - xb).elements()))
+    # a trial package for the second commander (mabel1's mice-wide): led by the second, so the deck's page shows it under
+    # that commander. It has no `was`: it is traded from the package before it, not from the deck's own list.
+    own = read(run, name)
+    led = {"second": hundred(own)[0]} if own and deck in SECOND and hundred(own)[0] == SECOND[deck].split(" // ")[0] else {}
     e = relisted(run, name)
-    if not e or not e["out"]: return {}
+    if not e or not e["out"]: return led
     # a list that only changed since the round before (the squirrels' one card) says so in that round, not after it
-    if e["from"] == name and e["run"] != run: return {}
-    return dict(made_in=e["run"], since=e["since"], against=e["from"].split("/")[-1], why=e["why"], out=e["out"],
+    if e["from"] == name and e["run"] != run: return led
+    return dict(led, made_in=e["run"], since=e["since"], against=e["from"].split("/")[-1], why=e["why"], out=e["out"],
                 into=[card_in(deck, c) for c in e["in"]])
 
 

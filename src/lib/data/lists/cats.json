@@ -1147,6 +1147,7 @@
   },
   {
    "name": "Innkeeper's Talent",
+   "print": "941b0afc-0e8f-45f2-ae7f-07595e164611",
    "img": "https://cards.scryfall.io/normal/front/9/4/941b0afc-0e8f-45f2-ae7f-07595e164611.jpg"
   },
   {
@@ -1160,10 +1161,12 @@
     "link": "https://scryfall.com/card/f0d1d7a4-6276-4f7e-bc50-5e48eef8f6f8",
     "file": "/cards/cats/overprotect.webp?v=6f507d0def"
    },
+   "print": "079e979f-b618-4625-989c-e0ea5b61ed8a",
    "img": "https://cards.scryfall.io/normal/front/0/7/079e979f-b618-4625-989c-e0ea5b61ed8a.jpg"
   },
   {
    "name": "Sword of Vengeance",
+   "print": "f21b5fc1-7611-44ac-ad8d-1f0c6d4fc9a3",
    "img": "https://cards.scryfall.io/normal/front/f/2/f21b5fc1-7611-44ac-ad8d-1f0c6d4fc9a3.jpg"
   }
  ],
@@ -1871,6 +1874,7 @@
        "link": "https://scryfall.com/card/f0d1d7a4-6276-4f7e-bc50-5e48eef8f6f8",
        "file": "/cards/cats/overprotect.webp?v=6f507d0def"
       },
+      "print": "079e979f-b618-4625-989c-e0ea5b61ed8a",
       "img": "https://cards.scryfall.io/normal/front/0/7/079e979f-b618-4625-989c-e0ea5b61ed8a.jpg"
      },
      {
@@ -1983,6 +1987,7 @@
      },
      {
       "name": "Sword of Vengeance",
+      "print": "f21b5fc1-7611-44ac-ad8d-1f0c6d4fc9a3",
       "img": "https://cards.scryfall.io/normal/front/f/2/f21b5fc1-7611-44ac-ad8d-1f0c6d4fc9a3.jpg"
      },
      {
@@ -2026,6 +2031,7 @@
      },
      {
       "name": "Innkeeper's Talent",
+      "print": "941b0afc-0e8f-45f2-ae7f-07595e164611",
       "img": "https://cards.scryfall.io/normal/front/9/4/941b0afc-0e8f-45f2-ae7f-07595e164611.jpg"
      },
      {

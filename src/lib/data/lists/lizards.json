@@ -13,14 +13,17 @@
    "cards": [
     {
      "name": "Agate Instigator",
+     "print": "9f838603-f7cd-497d-8d2b-d4cca03c1af7",
      "img": "https://cards.scryfall.io/normal/front/9/f/9f838603-f7cd-497d-8d2b-d4cca03c1af7.jpg"
     },
     {
      "name": "Agate-Blade Assassin",
+     "print": "39ebb84a-1c52-4b07-9bd0-b360523b3a5b",
      "img": "https://cards.scryfall.io/normal/front/3/9/39ebb84a-1c52-4b07-9bd0-b360523b3a5b.jpg"
     },
     {
      "name": "Bellows Lizard",
+     "print": "285d2e99-13f1-4ce8-9a54-139de193c1b3",
      "img": "https://cards.scryfall.io/normal/front/2/8/285d2e99-13f1-4ce8-9a54-139de193c1b3.jpg"
     },
     {
@@ -32,13 +35,14 @@
       "set": "OGW",
       "crop": "https://cards.scryfall.io/art_crop/front/3/3/33df4803-b32d-43ae-ac68-b72e45e10b0c.jpg",
       "link": "https://scryfall.com/card/33df4803-b32d-43ae-ac68-b72e45e10b0c",
-      "file": "/cards/lizards/bloodscale-prowler.webp?v=c3881bcc28"
+      "file": "/cards/lizards/bloodscale-prowler.webp?v=cc231a7e2d"
      },
      "print": "8197cc43-c787-4372-81dc-759a9fe24708",
      "img": "https://cards.scryfall.io/normal/front/8/1/8197cc43-c787-4372-81dc-759a9fe24708.jpg"
     },
     {
      "name": "Cindering Cutthroat",
+     "print": "b2ea10dd-21ea-4622-be27-79d03a802b85",
      "img": "https://cards.scryfall.io/normal/front/b/2/b2ea10dd-21ea-4622-be27-79d03a802b85.jpg"
     },
     {
@@ -50,7 +54,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/4/a/4ad70a0b-3845-4b92-9c15-985a3fe0e1f2.jpg",
       "link": "https://scryfall.com/card/4ad70a0b-3845-4b92-9c15-985a3fe0e1f2",
-      "file": "/cards/lizards/dagger-caster.webp?v=c5e5cca6f2"
+      "file": "/cards/lizards/dagger-caster.webp?v=c6ab88891e"
      },
      "print": "fde4b3c2-00fd-4911-a52c-9c8247287cfd",
      "img": "https://cards.scryfall.io/normal/front/f/d/fde4b3c2-00fd-4911-a52c-9c8247287cfd.jpg"
@@ -62,6 +66,7 @@
     },
     {
      "name": "Fireglass Mentor",
+     "print": "b78fbaa3-c580-4290-9c28-b74169aab2fc",
      "img": "https://cards.scryfall.io/normal/front/b/7/b78fbaa3-c580-4290-9c28-b74169aab2fc.jpg"
     },
     {
@@ -73,17 +78,19 @@
       "set": "TOR",
       "crop": "https://cards.scryfall.io/art_crop/front/1/a/1a67768a-6cd9-4163-b941-752f29c87a8d.jpg",
       "link": "https://scryfall.com/card/1a67768a-6cd9-4163-b941-752f29c87a8d",
-      "file": "/cards/lizards/flamecache-gecko.webp?v=4274884aaf"
+      "file": "/cards/lizards/flamecache-gecko.webp?v=388e7ddd89"
      },
      "print": "fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4",
      "img": "https://cards.scryfall.io/normal/front/f/b/fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4.jpg"
     },
     {
      "name": "Frilled Sparkshooter",
+     "print": "674bbd6d-e329-42cf-963d-88d1ce8fe51e",
      "img": "https://cards.scryfall.io/normal/front/6/7/674bbd6d-e329-42cf-963d-88d1ce8fe51e.jpg"
     },
     {
      "name": "Glidedive Duo",
+     "print": "4831e7ae-54e3-4bd9-b5af-52dc29f81715",
      "img": "https://cards.scryfall.io/normal/front/4/8/4831e7ae-54e3-4bd9-b5af-52dc29f81715.jpg"
     },
     {
@@ -95,13 +102,14 @@
       "set": "GTC",
       "crop": "https://cards.scryfall.io/art_crop/front/0/d/0d3c0c43-2d6d-49b8-a112-07611a23ae69.jpg",
       "link": "https://scryfall.com/card/0d3c0c43-2d6d-49b8-a112-07611a23ae69",
-      "file": "/cards/lizards/grotag-thrasher.webp?v=7cebfd7d7e"
+      "file": "/cards/lizards/grotag-thrasher.webp?v=0fd22fa17d"
      },
      "print": "9275cb0a-e777-40f8-934a-a3f6e6071ec6",
      "img": "https://cards.scryfall.io/normal/front/9/2/9275cb0a-e777-40f8-934a-a3f6e6071ec6.jpg"
     },
     {
      "name": "Hearthborn Battler",
+     "print": "bef1cf5c-9738-4062-8cb1-87a372d36687",
      "img": "https://cards.scryfall.io/normal/front/b/e/bef1cf5c-9738-4062-8cb1-87a372d36687.jpg"
     },
     {
@@ -116,10 +124,12 @@
     },
     {
      "name": "Iridescent Vinelasher",
+     "print": "b2bc854c-4e72-48e0-a098-e3451d6e511d",
      "img": "https://cards.scryfall.io/normal/front/b/2/b2bc854c-4e72-48e0-a098-e3451d6e511d.jpg"
     },
     {
      "name": "Kindlespark Duo",
+     "print": "a839fba3-1b66-4dd1-bf43-9b015b44fc81",
      "img": "https://cards.scryfall.io/normal/front/a/8/a839fba3-1b66-4dd1-bf43-9b015b44fc81.jpg"
     },
     {
@@ -134,6 +144,7 @@
     },
     {
      "name": "Magebane Lizard",
+     "print": "62e12566-375f-4f31-aa91-1b13a96d9ece",
      "img": "https://cards.scryfall.io/normal/front/6/2/62e12566-375f-4f31-aa91-1b13a96d9ece.jpg"
     },
     {
@@ -145,29 +156,34 @@
       "set": "MH2",
       "crop": "https://cards.scryfall.io/art_crop/front/4/5/45121709-9f0e-4f60-8dd7-ebc31acdb124.jpg",
       "link": "https://scryfall.com/card/45121709-9f0e-4f60-8dd7-ebc31acdb124",
-      "file": "/cards/lizards/pygmy-pyrosaur.webp?v=81381fb6ac"
+      "file": "/cards/lizards/pygmy-pyrosaur.webp?v=bad5454e52"
      },
      "print": "96136626-4777-4e58-865b-c4d3f6ceb59d",
      "img": "https://cards.scryfall.io/normal/front/7/5/750d62f6-8fc4-4e61-b9d2-b85a4eb7cc61.jpg"
     },
     {
      "name": "Ravine Raider",
+     "print": "874510be-7ecd-4eff-abad-b9594eb4821a",
      "img": "https://cards.scryfall.io/normal/front/8/7/874510be-7ecd-4eff-abad-b9594eb4821a.jpg"
     },
     {
      "name": "Reptilian Recruiter",
+     "print": "81dec453-c9d7-42cb-980a-c82f82bede76",
      "img": "https://cards.scryfall.io/normal/front/8/1/81dec453-c9d7-42cb-980a-c82f82bede76.jpg"
     },
     {
      "name": "Scorch Spitter",
+     "print": "bb701a84-24bd-41ed-9f06-25c8338902a5",
      "img": "https://cards.scryfall.io/normal/front/b/b/bb701a84-24bd-41ed-9f06-25c8338902a5.jpg"
     },
     {
      "name": "Sigiled Skink",
+     "print": "37f84b4d-82db-4e3a-a099-2e438c0a6418",
      "img": "https://cards.scryfall.io/normal/front/3/7/37f84b4d-82db-4e3a-a099-2e438c0a6418.jpg"
     },
     {
      "name": "Skitter of Lizards",
+     "print": "cbbf2caf-9c5f-48a7-8874-161da9de6c97",
      "img": "https://cards.scryfall.io/normal/front/c/b/cbbf2caf-9c5f-48a7-8874-161da9de6c97.jpg"
     },
     {
@@ -177,14 +193,17 @@
     },
     {
      "name": "Steampath Charger",
+     "print": "03bf1296-e347-4070-8c6f-5c362c2f9364",
      "img": "https://cards.scryfall.io/normal/front/0/3/03bf1296-e347-4070-8c6f-5c362c2f9364.jpg"
     },
     {
      "name": "Thorned Moloch",
+     "print": "01ab2615-5a02-4b59-b8bd-577b91a1a0e3",
      "img": "https://cards.scryfall.io/normal/front/0/1/01ab2615-5a02-4b59-b8bd-577b91a1a0e3.jpg"
     },
     {
      "name": "Thought-Stalker Warlock",
+     "print": "42e80284-d489-493b-ae92-95b742d07cb3",
      "img": "https://cards.scryfall.io/normal/front/4/2/42e80284-d489-493b-ae92-95b742d07cb3.jpg"
     },
     {
@@ -201,7 +220,7 @@
       "set": "EXO",
       "crop": "https://cards.scryfall.io/art_crop/front/a/9/a9406050-d76b-4569-a463-e21acaf84166.jpg",
       "link": "https://scryfall.com/card/a9406050-d76b-4569-a463-e21acaf84166",
-      "file": "/cards/lizards/valley-flamecaller.webp?v=b275507859"
+      "file": "/cards/lizards/valley-flamecaller.webp?v=1ee9325442"
      },
      "print": "a0812db4-b7d1-4cf7-aaa5-9c0e784079a1",
      "img": "https://cards.scryfall.io/normal/front/a/0/a0812db4-b7d1-4cf7-aaa5-9c0e784079a1.jpg"
@@ -215,7 +234,7 @@
       "set": "HOU",
       "crop": "https://cards.scryfall.io/art_crop/front/0/7/07b1be52-5e54-4840-bb53-0b2512785e0b.jpg",
       "link": "https://scryfall.com/card/07b1be52-5e54-4840-bb53-0b2512785e0b",
-      "file": "/cards/lizards/viashino-fangtail.webp?v=4c3e4e9428"
+      "file": "/cards/lizards/viashino-fangtail.webp?v=47e961c622"
      },
      "print": "2616dac9-bbcf-453a-9205-8e433a1c62aa",
      "img": "https://cards.scryfall.io/normal/front/2/6/2616dac9-bbcf-453a-9205-8e433a1c62aa.jpg"
@@ -229,7 +248,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/f/2/f266f6da-93b0-4036-b7df-be5eac4e1135.jpg",
       "link": "https://scryfall.com/card/f266f6da-93b0-4036-b7df-be5eac4e1135",
-      "file": "/cards/lizards/viashino-pyromancer.webp?v=03a770c6dd"
+      "file": "/cards/lizards/viashino-pyromancer.webp?v=fb1aa06cfe"
      },
      "print": "9f52ada2-cabc-46a3-99df-271833a86909",
      "img": "https://cards.scryfall.io/normal/front/9/f/9f52ada2-cabc-46a3-99df-271833a86909.jpg"
@@ -249,7 +268,7 @@
       "set": "OTJ",
       "crop": "https://cards.scryfall.io/art_crop/front/f/5/f568803d-65c0-48d7-916f-671267a9e00e.jpg",
       "link": "https://scryfall.com/card/f568803d-65c0-48d7-916f-671267a9e00e",
-      "file": "/cards/lizards/abrade.webp?v=486577b5cf"
+      "file": "/cards/lizards/abrade.webp?v=88e019cf4d"
      },
      "print": "84319dfb-eaf7-4b98-8c4f-30f5e779591b",
      "img": "https://cards.scryfall.io/normal/front/c/1/c1466ae6-9dbc-4ead-844b-9b1ba7274baf.jpg"
@@ -263,7 +282,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/7/3/735e79b1-a3a9-4ddf-8bbc-f756c8a0452b.jpg",
       "link": "https://scryfall.com/card/735e79b1-a3a9-4ddf-8bbc-f756c8a0452b",
-      "file": "/cards/lizards/go-for-the-throat.webp?v=0e3e369263"
+      "file": "/cards/lizards/go-for-the-throat.webp?v=84a4d8d4c2"
      },
      "print": "239015f1-02ba-49d0-b11e-1d9729e9d57e",
      "img": "https://cards.scryfall.io/normal/front/2/3/239015f1-02ba-49d0-b11e-1d9729e9d57e.jpg"
@@ -277,9 +296,9 @@
       "set": "MKM",
       "crop": "https://cards.scryfall.io/art_crop/front/2/2/2260036c-cc6f-4016-8d8c-4953ce5b22d3.jpg",
       "link": "https://scryfall.com/card/2260036c-cc6f-4016-8d8c-4953ce5b22d3",
-      "file": "/cards/lizards/lightning-bolt.webp?v=641ecd3cb5"
+      "file": "/cards/lizards/lightning-bolt.webp?v=eb2fe7e978"
      },
-     "print": "435589bb-27c6-4a6d-9d63-394d5092b9d8",
+     "print": "0852f9f3-d7ef-4d31-93e3-93bc7c5a4ec9",
      "img": "https://cards.scryfall.io/normal/front/0/8/0852f9f3-d7ef-4d31-93e3-93bc7c5a4ec9.jpg"
     },
     {
@@ -291,16 +310,19 @@
       "set": "YBLB",
       "crop": "https://cards.scryfall.io/art_crop/front/1/7/17a0c81a-94b4-4771-b9af-5ed9ba9654bc.jpg",
       "link": "https://scryfall.com/card/17a0c81a-94b4-4771-b9af-5ed9ba9654bc",
-      "file": "/cards/lizards/rakdos-charm.webp?v=748326416b"
+      "file": "/cards/lizards/rakdos-charm.webp?v=4fde47dcf8"
      },
+     "print": "64b67170-1602-4050-80c0-ade2a6cac211",
      "img": "https://cards.scryfall.io/normal/front/6/4/64b67170-1602-4050-80c0-ade2a6cac211.jpg"
     },
     {
      "name": "Savor",
+     "print": "1397f689-dca1-4d35-864b-92c5606afb9a",
      "img": "https://cards.scryfall.io/normal/front/1/3/1397f689-dca1-4d35-864b-92c5606afb9a.jpg"
     },
     {
      "name": "Scales of Shale",
+     "print": "9ae14276-dbbd-4257-80e9-accd6c19f5b2",
      "img": "https://cards.scryfall.io/normal/front/9/a/9ae14276-dbbd-4257-80e9-accd6c19f5b2.jpg"
     },
     {
@@ -317,7 +339,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/9/6/96d5de3e-0440-4dd1-899c-ab40c0752343.jpg",
       "link": "https://scryfall.com/card/96d5de3e-0440-4dd1-899c-ab40c0752343",
-      "file": "/cards/lizards/terminate.webp?v=53d1f0f194"
+      "file": "/cards/lizards/terminate.webp?v=05aa6115a8"
      },
      "print": "21f579c9-4b74-4461-8812-dcfd68fd2b97",
      "img": "https://cards.scryfall.io/normal/front/2/1/21f579c9-4b74-4461-8812-dcfd68fd2b97.jpg"
@@ -337,7 +359,7 @@
       "set": "HBG",
       "crop": "https://cards.scryfall.io/art_crop/front/3/7/37027949-967a-4215-aa14-f6e3e6bd880c.jpg",
       "link": "https://scryfall.com/card/37027949-967a-4215-aa14-f6e3e6bd880c",
-      "file": "/cards/lizards/diresight.webp?v=0c99df8b55"
+      "file": "/cards/lizards/diresight.webp?v=a326ee483d"
      },
      "print": "fada29c0-5293-40a4-b36d-d073ee99e650",
      "img": "https://cards.scryfall.io/normal/front/f/a/fada29c0-5293-40a4-b36d-d073ee99e650.jpg"
@@ -351,13 +373,14 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/e/d/ed2f61d7-4eb0-41c5-8a34-a0793c2abc51.jpg",
       "link": "https://scryfall.com/card/ed2f61d7-4eb0-41c5-8a34-a0793c2abc51",
-      "file": "/cards/lizards/feed-the-swarm.webp?v=9eb4122c6b"
+      "file": "/cards/lizards/feed-the-swarm.webp?v=671085dbda"
      },
      "print": "e66d4541-160c-4137-98e7-0eaa692c7d7a",
      "img": "https://cards.scryfall.io/normal/front/e/6/e66d4541-160c-4137-98e7-0eaa692c7d7a.jpg"
     },
     {
      "name": "Fell",
+     "print": "c96ac326-de44-470b-a592-a4c2a052c091",
      "img": "https://cards.scryfall.io/normal/front/c/9/c96ac326-de44-470b-a592-a4c2a052c091.jpg"
     },
     {
@@ -369,7 +392,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/7/4/742c0409-9abd-4559-b52e-932cc90c531a.jpg",
       "link": "https://scryfall.com/card/742c0409-9abd-4559-b52e-932cc90c531a",
-      "file": "/cards/lizards/night-s-whisper.webp?v=4741f1f2e0"
+      "file": "/cards/lizards/night-s-whisper.webp?v=41dd01c94f"
      },
      "print": "b7d4377e-d96f-475b-9512-0a1c4fbcd4e3",
      "img": "https://cards.scryfall.io/normal/front/c/6/c6627166-bf0e-49f2-9077-252cfb0fab4d.jpg"
@@ -383,8 +406,9 @@
       "set": "SCH",
       "crop": "https://cards.scryfall.io/art_crop/front/4/f/4fb3e1d1-ab89-4bdc-8a34-fc45fa477419.jpg",
       "link": "https://scryfall.com/card/4fb3e1d1-ab89-4bdc-8a34-fc45fa477419",
-      "file": "/cards/lizards/playful-shove.webp?v=9bc433685e"
+      "file": "/cards/lizards/playful-shove.webp?v=313bb3bf54"
      },
+     "print": "07956edf-34c1-4218-9784-ddbca13e380c",
      "img": "https://cards.scryfall.io/normal/front/0/7/07956edf-34c1-4218-9784-ddbca13e380c.jpg"
     },
     {
@@ -396,12 +420,14 @@
       "set": "STX",
       "crop": "https://cards.scryfall.io/art_crop/front/0/2/02fdc551-0b22-49f4-8765-143ad82f16a3.jpg",
       "link": "https://scryfall.com/card/02fdc551-0b22-49f4-8765-143ad82f16a3",
-      "file": "/cards/lizards/sign-in-blood.webp?v=dd17defc54"
+      "file": "/cards/lizards/sign-in-blood.webp?v=178c1f6c39"
      },
+     "print": "0111bf5d-7132-4cf2-b27d-efba3ad9477a",
      "img": "https://cards.scryfall.io/normal/front/0/1/0111bf5d-7132-4cf2-b27d-efba3ad9477a.jpg"
     },
     {
      "name": "Stargaze",
+     "print": "777fc599-8de7-44d2-8fdd-9bddf5948a0c",
      "img": "https://cards.scryfall.io/normal/front/7/7/777fc599-8de7-44d2-8fdd-9bddf5948a0c.jpg"
     }
    ]
@@ -419,7 +445,7 @@
       "set": "WAR",
       "crop": "https://cards.scryfall.io/art_crop/front/1/7/17315a12-a7f8-45ba-ac3b-a62c789e75d0.jpg",
       "link": "https://scryfall.com/card/17315a12-a7f8-45ba-ac3b-a62c789e75d0",
-      "file": "/cards/lizards/arcane-signet.webp?v=09effb7156"
+      "file": "/cards/lizards/arcane-signet.webp?v=0593d53631"
      },
      "print": "c6b6117c-faab-4bbb-b851-07bd8061ef03",
      "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
@@ -433,8 +459,9 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/0/2/02134775-9c86-4f1a-af2e-5c1f531038fe.jpg",
       "link": "https://scryfall.com/card/02134775-9c86-4f1a-af2e-5c1f531038fe",
-      "file": "/cards/lizards/banner-of-kinship.webp?v=f277b426c6"
+      "file": "/cards/lizards/banner-of-kinship.webp?v=eab448a665"
      },
+     "print": "a14c16c0-4053-46b0-8fa6-be8b4a7a1c8a",
      "img": "https://cards.scryfall.io/normal/front/a/1/a14c16c0-4053-46b0-8fa6-be8b4a7a1c8a.jpg"
     },
     {
@@ -446,8 +473,9 @@
       "set": "FDN",
       "crop": "https://cards.scryfall.io/art_crop/front/9/0/905d3e02-ea06-45e7-9adb-c8e7583323a2.jpg",
       "link": "https://scryfall.com/card/905d3e02-ea06-45e7-9adb-c8e7583323a2",
-      "file": "/cards/lizards/fellwar-stone.webp?v=9eedda2bb4"
+      "file": "/cards/lizards/fellwar-stone.webp?v=093eafbe73"
      },
+     "print": "e99c4fec-eb21-4288-a12f-1c58c4946bae",
      "img": "https://cards.scryfall.io/normal/front/e/9/e99c4fec-eb21-4288-a12f-1c58c4946bae.jpg"
     },
     {
@@ -459,7 +487,7 @@
       "set": "BLC",
       "crop": "https://cards.scryfall.io/art_crop/front/2/7/27a233b3-aeb3-4bc4-8c81-fcca514c3eb5.jpg",
       "link": "https://scryfall.com/card/27a233b3-aeb3-4bc4-8c81-fcca514c3eb5",
-      "file": "/cards/lizards/icon-of-ancestry.webp?v=59619cfc47"
+      "file": "/cards/lizards/icon-of-ancestry.webp?v=9c3d7b1394"
      },
      "print": "f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db",
      "img": "https://cards.scryfall.io/normal/front/f/6/f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db.jpg"
@@ -470,7 +498,7 @@
       "kind": "pasted",
       "artist": "Elvira Shakirova",
       "from": "Red Rock of Ravannis, Sorcery: Contested Realm",
-      "file": "/cards/lizards/mind-stone.webp?v=1ea71b3cef"
+      "file": "/cards/lizards/mind-stone.webp?v=662ccffd49"
      },
      "print": "62901ae9-98dd-466b-8358-f5abd765b3c0",
      "img": "https://cards.scryfall.io/normal/front/5/c/5cf95476-27ed-487d-8459-c97a921bb808.jpg"
@@ -484,7 +512,7 @@
       "set": "PRM",
       "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c9f97ae-fc26-4b1e-8f37-19a46f0dbd13.jpg",
       "link": "https://scryfall.com/card/4c9f97ae-fc26-4b1e-8f37-19a46f0dbd13",
-      "file": "/cards/lizards/patchwork-banner.webp?v=6459cef174"
+      "file": "/cards/lizards/patchwork-banner.webp?v=d61718c127"
      },
      "print": "205c527c-0055-4d2a-86b1-18d1c58a898d",
      "img": "https://cards.scryfall.io/normal/front/a/8/a8a982c8-bc08-44ba-b3ed-9e4b124615d6.jpg"
@@ -498,12 +526,14 @@
       "set": "RNA",
       "crop": "https://cards.scryfall.io/art_crop/front/1/e/1ec78880-a8ec-4c87-bc3f-e2a79d154884.jpg",
       "link": "https://scryfall.com/card/1ec78880-a8ec-4c87-bc3f-e2a79d154884",
-      "file": "/cards/lizards/rakdos-signet.webp?v=386f874293"
+      "file": "/cards/lizards/rakdos-signet.webp?v=7b18c582b0"
      },
+     "print": "a263e71d-953f-4648-b326-33133cfa7e00",
      "img": "https://cards.scryfall.io/normal/front/a/2/a263e71d-953f-4648-b326-33133cfa7e00.jpg"
     },
     {
      "name": "Sinister Monolith",
+     "print": "2a15e06c-2608-4e7a-a16c-d35417669d86",
      "img": "https://cards.scryfall.io/normal/front/2/a/2a15e06c-2608-4e7a-a16c-d35417669d86.jpg"
     },
     {
@@ -515,7 +545,7 @@
       "set": "2XM",
       "crop": "https://cards.scryfall.io/art_crop/front/4/5/45bbbf9b-8fee-4c32-a513-02dac6ac8a39.jpg",
       "link": "https://scryfall.com/card/45bbbf9b-8fee-4c32-a513-02dac6ac8a39",
-      "file": "/cards/lizards/sol-ring.webp?v=ba6d2b9ed8"
+      "file": "/cards/lizards/sol-ring.webp?v=952cd4516a"
      },
      "print": "8ee443cc-e17a-493b-9c93-1f9e141a30e4",
      "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
@@ -529,7 +559,7 @@
       "set": "RAV",
       "crop": "https://cards.scryfall.io/art_crop/front/f/a/fac88052-96a3-4a4d-95a2-c5a652fcb275.jpg",
       "link": "https://scryfall.com/card/fac88052-96a3-4a4d-95a2-c5a652fcb275",
-      "file": "/cards/lizards/thought-vessel.webp?v=497827164a"
+      "file": "/cards/lizards/thought-vessel.webp?v=7aaee4245e"
      },
      "print": "ddd26152-5e1f-4c48-99e0-a4fdc5155d98",
      "img": "https://cards.scryfall.io/normal/front/b/7/b7a24bfc-bae0-4b21-9054-68723a1adeae.jpg"
@@ -543,7 +573,7 @@
       "set": "YBLB",
       "crop": "https://cards.scryfall.io/art_crop/front/4/6/46d4875f-735f-4ea9-8480-e5375d11db60.jpg",
       "link": "https://scryfall.com/card/46d4875f-735f-4ea9-8480-e5375d11db60",
-      "file": "/cards/lizards/vanquisher-s-banner.webp?v=a60158a1f9"
+      "file": "/cards/lizards/vanquisher-s-banner.webp?v=b039741464"
      },
      "print": "60b7a85f-3a30-4ece-9bbb-61f3c4b796b8",
      "img": "https://cards.scryfall.io/normal/front/8/e/8eae5f95-909e-4de7-b767-8a16bdba5ede.jpg"
@@ -563,7 +593,7 @@
       "set": "F12",
       "crop": "https://cards.scryfall.io/art_crop/front/f/8/f8442521-57b8-4353-b6d0-61f1837567e1.jpg",
       "link": "https://scryfall.com/card/f8442521-57b8-4353-b6d0-61f1837567e1",
-      "file": "/cards/lizards/impact-tremors.webp?v=75c12b6e19"
+      "file": "/cards/lizards/impact-tremors.webp?v=6ff102ebea"
      },
      "print": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07",
      "img": "https://cards.scryfall.io/normal/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.jpg"
@@ -577,7 +607,7 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/d/f/df900308-8432-4a0a-be21-17482026012b.jpg",
       "link": "https://scryfall.com/card/df900308-8432-4a0a-be21-17482026012b",
-      "file": "/cards/lizards/phyrexian-arena.webp?v=8bb67bfecc"
+      "file": "/cards/lizards/phyrexian-arena.webp?v=4a8ada573d"
      },
      "print": "e6db1ad2-ed85-4084-976e-da1933f4d008",
      "img": "https://cards.scryfall.io/normal/front/e/6/e6db1ad2-ed85-4084-976e-da1933f4d008.jpg"
@@ -591,7 +621,7 @@
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/f/0/f0cadc1b-3434-4c38-b414-0f5ab4ca52a0.jpg",
       "link": "https://scryfall.com/card/f0cadc1b-3434-4c38-b414-0f5ab4ca52a0",
-      "file": "/cards/lizards/shared-animosity.webp?v=d5aefcecd7"
+      "file": "/cards/lizards/shared-animosity.webp?v=36f5beb65b"
      },
      "print": "1bd77ae9-c5ba-44af-80e9-7c852722ef6c",
      "img": "https://cards.scryfall.io/normal/front/f/e/fe332c46-90f0-4cc0-8bf1-35a3934ff8a0.jpg"
@@ -621,7 +651,7 @@
       "set": "5ED",
       "crop": "https://cards.scryfall.io/art_crop/front/9/b/9bb66579-0840-4ec3-aa6a-731874662dbb.jpg",
       "link": "https://scryfall.com/card/9bb66579-0840-4ec3-aa6a-731874662dbb",
-      "file": "/cards/lizards/command-tower.webp?v=86986b3eba"
+      "file": "/cards/lizards/command-tower.webp?v=7df0cb838c"
      },
      "print": "1ac6cb62-45da-4e9a-84c6-09e6eacf0664",
      "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
@@ -655,8 +685,9 @@
       "set": "BLB",
       "crop": "https://cards.scryfall.io/art_crop/front/4/d/4dbfdbdd-6322-4ea6-9680-d4e480d78437.jpg",
       "link": "https://scryfall.com/card/4dbfdbdd-6322-4ea6-9680-d4e480d78437",
-      "file": "/cards/lizards/mudflat-village.webp?v=d966647d0f"
+      "file": "/cards/lizards/mudflat-village.webp?v=2e2a4dd452"
      },
+     "print": "53ec4ad3-9cf0-4f1b-a9db-d63feee594ab",
      "img": "https://cards.scryfall.io/normal/front/5/3/53ec4ad3-9cf0-4f1b-a9db-d63feee594ab.jpg"
     },
     {
@@ -668,7 +699,7 @@
       "set": "ELD",
       "crop": "https://cards.scryfall.io/art_crop/front/e/5/e52fa771-eaff-48e0-8c23-d118dc4b3438.jpg",
       "link": "https://scryfall.com/card/e52fa771-eaff-48e0-8c23-d118dc4b3438",
-      "file": "/cards/lizards/path-of-ancestry.webp?v=88e1897829"
+      "file": "/cards/lizards/path-of-ancestry.webp?v=951e08b180"
      },
      "print": "c047dedc-43bc-4a7c-bca4-182283c89069",
      "img": "https://cards.scryfall.io/normal/front/8/2/821cb722-146d-447e-907d-dc97baa5bc4f.jpg"
@@ -682,8 +713,9 @@
       "set": "ALL",
       "crop": "https://cards.scryfall.io/art_crop/front/1/4/1438606d-556d-4b96-9662-fcac051af045.jpg",
       "link": "https://scryfall.com/card/1438606d-556d-4b96-9662-fcac051af045",
-      "file": "/cards/lizards/rockface-village.webp?v=054fc09438"
+      "file": "/cards/lizards/rockface-village.webp?v=6db5e91e9e"
      },
+     "print": "62799d24-39a6-4e66-8ac3-7cafa99e6e6d",
      "img": "https://cards.scryfall.io/normal/front/6/2/62799d24-39a6-4e66-8ac3-7cafa99e6e6d.jpg"
     },
     {
@@ -695,7 +727,7 @@
       "set": "M20",
       "crop": "https://cards.scryfall.io/art_crop/front/f/d/fde9e9cb-68ab-4856-8ad6-30f66666dd93.jpg",
       "link": "https://scryfall.com/card/fde9e9cb-68ab-4856-8ad6-30f66666dd93",
-      "file": "/cards/lizards/rogue-s-passage.webp?v=3777ee413c"
+      "file": "/cards/lizards/rogue-s-passage.webp?v=d091a348a4"
      },
      "print": "79bf2933-b4c0-4335-9754-dae1a7c021cf",
      "img": "https://cards.scryfall.io/normal/front/2/e/2e38a5d6-9e99-4ace-ad2b-8dced251a0f2.jpg"
@@ -714,7 +746,7 @@
       "set": "MID",
       "crop": "https://cards.scryfall.io/art_crop/front/c/b/cb471f90-46f2-4037-87fc-f523fc9d004f.jpg",
       "link": "https://scryfall.com/card/cb471f90-46f2-4037-87fc-f523fc9d004f",
-      "file": "/cards/lizards/sulfurous-springs.webp?v=789d9c521b"
+      "file": "/cards/lizards/sulfurous-springs.webp?v=d8fd984159"
      },
      "print": "be340a1c-f1e7-446e-ae91-86ecb884479c",
      "img": "https://cards.scryfall.io/normal/front/b/e/be340a1c-f1e7-446e-ae91-86ecb884479c.jpg"
@@ -748,8 +780,9 @@
       "set": "NEO",
       "crop": "https://cards.scryfall.io/art_crop/front/d/5/d5af3569-3e66-4a50-aca0-c17c799dca28.jpg",
       "link": "https://scryfall.com/card/d5af3569-3e66-4a50-aca0-c17c799dca28",
-      "file": "/cards/lizards/three-tree-city.webp?v=e2e8642630"
+      "file": "/cards/lizards/three-tree-city.webp?v=ac4f0e51e0"
      },
+     "print": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
      "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
     }
    ]
@@ -766,8 +799,9 @@
     "set": "MH1",
     "crop": "https://cards.scryfall.io/art_crop/front/f/a/fad4fc18-6f2c-45e4-a2c7-c2068b4f1a92.jpg",
     "link": "https://scryfall.com/card/fad4fc18-6f2c-45e4-a2c7-c2068b4f1a92",
-    "file": "/cards/lizards/early-winter.webp?v=92db36f58f"
+    "file": "/cards/lizards/early-winter.webp?v=23b641e3ed"
    },
+   "print": "5030e6ac-211d-4145-8c87-998a8351a467",
    "img": "https://cards.scryfall.io/normal/front/5/0/5030e6ac-211d-4145-8c87-998a8351a467.jpg"
   },
   {
@@ -779,8 +813,9 @@
     "set": "M21",
     "crop": "https://cards.scryfall.io/art_crop/front/8/b/8b807033-2273-4415-95b8-eb2dafed2967.jpg",
     "link": "https://scryfall.com/card/8b807033-2273-4415-95b8-eb2dafed2967",
-    "file": "/cards/lizards/wildfire-howl.webp?v=a4f9874188"
+    "file": "/cards/lizards/wildfire-howl.webp?v=81ea3da01f"
    },
+   "print": "7392d397-9836-4df2-944d-c930c9566811",
    "img": "https://cards.scryfall.io/normal/front/7/3/7392d397-9836-4df2-944d-c930c9566811.jpg"
   },
   {
@@ -792,17 +827,19 @@
     "set": "ARB",
     "crop": "https://cards.scryfall.io/art_crop/front/2/6/260fe443-ca03-42b1-bcee-86e5173c1aaf.jpg",
     "link": "https://scryfall.com/card/260fe443-ca03-42b1-bcee-86e5173c1aaf",
-    "file": "/cards/lizards/cruelclaw-s-heist.webp?v=437ca98d68"
+    "file": "/cards/lizards/cruelclaw-s-heist.webp?v=1cd68f24ae"
    },
    "print": "cab4539a-0157-4cbe-b50f-6e2575df74e9",
    "img": "https://cards.scryfall.io/normal/front/c/a/cab4539a-0157-4cbe-b50f-6e2575df74e9.jpg"
   },
   {
    "name": "Horned Stoneseeker",
+   "print": "5cd965a9-caa2-42a3-b2f9-e4f57341ac27",
    "img": "https://cards.scryfall.io/normal/front/5/c/5cd965a9-caa2-42a3-b2f9-e4f57341ac27.jpg"
   },
   {
    "name": "Weldfast Monitor",
+   "print": "75720c1b-8b04-4e45-ab47-018c04576e83",
    "img": "https://cards.scryfall.io/normal/front/7/5/75720c1b-8b04-4e45-ab47-018c04576e83.jpg"
   },
   {
@@ -814,8 +851,9 @@
     "set": "MH3",
     "crop": "https://cards.scryfall.io/art_crop/front/5/f/5feba5d6-99a6-4e9b-8a7d-90d955868fc3.jpg",
     "link": "https://scryfall.com/card/5feba5d6-99a6-4e9b-8a7d-90d955868fc3",
-    "file": "/cards/lizards/thornplate-intimidator.webp?v=84875386d2"
+    "file": "/cards/lizards/thornplate-intimidator.webp?v=048887c579"
    },
+   "print": "42f66c4a-feaa-4ba6-aa56-955b43329a9e",
    "img": "https://cards.scryfall.io/normal/front/4/2/42f66c4a-feaa-4ba6-aa56-955b43329a9e.jpg"
   },
   {
@@ -827,12 +865,14 @@
     "set": "THS",
     "crop": "https://cards.scryfall.io/art_crop/front/8/9/89a2c408-e953-4386-abaf-4af85aba9620.jpg",
     "link": "https://scryfall.com/card/89a2c408-e953-4386-abaf-4af85aba9620",
-    "file": "/cards/lizards/short-bow.webp?v=4244219560"
+    "file": "/cards/lizards/short-bow.webp?v=1d4fdb683e"
    },
+   "print": "51d8b72b-fa8f-48d3-bddc-d3ce9b8ba2ea",
    "img": "https://cards.scryfall.io/normal/front/5/1/51d8b72b-fa8f-48d3-bddc-d3ce9b8ba2ea.jpg"
   },
   {
    "name": "Uncharted Haven",
+   "print": "68b90f54-d629-4126-82cc-13b51d6c1c3e",
    "img": "https://cards.scryfall.io/normal/front/6/8/68b90f54-d629-4126-82cc-13b51d6c1c3e.jpg"
   },
   {
@@ -844,8 +884,9 @@
     "set": "TPR",
     "crop": "https://cards.scryfall.io/art_crop/front/3/b/3be5afe3-e841-452c-81c2-daf6e6915fec.jpg",
     "link": "https://scryfall.com/card/3be5afe3-e841-452c-81c2-daf6e6915fec",
-    "file": "/cards/lizards/laughing-jasper-flint.webp?v=b375d5185c"
+    "file": "/cards/lizards/laughing-jasper-flint.webp?v=2c8444b951"
    },
+   "print": "af0b3a41-ba99-41e8-bcfb-5796500c17c7",
    "img": "https://cards.scryfall.io/normal/front/a/f/af0b3a41-ba99-41e8-bcfb-5796500c17c7.jpg"
   },
   {
@@ -857,7 +898,7 @@
     "set": "GRN",
     "crop": "https://cards.scryfall.io/art_crop/front/2/5/2571d168-38d4-46d7-afae-ffbd12bd2313.jpg",
     "link": "https://scryfall.com/card/2571d168-38d4-46d7-afae-ffbd12bd2313",
-    "file": "/cards/lizards/rampart-crawler.webp?v=8237f2e4e3"
+    "file": "/cards/lizards/rampart-crawler.webp?v=5204b7c153"
    },
    "print": "8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4",
    "img": "https://cards.scryfall.io/normal/front/8/b/8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4.jpg"
@@ -871,7 +912,7 @@
     "set": "MOM",
     "crop": "https://cards.scryfall.io/art_crop/front/e/b/eb17b083-413b-4a09-a935-ac27594e3bd6.jpg",
     "link": "https://scryfall.com/card/eb17b083-413b-4a09-a935-ac27594e3bd6",
-    "file": "/cards/lizards/riveteers-requisitioner.webp?v=ea20ebbf95"
+    "file": "/cards/lizards/riveteers-requisitioner.webp?v=08b01e6ff1"
    },
    "print": "8ab5152d-767a-47d5-acfc-f439810aaeea",
    "img": "https://cards.scryfall.io/normal/front/8/a/8ab5152d-767a-47d5-acfc-f439810aaeea.jpg"
@@ -885,13 +926,14 @@
     "set": "ECL",
     "crop": "https://cards.scryfall.io/art_crop/front/e/5/e58f0722-9ad1-4952-9aee-ea8137c58911.jpg",
     "link": "https://scryfall.com/card/e58f0722-9ad1-4952-9aee-ea8137c58911",
-    "file": "/cards/lizards/pyrotechnic-performer.webp?v=d31514ddcf"
+    "file": "/cards/lizards/pyrotechnic-performer.webp?v=db154acc99"
    },
    "print": "0fa5671b-2651-4944-a50a-c768ec70229e",
    "img": "https://cards.scryfall.io/normal/front/0/f/0fa5671b-2651-4944-a50a-c768ec70229e.jpg"
   },
   {
    "name": "Viashino Racketeer",
+   "print": "bf4c2d22-9c36-42cc-854d-f96410bb5cf1",
    "img": "https://cards.scryfall.io/normal/front/b/f/bf4c2d22-9c36-42cc-854d-f96410bb5cf1.jpg"
   },
   {
@@ -903,7 +945,7 @@
     "set": "DMU",
     "crop": "https://cards.scryfall.io/art_crop/front/7/a/7ae6f015-2ad6-4b8e-8590-c2c2d01b6d98.jpg",
     "link": "https://scryfall.com/card/7ae6f015-2ad6-4b8e-8590-c2c2d01b6d98",
-    "file": "/cards/lizards/hellspur-posse-boss.webp?v=d299ce9113"
+    "file": "/cards/lizards/hellspur-posse-boss.webp?v=8e4d694109"
    },
    "print": "5f348c7e-7d72-40f1-a65f-ee7ff4b09412",
    "img": "https://cards.scryfall.io/normal/front/5/f/5f348c7e-7d72-40f1-a65f-ee7ff4b09412.jpg"
@@ -917,7 +959,7 @@
     "set": "MH2",
     "crop": "https://cards.scryfall.io/art_crop/front/7/d/7d92f037-a121-428a-ac53-98437366ecfd.jpg",
     "link": "https://scryfall.com/card/7d92f037-a121-428a-ac53-98437366ecfd",
-    "file": "/cards/lizards/graywater-s-fixer.webp?v=1e6163c2d0"
+    "file": "/cards/lizards/graywater-s-fixer.webp?v=193ada3472"
    },
    "print": "958cef68-8417-40c1-8943-c816a3c8a2fd",
    "img": "https://cards.scryfall.io/normal/front/9/5/958cef68-8417-40c1-8943-c816a3c8a2fd.jpg"
@@ -931,7 +973,7 @@
     "set": "UNF",
     "crop": "https://cards.scryfall.io/art_crop/front/e/7/e7c7254a-68fd-4841-9f88-ebf54d5e9731.jpg",
     "link": "https://scryfall.com/card/e7c7254a-68fd-4841-9f88-ebf54d5e9731",
-    "file": "/cards/lizards/mezzio-mugger.webp?v=6c86773d3b"
+    "file": "/cards/lizards/mezzio-mugger.webp?v=305879b3e9"
    },
    "print": "768e84a3-41b9-4f54-ae29-e5c7ae109e9a",
    "img": "https://cards.scryfall.io/normal/front/7/6/768e84a3-41b9-4f54-ae29-e5c7ae109e9a.jpg"
@@ -939,7 +981,7 @@
   {
    "name": "Champion's Helm",
    "print": "dcad6846-0b35-4193-b647-16e597357f9b",
-   "img": "https://cards.scryfall.io/normal/front/d/c/dcad6846-0b35-4193-b647-16e597357f9b.jpg"
+   "img": "https://cards.scryfall.io/normal/front/c/6/c6548a30-577a-47e7-aa6e-8f6db1f7b78e.jpg"
   },
   {
    "name": "Fire-Belly Changeling",
@@ -950,9 +992,10 @@
     "set": "FRA",
     "crop": "https://cards.scryfall.io/art_crop/front/4/4/4404d9d4-9cdd-4dad-a4f6-574d90db5052.jpg",
     "link": "https://scryfall.com/card/4404d9d4-9cdd-4dad-a4f6-574d90db5052",
-    "file": "/cards/lizards/fire-belly-changeling.webp?v=cb77e7012b"
+    "file": "/cards/lizards/fire-belly-changeling.webp?v=192aea1d31"
    },
-   "img": "https://cards.scryfall.io/normal/front/8/0/803f388a-0f92-4984-ace5-02fbeaa0cf28.jpg"
+   "print": "803f388a-0f92-4984-ace5-02fbeaa0cf28",
+   "img": "https://cards.scryfall.io/normal/front/d/4/d4732342-71a4-4079-b549-f4454945273a.jpg"
   },
   {
    "name": "Ghostly Changeling",
@@ -963,19 +1006,20 @@
     "set": "DCI",
     "crop": "https://cards.scryfall.io/art_crop/front/3/1/310038c2-685e-4f1b-b91f-7a5ad2b0646f.jpg",
     "link": "https://scryfall.com/card/310038c2-685e-4f1b-b91f-7a5ad2b0646f",
-    "file": "/cards/lizards/ghostly-changeling.webp?v=95209c1320"
+    "file": "/cards/lizards/ghostly-changeling.webp?v=513c1acd78"
    },
-   "img": "https://cards.scryfall.io/normal/front/7/d/7d9f1fda-8a94-48fe-9682-5b2fdbc31bad.jpg"
+   "print": "7d9f1fda-8a94-48fe-9682-5b2fdbc31bad",
+   "img": "https://cards.scryfall.io/normal/front/d/7/d7218726-dfa2-4d13-a210-5d54024e2d27.jpg"
   },
   {
    "name": "Gleaming Barrier",
    "print": "62447a76-4aa7-4823-941e-84bc18eb672a",
-   "img": "https://cards.scryfall.io/normal/front/6/2/62447a76-4aa7-4823-941e-84bc18eb672a.jpg"
+   "img": "https://cards.scryfall.io/normal/front/1/b/1b49b009-e6f2-494a-9235-f5c25c2d70a9.jpg"
   },
   {
    "name": "Goldvein Pick",
    "print": "9bf5e4ad-a6e9-4b7c-a1ec-8246d3a3b6ca",
-   "img": "https://cards.scryfall.io/normal/front/9/b/9bf5e4ad-a6e9-4b7c-a1ec-8246d3a3b6ca.jpg"
+   "img": "https://cards.scryfall.io/normal/front/a/2/a241317d-2277-467e-a8f9-aa71c944e244.jpg"
   },
   {
    "name": "Impulsive Pilferer",
@@ -986,14 +1030,15 @@
     "set": "IKO",
     "crop": "https://cards.scryfall.io/art_crop/front/c/c/cc2fd581-5cf8-4154-90dd-922afddcd556.jpg",
     "link": "https://scryfall.com/card/cc2fd581-5cf8-4154-90dd-922afddcd556",
-    "file": "/cards/lizards/impulsive-pilferer.webp?v=6e7398e5e3"
+    "file": "/cards/lizards/impulsive-pilferer.webp?v=77b7ca84b2"
    },
+   "print": "0f020359-5ad1-43c4-8588-172be635cccc",
    "img": "https://cards.scryfall.io/normal/front/0/f/0f020359-5ad1-43c4-8588-172be635cccc.jpg"
   },
   {
    "name": "Maskwood Nexus",
    "print": "471d2aef-cfd4-4131-bbc7-62eeed9f3343",
-   "img": "https://cards.scryfall.io/normal/front/4/7/471d2aef-cfd4-4131-bbc7-62eeed9f3343.jpg"
+   "img": "https://cards.scryfall.io/normal/front/9/a/9a8456d9-30dd-4acf-9255-e9540886df37.jpg"
   },
   {
    "name": "Nezumi Linkbreaker",
@@ -1003,7 +1048,7 @@
   {
    "name": "Ragavan, Nimble Pilferer",
    "print": "b3e685f9-cc0f-4dc6-98dc-4727944de445",
-   "img": "https://cards.scryfall.io/normal/front/b/3/b3e685f9-cc0f-4dc6-98dc-4727944de445.jpg"
+   "img": "https://cards.scryfall.io/normal/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg"
   },
   {
    "name": "Reckless Lackey",
@@ -1014,8 +1059,9 @@
     "set": "SOC",
     "crop": "https://cards.scryfall.io/art_crop/front/7/f/7fddd17b-8282-408e-a319-7f0bb437c52e.jpg",
     "link": "https://scryfall.com/card/7fddd17b-8282-408e-a319-7f0bb437c52e",
-    "file": "/cards/lizards/reckless-lackey.webp?v=1f297797a9"
+    "file": "/cards/lizards/reckless-lackey.webp?v=13737f5402"
    },
+   "print": "912fcd14-5e81-418c-997b-771f2f38f63d",
    "img": "https://cards.scryfall.io/normal/front/9/1/912fcd14-5e81-418c-997b-771f2f38f63d.jpg"
   },
   {
@@ -1027,8 +1073,9 @@
     "set": "M3C",
     "crop": "https://cards.scryfall.io/art_crop/front/5/9/59c6c82f-6b14-4cbe-a11c-26642112d308.jpg",
     "link": "https://scryfall.com/card/59c6c82f-6b14-4cbe-a11c-26642112d308",
-    "file": "/cards/lizards/skeletal-changeling.webp?v=d09604f141"
+    "file": "/cards/lizards/skeletal-changeling.webp?v=f1f5a9a090"
    },
+   "print": "6f1d8e26-304b-4571-9b33-7713265d9bbf",
    "img": "https://cards.scryfall.io/normal/front/6/f/6f1d8e26-304b-4571-9b33-7713265d9bbf.jpg"
   },
   {
@@ -1039,7 +1086,7 @@
   {
    "name": "The Infamous Cruelclaw",
    "print": "d7fc26a7-f47e-44d7-a42b-b5415fc86f8f",
-   "img": "https://cards.scryfall.io/normal/front/d/7/d7fc26a7-f47e-44d7-a42b-b5415fc86f8f.jpg"
+   "img": "https://cards.scryfall.io/normal/front/d/c/dc6c9196-6d28-4cc2-9748-60e9632a502b.jpg"
   },
   {
    "name": "Venomous Changeling",
@@ -1055,9 +1102,10 @@
     "set": "FRA",
     "crop": "https://cards.scryfall.io/art_crop/front/3/2/32dcc615-910c-413b-8774-d4db32e80e19.jpg",
     "link": "https://scryfall.com/card/32dcc615-910c-413b-8774-d4db32e80e19",
-    "file": "/cards/lizards/war-spike-changeling.webp?v=4a224b6c28"
+    "file": "/cards/lizards/war-spike-changeling.webp?v=1ae5635c5e"
    },
-   "img": "https://cards.scryfall.io/normal/front/5/2/523500d3-5614-4be8-95c7-d63ca279c1b1.jpg"
+   "print": "523500d3-5614-4be8-95c7-d63ca279c1b1",
+   "img": "https://cards.scryfall.io/normal/front/9/1/917081e0-8a5f-4edc-b5e9-9a7302bb5c06.jpg"
   }
  ],
  "tokens": [
@@ -1090,7 +1138,7 @@
     "set": "OM1",
     "crop": "https://cards.scryfall.io/art_crop/front/f/e/feba37ca-7df5-401f-8d16-9ca402ca8df1.jpg",
     "link": "https://scryfall.com/card/feba37ca-7df5-401f-8d16-9ca402ca8df1",
-    "file": "/cards/lizards/food-token.webp?v=2911a68ac8"
+    "file": "/cards/lizards/food-token.webp?v=3919353dbf"
    },
    "img": "https://cards.scryfall.io/normal/front/0/d/0dce2241-e58b-41d4-b57c-9794fc8ee004.jpg"
   },
@@ -1104,7 +1152,40 @@
    "name": "Thornplate Intimidator",
    "what": "1/1 black Creature — Rat Rogue: When this creature enters, target opponent loses 3 life unless they sacrifice a nonland permanent or discard a card.",
    "copies": 1,
+   "art": {
+    "kind": "pasted",
+    "artist": "Caio Monteiro",
+    "from": "Basking Broodscale",
+    "set": "MH3",
+    "crop": "https://cards.scryfall.io/art_crop/front/5/f/5feba5d6-99a6-4e9b-8a7d-90d955868fc3.jpg",
+    "link": "https://scryfall.com/card/5feba5d6-99a6-4e9b-8a7d-90d955868fc3",
+    "file": "/cards/lizards/thornplate-intimidator-token.webp?v=7a4dabede8"
+   },
    "img": "https://cards.scryfall.io/normal/front/5/3/53fd3dd0-81b6-4f4a-86e6-920170017c92.jpg"
+  },
+  {
+   "name": "Treasure",
+   "what": "colourless Artifact — Treasure: {T}, Sacrifice this token: Add one mana of any color.",
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/2/1/21210145-8edd-41f5-9a64-9f0b5be79864.jpg"
+  },
+  {
+   "name": "Mercenary",
+   "what": "1/1 red Creature — Mercenary: {T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/5/f/5f04607f-eed2-462e-897f-82e41e5f7049.jpg"
+  },
+  {
+   "name": "Copy",
+   "what": "colourless Token",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/d/b/db388be3-ff31-4415-bc4b-de62f7223b1f.jpg"
+  },
+  {
+   "name": "Shapeshifter",
+   "what": "2/2 blue Creature — Shapeshifter: Changeling",
+   "copies": 2,
+   "img": "https://cards.scryfall.io/normal/front/c/e/ce94fb42-cde4-4637-b938-13f17793bf1f.jpg"
   }
  ],
  "second": {
@@ -1118,8 +1199,9 @@
      "set": "TPR",
      "crop": "https://cards.scryfall.io/art_crop/front/3/b/3be5afe3-e841-452c-81c2-daf6e6915fec.jpg",
      "link": "https://scryfall.com/card/3be5afe3-e841-452c-81c2-daf6e6915fec",
-     "file": "/cards/lizards/laughing-jasper-flint.webp?v=b375d5185c"
+     "file": "/cards/lizards/laughing-jasper-flint.webp?v=2c8444b951"
     },
+    "print": "af0b3a41-ba99-41e8-bcfb-5796500c17c7",
     "img": "https://cards.scryfall.io/normal/front/a/f/af0b3a41-ba99-41e8-bcfb-5796500c17c7.jpg"
    }
   ],
@@ -1130,10 +1212,12 @@
     "cards": [
      {
       "name": "Agate Instigator",
+      "print": "9f838603-f7cd-497d-8d2b-d4cca03c1af7",
       "img": "https://cards.scryfall.io/normal/front/9/f/9f838603-f7cd-497d-8d2b-d4cca03c1af7.jpg"
      },
      {
       "name": "Agate-Blade Assassin",
+      "print": "39ebb84a-1c52-4b07-9bd0-b360523b3a5b",
       "img": "https://cards.scryfall.io/normal/front/3/9/39ebb84a-1c52-4b07-9bd0-b360523b3a5b.jpg"
      },
      {
@@ -1145,13 +1229,14 @@
        "set": "OGW",
        "crop": "https://cards.scryfall.io/art_crop/front/3/3/33df4803-b32d-43ae-ac68-b72e45e10b0c.jpg",
        "link": "https://scryfall.com/card/33df4803-b32d-43ae-ac68-b72e45e10b0c",
-       "file": "/cards/lizards/bloodscale-prowler.webp?v=c3881bcc28"
+       "file": "/cards/lizards/bloodscale-prowler.webp?v=cc231a7e2d"
       },
       "print": "8197cc43-c787-4372-81dc-759a9fe24708",
       "img": "https://cards.scryfall.io/normal/front/8/1/8197cc43-c787-4372-81dc-759a9fe24708.jpg"
      },
      {
       "name": "Cindering Cutthroat",
+      "print": "b2ea10dd-21ea-4622-be27-79d03a802b85",
       "img": "https://cards.scryfall.io/normal/front/b/2/b2ea10dd-21ea-4622-be27-79d03a802b85.jpg"
      },
      {
@@ -1163,7 +1248,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/4/a/4ad70a0b-3845-4b92-9c15-985a3fe0e1f2.jpg",
        "link": "https://scryfall.com/card/4ad70a0b-3845-4b92-9c15-985a3fe0e1f2",
-       "file": "/cards/lizards/dagger-caster.webp?v=c5e5cca6f2"
+       "file": "/cards/lizards/dagger-caster.webp?v=c6ab88891e"
       },
       "print": "fde4b3c2-00fd-4911-a52c-9c8247287cfd",
       "img": "https://cards.scryfall.io/normal/front/f/d/fde4b3c2-00fd-4911-a52c-9c8247287cfd.jpg"
@@ -1175,6 +1260,7 @@
      },
      {
       "name": "Fireglass Mentor",
+      "print": "b78fbaa3-c580-4290-9c28-b74169aab2fc",
       "img": "https://cards.scryfall.io/normal/front/b/7/b78fbaa3-c580-4290-9c28-b74169aab2fc.jpg"
      },
      {
@@ -1186,13 +1272,14 @@
        "set": "TOR",
        "crop": "https://cards.scryfall.io/art_crop/front/1/a/1a67768a-6cd9-4163-b941-752f29c87a8d.jpg",
        "link": "https://scryfall.com/card/1a67768a-6cd9-4163-b941-752f29c87a8d",
-       "file": "/cards/lizards/flamecache-gecko.webp?v=4274884aaf"
+       "file": "/cards/lizards/flamecache-gecko.webp?v=388e7ddd89"
       },
       "print": "fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4",
       "img": "https://cards.scryfall.io/normal/front/f/b/fb8e7c97-8393-41b8-bb0b-3983dcc5e7f4.jpg"
      },
      {
       "name": "Frilled Sparkshooter",
+      "print": "674bbd6d-e329-42cf-963d-88d1ce8fe51e",
       "img": "https://cards.scryfall.io/normal/front/6/7/674bbd6d-e329-42cf-963d-88d1ce8fe51e.jpg"
      },
      {
@@ -1202,6 +1289,7 @@
      },
      {
       "name": "Glidedive Duo",
+      "print": "4831e7ae-54e3-4bd9-b5af-52dc29f81715",
       "img": "https://cards.scryfall.io/normal/front/4/8/4831e7ae-54e3-4bd9-b5af-52dc29f81715.jpg"
      },
      {
@@ -1213,13 +1301,14 @@
        "set": "MH2",
        "crop": "https://cards.scryfall.io/art_crop/front/7/d/7d92f037-a121-428a-ac53-98437366ecfd.jpg",
        "link": "https://scryfall.com/card/7d92f037-a121-428a-ac53-98437366ecfd",
-       "file": "/cards/lizards/graywater-s-fixer.webp?v=1e6163c2d0"
+       "file": "/cards/lizards/graywater-s-fixer.webp?v=193ada3472"
       },
       "print": "958cef68-8417-40c1-8943-c816a3c8a2fd",
       "img": "https://cards.scryfall.io/normal/front/9/5/958cef68-8417-40c1-8943-c816a3c8a2fd.jpg"
      },
      {
       "name": "Hearthborn Battler",
+      "print": "bef1cf5c-9738-4062-8cb1-87a372d36687",
       "img": "https://cards.scryfall.io/normal/front/b/e/bef1cf5c-9738-4062-8cb1-87a372d36687.jpg"
      },
      {
@@ -1231,7 +1320,7 @@
        "set": "DMU",
        "crop": "https://cards.scryfall.io/art_crop/front/7/a/7ae6f015-2ad6-4b8e-8590-c2c2d01b6d98.jpg",
        "link": "https://scryfall.com/card/7ae6f015-2ad6-4b8e-8590-c2c2d01b6d98",
-       "file": "/cards/lizards/hellspur-posse-boss.webp?v=d299ce9113"
+       "file": "/cards/lizards/hellspur-posse-boss.webp?v=8e4d694109"
       },
       "print": "5f348c7e-7d72-40f1-a65f-ee7ff4b09412",
       "img": "https://cards.scryfall.io/normal/front/5/f/5f348c7e-7d72-40f1-a65f-ee7ff4b09412.jpg"
@@ -1248,14 +1337,17 @@
      },
      {
       "name": "Iridescent Vinelasher",
+      "print": "b2bc854c-4e72-48e0-a098-e3451d6e511d",
       "img": "https://cards.scryfall.io/normal/front/b/2/b2bc854c-4e72-48e0-a098-e3451d6e511d.jpg"
      },
      {
       "name": "Kindlespark Duo",
+      "print": "a839fba3-1b66-4dd1-bf43-9b015b44fc81",
       "img": "https://cards.scryfall.io/normal/front/a/8/a839fba3-1b66-4dd1-bf43-9b015b44fc81.jpg"
      },
      {
       "name": "Magebane Lizard",
+      "print": "62e12566-375f-4f31-aa91-1b13a96d9ece",
       "img": "https://cards.scryfall.io/normal/front/6/2/62e12566-375f-4f31-aa91-1b13a96d9ece.jpg"
      },
      {
@@ -1267,7 +1359,7 @@
        "set": "UNF",
        "crop": "https://cards.scryfall.io/art_crop/front/e/7/e7c7254a-68fd-4841-9f88-ebf54d5e9731.jpg",
        "link": "https://scryfall.com/card/e7c7254a-68fd-4841-9f88-ebf54d5e9731",
-       "file": "/cards/lizards/mezzio-mugger.webp?v=6c86773d3b"
+       "file": "/cards/lizards/mezzio-mugger.webp?v=305879b3e9"
       },
       "print": "768e84a3-41b9-4f54-ae29-e5c7ae109e9a",
       "img": "https://cards.scryfall.io/normal/front/7/6/768e84a3-41b9-4f54-ae29-e5c7ae109e9a.jpg"
@@ -1281,7 +1373,7 @@
        "set": "ECL",
        "crop": "https://cards.scryfall.io/art_crop/front/e/5/e58f0722-9ad1-4952-9aee-ea8137c58911.jpg",
        "link": "https://scryfall.com/card/e58f0722-9ad1-4952-9aee-ea8137c58911",
-       "file": "/cards/lizards/pyrotechnic-performer.webp?v=d31514ddcf"
+       "file": "/cards/lizards/pyrotechnic-performer.webp?v=db154acc99"
       },
       "print": "0fa5671b-2651-4944-a50a-c768ec70229e",
       "img": "https://cards.scryfall.io/normal/front/0/f/0fa5671b-2651-4944-a50a-c768ec70229e.jpg"
@@ -1295,17 +1387,19 @@
        "set": "GRN",
        "crop": "https://cards.scryfall.io/art_crop/front/2/5/2571d168-38d4-46d7-afae-ffbd12bd2313.jpg",
        "link": "https://scryfall.com/card/2571d168-38d4-46d7-afae-ffbd12bd2313",
-       "file": "/cards/lizards/rampart-crawler.webp?v=8237f2e4e3"
+       "file": "/cards/lizards/rampart-crawler.webp?v=5204b7c153"
       },
       "print": "8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4",
       "img": "https://cards.scryfall.io/normal/front/8/b/8b60f86f-c78a-4dfb-bb18-e9bcf21b26c4.jpg"
      },
      {
       "name": "Ravine Raider",
+      "print": "874510be-7ecd-4eff-abad-b9594eb4821a",
       "img": "https://cards.scryfall.io/normal/front/8/7/874510be-7ecd-4eff-abad-b9594eb4821a.jpg"
      },
      {
       "name": "Reptilian Recruiter",
+      "print": "81dec453-c9d7-42cb-980a-c82f82bede76",
       "img": "https://cards.scryfall.io/normal/front/8/1/81dec453-c9d7-42cb-980a-c82f82bede76.jpg"
      },
      {
@@ -1317,17 +1411,19 @@
        "set": "MOM",
        "crop": "https://cards.scryfall.io/art_crop/front/e/b/eb17b083-413b-4a09-a935-ac27594e3bd6.jpg",
        "link": "https://scryfall.com/card/eb17b083-413b-4a09-a935-ac27594e3bd6",
-       "file": "/cards/lizards/riveteers-requisitioner.webp?v=ea20ebbf95"
+       "file": "/cards/lizards/riveteers-requisitioner.webp?v=08b01e6ff1"
       },
       "print": "8ab5152d-767a-47d5-acfc-f439810aaeea",
       "img": "https://cards.scryfall.io/normal/front/8/a/8ab5152d-767a-47d5-acfc-f439810aaeea.jpg"
      },
      {
       "name": "Scorch Spitter",
+      "print": "bb701a84-24bd-41ed-9f06-25c8338902a5",
       "img": "https://cards.scryfall.io/normal/front/b/b/bb701a84-24bd-41ed-9f06-25c8338902a5.jpg"
      },
      {
       "name": "Skitter of Lizards",
+      "print": "cbbf2caf-9c5f-48a7-8874-161da9de6c97",
       "img": "https://cards.scryfall.io/normal/front/c/b/cbbf2caf-9c5f-48a7-8874-161da9de6c97.jpg"
      },
      {
@@ -1337,10 +1433,12 @@
      },
      {
       "name": "Steampath Charger",
+      "print": "03bf1296-e347-4070-8c6f-5c362c2f9364",
       "img": "https://cards.scryfall.io/normal/front/0/3/03bf1296-e347-4070-8c6f-5c362c2f9364.jpg"
      },
      {
       "name": "Thought-Stalker Warlock",
+      "print": "42e80284-d489-493b-ae92-95b742d07cb3",
       "img": "https://cards.scryfall.io/normal/front/4/2/42e80284-d489-493b-ae92-95b742d07cb3.jpg"
      },
      {
@@ -1352,7 +1450,7 @@
        "set": "EXO",
        "crop": "https://cards.scryfall.io/art_crop/front/a/9/a9406050-d76b-4569-a463-e21acaf84166.jpg",
        "link": "https://scryfall.com/card/a9406050-d76b-4569-a463-e21acaf84166",
-       "file": "/cards/lizards/valley-flamecaller.webp?v=b275507859"
+       "file": "/cards/lizards/valley-flamecaller.webp?v=1ee9325442"
       },
       "print": "a0812db4-b7d1-4cf7-aaa5-9c0e784079a1",
       "img": "https://cards.scryfall.io/normal/front/a/0/a0812db4-b7d1-4cf7-aaa5-9c0e784079a1.jpg"
@@ -1366,7 +1464,7 @@
        "set": "HOU",
        "crop": "https://cards.scryfall.io/art_crop/front/0/7/07b1be52-5e54-4840-bb53-0b2512785e0b.jpg",
        "link": "https://scryfall.com/card/07b1be52-5e54-4840-bb53-0b2512785e0b",
-       "file": "/cards/lizards/viashino-fangtail.webp?v=4c3e4e9428"
+       "file": "/cards/lizards/viashino-fangtail.webp?v=47e961c622"
       },
       "print": "2616dac9-bbcf-453a-9205-8e433a1c62aa",
       "img": "https://cards.scryfall.io/normal/front/2/6/2616dac9-bbcf-453a-9205-8e433a1c62aa.jpg"
@@ -1380,13 +1478,14 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/f/2/f266f6da-93b0-4036-b7df-be5eac4e1135.jpg",
        "link": "https://scryfall.com/card/f266f6da-93b0-4036-b7df-be5eac4e1135",
-       "file": "/cards/lizards/viashino-pyromancer.webp?v=03a770c6dd"
+       "file": "/cards/lizards/viashino-pyromancer.webp?v=fb1aa06cfe"
       },
       "print": "9f52ada2-cabc-46a3-99df-271833a86909",
       "img": "https://cards.scryfall.io/normal/front/9/f/9f52ada2-cabc-46a3-99df-271833a86909.jpg"
      },
      {
       "name": "Viashino Racketeer",
+      "print": "bf4c2d22-9c36-42cc-854d-f96410bb5cf1",
       "img": "https://cards.scryfall.io/normal/front/b/f/bf4c2d22-9c36-42cc-854d-f96410bb5cf1.jpg"
      }
     ]
@@ -1404,7 +1503,7 @@
        "set": "OTJ",
        "crop": "https://cards.scryfall.io/art_crop/front/f/5/f568803d-65c0-48d7-916f-671267a9e00e.jpg",
        "link": "https://scryfall.com/card/f568803d-65c0-48d7-916f-671267a9e00e",
-       "file": "/cards/lizards/abrade.webp?v=486577b5cf"
+       "file": "/cards/lizards/abrade.webp?v=88e019cf4d"
       },
       "print": "84319dfb-eaf7-4b98-8c4f-30f5e779591b",
       "img": "https://cards.scryfall.io/normal/front/c/1/c1466ae6-9dbc-4ead-844b-9b1ba7274baf.jpg"
@@ -1418,7 +1517,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/7/3/735e79b1-a3a9-4ddf-8bbc-f756c8a0452b.jpg",
        "link": "https://scryfall.com/card/735e79b1-a3a9-4ddf-8bbc-f756c8a0452b",
-       "file": "/cards/lizards/go-for-the-throat.webp?v=0e3e369263"
+       "file": "/cards/lizards/go-for-the-throat.webp?v=84a4d8d4c2"
       },
       "print": "239015f1-02ba-49d0-b11e-1d9729e9d57e",
       "img": "https://cards.scryfall.io/normal/front/2/3/239015f1-02ba-49d0-b11e-1d9729e9d57e.jpg"
@@ -1432,9 +1531,9 @@
        "set": "MKM",
        "crop": "https://cards.scryfall.io/art_crop/front/2/2/2260036c-cc6f-4016-8d8c-4953ce5b22d3.jpg",
        "link": "https://scryfall.com/card/2260036c-cc6f-4016-8d8c-4953ce5b22d3",
-       "file": "/cards/lizards/lightning-bolt.webp?v=641ecd3cb5"
+       "file": "/cards/lizards/lightning-bolt.webp?v=eb2fe7e978"
       },
-      "print": "435589bb-27c6-4a6d-9d63-394d5092b9d8",
+      "print": "0852f9f3-d7ef-4d31-93e3-93bc7c5a4ec9",
       "img": "https://cards.scryfall.io/normal/front/0/8/0852f9f3-d7ef-4d31-93e3-93bc7c5a4ec9.jpg"
      },
      {
@@ -1446,16 +1545,19 @@
        "set": "YBLB",
        "crop": "https://cards.scryfall.io/art_crop/front/1/7/17a0c81a-94b4-4771-b9af-5ed9ba9654bc.jpg",
        "link": "https://scryfall.com/card/17a0c81a-94b4-4771-b9af-5ed9ba9654bc",
-       "file": "/cards/lizards/rakdos-charm.webp?v=748326416b"
+       "file": "/cards/lizards/rakdos-charm.webp?v=4fde47dcf8"
       },
+      "print": "64b67170-1602-4050-80c0-ade2a6cac211",
       "img": "https://cards.scryfall.io/normal/front/6/4/64b67170-1602-4050-80c0-ade2a6cac211.jpg"
      },
      {
       "name": "Savor",
+      "print": "1397f689-dca1-4d35-864b-92c5606afb9a",
       "img": "https://cards.scryfall.io/normal/front/1/3/1397f689-dca1-4d35-864b-92c5606afb9a.jpg"
      },
      {
       "name": "Scales of Shale",
+      "print": "9ae14276-dbbd-4257-80e9-accd6c19f5b2",
       "img": "https://cards.scryfall.io/normal/front/9/a/9ae14276-dbbd-4257-80e9-accd6c19f5b2.jpg"
      },
      {
@@ -1472,7 +1574,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/9/6/96d5de3e-0440-4dd1-899c-ab40c0752343.jpg",
        "link": "https://scryfall.com/card/96d5de3e-0440-4dd1-899c-ab40c0752343",
-       "file": "/cards/lizards/terminate.webp?v=53d1f0f194"
+       "file": "/cards/lizards/terminate.webp?v=05aa6115a8"
       },
       "print": "21f579c9-4b74-4461-8812-dcfd68fd2b97",
       "img": "https://cards.scryfall.io/normal/front/2/1/21f579c9-4b74-4461-8812-dcfd68fd2b97.jpg"
@@ -1492,7 +1594,7 @@
        "set": "HBG",
        "crop": "https://cards.scryfall.io/art_crop/front/3/7/37027949-967a-4215-aa14-f6e3e6bd880c.jpg",
        "link": "https://scryfall.com/card/37027949-967a-4215-aa14-f6e3e6bd880c",
-       "file": "/cards/lizards/diresight.webp?v=0c99df8b55"
+       "file": "/cards/lizards/diresight.webp?v=a326ee483d"
       },
       "print": "fada29c0-5293-40a4-b36d-d073ee99e650",
       "img": "https://cards.scryfall.io/normal/front/f/a/fada29c0-5293-40a4-b36d-d073ee99e650.jpg"
@@ -1506,13 +1608,14 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/e/d/ed2f61d7-4eb0-41c5-8a34-a0793c2abc51.jpg",
        "link": "https://scryfall.com/card/ed2f61d7-4eb0-41c5-8a34-a0793c2abc51",
-       "file": "/cards/lizards/feed-the-swarm.webp?v=9eb4122c6b"
+       "file": "/cards/lizards/feed-the-swarm.webp?v=671085dbda"
       },
       "print": "e66d4541-160c-4137-98e7-0eaa692c7d7a",
       "img": "https://cards.scryfall.io/normal/front/e/6/e66d4541-160c-4137-98e7-0eaa692c7d7a.jpg"
      },
      {
       "name": "Fell",
+      "print": "c96ac326-de44-470b-a592-a4c2a052c091",
       "img": "https://cards.scryfall.io/normal/front/c/9/c96ac326-de44-470b-a592-a4c2a052c091.jpg"
      },
      {
@@ -1524,7 +1627,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/7/4/742c0409-9abd-4559-b52e-932cc90c531a.jpg",
        "link": "https://scryfall.com/card/742c0409-9abd-4559-b52e-932cc90c531a",
-       "file": "/cards/lizards/night-s-whisper.webp?v=4741f1f2e0"
+       "file": "/cards/lizards/night-s-whisper.webp?v=41dd01c94f"
       },
       "print": "b7d4377e-d96f-475b-9512-0a1c4fbcd4e3",
       "img": "https://cards.scryfall.io/normal/front/c/6/c6627166-bf0e-49f2-9077-252cfb0fab4d.jpg"
@@ -1538,8 +1641,9 @@
        "set": "SCH",
        "crop": "https://cards.scryfall.io/art_crop/front/4/f/4fb3e1d1-ab89-4bdc-8a34-fc45fa477419.jpg",
        "link": "https://scryfall.com/card/4fb3e1d1-ab89-4bdc-8a34-fc45fa477419",
-       "file": "/cards/lizards/playful-shove.webp?v=9bc433685e"
+       "file": "/cards/lizards/playful-shove.webp?v=313bb3bf54"
       },
+      "print": "07956edf-34c1-4218-9784-ddbca13e380c",
       "img": "https://cards.scryfall.io/normal/front/0/7/07956edf-34c1-4218-9784-ddbca13e380c.jpg"
      },
      {
@@ -1551,12 +1655,14 @@
        "set": "STX",
        "crop": "https://cards.scryfall.io/art_crop/front/0/2/02fdc551-0b22-49f4-8765-143ad82f16a3.jpg",
        "link": "https://scryfall.com/card/02fdc551-0b22-49f4-8765-143ad82f16a3",
-       "file": "/cards/lizards/sign-in-blood.webp?v=dd17defc54"
+       "file": "/cards/lizards/sign-in-blood.webp?v=178c1f6c39"
       },
+      "print": "0111bf5d-7132-4cf2-b27d-efba3ad9477a",
       "img": "https://cards.scryfall.io/normal/front/0/1/0111bf5d-7132-4cf2-b27d-efba3ad9477a.jpg"
      },
      {
       "name": "Stargaze",
+      "print": "777fc599-8de7-44d2-8fdd-9bddf5948a0c",
       "img": "https://cards.scryfall.io/normal/front/7/7/777fc599-8de7-44d2-8fdd-9bddf5948a0c.jpg"
      }
     ]
@@ -1574,7 +1680,7 @@
        "set": "WAR",
        "crop": "https://cards.scryfall.io/art_crop/front/1/7/17315a12-a7f8-45ba-ac3b-a62c789e75d0.jpg",
        "link": "https://scryfall.com/card/17315a12-a7f8-45ba-ac3b-a62c789e75d0",
-       "file": "/cards/lizards/arcane-signet.webp?v=09effb7156"
+       "file": "/cards/lizards/arcane-signet.webp?v=0593d53631"
       },
       "print": "c6b6117c-faab-4bbb-b851-07bd8061ef03",
       "img": "https://cards.scryfall.io/normal/front/2/8/28180667-cc1e-4f64-9a69-00425ef85ba0.jpg"
@@ -1588,8 +1694,9 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/0/2/02134775-9c86-4f1a-af2e-5c1f531038fe.jpg",
        "link": "https://scryfall.com/card/02134775-9c86-4f1a-af2e-5c1f531038fe",
-       "file": "/cards/lizards/banner-of-kinship.webp?v=f277b426c6"
+       "file": "/cards/lizards/banner-of-kinship.webp?v=eab448a665"
       },
+      "print": "a14c16c0-4053-46b0-8fa6-be8b4a7a1c8a",
       "img": "https://cards.scryfall.io/normal/front/a/1/a14c16c0-4053-46b0-8fa6-be8b4a7a1c8a.jpg"
      },
      {
@@ -1601,8 +1708,9 @@
        "set": "FDN",
        "crop": "https://cards.scryfall.io/art_crop/front/9/0/905d3e02-ea06-45e7-9adb-c8e7583323a2.jpg",
        "link": "https://scryfall.com/card/905d3e02-ea06-45e7-9adb-c8e7583323a2",
-       "file": "/cards/lizards/fellwar-stone.webp?v=9eedda2bb4"
+       "file": "/cards/lizards/fellwar-stone.webp?v=093eafbe73"
       },
+      "print": "e99c4fec-eb21-4288-a12f-1c58c4946bae",
       "img": "https://cards.scryfall.io/normal/front/e/9/e99c4fec-eb21-4288-a12f-1c58c4946bae.jpg"
      },
      {
@@ -1614,7 +1722,7 @@
        "set": "BLC",
        "crop": "https://cards.scryfall.io/art_crop/front/2/7/27a233b3-aeb3-4bc4-8c81-fcca514c3eb5.jpg",
        "link": "https://scryfall.com/card/27a233b3-aeb3-4bc4-8c81-fcca514c3eb5",
-       "file": "/cards/lizards/icon-of-ancestry.webp?v=59619cfc47"
+       "file": "/cards/lizards/icon-of-ancestry.webp?v=9c3d7b1394"
       },
       "print": "f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db",
       "img": "https://cards.scryfall.io/normal/front/f/6/f6cdbdf3-f8bd-48a9-8a47-6b0b9d5de0db.jpg"
@@ -1625,7 +1733,7 @@
        "kind": "pasted",
        "artist": "Elvira Shakirova",
        "from": "Red Rock of Ravannis, Sorcery: Contested Realm",
-       "file": "/cards/lizards/mind-stone.webp?v=1ea71b3cef"
+       "file": "/cards/lizards/mind-stone.webp?v=662ccffd49"
       },
       "print": "62901ae9-98dd-466b-8358-f5abd765b3c0",
       "img": "https://cards.scryfall.io/normal/front/5/c/5cf95476-27ed-487d-8459-c97a921bb808.jpg"
@@ -1639,7 +1747,7 @@
        "set": "PRM",
        "crop": "https://cards.scryfall.io/art_crop/front/4/c/4c9f97ae-fc26-4b1e-8f37-19a46f0dbd13.jpg",
        "link": "https://scryfall.com/card/4c9f97ae-fc26-4b1e-8f37-19a46f0dbd13",
-       "file": "/cards/lizards/patchwork-banner.webp?v=6459cef174"
+       "file": "/cards/lizards/patchwork-banner.webp?v=d61718c127"
       },
       "print": "205c527c-0055-4d2a-86b1-18d1c58a898d",
       "img": "https://cards.scryfall.io/normal/front/a/8/a8a982c8-bc08-44ba-b3ed-9e4b124615d6.jpg"
@@ -1653,12 +1761,14 @@
        "set": "RNA",
        "crop": "https://cards.scryfall.io/art_crop/front/1/e/1ec78880-a8ec-4c87-bc3f-e2a79d154884.jpg",
        "link": "https://scryfall.com/card/1ec78880-a8ec-4c87-bc3f-e2a79d154884",
-       "file": "/cards/lizards/rakdos-signet.webp?v=386f874293"
+       "file": "/cards/lizards/rakdos-signet.webp?v=7b18c582b0"
       },
+      "print": "a263e71d-953f-4648-b326-33133cfa7e00",
       "img": "https://cards.scryfall.io/normal/front/a/2/a263e71d-953f-4648-b326-33133cfa7e00.jpg"
      },
      {
       "name": "Sinister Monolith",
+      "print": "2a15e06c-2608-4e7a-a16c-d35417669d86",
       "img": "https://cards.scryfall.io/normal/front/2/a/2a15e06c-2608-4e7a-a16c-d35417669d86.jpg"
      },
      {
@@ -1670,7 +1780,7 @@
        "set": "2XM",
        "crop": "https://cards.scryfall.io/art_crop/front/4/5/45bbbf9b-8fee-4c32-a513-02dac6ac8a39.jpg",
        "link": "https://scryfall.com/card/45bbbf9b-8fee-4c32-a513-02dac6ac8a39",
-       "file": "/cards/lizards/sol-ring.webp?v=ba6d2b9ed8"
+       "file": "/cards/lizards/sol-ring.webp?v=952cd4516a"
       },
       "print": "8ee443cc-e17a-493b-9c93-1f9e141a30e4",
       "img": "https://cards.scryfall.io/normal/front/f/f/fff440c0-7e6a-46c2-9989-f1b5af20fd44.jpg"
@@ -1684,7 +1794,7 @@
        "set": "RAV",
        "crop": "https://cards.scryfall.io/art_crop/front/f/a/fac88052-96a3-4a4d-95a2-c5a652fcb275.jpg",
        "link": "https://scryfall.com/card/fac88052-96a3-4a4d-95a2-c5a652fcb275",
-       "file": "/cards/lizards/thought-vessel.webp?v=497827164a"
+       "file": "/cards/lizards/thought-vessel.webp?v=7aaee4245e"
       },
       "print": "ddd26152-5e1f-4c48-99e0-a4fdc5155d98",
       "img": "https://cards.scryfall.io/normal/front/b/7/b7a24bfc-bae0-4b21-9054-68723a1adeae.jpg"
@@ -1698,7 +1808,7 @@
        "set": "YBLB",
        "crop": "https://cards.scryfall.io/art_crop/front/4/6/46d4875f-735f-4ea9-8480-e5375d11db60.jpg",
        "link": "https://scryfall.com/card/46d4875f-735f-4ea9-8480-e5375d11db60",
-       "file": "/cards/lizards/vanquisher-s-banner.webp?v=a60158a1f9"
+       "file": "/cards/lizards/vanquisher-s-banner.webp?v=b039741464"
       },
       "print": "60b7a85f-3a30-4ece-9bbb-61f3c4b796b8",
       "img": "https://cards.scryfall.io/normal/front/8/e/8eae5f95-909e-4de7-b767-8a16bdba5ede.jpg"
@@ -1718,7 +1828,7 @@
        "set": "F12",
        "crop": "https://cards.scryfall.io/art_crop/front/f/8/f8442521-57b8-4353-b6d0-61f1837567e1.jpg",
        "link": "https://scryfall.com/card/f8442521-57b8-4353-b6d0-61f1837567e1",
-       "file": "/cards/lizards/impact-tremors.webp?v=75c12b6e19"
+       "file": "/cards/lizards/impact-tremors.webp?v=6ff102ebea"
       },
       "print": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07",
       "img": "https://cards.scryfall.io/normal/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.jpg"
@@ -1732,7 +1842,7 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/d/f/df900308-8432-4a0a-be21-17482026012b.jpg",
        "link": "https://scryfall.com/card/df900308-8432-4a0a-be21-17482026012b",
-       "file": "/cards/lizards/phyrexian-arena.webp?v=8bb67bfecc"
+       "file": "/cards/lizards/phyrexian-arena.webp?v=4a8ada573d"
       },
       "print": "e6db1ad2-ed85-4084-976e-da1933f4d008",
       "img": "https://cards.scryfall.io/normal/front/e/6/e6db1ad2-ed85-4084-976e-da1933f4d008.jpg"
@@ -1746,7 +1856,7 @@
        "set": "NEO",
        "crop": "https://cards.scryfall.io/art_crop/front/f/0/f0cadc1b-3434-4c38-b414-0f5ab4ca52a0.jpg",
        "link": "https://scryfall.com/card/f0cadc1b-3434-4c38-b414-0f5ab4ca52a0",
-       "file": "/cards/lizards/shared-animosity.webp?v=d5aefcecd7"
+       "file": "/cards/lizards/shared-animosity.webp?v=36f5beb65b"
       },
       "print": "1bd77ae9-c5ba-44af-80e9-7c852722ef6c",
       "img": "https://cards.scryfall.io/normal/front/f/e/fe332c46-90f0-4cc0-8bf1-35a3934ff8a0.jpg"
@@ -1776,7 +1886,7 @@
        "set": "5ED",
        "crop": "https://cards.scryfall.io/art_crop/front/9/b/9bb66579-0840-4ec3-aa6a-731874662dbb.jpg",
        "link": "https://scryfall.com/card/9bb66579-0840-4ec3-aa6a-731874662dbb",
-       "file": "/cards/lizards/command-tower.webp?v=86986b3eba"
+       "file": "/cards/lizards/command-tower.webp?v=7df0cb838c"
       },
       "print": "1ac6cb62-45da-4e9a-84c6-09e6eacf0664",
       "img": "https://cards.scryfall.io/normal/front/6/3/63a39996-48b7-42bb-9759-a42382ee0468.jpg"
@@ -1810,8 +1920,9 @@
        "set": "BLB",
        "crop": "https://cards.scryfall.io/art_crop/front/4/d/4dbfdbdd-6322-4ea6-9680-d4e480d78437.jpg",
        "link": "https://scryfall.com/card/4dbfdbdd-6322-4ea6-9680-d4e480d78437",
-       "file": "/cards/lizards/mudflat-village.webp?v=d966647d0f"
+       "file": "/cards/lizards/mudflat-village.webp?v=2e2a4dd452"
       },
+      "print": "53ec4ad3-9cf0-4f1b-a9db-d63feee594ab",
       "img": "https://cards.scryfall.io/normal/front/5/3/53ec4ad3-9cf0-4f1b-a9db-d63feee594ab.jpg"
      },
      {
@@ -1823,7 +1934,7 @@
        "set": "ELD",
        "crop": "https://cards.scryfall.io/art_crop/front/e/5/e52fa771-eaff-48e0-8c23-d118dc4b3438.jpg",
        "link": "https://scryfall.com/card/e52fa771-eaff-48e0-8c23-d118dc4b3438",
-       "file": "/cards/lizards/path-of-ancestry.webp?v=88e1897829"
+       "file": "/cards/lizards/path-of-ancestry.webp?v=951e08b180"
       },
       "print": "c047dedc-43bc-4a7c-bca4-182283c89069",
       "img": "https://cards.scryfall.io/normal/front/8/2/821cb722-146d-447e-907d-dc97baa5bc4f.jpg"
@@ -1837,8 +1948,9 @@
        "set": "ALL",
        "crop": "https://cards.scryfall.io/art_crop/front/1/4/1438606d-556d-4b96-9662-fcac051af045.jpg",
        "link": "https://scryfall.com/card/1438606d-556d-4b96-9662-fcac051af045",
-       "file": "/cards/lizards/rockface-village.webp?v=054fc09438"
+       "file": "/cards/lizards/rockface-village.webp?v=6db5e91e9e"
       },
+      "print": "62799d24-39a6-4e66-8ac3-7cafa99e6e6d",
       "img": "https://cards.scryfall.io/normal/front/6/2/62799d24-39a6-4e66-8ac3-7cafa99e6e6d.jpg"
      },
      {
@@ -1850,7 +1962,7 @@
        "set": "M20",
        "crop": "https://cards.scryfall.io/art_crop/front/f/d/fde9e9cb-68ab-4856-8ad6-30f66666dd93.jpg",
        "link": "https://scryfall.com/card/fde9e9cb-68ab-4856-8ad6-30f66666dd93",
-       "file": "/cards/lizards/rogue-s-passage.webp?v=3777ee413c"
+       "file": "/cards/lizards/rogue-s-passage.webp?v=d091a348a4"
       },
       "print": "79bf2933-b4c0-4335-9754-dae1a7c021cf",
       "img": "https://cards.scryfall.io/normal/front/2/e/2e38a5d6-9e99-4ace-ad2b-8dced251a0f2.jpg"
@@ -1869,7 +1981,7 @@
        "set": "MID",
        "crop": "https://cards.scryfall.io/art_crop/front/c/b/cb471f90-46f2-4037-87fc-f523fc9d004f.jpg",
        "link": "https://scryfall.com/card/cb471f90-46f2-4037-87fc-f523fc9d004f",
-       "file": "/cards/lizards/sulfurous-springs.webp?v=789d9c521b"
+       "file": "/cards/lizards/sulfurous-springs.webp?v=d8fd984159"
       },
       "print": "be340a1c-f1e7-446e-ae91-86ecb884479c",
       "img": "https://cards.scryfall.io/normal/front/b/e/be340a1c-f1e7-446e-ae91-86ecb884479c.jpg"
@@ -1903,8 +2015,9 @@
        "set": "NEO",
        "crop": "https://cards.scryfall.io/art_crop/front/d/5/d5af3569-3e66-4a50-aca0-c17c799dca28.jpg",
        "link": "https://scryfall.com/card/d5af3569-3e66-4a50-aca0-c17c799dca28",
-       "file": "/cards/lizards/three-tree-city.webp?v=e2e8642630"
+       "file": "/cards/lizards/three-tree-city.webp?v=ac4f0e51e0"
       },
+      "print": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
       "img": "https://cards.scryfall.io/normal/front/5/6/56f88a48-cced-4a9d-8c19-e4f105f0d8a2.jpg"
      }
     ]
@@ -1921,8 +2034,9 @@
      "set": "MH1",
      "crop": "https://cards.scryfall.io/art_crop/front/f/a/fad4fc18-6f2c-45e4-a2c7-c2068b4f1a92.jpg",
      "link": "https://scryfall.com/card/fad4fc18-6f2c-45e4-a2c7-c2068b4f1a92",
-     "file": "/cards/lizards/early-winter.webp?v=92db36f58f"
+     "file": "/cards/lizards/early-winter.webp?v=23b641e3ed"
     },
+    "print": "5030e6ac-211d-4145-8c87-998a8351a467",
     "img": "https://cards.scryfall.io/normal/front/5/0/5030e6ac-211d-4145-8c87-998a8351a467.jpg"
    },
    {
@@ -1934,8 +2048,9 @@
      "set": "M21",
      "crop": "https://cards.scryfall.io/art_crop/front/8/b/8b807033-2273-4415-95b8-eb2dafed2967.jpg",
      "link": "https://scryfall.com/card/8b807033-2273-4415-95b8-eb2dafed2967",
-     "file": "/cards/lizards/wildfire-howl.webp?v=a4f9874188"
+     "file": "/cards/lizards/wildfire-howl.webp?v=81ea3da01f"
     },
+    "print": "7392d397-9836-4df2-944d-c930c9566811",
     "img": "https://cards.scryfall.io/normal/front/7/3/7392d397-9836-4df2-944d-c930c9566811.jpg"
    },
    {
@@ -1947,17 +2062,19 @@
      "set": "ARB",
      "crop": "https://cards.scryfall.io/art_crop/front/2/6/260fe443-ca03-42b1-bcee-86e5173c1aaf.jpg",
      "link": "https://scryfall.com/card/260fe443-ca03-42b1-bcee-86e5173c1aaf",
-     "file": "/cards/lizards/cruelclaw-s-heist.webp?v=437ca98d68"
+     "file": "/cards/lizards/cruelclaw-s-heist.webp?v=1cd68f24ae"
     },
     "print": "cab4539a-0157-4cbe-b50f-6e2575df74e9",
     "img": "https://cards.scryfall.io/normal/front/c/a/cab4539a-0157-4cbe-b50f-6e2575df74e9.jpg"
    },
    {
     "name": "Horned Stoneseeker",
+    "print": "5cd965a9-caa2-42a3-b2f9-e4f57341ac27",
     "img": "https://cards.scryfall.io/normal/front/5/c/5cd965a9-caa2-42a3-b2f9-e4f57341ac27.jpg"
    },
    {
     "name": "Weldfast Monitor",
+    "print": "75720c1b-8b04-4e45-ab47-018c04576e83",
     "img": "https://cards.scryfall.io/normal/front/7/5/75720c1b-8b04-4e45-ab47-018c04576e83.jpg"
    },
    {
@@ -1969,8 +2086,9 @@
      "set": "MH3",
      "crop": "https://cards.scryfall.io/art_crop/front/5/f/5feba5d6-99a6-4e9b-8a7d-90d955868fc3.jpg",
      "link": "https://scryfall.com/card/5feba5d6-99a6-4e9b-8a7d-90d955868fc3",
-     "file": "/cards/lizards/thornplate-intimidator.webp?v=84875386d2"
+     "file": "/cards/lizards/thornplate-intimidator.webp?v=048887c579"
     },
+    "print": "42f66c4a-feaa-4ba6-aa56-955b43329a9e",
     "img": "https://cards.scryfall.io/normal/front/4/2/42f66c4a-feaa-4ba6-aa56-955b43329a9e.jpg"
    },
    {
@@ -1982,18 +2100,20 @@
      "set": "THS",
      "crop": "https://cards.scryfall.io/art_crop/front/8/9/89a2c408-e953-4386-abaf-4af85aba9620.jpg",
      "link": "https://scryfall.com/card/89a2c408-e953-4386-abaf-4af85aba9620",
-     "file": "/cards/lizards/short-bow.webp?v=4244219560"
+     "file": "/cards/lizards/short-bow.webp?v=1d4fdb683e"
     },
+    "print": "51d8b72b-fa8f-48d3-bddc-d3ce9b8ba2ea",
     "img": "https://cards.scryfall.io/normal/front/5/1/51d8b72b-fa8f-48d3-bddc-d3ce9b8ba2ea.jpg"
    },
    {
     "name": "Uncharted Haven",
+    "print": "68b90f54-d629-4126-82cc-13b51d6c1c3e",
     "img": "https://cards.scryfall.io/normal/front/6/8/68b90f54-d629-4126-82cc-13b51d6c1c3e.jpg"
    },
    {
     "name": "Champion's Helm",
     "print": "dcad6846-0b35-4193-b647-16e597357f9b",
-    "img": "https://cards.scryfall.io/normal/front/d/c/dcad6846-0b35-4193-b647-16e597357f9b.jpg"
+    "img": "https://cards.scryfall.io/normal/front/c/6/c6548a30-577a-47e7-aa6e-8f6db1f7b78e.jpg"
    },
    {
     "name": "Fire-Belly Changeling",
@@ -2004,9 +2124,10 @@
      "set": "FRA",
      "crop": "https://cards.scryfall.io/art_crop/front/4/4/4404d9d4-9cdd-4dad-a4f6-574d90db5052.jpg",
      "link": "https://scryfall.com/card/4404d9d4-9cdd-4dad-a4f6-574d90db5052",
-     "file": "/cards/lizards/fire-belly-changeling.webp?v=cb77e7012b"
+     "file": "/cards/lizards/fire-belly-changeling.webp?v=192aea1d31"
     },
-    "img": "https://cards.scryfall.io/normal/front/8/0/803f388a-0f92-4984-ace5-02fbeaa0cf28.jpg"
+    "print": "803f388a-0f92-4984-ace5-02fbeaa0cf28",
+    "img": "https://cards.scryfall.io/normal/front/d/4/d4732342-71a4-4079-b549-f4454945273a.jpg"
    },
    {
     "name": "Ghostly Changeling",
@@ -2017,19 +2138,20 @@
      "set": "DCI",
      "crop": "https://cards.scryfall.io/art_crop/front/3/1/310038c2-685e-4f1b-b91f-7a5ad2b0646f.jpg",
      "link": "https://scryfall.com/card/310038c2-685e-4f1b-b91f-7a5ad2b0646f",
-     "file": "/cards/lizards/ghostly-changeling.webp?v=95209c1320"
+     "file": "/cards/lizards/ghostly-changeling.webp?v=513c1acd78"
     },
-    "img": "https://cards.scryfall.io/normal/front/7/d/7d9f1fda-8a94-48fe-9682-5b2fdbc31bad.jpg"
+    "print": "7d9f1fda-8a94-48fe-9682-5b2fdbc31bad",
+    "img": "https://cards.scryfall.io/normal/front/d/7/d7218726-dfa2-4d13-a210-5d54024e2d27.jpg"
    },
    {
     "name": "Gleaming Barrier",
     "print": "62447a76-4aa7-4823-941e-84bc18eb672a",
-    "img": "https://cards.scryfall.io/normal/front/6/2/62447a76-4aa7-4823-941e-84bc18eb672a.jpg"
+    "img": "https://cards.scryfall.io/normal/front/1/b/1b49b009-e6f2-494a-9235-f5c25c2d70a9.jpg"
    },
    {
     "name": "Goldvein Pick",
     "print": "9bf5e4ad-a6e9-4b7c-a1ec-8246d3a3b6ca",
-    "img": "https://cards.scryfall.io/normal/front/9/b/9bf5e4ad-a6e9-4b7c-a1ec-8246d3a3b6ca.jpg"
+    "img": "https://cards.scryfall.io/normal/front/a/2/a241317d-2277-467e-a8f9-aa71c944e244.jpg"
    },
    {
     "name": "Impulsive Pilferer",
@@ -2040,14 +2162,15 @@
      "set": "IKO",
      "crop": "https://cards.scryfall.io/art_crop/front/c/c/cc2fd581-5cf8-4154-90dd-922afddcd556.jpg",
      "link": "https://scryfall.com/card/cc2fd581-5cf8-4154-90dd-922afddcd556",
-     "file": "/cards/lizards/impulsive-pilferer.webp?v=6e7398e5e3"
+     "file": "/cards/lizards/impulsive-pilferer.webp?v=77b7ca84b2"
     },
+    "print": "0f020359-5ad1-43c4-8588-172be635cccc",
     "img": "https://cards.scryfall.io/normal/front/0/f/0f020359-5ad1-43c4-8588-172be635cccc.jpg"
    },
    {
     "name": "Maskwood Nexus",
     "print": "471d2aef-cfd4-4131-bbc7-62eeed9f3343",
-    "img": "https://cards.scryfall.io/normal/front/4/7/471d2aef-cfd4-4131-bbc7-62eeed9f3343.jpg"
+    "img": "https://cards.scryfall.io/normal/front/9/a/9a8456d9-30dd-4acf-9255-e9540886df37.jpg"
    },
    {
     "name": "Nezumi Linkbreaker",
@@ -2057,7 +2180,7 @@
    {
     "name": "Ragavan, Nimble Pilferer",
     "print": "b3e685f9-cc0f-4dc6-98dc-4727944de445",
-    "img": "https://cards.scryfall.io/normal/front/b/3/b3e685f9-cc0f-4dc6-98dc-4727944de445.jpg"
+    "img": "https://cards.scryfall.io/normal/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg"
    },
    {
     "name": "Reckless Lackey",
@@ -2068,8 +2191,9 @@
      "set": "SOC",
      "crop": "https://cards.scryfall.io/art_crop/front/7/f/7fddd17b-8282-408e-a319-7f0bb437c52e.jpg",
      "link": "https://scryfall.com/card/7fddd17b-8282-408e-a319-7f0bb437c52e",
-     "file": "/cards/lizards/reckless-lackey.webp?v=1f297797a9"
+     "file": "/cards/lizards/reckless-lackey.webp?v=13737f5402"
     },
+    "print": "912fcd14-5e81-418c-997b-771f2f38f63d",
     "img": "https://cards.scryfall.io/normal/front/9/1/912fcd14-5e81-418c-997b-771f2f38f63d.jpg"
    },
    {
@@ -2081,8 +2205,9 @@
      "set": "M3C",
      "crop": "https://cards.scryfall.io/art_crop/front/5/9/59c6c82f-6b14-4cbe-a11c-26642112d308.jpg",
      "link": "https://scryfall.com/card/59c6c82f-6b14-4cbe-a11c-26642112d308",
-     "file": "/cards/lizards/skeletal-changeling.webp?v=d09604f141"
+     "file": "/cards/lizards/skeletal-changeling.webp?v=f1f5a9a090"
     },
+    "print": "6f1d8e26-304b-4571-9b33-7713265d9bbf",
     "img": "https://cards.scryfall.io/normal/front/6/f/6f1d8e26-304b-4571-9b33-7713265d9bbf.jpg"
    },
    {
@@ -2093,7 +2218,7 @@
    {
     "name": "The Infamous Cruelclaw",
     "print": "d7fc26a7-f47e-44d7-a42b-b5415fc86f8f",
-    "img": "https://cards.scryfall.io/normal/front/d/7/d7fc26a7-f47e-44d7-a42b-b5415fc86f8f.jpg"
+    "img": "https://cards.scryfall.io/normal/front/d/c/dc6c9196-6d28-4cc2-9748-60e9632a502b.jpg"
    },
    {
     "name": "Venomous Changeling",
@@ -2109,9 +2234,10 @@
      "set": "FRA",
      "crop": "https://cards.scryfall.io/art_crop/front/3/2/32dcc615-910c-413b-8774-d4db32e80e19.jpg",
      "link": "https://scryfall.com/card/32dcc615-910c-413b-8774-d4db32e80e19",
-     "file": "/cards/lizards/war-spike-changeling.webp?v=4a224b6c28"
+     "file": "/cards/lizards/war-spike-changeling.webp?v=1ae5635c5e"
     },
-    "img": "https://cards.scryfall.io/normal/front/5/2/523500d3-5614-4be8-95c7-d63ca279c1b1.jpg"
+    "print": "523500d3-5614-4be8-95c7-d63ca279c1b1",
+    "img": "https://cards.scryfall.io/normal/front/9/1/917081e0-8a5f-4edc-b5e9-9a7302bb5c06.jpg"
    },
    {
     "name": "Pygmy Pyrosaur",
@@ -2122,13 +2248,14 @@
      "set": "MH2",
      "crop": "https://cards.scryfall.io/art_crop/front/4/5/45121709-9f0e-4f60-8dd7-ebc31acdb124.jpg",
      "link": "https://scryfall.com/card/45121709-9f0e-4f60-8dd7-ebc31acdb124",
-     "file": "/cards/lizards/pygmy-pyrosaur.webp?v=81381fb6ac"
+     "file": "/cards/lizards/pygmy-pyrosaur.webp?v=bad5454e52"
     },
     "print": "96136626-4777-4e58-865b-c4d3f6ceb59d",
     "img": "https://cards.scryfall.io/normal/front/7/5/750d62f6-8fc4-4e61-b9d2-b85a4eb7cc61.jpg"
    },
    {
     "name": "Bellows Lizard",
+    "print": "285d2e99-13f1-4ce8-9a54-139de193c1b3",
     "img": "https://cards.scryfall.io/normal/front/2/8/285d2e99-13f1-4ce8-9a54-139de193c1b3.jpg"
    },
    {
@@ -2148,10 +2275,12 @@
    },
    {
     "name": "Thorned Moloch",
+    "print": "01ab2615-5a02-4b59-b8bd-577b91a1a0e3",
     "img": "https://cards.scryfall.io/normal/front/0/1/01ab2615-5a02-4b59-b8bd-577b91a1a0e3.jpg"
    },
    {
     "name": "Sigiled Skink",
+    "print": "37f84b4d-82db-4e3a-a099-2e438c0a6418",
     "img": "https://cards.scryfall.io/normal/front/3/7/37f84b4d-82db-4e3a-a099-2e438c0a6418.jpg"
    },
    {
@@ -2163,13 +2292,13 @@
      "set": "GTC",
      "crop": "https://cards.scryfall.io/art_crop/front/0/d/0d3c0c43-2d6d-49b8-a112-07611a23ae69.jpg",
      "link": "https://scryfall.com/card/0d3c0c43-2d6d-49b8-a112-07611a23ae69",
-     "file": "/cards/lizards/grotag-thrasher.webp?v=7cebfd7d7e"
+     "file": "/cards/lizards/grotag-thrasher.webp?v=0fd22fa17d"
     },
     "print": "9275cb0a-e777-40f8-934a-a3f6e6071ec6",
     "img": "https://cards.scryfall.io/normal/front/9/2/9275cb0a-e777-40f8-934a-a3f6e6071ec6.jpg"
    }
   ],
-  "plan": "Each upkeep, exile cards from the top of an opponent's library, one for each outlaw you control (your Lizard Rogues, Warlocks, Assassins and Mercenaries). You may cast them this turn with mana of any type.",
+  "plan": "At your upkeep, exile cards from the top of an opponent's library, one for each outlaw you control (your Lizard Rogues, Warlocks, Assassins and Mercenaries). You may cast them this turn with mana of any type.",
   "why": "The one black-red lizard legend that needs no recolouring. The first package swapped one card, and only 14 of 35 creatures were outlaws; the operator (1 December 2026, 3:45pm PT): 'doesn't really play with the deck as written', and he chose this eight-card package: every black-red outlaw lizard not yet in the deck, for seven lizards that do little for either commander. 21 outlaws under Jasper. Not measured yet.",
   "out": [
    "Pygmy Pyrosaur",

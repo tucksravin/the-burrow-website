@@ -86,6 +86,11 @@
 							Led by {t.second} in place of {t.was}.
 							{#if t.out?.length}Out: {said(t.out.filter((c) => c !== t.second)).join(', ')}. In: {said(t.into.filter((c) => c !== t.was)).join(', ')}.{:else}The same hundred, with {shortName(t.was)} among the ninety-nine.{/if}
 						</span>
+					{:else if t?.second && t.out}
+						<!-- a trial package for the second commander: traded from the package that printed then -->
+						<span class="what">
+							A package tried for {shortName(t.second)}. Against the package that printed then, out: {said(t.out).join(', ')}. In: {said(t.into).join(', ')}.
+						</span>
 					{:else if t?.out}
 						<span class="what">
 							{#if t.against === row.list}

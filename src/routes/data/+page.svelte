@@ -9,12 +9,17 @@
 	const description = 'What a computer found when it played the Burrow’s decks against each other: where things stand, and every run, newest first.';
 	const total = runs.reduce((n, r) => n + r.games, 0);
 
-	// the latest read of every deck: one column for each league of the night of 30 November, and the last one's second
-	// commanders. A deck's own list in a run is the row that is not led by its second commander.
+	// the latest read of every deck: one column for each league in SO_FAR.columns, then the deck led by its second
+	// commander in the newest league that played it so (its <deck>-alt list, not a trial package). A deck's own list in a
+	// run is the row that is not led by its second commander.
 	const cols = SO_FAR.columns.map(run).filter(Boolean);
-	const last = cols.at(-1);
 	const own = (r, key) => r?.rows.find((x) => x.deck === key && !x.trades?.second);
-	const second = (key) => last?.rows.find((x) => x.deck === key && x.trades?.second);
+	const second = (key) => {
+		for (const r of runs) {
+			const row = r.rows.find((x) => x.deck === key && x.trades?.second && x.list.endsWith('-alt'));
+			if (row) return { row, run: r };
+		}
+	};
 	const read = everyDeck
 		.filter((d) => cols.some((r) => own(r, d.key)))
 		.map((d) => ({ deck: d, cells: cols.map((r) => own(r, d.key)), alt: second(d.key) }))
@@ -61,7 +66,7 @@
 		<h2>Where things stand</h2>
 
 		<div class="prose">
-			<h3>The open question</h3>
+			<h3>The question</h3>
 			<p class="big">{SO_FAR.question}</p>
 			{#if SO_FAR.goal}
 				<p>What I want, in my words: “{SO_FAR.goal}”</p>
@@ -77,7 +82,7 @@
 		</div>
 
 		{#if SO_FAR.plan?.length}
-			<h3 class="sofarhead">How it will be settled</h3>
+			<h3 class="sofarhead">How it is being settled</h3>
 			<ol class="options">
 				{#each SO_FAR.plan as step, i}
 					<li>
@@ -124,9 +129,10 @@
 
 		<h3 class="sofarhead">The latest read of every deck</h3>
 		<p class="sub">
-			Win rates from the three leagues of the night of 30 November, with the range each is good to, and the last
-			league’s second commanders. Each league had a different field, so compare down a column, not across a row. A note
-			under a rate says which version of the deck played, where it was not the list as it prints.
+			Win rates from three leagues, with the range each is good to: all sixteen on 30 November, the eight under both
+			commanders on 3 December, and the eight as they were ordered. Each league had a different field, so compare
+			down a column, not across a row. A note under a rate says which version of the deck played, where it was not
+			the list as it prints. The last column is the newest league that played the deck under its second commander.
 		</p>
 		<div class="scroll">
 			<table class="simtable readtable">
@@ -134,7 +140,7 @@
 					<tr>
 						<th scope="col">Deck</th>
 						{#each cols as r}<th scope="col"><a href="/data/{r.name}">{about(r.name).title ?? r.name}</a><small>{r.name}</small></th>{/each}
-						<th scope="col">Led by its second commander<small>{last.name}</small></th>
+						<th scope="col">Led by its second commander</th>
 					</tr>
 				</thead>
 				<tbody>
@@ -144,17 +150,17 @@
 							{#each cells as cell, i}
 								<td>{#if cell}{pct(cell.rate)} <span class="q">({pct(cell.lo)}–{pct(cell.hi)})</span>{#if note(cell, cols[i])}<small>{note(cell, cols[i])}</small>{/if}{:else}<span class="q">·</span>{/if}</td>
 							{/each}
-							<td>{#if alt}{pct(alt.rate)} <span class="q">({pct(alt.lo)}–{pct(alt.hi)})</span><small>{shortName(alt.trades.second)}</small>{:else}<span class="q">·</span>{/if}</td>
+							<td>{#if alt}{pct(alt.row.rate)} <span class="q">({pct(alt.row.lo)}–{pct(alt.row.hi)})</span><small>{shortName(alt.row.trades.second)}, in <a href="/data/{alt.run.name}">{alt.run.name}</a></small>{:else}<span class="q">·</span>{/if}</td>
 						</tr>
 					{/each}
 				</tbody>
 			</table>
 		</div>
 		<p class="aside">
-			A dot means the deck did not play that league. These leagues came before the eight changed on 1 December, so
-			the deck’s label is what it is now, not what it was then. The birds, bats and rats played the first two leagues
-			from their settled side lists. The figures here are the corrected standings of 1 December, so a
-			few differ by a point from what was first reported that morning.
+			A dot means the deck did not play that league. The first league came before the eight changed on 1 December,
+			so a deck’s label is what it is now, not what it was then; the birds, bats and rats played it from their settled
+			side lists. Its figures are the corrected standings of 1 December, so a few differ by a point from what was first
+			reported that morning.
 		</p>
 
 		{#if SO_FAR.settled.length}

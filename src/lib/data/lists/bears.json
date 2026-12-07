@@ -593,7 +593,7 @@
       "link": "https://scryfall.com/card/1ae883ea-191e-4571-be3d-1e3149e6965e",
       "file": "/cards/bears/guardian-project.webp?v=491350b41d"
      },
-     "print": "82cd903c-48de-46d0-a511-663f0f4f63fe",
+     "print": "2c523ef7-d6c4-4887-9a4e-0c2bc6f63676",
      "img": "https://cards.scryfall.io/normal/front/2/c/2c523ef7-d6c4-4887-9a4e-0c2bc6f63676.jpg"
     },
     {
@@ -966,10 +966,12 @@
   },
   {
    "name": "Galewind Moose",
+   "print": "58706bd8-558a-43b9-9f1e-c1ff0044203b",
    "img": "https://cards.scryfall.io/normal/front/5/8/58706bd8-558a-43b9-9f1e-c1ff0044203b.jpg"
   },
   {
    "name": "Hivespine Wolverine",
+   "print": "821970a3-a291-4fe9-bb13-dfc54f9c3caf",
    "img": "https://cards.scryfall.io/normal/front/8/2/821970a3-a291-4fe9-bb13-dfc54f9c3caf.jpg"
   },
   {
@@ -980,10 +982,12 @@
     "from": "Berserker, Armello",
     "file": "/cards/bears/rust-shield-rampager.webp?v=a715e68146"
    },
+   "print": "c96b01f5-83de-4237-a68d-f946c53e31a6",
    "img": "https://cards.scryfall.io/normal/front/c/9/c96b01f5-83de-4237-a68d-f946c53e31a6.jpg"
   },
   {
    "name": "Fecund Greenshell",
+   "print": "80b3e815-0e2e-4325-b1d5-5531b7b92da6",
    "img": "https://cards.scryfall.io/normal/front/8/0/80b3e815-0e2e-4325-b1d5-5531b7b92da6.jpg"
   }
  ],
@@ -1023,6 +1027,12 @@
     "file": "/cards/bears/food-token.webp?v=135a845ce8"
    },
    "img": "https://cards.scryfall.io/normal/front/6/f/6f1077f8-9e2a-4155-a7f0-4604bc0f94e8.jpg"
+  },
+  {
+   "name": "Rust-Shield Rampager",
+   "what": "1/1 green Creature — Raccoon Warrior: This creature can't be blocked by creatures with power 2 or less.",
+   "copies": 1,
+   "img": "https://cards.scryfall.io/normal/front/e/2/e2dd6325-e3d8-4816-ac52-8838c12b4922.jpg"
   }
  ],
  "second": {
@@ -1210,10 +1220,12 @@
      },
      {
       "name": "Fecund Greenshell",
+      "print": "80b3e815-0e2e-4325-b1d5-5531b7b92da6",
       "img": "https://cards.scryfall.io/normal/front/8/0/80b3e815-0e2e-4325-b1d5-5531b7b92da6.jpg"
      },
      {
       "name": "Galewind Moose",
+      "print": "58706bd8-558a-43b9-9f1e-c1ff0044203b",
       "img": "https://cards.scryfall.io/normal/front/5/8/58706bd8-558a-43b9-9f1e-c1ff0044203b.jpg"
      },
      {
@@ -1228,6 +1240,7 @@
      },
      {
       "name": "Hivespine Wolverine",
+      "print": "821970a3-a291-4fe9-bb13-dfc54f9c3caf",
       "img": "https://cards.scryfall.io/normal/front/8/2/821970a3-a291-4fe9-bb13-dfc54f9c3caf.jpg"
      },
      {
@@ -1340,6 +1353,7 @@
        "from": "Berserker, Armello",
        "file": "/cards/bears/rust-shield-rampager.webp?v=a715e68146"
       },
+      "print": "c96b01f5-83de-4237-a68d-f946c53e31a6",
       "img": "https://cards.scryfall.io/normal/front/c/9/c96b01f5-83de-4237-a68d-f946c53e31a6.jpg"
      },
      {
@@ -1640,7 +1654,7 @@
        "link": "https://scryfall.com/card/1ae883ea-191e-4571-be3d-1e3149e6965e",
        "file": "/cards/bears/guardian-project.webp?v=491350b41d"
       },
-      "print": "82cd903c-48de-46d0-a511-663f0f4f63fe",
+      "print": "2c523ef7-d6c4-4887-9a4e-0c2bc6f63676",
       "img": "https://cards.scryfall.io/normal/front/2/c/2c523ef7-d6c4-4887-9a4e-0c2bc6f63676.jpg"
      },
      {

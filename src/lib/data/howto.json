@@ -304,16 +304,16 @@
   ],
   "look_for": [
    {
-    "card": "Ethereal Armor",
-    "why": "+1/+1 per enchantment you control, and first strike."
+    "card": "Hyena Umbra",
+    "why": "+1/+1 and first strike; if the creature would be destroyed, this Aura goes instead."
    },
    {
     "card": "Kor Spiritdancer",
     "why": "+2/+2 per Aura on it; Auras you cast draw."
    },
    {
-    "card": "Daybreak Coronet",
-    "why": "+3/+3, first strike, vigilance, lifelink; needs another Aura."
+    "card": "On Serra's Wings",
+    "why": "+1/+1, flying, vigilance and lifelink; the creature becomes legendary."
    }
   ],
   "remember": [
@@ -327,7 +327,7 @@
    },
    {
     "word": "protection",
-    "means": "Can't be damaged, enchanted, blocked or targeted by the named thing."
+    "means": "Can't be damaged, enchanted, equipped, blocked or targeted by the named thing."
    },
    {
     "word": "flash",
@@ -385,7 +385,7 @@
    },
    {
     "word": "gift",
-    "means": "You may give an opponent something as you cast it."
+    "means": "You may promise an opponent a gift as you cast it."
    }
   ]
  },
@@ -427,7 +427,7 @@
    },
    {
     "word": "gift",
-    "means": "You may give an opponent something as you cast it."
+    "means": "You may promise an opponent a gift as you cast it."
    },
    {
     "word": "offspring",
@@ -655,7 +655,7 @@
    },
    {
     "card": "Impact Tremors",
-    "why": "Each creature you play: 1 damage to each opponent."
+    "why": "Each creature entering on your side, tokens too: 1 damage to each opponent."
    },
    {
     "card": "Valley Flamecaller",
@@ -751,19 +751,19 @@
   "look_for": [
    {
     "card": "Bedrock Tortoise",
-    "why": "Toughness deals the damage; hexproof on your turn."
+    "why": "If toughness is higher, it deals the damage; hexproof on your turn."
    },
    {
     "card": "Assault Formation",
-    "why": "Toughness deals the damage; walls may attack."
+    "why": "Toughness deals the damage; {G}: a wall attacks this turn."
    },
    {
     "card": "Whispersilk Cloak",
-    "why": "The creature you send can't be blocked."
+    "why": "Can't be blocked but has shroud: send the creature with the Pride's ability first, then equip."
    }
   ],
   "remember": [
-   "Send a creature that can't be blocked: Whispersilk Cloak, Aqueous Form, Rogue's Passage or Mistford River Turtle.",
+   "Make the creature you send unblockable: Aqueous Form, Rogue's Passage, an attacking Mistford River Turtle, or the Cloak after sending.",
    "The Pride can send itself and draw fifteen. Drawing from an empty library loses."
   ],
   "words": [
@@ -781,7 +781,7 @@
    },
    {
     "word": "ward",
-    "means": "Targeting it is countered unless its owner pays the cost."
+    "means": "To target it, an opponent must also pay the ward cost."
    },
    {
     "word": "flash",

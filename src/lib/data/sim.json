@@ -1,6 +1,2729 @@
 {
  "runs": [
   {
+   "name": "balance1",
+   "games": 567,
+   "date": "2026-12-03",
+   "at": "2026-12-03T16:43-08:00",
+   "rows": [
+    {
+     "list": "mice-bal",
+     "deck": "mice",
+     "games": 285,
+     "wins": 127,
+     "rate": 0.445614,
+     "lo": 0.389012,
+     "hi": 0.503663,
+     "first_out": 0.129825,
+     "place": 2.03,
+     "sat_out": 1.35,
+     "turns": 13.6,
+     "commander": 0.993,
+     "base": null,
+     "why": null,
+     "prints": true,
+     "trades": {
+      "made_in": "balance1",
+      "since": "sixteen2",
+      "against": "mice-art",
+      "why": "39% in sixteen2, 38% in theeight1: the most over. Seven generic power cards out (two Swords, Embercleave, Sol Ring, Boros Charm, Season of the Burrow, Three Tree Mascot) for the sideboard's tricks and light equipment. The equipment Mabel, Valley Hero's package takes out stays, so her package still builds.",
+      "out": [
+       "Sword of Fire and Ice",
+       "Sword of Feast and Famine",
+       "Embercleave",
+       "Sol Ring",
+       "Boros Charm",
+       "Season of the Burrow",
+       "Three Tree Mascot"
+      ],
+      "into": [
+       {
+        "name": "Mithril Coat",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Feather of Flight",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Crumb and Get It",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Might of the Meek",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Playful Shove",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Sazacap's Brew",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Deflecting Swat",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "lizards-art",
+     "deck": "lizards",
+     "games": 282,
+     "wins": 78,
+     "rate": 0.276596,
+     "lo": 0.227654,
+     "hi": 0.331542,
+     "first_out": 0.166667,
+     "place": 2.28,
+     "sat_out": 1.47,
+     "turns": 12.6,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": true
+    },
+    {
+     "list": "squirrels-bal",
+     "deck": "squirrels",
+     "games": 282,
+     "wins": 76,
+     "rate": 0.269504,
+     "lo": 0.22107,
+     "hi": 0.324133,
+     "first_out": 0.315603,
+     "place": 2.69,
+     "sat_out": 2.53,
+     "turns": 11.6,
+     "commander": 0.982,
+     "base": null,
+     "why": null,
+     "prints": true,
+     "trades": {
+      "made_in": "balance1",
+      "since": "sixteen2",
+      "against": "squirrels-art",
+      "why": "32% in sixteen2, 31% in theeight1. Three engines out (Beastmaster Ascension, Second Harvest, Valley Rotcaller) for the sideboard's tribal artifacts. Hazel plays the same hundred, so she changes too.",
+      "out": [
+       "Beastmaster Ascension",
+       "Second Harvest",
+       "Valley Rotcaller"
+      ],
+      "into": [
+       {
+        "name": "Icon of Ancestry",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Adaptive Automaton",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Metallic Mimic",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "fox-bal",
+     "deck": "fox",
+     "games": 282,
+     "wins": 69,
+     "rate": 0.244681,
+     "lo": 0.198156,
+     "hi": 0.298068,
+     "first_out": 0.088652,
+     "place": 2.08,
+     "sat_out": 0.81,
+     "turns": 14.8,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": true,
+     "trades": {
+      "made_in": "balance1",
+      "since": "sixteen2",
+      "against": "fox-art",
+      "why": "35% in sixteen2, 32% in theeight1, already toned down once. Four of the strongest Auras and creatures out for protection and a cost reducer from the sideboard. Rune-Tail's package is untouched.",
+      "out": [
+       "Daybreak Coronet",
+       "Spectra Ward",
+       "Gryff's Boon",
+       "Eiganjo Dynastorian"
+      ],
+      "into": [
+       {
+        "name": "Pearl Medallion",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Swiftfoot Boots",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Umbra Mystic",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Giver of Runes",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "bello-bal",
+     "deck": "bello",
+     "games": 285,
+     "wins": 66,
+     "rate": 0.231579,
+     "lo": 0.186369,
+     "hi": 0.283929,
+     "first_out": 0.438596,
+     "place": 2.86,
+     "sat_out": 2.83,
+     "turns": 11.0,
+     "commander": 0.996,
+     "base": null,
+     "why": null,
+     "prints": true,
+     "trades": {
+      "made_in": "balance1",
+      "since": "sixteen2",
+      "against": "bello-art",
+      "why": "29% in sixteen2, 32% in theeight1: a little over. Sol Ring and Primeval Bounty out for Deflecting Swat and Greater Good. Muerra's package is untouched.",
+      "out": [
+       "Sol Ring",
+       "Primeval Bounty"
+      ],
+      "into": [
+       {
+        "name": "Deflecting Swat",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Greater Good",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "turtles-bal",
+     "deck": "turtles",
+     "games": 285,
+     "wins": 57,
+     "rate": 0.2,
+     "lo": 0.157687,
+     "hi": 0.250293,
+     "first_out": 0.322807,
+     "place": 2.8,
+     "sat_out": 2.07,
+     "turns": 13.0,
+     "commander": 0.986,
+     "base": null,
+     "why": null,
+     "prints": true,
+     "trades": {
+      "made_in": "balance1",
+      "since": "sixteen2",
+      "against": "turtles-art",
+      "why": "18% in sixteen2, 15% in theeight1. The sideboard is thin: Giant Tortoise and Sylvan Caryatid out for King Crab and Nature's Claim. The sideboard's other cards search a library or are Gretchen's.",
+      "out": [
+       "Giant Tortoise",
+       "Sylvan Caryatid"
+      ],
+      "into": [
+       {
+        "name": "King Crab",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Nature's Claim",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "otters-bal",
+     "deck": "otters",
+     "games": 285,
+     "wins": 52,
+     "rate": 0.182456,
+     "lo": 0.141939,
+     "hi": 0.23142,
+     "first_out": 0.126316,
+     "place": 2.31,
+     "sat_out": 1.2,
+     "turns": 13.2,
+     "commander": 0.989,
+     "base": null,
+     "why": null,
+     "prints": true,
+     "trades": {
+      "made_in": "balance1",
+      "since": "sixteen2",
+      "against": "otters-art",
+      "why": "20% in sixteen2, 15% in theeight1. Six of the weakest spells out for removal, card advantage and two changeling Otters from the sideboard. None is a card the gifts package for Alania takes out or brings in; copies would have to drop Cyclonic Rift, Jeska's Will, Stolen by the Fae and Agate Assault, and twins Mistwalker and Three Tree Mascot.",
+      "out": [
+       "Opt",
+       "Pearl of Wisdom",
+       "Resonating Lute",
+       "Sugar Coat",
+       "Spellgyre",
+       "An Offer You Can't Refuse"
+      ],
+      "into": [
+       {
+        "name": "Cyclonic Rift",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Jeska's Will",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Mistwalker",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Stolen by the Fae",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Three Tree Mascot",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Agate Assault",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "frogs-bal",
+     "deck": "frogs",
+     "games": 282,
+     "wins": 42,
+     "rate": 0.148936,
+     "lo": 0.112112,
+     "hi": 0.195197,
+     "first_out": 0.411348,
+     "place": 2.96,
+     "sat_out": 2.29,
+     "turns": 12.3,
+     "commander": 0.979,
+     "base": null,
+     "why": null,
+     "prints": true,
+     "trades": {
+      "made_in": "balance1",
+      "since": "sixteen2",
+      "against": "frogs-art",
+      "why": "11% in sixteen2, 13% in theeight1: the most under. Every sideboard card Berta's package does not use comes in, for the weakest frogs cards (Season of Weaving, Door of Destinies, Lightning Greaves and Crocanura were cast in losing games most; Frogmite, Poison Dart Frog, Explore and Haze Frog are the thinnest).",
+      "out": [
+       "Season of Weaving",
+       "Door of Destinies",
+       "Lightning Greaves",
+       "Crocanura",
+       "Frogmite",
+       "Poison Dart Frog",
+       "Explore",
+       "Haze Frog"
+      ],
+      "into": [
+       {
+        "name": "Cyclonic Rift",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Kindred Discovery",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Counterspell",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Panharmonicon",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Roaming Throne",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Rhystic Study",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Leyline of Abundance",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Reflections of Littjara",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "sixteen2",
+   "games": 909,
+   "date": "2026-12-03",
+   "at": "2026-12-03T10:06-08:00",
+   "rows": [
+    {
+     "list": "mice-art",
+     "deck": "mice",
+     "games": 225,
+     "wins": 88,
+     "rate": 0.391111,
+     "lo": 0.329685,
+     "hi": 0.456193,
+     "first_out": 0.173333,
+     "place": 2.16,
+     "sat_out": 1.49,
+     "turns": 13.4,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "fox-alt",
+     "deck": "fox",
+     "games": 228,
+     "wins": 81,
+     "rate": 0.355263,
+     "lo": 0.296008,
+     "hi": 0.419315,
+     "first_out": 0.087719,
+     "place": 2.05,
+     "sat_out": 0.9,
+     "turns": 13.8,
+     "commander": 0.943,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Rune-Tail, Kitsune Ascendant",
+      "against": "fox-art",
+      "was": "Pearl-Ear, Imperial Advisor",
+      "out": [
+       "Flickering Ward",
+       "Kitsune Healer",
+       "Kitsune Palliator",
+       "Mask of Law and Grace",
+       "Opal-Eye, Konda's Yojimbo",
+       "Pious Kitsune",
+       "Plains",
+       "Plains",
+       "Plains",
+       "Plains",
+       "Split-Tail Miko"
+      ],
+      "into": [
+       "All That Glitters",
+       "Angelic Destiny",
+       "Eidolon of Countless Battles",
+       "Ethereal Armor",
+       "Helm of the Gods",
+       "Mother of Runes",
+       "Nykthos, Shrine to Nyx",
+       "Sage's Reverie",
+       "Serra's Sanctum",
+       "Sol Ring",
+       "War Room"
+      ]
+     }
+    },
+    {
+     "list": "fox-art",
+     "deck": "fox",
+     "games": 228,
+     "wins": 80,
+     "rate": 0.350877,
+     "lo": 0.291866,
+     "hi": 0.414831,
+     "first_out": 0.083333,
+     "place": 1.93,
+     "sat_out": 0.77,
+     "turns": 14.8,
+     "commander": 0.996,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "squirrels-art",
+     "deck": "squirrels",
+     "games": 228,
+     "wins": 74,
+     "rate": 0.324561,
+     "lo": 0.267128,
+     "hi": 0.387809,
+     "first_out": 0.350877,
+     "place": 2.6,
+     "sat_out": 2.54,
+     "turns": 11.4,
+     "commander": 0.991,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "squirrels-alt",
+     "deck": "squirrels",
+     "games": 228,
+     "wins": 72,
+     "rate": 0.315789,
+     "lo": 0.258929,
+     "hi": 0.378754,
+     "first_out": 0.333333,
+     "place": 2.57,
+     "sat_out": 2.22,
+     "turns": 12.0,
+     "commander": 0.969,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Hazel of the Rootbloom",
+      "against": "squirrels-art",
+      "was": "Chatterfang, Squirrel General",
+      "out": [],
+      "into": []
+     }
+    },
+    {
+     "list": "bello-art",
+     "deck": "bello",
+     "games": 228,
+     "wins": 67,
+     "rate": 0.29386,
+     "lo": 0.238538,
+     "hi": 0.356012,
+     "first_out": 0.412281,
+     "place": 2.72,
+     "sat_out": 2.81,
+     "turns": 10.7,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "lizards-art",
+     "deck": "lizards",
+     "games": 228,
+     "wins": 56,
+     "rate": 0.245614,
+     "lo": 0.19426,
+     "hi": 0.305399,
+     "first_out": 0.149123,
+     "place": 2.36,
+     "sat_out": 1.64,
+     "turns": 12.7,
+     "commander": 0.996,
+     "base": null,
+     "why": null,
+     "prints": true
+    },
+    {
+     "list": "otters-alt",
+     "deck": "otters",
+     "games": 225,
+     "wins": 55,
+     "rate": 0.244444,
+     "lo": 0.192888,
+     "hi": 0.304581,
+     "first_out": 0.173333,
+     "place": 2.35,
+     "sat_out": 1.34,
+     "turns": 12.8,
+     "commander": 0.982,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Alania, Divergent Storm",
+      "against": "otters-art",
+      "was": "Bria, Riptide Rogue",
+      "out": [
+       "Crash Through",
+       "Expedite"
+      ],
+      "into": [
+       "Archmage Emeritus",
+       "Goblin Electromancer"
+      ]
+     }
+    },
+    {
+     "list": "bello-alt",
+     "deck": "bello",
+     "games": 228,
+     "wins": 51,
+     "rate": 0.223684,
+     "lo": 0.174427,
+     "hi": 0.282099,
+     "first_out": 0.342105,
+     "place": 2.72,
+     "sat_out": 2.12,
+     "turns": 12.2,
+     "commander": 0.974,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Muerra, Trash Tactician",
+      "against": "bello-art",
+      "was": "Bello, Bard of the Brambles",
+      "out": [
+       "Asceticism",
+       "Blasphemous Act",
+       "Case of the Locked Hothouse",
+       "Glorious Sunrise",
+       "Hedron Archive",
+       "Reliquary Tower",
+       "Rolling Hamsphere",
+       "Sisay's Ring",
+       "Sunbird's Invocation",
+       "Thran Dynamo",
+       "Ur-Golem's Eye"
+      ],
+      "into": [
+       "Adaptive Automaton",
+       "Masked Vandal",
+       "Molten Echoes",
+       "Realmwalker",
+       "Roaming Throne",
+       "Sylvan Scavenging",
+       "The Great Henge",
+       "Three Tree City",
+       "Three Tree Mascot",
+       "Valley Flamecaller",
+       "Vanquisher's Banner"
+      ]
+     }
+    },
+    {
+     "list": "lizards-alt",
+     "deck": "lizards",
+     "games": 228,
+     "wins": 51,
+     "rate": 0.223684,
+     "lo": 0.174427,
+     "hi": 0.282099,
+     "first_out": 0.20614,
+     "place": 2.44,
+     "sat_out": 1.44,
+     "turns": 12.5,
+     "commander": 0.991,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Laughing Jasper Flint",
+      "against": "lizards-art",
+      "was": "Gev, Scaled Scorch",
+      "out": [
+       "Bellows Lizard",
+       "Grotag Thrasher",
+       "Lagac Lizard",
+       "Lathnu Sailback",
+       "Pygmy Pyrosaur",
+       "Sigiled Skink",
+       "Thorned Moloch",
+       "Thresher Lizard"
+      ],
+      "into": [
+       "Graywater's Fixer",
+       "Hellspur Posse Boss",
+       "Laughing Jasper Flint",
+       "Mezzio Mugger",
+       "Pyrotechnic Performer",
+       "Rampart Crawler",
+       "Riveteers Requisitioner",
+       "Viashino Racketeer"
+      ]
+     }
+    },
+    {
+     "list": "mice-alt",
+     "deck": "mice",
+     "games": 228,
+     "wins": 47,
+     "rate": 0.20614,
+     "lo": 0.158709,
+     "hi": 0.26331,
+     "first_out": 0.276316,
+     "place": 2.58,
+     "sat_out": 1.75,
+     "turns": 13.8,
+     "commander": 0.833,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Mabel, Valley Hero",
+      "against": "mice-art",
+      "was": "Mabel, Heir to Cragflame",
+      "out": [
+       "All That Glitters",
+       "Basilisk Collar",
+       "Blackblade Reforged",
+       "Blacksmith's Talent",
+       "Bloodforged Battle-Axe",
+       "Colossus Hammer",
+       "Forge Anew",
+       "Puresteel Paladin",
+       "Sigarda's Aid",
+       "Sword of Body and Mind",
+       "Sword of Light and Shadow",
+       "Sword of War and Peace"
+      ],
+      "into": [
+       "Caretaker's Talent",
+       "Carrot Cake",
+       "Enchanted Carriage",
+       "Harvestrite Host",
+       "Hop to It",
+       "Intrepid Rabbit",
+       "Jacked Rabbit",
+       "Prideful Parent",
+       "Regal Caracal",
+       "Shared Animosity",
+       "Tempt with Bunnies",
+       "Warren Warleader"
+      ]
+     }
+    },
+    {
+     "list": "otters-art",
+     "deck": "otters",
+     "games": 228,
+     "wins": 45,
+     "rate": 0.197368,
+     "lo": 0.150904,
+     "hi": 0.253862,
+     "first_out": 0.179825,
+     "place": 2.43,
+     "sat_out": 1.61,
+     "turns": 12.1,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "turtles-art",
+     "deck": "turtles",
+     "games": 225,
+     "wins": 41,
+     "rate": 0.182222,
+     "lo": 0.137257,
+     "hi": 0.237856,
+     "first_out": 0.333333,
+     "place": 2.79,
+     "sat_out": 1.95,
+     "turns": 13.5,
+     "commander": 0.991,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "turtles-alt",
+     "deck": "turtles",
+     "games": 228,
+     "wins": 40,
+     "rate": 0.175439,
+     "lo": 0.131563,
+     "hi": 0.23007,
+     "first_out": 0.263158,
+     "place": 2.67,
+     "sat_out": 1.56,
+     "turns": 12.9,
+     "commander": 0.996,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Gretchen Titchwillow",
+      "against": "turtles-art",
+      "was": "The Pride of Hull Clade",
+      "out": [
+       "Aqueous Form",
+       "Armored Whirl Turtle",
+       "Jaddi Offshoot",
+       "Kraken Hatchling"
+      ],
+      "into": [
+       "Glacial Wall",
+       "Gretchen Titchwillow",
+       "Purple-Crystal Crab",
+       "Silklash Spider"
+      ]
+     }
+    },
+    {
+     "list": "frogs-alt",
+     "deck": "frogs",
+     "games": 225,
+     "wins": 36,
+     "rate": 0.16,
+     "lo": 0.117867,
+     "hi": 0.213549,
+     "first_out": 0.302222,
+     "place": 2.76,
+     "sat_out": 1.79,
+     "turns": 13.0,
+     "commander": 0.991,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Berta, Wise Extrapolator",
+      "against": "frogs-art",
+      "was": "Clement, the Worrywort",
+      "out": [
+       "Barrin, Tolarian Archmage",
+       "Dour Port-Mage",
+       "Mistbreath Elder",
+       "Run Away Together"
+      ],
+      "into": [
+       "Beast Whisperer",
+       "Birds of Paradise",
+       "Champion of Lambholt",
+       "Mulldrifter"
+      ]
+     }
+    },
+    {
+     "list": "frogs-art",
+     "deck": "frogs",
+     "games": 228,
+     "wins": 25,
+     "rate": 0.109649,
+     "lo": 0.07538,
+     "hi": 0.156854,
+     "first_out": 0.333333,
+     "place": 2.87,
+     "sat_out": 1.89,
+     "turns": 12.1,
+     "commander": 0.965,
+     "base": null,
+     "why": null,
+     "prints": false
+    }
+   ]
+  },
+  {
+   "name": "alania1",
+   "games": 594,
+   "date": "2026-12-03",
+   "at": "2026-12-03T00:05-08:00",
+   "rows": [
+    {
+     "list": "fox-alt",
+     "deck": "fox",
+     "games": 255,
+     "wins": 109,
+     "rate": 0.427451,
+     "lo": 0.36825,
+     "hi": 0.488806,
+     "first_out": 0.101961,
+     "place": 1.93,
+     "sat_out": 1.04,
+     "turns": 14.2,
+     "commander": 0.973,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Rune-Tail, Kitsune Ascendant"
+     }
+    },
+    {
+     "list": "squirrels-alt",
+     "deck": "squirrels",
+     "games": 255,
+     "wins": 89,
+     "rate": 0.34902,
+     "lo": 0.293148,
+     "hi": 0.409373,
+     "first_out": 0.352941,
+     "place": 2.56,
+     "sat_out": 2.37,
+     "turns": 11.7,
+     "commander": 0.98,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Hazel of the Rootbloom"
+     }
+    },
+    {
+     "list": "otters-gifts",
+     "deck": "otters",
+     "games": 117,
+     "wins": 33,
+     "rate": 0.282051,
+     "lo": 0.208447,
+     "hi": 0.369513,
+     "first_out": 0.273504,
+     "place": 2.47,
+     "sat_out": 1.66,
+     "turns": 12.6,
+     "commander": 0.983,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Alania, Divergent Storm",
+      "made_in": "alania1",
+      "since": "alts-eight1",
+      "against": "otters-alt",
+      "why": "Gifts with strings: the card each copy hands an opponent pays you back. Zurzoth makes a Devil for it, Faerie Mastermind draws you one when it is their second, Consecrated Sphinx draws two, Mind's Eye one for a mana, Scrawling Crawler costs them a life. Long River's Pull and Wildfire Howl give a card on purpose. Rhystic Study from the sideboard; the same eleven outs as the first package less Faithless Looting.",
+      "out": [
+       "Balmor, Battlemage Captain",
+       "Consider",
+       "Flashback",
+       "Muddle, the Ever-Changing",
+       "Otter-Penguin",
+       "Rapid Augmenter",
+       "Serum Visions",
+       "Shore Up",
+       "Sleight of Hand"
+      ],
+      "into": [
+       {
+        "name": "Clockwork Fox",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Consecrated Sphinx",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Faerie Mastermind",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Long River's Pull",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Mind's Eye",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Rhystic Study",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Scrawling Crawler",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Wildfire Howl",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Zurzoth, Chaos Rider",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "mice-alt",
+     "deck": "mice",
+     "games": 252,
+     "wins": 68,
+     "rate": 0.269841,
+     "lo": 0.218796,
+     "hi": 0.327799,
+     "first_out": 0.15873,
+     "place": 2.29,
+     "sat_out": 1.2,
+     "turns": 14.1,
+     "commander": 0.829,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Mabel, Valley Hero"
+     }
+    },
+    {
+     "list": "lizards-alt",
+     "deck": "lizards",
+     "games": 255,
+     "wins": 63,
+     "rate": 0.247059,
+     "lo": 0.198135,
+     "hi": 0.30349,
+     "first_out": 0.231373,
+     "place": 2.46,
+     "sat_out": 1.49,
+     "turns": 12.6,
+     "commander": 0.992,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Laughing Jasper Flint"
+     }
+    },
+    {
+     "list": "bello-alt",
+     "deck": "bello",
+     "games": 255,
+     "wins": 62,
+     "rate": 0.243137,
+     "lo": 0.19455,
+     "hi": 0.299349,
+     "first_out": 0.337255,
+     "place": 2.65,
+     "sat_out": 1.83,
+     "turns": 12.2,
+     "commander": 0.973,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Muerra, Trash Tactician"
+     }
+    },
+    {
+     "list": "otters-copies",
+     "deck": "otters",
+     "games": 120,
+     "wins": 29,
+     "rate": 0.241667,
+     "lo": 0.173857,
+     "hi": 0.325503,
+     "first_out": 0.141667,
+     "place": 2.38,
+     "sat_out": 1.39,
+     "turns": 13.8,
+     "commander": 0.983,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Alania, Divergent Storm",
+      "made_in": "alania1",
+      "since": "alts-eight1",
+      "against": "otters-alt",
+      "why": "Big copies: a copy of Opt or Consider is worth about the card the opponent draws, so the four weakest cantrips and the eight cards that only helped Bria's attackers go out. In: spells worth more than a card when doubled (two removal spells for one, six cards from Mind Spiral, ten from Jeska's Will), the two sideboard cards the old package had, and Jeska's Will and Cyclonic Rift from the sideboard. Eight Bloomburrow cards.",
+      "out": [
+       "Balmor, Battlemage Captain",
+       "Consider",
+       "Faithless Looting",
+       "Flashback",
+       "Muddle, the Ever-Changing",
+       "Otter-Penguin",
+       "Rapid Augmenter",
+       "Serum Visions",
+       "Shore Up",
+       "Sleight of Hand"
+      ],
+      "into": [
+       {
+        "name": "Agate Assault",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Calamitous Tide",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Conduct Electricity",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Cyclonic Rift",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Flame Lash",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Jeska's Will",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Mind Spiral",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Season of Weaving",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Splash Portal",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Stolen by the Fae",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "otters-twins",
+     "deck": "otters",
+     "games": 120,
+     "wins": 28,
+     "rate": 0.233333,
+     "lo": 0.166655,
+     "hi": 0.316556,
+     "first_out": 0.241667,
+     "place": 2.52,
+     "sat_out": 1.74,
+     "turns": 12.8,
+     "commander": 0.95,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Alania, Divergent Storm",
+      "made_in": "alania1",
+      "since": "alts-eight1",
+      "against": "otters-alt",
+      "why": "Otter twins: the copy of an Otter spell is a token Otter, but a legendary one dies to the legend rule, so Muddle and Tolabow go out with Bria's attack cards. In: changelings, which count as Otters (Three Tree Mascot from Bloomburrow, Omni-Changeling a copy of the best creature, twice), Herald's Horn to make Otters cheaper and find them, Roaming Throne to make Alania's trigger happen twice, and Splash Portal and Season of Weaving to use the Otters' enter abilities again.",
+      "out": [
+       "Balmor, Battlemage Captain",
+       "Consider",
+       "Faithless Looting",
+       "Flashback",
+       "Goblin Electromancer",
+       "Muddle, the Ever-Changing",
+       "Otter-Penguin",
+       "Shore Up",
+       "Tolabow, Loch Rascal"
+      ],
+      "into": [
+       {
+        "name": "Herald's Horn",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Mistwalker",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Omni-Changeling",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Roaming Throne",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Season of Weaving",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Sizzling Changeling",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Splash Portal",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Taurean Mauler",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Three Tree Mascot",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "otters-alt",
+     "deck": "otters",
+     "games": 117,
+     "wins": 20,
+     "rate": 0.17094,
+     "lo": 0.113469,
+     "hi": 0.249333,
+     "first_out": 0.17094,
+     "place": 2.44,
+     "sat_out": 1.35,
+     "turns": 12.7,
+     "commander": 0.974,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Alania, Divergent Storm",
+      "against": "otters-art",
+      "was": "Bria, Riptide Rogue",
+      "out": [
+       "Crash Through",
+       "Expedite"
+      ],
+      "into": [
+       "Archmage Emeritus",
+       "Goblin Electromancer"
+      ]
+     }
+    },
+    {
+     "list": "turtles-alt",
+     "deck": "turtles",
+     "games": 255,
+     "wins": 41,
+     "rate": 0.160784,
+     "lo": 0.120786,
+     "hi": 0.210852,
+     "first_out": 0.333333,
+     "place": 2.86,
+     "sat_out": 1.83,
+     "turns": 12.2,
+     "commander": 0.992,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Gretchen Titchwillow"
+     }
+    },
+    {
+     "list": "otters-art",
+     "deck": "otters",
+     "games": 120,
+     "wins": 17,
+     "rate": 0.141667,
+     "lo": 0.090368,
+     "hi": 0.215196,
+     "first_out": 0.15,
+     "place": 2.38,
+     "sat_out": 1.07,
+     "turns": 12.9,
+     "commander": 0.992,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "frogs-alt",
+     "deck": "frogs",
+     "games": 255,
+     "wins": 35,
+     "rate": 0.137255,
+     "lo": 0.100372,
+     "hi": 0.184905,
+     "first_out": 0.360784,
+     "place": 2.89,
+     "sat_out": 1.88,
+     "turns": 12.8,
+     "commander": 0.992,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Berta, Wise Extrapolator"
+     }
+    }
+   ]
+  },
+  {
+   "name": "jasper1",
+   "games": 441,
+   "date": "2026-12-02",
+   "at": "2026-12-02T18:58-08:00",
+   "rows": [
+    {
+     "list": "fox-alt",
+     "deck": "fox",
+     "games": 189,
+     "wins": 79,
+     "rate": 0.417989,
+     "lo": 0.349989,
+     "hi": 0.489257,
+     "first_out": 0.111111,
+     "place": 1.98,
+     "sat_out": 1.12,
+     "turns": 14.6,
+     "commander": 0.974,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Rune-Tail, Kitsune Ascendant"
+     }
+    },
+    {
+     "list": "squirrels-alt",
+     "deck": "squirrels",
+     "games": 189,
+     "wins": 74,
+     "rate": 0.391534,
+     "lo": 0.324771,
+     "hi": 0.462619,
+     "first_out": 0.365079,
+     "place": 2.47,
+     "sat_out": 2.71,
+     "turns": 11.7,
+     "commander": 0.947,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Hazel of the Rootbloom"
+     }
+    },
+    {
+     "list": "lizards-alt",
+     "deck": "lizards",
+     "games": 90,
+     "wins": 26,
+     "rate": 0.288889,
+     "lo": 0.20542,
+     "hi": 0.389642,
+     "first_out": 0.188889,
+     "place": 2.36,
+     "sat_out": 1.81,
+     "turns": 12.6,
+     "commander": 0.989,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Laughing Jasper Flint",
+      "against": "lizards-art",
+      "was": "Gev, Scaled Scorch",
+      "out": [
+       "Bellows Lizard",
+       "Grotag Thrasher",
+       "Lagac Lizard",
+       "Lathnu Sailback",
+       "Pygmy Pyrosaur",
+       "Sigiled Skink",
+       "Thorned Moloch",
+       "Thresher Lizard"
+      ],
+      "into": [
+       "Graywater's Fixer",
+       "Hellspur Posse Boss",
+       "Laughing Jasper Flint",
+       "Mezzio Mugger",
+       "Pyrotechnic Performer",
+       "Rampart Crawler",
+       "Riveteers Requisitioner",
+       "Viashino Racketeer"
+      ]
+     }
+    },
+    {
+     "list": "lizards-art",
+     "deck": "lizards",
+     "games": 90,
+     "wins": 25,
+     "rate": 0.277778,
+     "lo": 0.195796,
+     "hi": 0.377954,
+     "first_out": 0.111111,
+     "place": 2.23,
+     "sat_out": 1.25,
+     "turns": 13.3,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": true
+    },
+    {
+     "list": "lizards-both",
+     "deck": "lizards",
+     "games": 87,
+     "wins": 22,
+     "rate": 0.252874,
+     "lo": 0.173331,
+     "hi": 0.353318,
+     "first_out": 0.229885,
+     "place": 2.47,
+     "sat_out": 1.78,
+     "turns": 13.1,
+     "commander": 0.989,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Laughing Jasper Flint",
+      "made_in": "jasper1",
+      "since": "alts-eight1",
+      "against": "lizards-alt",
+      "why": "jasper_packages.json 'both': the swaps beyond the eight-card package already in lizards-alt",
+      "out": [
+       "Magebane Lizard",
+       "Deathgazer",
+       "Bloodscale Prowler",
+       "Frilled Sparkshooter",
+       "Skitter of Lizards",
+       "Hissing Iguanar",
+       "Scorch Spitter",
+       "Spitfire Lagac",
+       "Night's Whisper",
+       "Sign in Blood",
+       "Stargaze",
+       "Diresight"
+      ],
+      "into": [
+       {
+        "name": "Ragavan, Nimble Pilferer",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "The Infamous Cruelclaw",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Fire-Belly Changeling",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Taurean Mauler",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Venomous Changeling",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Ghostly Changeling",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Thornplate Intimidator",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Maskwood Nexus",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Reckless Lackey",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Goldvein Pick",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Champion's Helm",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Gleaming Barrier",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "mice-alt",
+     "deck": "mice",
+     "games": 189,
+     "wins": 47,
+     "rate": 0.248677,
+     "lo": 0.192471,
+     "hi": 0.314897,
+     "first_out": 0.15873,
+     "place": 2.3,
+     "sat_out": 1.22,
+     "turns": 14.2,
+     "commander": 0.794,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Mabel, Valley Hero"
+     }
+    },
+    {
+     "list": "lizards-treasure",
+     "deck": "lizards",
+     "games": 87,
+     "wins": 21,
+     "rate": 0.241379,
+     "lo": 0.16364,
+     "hi": 0.340992,
+     "first_out": 0.275862,
+     "place": 2.54,
+     "sat_out": 1.66,
+     "turns": 12.5,
+     "commander": 0.977,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Laughing Jasper Flint",
+      "made_in": "jasper1",
+      "since": "alts-eight1",
+      "against": "lizards-alt",
+      "why": "jasper_packages.json 'treasure': the swaps beyond the eight-card package already in lizards-alt",
+      "out": [
+       "Night's Whisper",
+       "Sign in Blood",
+       "Stargaze",
+       "Diresight",
+       "Magebane Lizard",
+       "Deathgazer",
+       "Bloodscale Prowler"
+      ],
+      "into": [
+       {
+        "name": "Ragavan, Nimble Pilferer",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "The Infamous Cruelclaw",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Impulsive Pilferer",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Reckless Lackey",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Gleaming Barrier",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Goldvein Pick",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Cruelclaw's Heist",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "lizards-changelings",
+     "deck": "lizards",
+     "games": 87,
+     "wins": 20,
+     "rate": 0.229885,
+     "lo": 0.154031,
+     "hi": 0.328585,
+     "first_out": 0.241379,
+     "place": 2.48,
+     "sat_out": 1.87,
+     "turns": 13.1,
+     "commander": 0.977,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Laughing Jasper Flint",
+      "made_in": "jasper1",
+      "since": "alts-eight1",
+      "against": "lizards-alt",
+      "why": "jasper_packages.json 'changelings': the swaps beyond the eight-card package already in lizards-alt",
+      "out": [
+       "Magebane Lizard",
+       "Deathgazer",
+       "Bloodscale Prowler",
+       "Frilled Sparkshooter",
+       "Skitter of Lizards",
+       "Hissing Iguanar",
+       "Scorch Spitter",
+       "Spitfire Lagac",
+       "Stargaze"
+      ],
+      "into": [
+       {
+        "name": "Fire-Belly Changeling",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Skeletal Changeling",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Taurean Mauler",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Venomous Changeling",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Ghostly Changeling",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "War-Spike Changeling",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Thornplate Intimidator",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Nezumi Linkbreaker",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Maskwood Nexus",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "bello-alt",
+     "deck": "bello",
+     "games": 189,
+     "wins": 41,
+     "rate": 0.216931,
+     "lo": 0.164125,
+     "hi": 0.281015,
+     "first_out": 0.349206,
+     "place": 2.72,
+     "sat_out": 2.14,
+     "turns": 11.8,
+     "commander": 0.926,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Muerra, Trash Tactician"
+     }
+    },
+    {
+     "list": "otters-alt",
+     "deck": "otters",
+     "games": 189,
+     "wins": 37,
+     "rate": 0.195767,
+     "lo": 0.145497,
+     "hi": 0.258158,
+     "first_out": 0.190476,
+     "place": 2.5,
+     "sat_out": 1.58,
+     "turns": 12.5,
+     "commander": 0.995,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Alania, Divergent Storm"
+     }
+    },
+    {
+     "list": "turtles-alt",
+     "deck": "turtles",
+     "games": 189,
+     "wins": 30,
+     "rate": 0.15873,
+     "lo": 0.113506,
+     "hi": 0.217551,
+     "first_out": 0.333333,
+     "place": 2.87,
+     "sat_out": 1.91,
+     "turns": 12.2,
+     "commander": 0.995,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Gretchen Titchwillow"
+     }
+    },
+    {
+     "list": "frogs-alt",
+     "deck": "frogs",
+     "games": 189,
+     "wins": 19,
+     "rate": 0.100529,
+     "lo": 0.065305,
+     "hi": 0.151669,
+     "first_out": 0.338624,
+     "place": 2.87,
+     "sat_out": 1.68,
+     "turns": 12.7,
+     "commander": 0.995,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Berta, Wise Extrapolator"
+     }
+    }
+   ]
+  },
+  {
+   "name": "mabel1",
+   "games": 423,
+   "date": "2026-12-02",
+   "at": "2026-12-02T14:53-08:00",
+   "rows": [
+    {
+     "list": "mice-art",
+     "deck": "mice",
+     "games": 84,
+     "wins": 32,
+     "rate": 0.380952,
+     "lo": 0.28447,
+     "hi": 0.487848,
+     "first_out": 0.107143,
+     "place": 2.11,
+     "sat_out": 1.37,
+     "turns": 12.7,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "fox-down",
+     "deck": "fox",
+     "games": 183,
+     "wins": 64,
+     "rate": 0.349727,
+     "lo": 0.284366,
+     "hi": 0.421267,
+     "first_out": 0.071038,
+     "place": 1.99,
+     "sat_out": 0.81,
+     "turns": 15.2,
+     "commander": 0.995,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "made_in": "pool1",
+      "since": "sixteen1",
+      "against": "fox-art",
+      "why": "35% in sixteen1: fast mana, the power lands, card draw and the two strongest cheap auras out for Plains and four cards from its sideboard",
+      "out": [
+       "Sol Ring",
+       "Serra's Sanctum",
+       "Nykthos, Shrine to Nyx",
+       "War Room",
+       "Sage's Reverie",
+       "Helm of the Gods",
+       "All That Glitters",
+       "Ethereal Armor"
+      ],
+      "into": [
+       {
+        "name": "Plains",
+        "q": 4,
+        "where": "basic"
+       },
+       {
+        "name": "Vulpikeet",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Lifecreed Duo",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Carrot Cake",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Essence Channeler",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "squirrels-art",
+     "deck": "squirrels",
+     "games": 180,
+     "wins": 55,
+     "rate": 0.305556,
+     "lo": 0.242907,
+     "hi": 0.376331,
+     "first_out": 0.322222,
+     "place": 2.63,
+     "sat_out": 2.88,
+     "turns": 11.7,
+     "commander": 0.989,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "bello-art",
+     "deck": "bello",
+     "games": 183,
+     "wins": 53,
+     "rate": 0.289617,
+     "lo": 0.22876,
+     "hi": 0.359126,
+     "first_out": 0.437158,
+     "place": 2.77,
+     "sat_out": 2.84,
+     "turns": 11.1,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "mice-wide",
+     "deck": "mice",
+     "games": 84,
+     "wins": 24,
+     "rate": 0.285714,
+     "lo": 0.200149,
+     "hi": 0.390022,
+     "first_out": 0.214286,
+     "place": 2.42,
+     "sat_out": 1.74,
+     "turns": 13.2,
+     "commander": 0.762,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Mabel, Valley Hero",
+      "made_in": "mabel1",
+      "since": "theeight1",
+      "against": "mice-alt",
+      "why": "Mabel, Valley Hero with the 'wide' package of tools/commander-print/alternates_mice_proposed.json; traded from today's package",
+      "out": [
+       "All That Glitters",
+       "Basilisk Collar",
+       "Flowering of the White Tree",
+       "Herald's Horn",
+       "Rally the Ranks",
+       "Sword of Light and Shadow",
+       "Sword of War and Peace"
+      ],
+      "into": [
+       {
+        "name": "Caretaker's Talent",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Carrot Cake",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Enchanted Carriage",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Jacked Rabbit",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Prideful Parent",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Regal Caracal",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Tempt with Bunnies",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "mice-counters",
+     "deck": "mice",
+     "games": 84,
+     "wins": 22,
+     "rate": 0.261905,
+     "lo": 0.179784,
+     "hi": 0.364851,
+     "first_out": 0.25,
+     "place": 2.44,
+     "sat_out": 1.78,
+     "turns": 14.4,
+     "commander": 0.798,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Mabel, Valley Hero",
+      "made_in": "mabel1",
+      "since": "theeight1",
+      "against": "mice-alt",
+      "why": "Mabel, Valley Hero with the 'counters' package of tools/commander-print/alternates_mice_proposed.json; traded from today's package",
+      "out": [
+       "All That Glitters",
+       "Basilisk Collar",
+       "Flowering of the White Tree",
+       "Herald's Horn",
+       "Mountain",
+       "Rally the Ranks",
+       "Shared Animosity",
+       "Sword of Light and Shadow",
+       "Sword of War and Peace"
+      ],
+      "into": [
+       {
+        "name": "Cathars' Crusade",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Door of Destinies",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Enchanted Carriage",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Felidar Retreat",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Jacked Rabbit",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Karn's Bastion",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Proud Pack-Rhino",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Sword of Truth and Justice",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Volt Charge",
+        "q": 1,
+        "where": "new"
+       }
+      ]
+     }
+    },
+    {
+     "list": "lizards-art",
+     "deck": "lizards",
+     "games": 180,
+     "wins": 44,
+     "rate": 0.244444,
+     "lo": 0.187432,
+     "hi": 0.312137,
+     "first_out": 0.188889,
+     "place": 2.4,
+     "sat_out": 1.51,
+     "turns": 12.5,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": true
+    },
+    {
+     "list": "mice-alt",
+     "deck": "mice",
+     "games": 84,
+     "wins": 20,
+     "rate": 0.238095,
+     "lo": 0.159746,
+     "hi": 0.339353,
+     "first_out": 0.166667,
+     "place": 2.3,
+     "sat_out": 1.3,
+     "turns": 14.2,
+     "commander": 0.75,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Mabel, Valley Hero",
+      "against": "mice-art",
+      "was": "Mabel, Heir to Cragflame",
+      "out": [
+       "Blackblade Reforged",
+       "Blacksmith's Talent",
+       "Bloodforged Battle-Axe",
+       "Colossus Hammer",
+       "Forge Anew",
+       "Puresteel Paladin",
+       "Sigarda's Aid",
+       "Sword of Body and Mind"
+      ],
+      "into": [
+       "Flowering of the White Tree",
+       "Harvestrite Host",
+       "Herald's Horn",
+       "Hop to It",
+       "Intrepid Rabbit",
+       "Rally the Ranks",
+       "Shared Animosity",
+       "Warren Warleader"
+      ]
+     }
+    },
+    {
+     "list": "mice-mix",
+     "deck": "mice",
+     "games": 87,
+     "wins": 20,
+     "rate": 0.229885,
+     "lo": 0.154031,
+     "hi": 0.328585,
+     "first_out": 0.195402,
+     "place": 2.4,
+     "sat_out": 1.38,
+     "turns": 13.1,
+     "commander": 0.759,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Mabel, Valley Hero",
+      "made_in": "mabel1",
+      "since": "theeight1",
+      "against": "mice-alt",
+      "why": "Mabel, Valley Hero with the 'mix' package of tools/commander-print/alternates_mice_proposed.json; traded from today's package",
+      "out": [
+       "All That Glitters",
+       "Basilisk Collar",
+       "Flowering of the White Tree",
+       "Harvestrite Host",
+       "Herald's Horn",
+       "Rally the Ranks",
+       "Sword of Light and Shadow",
+       "Sword of War and Peace"
+      ],
+      "into": [
+       {
+        "name": "Caretaker's Talent",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Carrot Cake",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Cathars' Crusade",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Enchanted Carriage",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Felidar Retreat",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Jacked Rabbit",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Proud Pack-Rhino",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Tempt with Bunnies",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "turtles-art",
+     "deck": "turtles",
+     "games": 180,
+     "wins": 38,
+     "rate": 0.211111,
+     "lo": 0.157847,
+     "hi": 0.276448,
+     "first_out": 0.305556,
+     "place": 2.69,
+     "sat_out": 1.88,
+     "turns": 14.2,
+     "commander": 0.989,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "otters-art",
+     "deck": "otters",
+     "games": 183,
+     "wins": 33,
+     "rate": 0.180328,
+     "lo": 0.131382,
+     "hi": 0.242419,
+     "first_out": 0.125683,
+     "place": 2.35,
+     "sat_out": 1.49,
+     "turns": 13.1,
+     "commander": 0.984,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "frogs-art",
+     "deck": "frogs",
+     "games": 180,
+     "wins": 18,
+     "rate": 0.1,
+     "lo": 0.064194,
+     "hi": 0.152523,
+     "first_out": 0.45,
+     "place": 3.07,
+     "sat_out": 2.29,
+     "turns": 12.6,
+     "commander": 0.972,
+     "base": null,
+     "why": null,
+     "prints": false
+    }
+   ]
+  },
+  {
+   "name": "alts-eight1",
+   "games": 420,
+   "date": "2026-12-02",
+   "at": "2026-12-02T02:00-08:00",
+   "rows": [
+    {
+     "list": "fox-alt",
+     "deck": "fox",
+     "games": 210,
+     "wins": 97,
+     "rate": 0.461905,
+     "lo": 0.395764,
+     "hi": 0.529414,
+     "first_out": 0.128571,
+     "place": 1.97,
+     "sat_out": 1.35,
+     "turns": 14.6,
+     "commander": 0.952,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Rune-Tail, Kitsune Ascendant"
+     }
+    },
+    {
+     "list": "bello-alt",
+     "deck": "bello",
+     "games": 210,
+     "wins": 72,
+     "rate": 0.342857,
+     "lo": 0.281997,
+     "hi": 0.409363,
+     "first_out": 0.290476,
+     "place": 2.41,
+     "sat_out": 2.11,
+     "turns": 13.0,
+     "commander": 0.986,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Muerra, Trash Tactician"
+     }
+    },
+    {
+     "list": "squirrels-alt",
+     "deck": "squirrels",
+     "games": 210,
+     "wins": 62,
+     "rate": 0.295238,
+     "lo": 0.237667,
+     "hi": 0.360166,
+     "first_out": 0.404762,
+     "place": 2.75,
+     "sat_out": 2.41,
+     "turns": 11.7,
+     "commander": 0.948,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Hazel of the Rootbloom"
+     }
+    },
+    {
+     "list": "mice-alt",
+     "deck": "mice",
+     "games": 210,
+     "wins": 45,
+     "rate": 0.214286,
+     "lo": 0.164183,
+     "hi": 0.274654,
+     "first_out": 0.128571,
+     "place": 2.26,
+     "sat_out": 1.03,
+     "turns": 14.7,
+     "commander": 0.843,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Mabel, Valley Hero"
+     }
+    },
+    {
+     "list": "frogs-alt",
+     "deck": "frogs",
+     "games": 210,
+     "wins": 44,
+     "rate": 0.209524,
+     "lo": 0.159946,
+     "hi": 0.269538,
+     "first_out": 0.314286,
+     "place": 2.72,
+     "sat_out": 1.83,
+     "turns": 13.6,
+     "commander": 0.99,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Berta, Wise Extrapolator"
+     }
+    },
+    {
+     "list": "lizards-alt",
+     "deck": "lizards",
+     "games": 210,
+     "wins": 43,
+     "rate": 0.204762,
+     "lo": 0.155721,
+     "hi": 0.264411,
+     "first_out": 0.242857,
+     "place": 2.53,
+     "sat_out": 2.02,
+     "turns": 12.5,
+     "commander": 0.986,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Laughing Jasper Flint"
+     }
+    },
+    {
+     "list": "turtles-alt",
+     "deck": "turtles",
+     "games": 210,
+     "wins": 42,
+     "rate": 0.2,
+     "lo": 0.151506,
+     "hi": 0.259273,
+     "first_out": 0.295238,
+     "place": 2.71,
+     "sat_out": 1.77,
+     "turns": 13.5,
+     "commander": 0.986,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Gretchen Titchwillow"
+     }
+    },
+    {
+     "list": "otters-alt",
+     "deck": "otters",
+     "games": 210,
+     "wins": 15,
+     "rate": 0.071429,
+     "lo": 0.043761,
+     "hi": 0.114495,
+     "first_out": 0.195238,
+     "place": 2.64,
+     "sat_out": 1.39,
+     "turns": 13.5,
+     "commander": 0.981,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "second": "Alania, Divergent Storm"
+     }
+    }
+   ]
+  },
+  {
+   "name": "theeight1",
+   "games": 417,
+   "date": "2026-12-01",
+   "at": "2026-12-01T21:44-08:00",
+   "rows": [
+    {
+     "list": "mice-art",
+     "deck": "mice",
+     "games": 156,
+     "wins": 59,
+     "rate": 0.378205,
+     "lo": 0.305896,
+     "hi": 0.456369,
+     "first_out": 0.185897,
+     "place": 2.22,
+     "sat_out": 1.56,
+     "turns": 12.9,
+     "commander": 0.994,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "fox-art",
+     "deck": "fox",
+     "games": 156,
+     "wins": 57,
+     "rate": 0.365385,
+     "lo": 0.293898,
+     "hi": 0.443342,
+     "first_out": 0.121795,
+     "place": 2.03,
+     "sat_out": 0.96,
+     "turns": 13.7,
+     "commander": 0.994,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "bello-art",
+     "deck": "bello",
+     "games": 156,
+     "wins": 50,
+     "rate": 0.320513,
+     "lo": 0.25235,
+     "hi": 0.397303,
+     "first_out": 0.371795,
+     "place": 2.63,
+     "sat_out": 2.81,
+     "turns": 10.5,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "fox-down",
+     "deck": "fox",
+     "games": 156,
+     "wins": 50,
+     "rate": 0.320513,
+     "lo": 0.25235,
+     "hi": 0.397303,
+     "first_out": 0.089744,
+     "place": 2.06,
+     "sat_out": 0.9,
+     "turns": 14.3,
+     "commander": 0.994,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "made_in": "pool1",
+      "since": "sixteen1",
+      "against": "fox-art",
+      "why": "35% in sixteen1: fast mana, the power lands, card draw and the two strongest cheap auras out for Plains and four cards from its sideboard",
+      "out": [
+       "Sol Ring",
+       "Serra's Sanctum",
+       "Nykthos, Shrine to Nyx",
+       "War Room",
+       "Sage's Reverie",
+       "Helm of the Gods",
+       "All That Glitters",
+       "Ethereal Armor"
+      ],
+      "into": [
+       {
+        "name": "Plains",
+        "q": 4,
+        "where": "basic"
+       },
+       {
+        "name": "Vulpikeet",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Lifecreed Duo",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Carrot Cake",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Essence Channeler",
+        "q": 1,
+        "where": "printed"
+       }
+      ]
+     }
+    },
+    {
+     "list": "squirrels-art",
+     "deck": "squirrels",
+     "games": 156,
+     "wins": 48,
+     "rate": 0.307692,
+     "lo": 0.240614,
+     "hi": 0.384015,
+     "first_out": 0.397436,
+     "place": 2.69,
+     "sat_out": 2.67,
+     "turns": 10.9,
+     "commander": 0.981,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "lizards-art",
+     "deck": "lizards",
+     "games": 156,
+     "wins": 44,
+     "rate": 0.282051,
+     "lo": 0.217331,
+     "hi": 0.357248,
+     "first_out": 0.166667,
+     "place": 2.27,
+     "sat_out": 1.4,
+     "turns": 12.2,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": true
+    },
+    {
+     "list": "otters-up",
+     "deck": "otters",
+     "games": 156,
+     "wins": 30,
+     "rate": 0.192308,
+     "lo": 0.138158,
+     "hi": 0.261247,
+     "first_out": 0.173077,
+     "place": 2.45,
+     "sat_out": 1.43,
+     "turns": 12.4,
+     "commander": 0.974,
+     "base": null,
+     "why": null,
+     "prints": false,
+     "trades": {
+      "made_in": "pool1",
+      "since": "sixteen1",
+      "against": "otters-art",
+      "why": "12% in sixteen1: spell-payoff creatures and burn closers, two from its sideboard",
+      "out": [
+       "Sazacap's Brew",
+       "Shore Up",
+       "Sugar Coat",
+       "Rapid Hybridization",
+       "Swiftfoot Boots",
+       "Crash Through",
+       "Expedite",
+       "Resonating Lute",
+       "Spellgyre",
+       "Pearl of Wisdom",
+       "Consider",
+       "Opt",
+       "Dire Downdraft",
+       "Snap"
+      ],
+      "into": [
+       {
+        "name": "Guttersnipe",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Storm-Kiln Artist",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Goblin Electromancer",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Murmuring Mystic",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Terror of the Peaks",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Niv-Mizzet, the Firemind",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Inferno Titan",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Thermo-Alchemist",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Stormwing Entity",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Balefire Dragon",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Impact Tremors",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Fireball",
+        "q": 1,
+        "where": "new"
+       },
+       {
+        "name": "Cyclonic Rift",
+        "q": 1,
+        "where": "printed"
+       },
+       {
+        "name": "Comet Storm",
+        "q": 1,
+        "where": "new"
+       }
+      ]
+     }
+    },
+    {
+     "list": "turtles-art",
+     "deck": "turtles",
+     "games": 156,
+     "wins": 24,
+     "rate": 0.153846,
+     "lo": 0.105616,
+     "hi": 0.218715,
+     "first_out": 0.365385,
+     "place": 2.88,
+     "sat_out": 1.95,
+     "turns": 12.8,
+     "commander": 0.994,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "otters-art",
+     "deck": "otters",
+     "games": 156,
+     "wins": 23,
+     "rate": 0.147436,
+     "lo": 0.100296,
+     "hi": 0.211522,
+     "first_out": 0.141026,
+     "place": 2.45,
+     "sat_out": 1.49,
+     "turns": 12.4,
+     "commander": 1.0,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "frogs-art",
+     "deck": "frogs",
+     "games": 159,
+     "wins": 20,
+     "rate": 0.125786,
+     "lo": 0.082922,
+     "hi": 0.186307,
+     "first_out": 0.402516,
+     "place": 3.02,
+     "sat_out": 2.43,
+     "turns": 11.8,
+     "commander": 0.956,
+     "base": null,
+     "why": null,
+     "prints": false
+    },
+    {
+     "list": "frogs-grolnok",
+     "deck": "frogs",
+     "games": 105,
+     "wins": 12,
+     "rate": 0.114286,
+     "lo": 0.066596,
+     "hi": 0.189203,
+     "first_out": 0.371429,
+     "place": 2.93,
+     "sat_out": 2.13,
+     "turns": 10.9,
+     "commander": 0.743,
+     "base": null,
+     "why": null,
+     "prints": false
+    }
+   ]
+  },
+  {
    "name": "otters1",
    "games": 909,
    "date": "2026-12-01",
@@ -55,7 +2778,7 @@
      "commander": 0.992,
      "base": "fox",
      "why": "As it prints now (28 November, after the art pass): the sleeve pools() builds from adopted.json, cut.json and added.json.",
-     "prints": true
+     "prints": false
     },
     {
      "list": "squirrels-art",
@@ -123,7 +2846,7 @@
      "commander": 0.992,
      "base": "bello",
      "why": "As it prints now (28 November, after the art pass): the sleeve pools() builds from adopted.json, cut.json and added.json.",
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-close",
@@ -174,7 +2897,7 @@
      "commander": 0.972,
      "base": "frogs",
      "why": "As it prints now (28 November, after the art pass): the sleeve pools() builds from adopted.json, cut.json and added.json.",
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -258,7 +2981,7 @@
      "commander": 0.993,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "squirrels-art",
@@ -275,7 +2998,7 @@
      "commander": 0.986,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "fox-down",
@@ -499,7 +3222,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-up",
@@ -994,7 +3717,7 @@
      "commander": 0.942,
      "base": null,
      "why": null,
-     "prints": false
+     "prints": true
     },
     {
      "list": "bears-art",
@@ -1028,7 +3751,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "fox-down",
@@ -1105,7 +3828,7 @@
      "commander": 0.968,
      "base": null,
      "why": null,
-     "prints": true,
+     "prints": false,
      "trades": {
       "made_in": "pool1",
       "since": "sixteen1",
@@ -1138,7 +3861,7 @@
      "commander": 0.993,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "wolves-art",
@@ -1432,7 +4155,7 @@
      "commander": 0.98,
      "base": null,
      "why": null,
-     "prints": false
+     "prints": true
     },
     {
      "list": "turtles-art",
@@ -1449,7 +4172,7 @@
      "commander": 0.98,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -1491,7 +4214,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "bats-art",
@@ -1542,7 +4265,7 @@
      "commander": 0.955,
      "base": null,
      "why": null,
-     "prints": false
+     "prints": true
     },
     {
      "list": "mice-art",
@@ -1559,7 +4282,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "squirrels-art",
@@ -1610,7 +4333,7 @@
      "commander": 0.987,
      "base": null,
      "why": null,
-     "prints": false
+     "prints": true
     },
     {
      "list": "wolves-art",
@@ -1644,7 +4367,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "lizards-art",
@@ -1678,7 +4401,7 @@
      "commander": 0.994,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "frogs-art",
@@ -1695,7 +4418,7 @@
      "commander": 0.954,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "diggers-art",
@@ -1729,7 +4452,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -1754,7 +4477,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "bears-art",
@@ -1788,7 +4511,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "cats-art",
@@ -1856,7 +4579,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-art",
@@ -1890,7 +4613,7 @@
      "commander": 0.963,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -1983,7 +4706,7 @@
      "commander": 0.996,
      "base": "fox",
      "why": "As it prints now (28 November, after the art pass): the sleeve pools() builds from adopted.json, cut.json and added.json.",
-     "prints": true
+     "prints": false
     },
     {
      "list": "bears-art",
@@ -2034,7 +4757,7 @@
      "commander": 0.996,
      "base": "bello",
      "why": "As it prints now (28 November, after the art pass): the sleeve pools() builds from adopted.json, cut.json and added.json.",
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-art",
@@ -2102,7 +4825,7 @@
      "commander": 0.963,
      "base": "frogs",
      "why": "As it prints now (28 November, after the art pass): the sleeve pools() builds from adopted.json, cut.json and added.json.",
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -2127,7 +4850,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "mice-art",
@@ -2144,7 +4867,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "cats-art",
@@ -2212,7 +4935,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "squirrels-art",
@@ -2246,7 +4969,7 @@
      "commander": 0.926,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-art",
@@ -2305,7 +5028,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "mice-art",
@@ -2322,7 +5045,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "bears-art",
@@ -2373,7 +5096,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "bello-art",
@@ -2390,7 +5113,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-art",
@@ -2424,7 +5147,7 @@
      "commander": 0.944,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -2449,7 +5172,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "cats-art",
@@ -2500,7 +5223,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-art",
@@ -2568,7 +5291,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "turtles",
@@ -2602,7 +5325,7 @@
      "commander": 0.911,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -2627,7 +5350,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "squirrels-art",
@@ -2661,7 +5384,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "cats-art",
@@ -2729,7 +5452,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "rabbits",
@@ -2763,7 +5486,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -2822,7 +5545,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "squirrels-art",
@@ -2856,7 +5579,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "mice-art",
@@ -2873,7 +5596,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "lizards",
@@ -2907,7 +5630,7 @@
      "commander": 0.95,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-art",
@@ -2983,7 +5706,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "bears-art",
@@ -3017,7 +5740,7 @@
      "commander": 0.976,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "wolves",
@@ -3051,7 +5774,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-art",
@@ -3085,7 +5808,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -3110,7 +5833,7 @@
      "commander": 0.952,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "wolves",
@@ -3178,7 +5901,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "rabbits",
@@ -3263,7 +5986,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "frogs-art",
@@ -3280,7 +6003,7 @@
      "commander": 1.0,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -3322,7 +6045,7 @@
      "commander": 0.982,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     },
     {
      "list": "bears-art",
@@ -3356,7 +6079,7 @@
      "commander": 0.965,
      "base": null,
      "why": null,
-     "prints": true
+     "prints": false
     }
    ]
   },
@@ -3466,7 +6189,7 @@
      "commander": 0.994,
      "base": "fox",
      "why": "As it prints now (28 November, after the art pass): the sleeve pools() builds from adopted.json, cut.json and added.json.",
-     "prints": true
+     "prints": false
     },
     {
      "list": "mice-art",
@@ -3500,7 +6223,7 @@
      "commander": 0.996,
      "base": "bello",
      "why": "As it prints now (28 November, after the art pass): the sleeve pools() builds from adopted.json, cut.json and added.json.",
-     "prints": true
+     "prints": false
     },
     {
      "list": "otters-art",
@@ -3551,7 +6274,7 @@
      "commander": 0.964,
      "base": "frogs",
      "why": "As it prints now (28 November, after the art pass): the sleeve pools() builds from adopted.json, cut.json and added.json.",
-     "prints": true
+     "prints": false
     }
    ]
   },

@@ -206,7 +206,7 @@
 			{#if deck.cut}
 				The hundred cards as they stood when the deck was cut.
 			{:else}
-				The hundred cards that go in the sleeves, as they will be printed.
+				The hundred cards that go in the sleeves, {deck.later ? 'as they will be printed' : 'as they were ordered on 6 December 2026'}.
 			{/if}
 			{#if CARD_PICTURES}Point at a name, or tap it, to see the card, or switch the whole list to pictures.{/if}
 		</p>

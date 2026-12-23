@@ -9,7 +9,7 @@
 
 // Where things stand, at the top of /data. The question was asked in decisions/2026-12-01-1545-burrow-eight-to-print.md
 // in workspace. For the eight he answered it on 3 December (tools/commander-sim/measure/balance1/README.md), and they
-// were ordered on 6 December; the later adds are still open. `answer` is his answer, in his words where he gave them.
+// were ordered on 6 December and in hand, counted, by 10 December; the later adds are still open. `answer` is his answer, in his words where he gave them.
 export const SO_FAR = {
 	question: 'How close to even should the sixteen decks be, under either commander, and how do we get them there?',
 	asked: '1 December 2026',
@@ -18,7 +18,7 @@ export const SO_FAR = {
 	goal: 'I want them to all be relatively balanced, but I’m ok if one alt is stronger than the other, and folks should have some flexibility in their decks. Perfect balance is [not] the goal; experiencing Magic from an easy baseline is.',
 	waiting: null,
 	answer:
-		'For the eight, on 3 December 2026, after one round of trades: “this balance is ok for me honestly, if the mice are a problem at a real table they’ll get focused down, and I think frogs are underperforming so much due to the way they’re played. no more rounds lets get the order in”. The eight were ordered on 6 December as that round left them. The eight later adds are not evened out yet.',
+		'For the eight, on 3 December 2026, after one round of trades: “this balance is ok for me honestly, if the mice are a problem at a real table they’ll get focused down, and I think frogs are underperforming so much due to the way they’re played. no more rounds lets get the order in”. The eight were ordered on 6 December as that round left them, and the cards were in hand by 10 December, so the eight are settled as printed. The eight later adds are not evened out yet.',
 	// how it will be settled: the working plan, step by step. The band is a working target, not his number.
 	plan: [
 		{
@@ -29,11 +29,11 @@ export const SO_FAR = {
 			]
 		},
 		{
-			title: 'The eight first: done, and ordered',
+			title: 'The eight first: done, and printed',
 			points: [
 				'A league of the eight as they printed on 1 December (theeight1, 417 games) spread 25 points, from the mice at 38% to the frogs at 13%. The foxes’ toned-down list went into their sleeve the next day.',
 				'On 2 December I set the rule for evening them out: “no new cards to be added, goal is to balance the lists against each other with the cards we’re going to be printing”. So every trade since then swaps a card in a deck’s hundred for one in its own sideboard.',
-				'One round of those trades (balance1, 567 games) brought the foxes, the squirrels and the raccoons to between 23% and 27%. The mice went up to 45%, and the turtles, otters and frogs moved little: 20%, 18% and 15%. I took it as it stands, and the eight were ordered on 6 December with those lists.'
+				'One round of those trades (balance1, 567 games) brought the foxes, the squirrels and the raccoons to between 23% and 27%. The mice went up to 45%, and the turtles, otters and frogs moved little: 20%, 18% and 15%. I took it as it stands, and the eight were ordered on 6 December with those lists. The cards were in hand by 10 December, so those are the lists as printed.'
 			]
 		},
 		{
@@ -85,7 +85,7 @@ export const RUN_TEXT = {
 	balance1: {
 		title: 'The eight, pulled toward even',
 		when: '3 December 2026, from 10:41am PT into the afternoon',
-		for: 'One round of trades between each deck’s hundred and its own sideboard, to pull the eight toward 25%. These are the lists that were ordered.',
+		for: 'One round of trades between each deck’s hundred and its own sideboard, to pull the eight toward 25%. These are the lists that were printed.',
 		why: [
 			'The league before this one had the eight spread over 28 points. That morning I said: “go ahead with the balancing swaps, but we don’t need commanders to be equal to eachother, just trying to pull everything towards that 25% for the default decks”.',
 			'My rule from the night before held: “no new cards to be added, goal is to balance the lists against each other with the cards we’re going to be printing”. So every trade swaps a card in a deck’s hundred for one in the same deck’s sideboard, and no card needed a new picture.'
@@ -100,7 +100,7 @@ export const RUN_TEXT = {
 			'The turtles (20%), the otters (18%) and the frogs (15%) moved little. The lizards won 28%.',
 			'I took it as it stands: “this balance is ok for me honestly, if the mice are a problem at a real table they’ll get focused down, and I think frogs are underperforming so much due to the way they’re played. no more rounds lets get the order in”.'
 		],
-		next: ['These eight lists went into the print files that afternoon, and the cards were ordered on 6 December.']
+		next: ['These eight lists went into the print files that afternoon. The cards were ordered on 6 December and were in hand by 10 December.']
 	},
 
 	sixteen2: {

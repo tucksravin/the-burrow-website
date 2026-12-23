@@ -130,7 +130,7 @@
 		<h3 class="sofarhead">The latest read of every deck</h3>
 		<p class="sub">
 			Win rates from three leagues, with the range each is good to: all sixteen on 30 November, the eight under both
-			commanders on 3 December, and the eight as they were ordered. Each league had a different field, so compare
+			commanders on 3 December, and the eight as they were printed. Each league had a different field, so compare
 			down a column, not across a row. A note under a rate says which version of the deck played, where it was not
 			the list as it prints. The last column is the newest league that played the deck under its second commander.
 		</p>

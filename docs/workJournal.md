@@ -2,6 +2,23 @@
 
 Newest first. Times in PT.
 
+## 23 December 2026, 12:20pm PT: the eight are printed and the set is settled (branch `printed-and-set`)
+
+The operator: "update the burrow website since things are printed and set now". Words only; no list, picture or number changed.
+
+- **What the records say.** He received the cards by 10 December and counted them right against 608 and 562 (workspace `journal/2026-12-07-1800-cockpit-pass.md`). Nothing in the print path or the simulations has changed since the site's export of 7 December (workspace `c8ea715` is still the newest commit under `tools/commander-print` and `tools/commander-sim`), so the lists, the 880 cards as printed and the 25 runs here are already the printed ones. No export was run.
+- **The front page.** The line under the title said "In the making, November 2026. Nothing is printed or cut yet, so everything here can still change." It now says the eight are printed and in hand, the set is settled, and the boxes are at the test stage. "Tell me what you think" says the first eight are printed and the later adds are not. "How the set was measured" ended "A league of the new eight is next"; it now says that league and one round of trades followed, and the eight were printed as that round left them. The later adds are "not part of the set, and none is printed yet".
+- **The deck pages.** One of the eight: its hundred is "as they were printed in December 2026" (was "as they were ordered on 6 December 2026"). A later add with no line of its own: "It is not one of the eight that were printed" (was "It is not part of the set yet").
+- **`/data`.** His answer and the plan's second step say the cards were in hand by 10 December, so the eight are settled as printed. `balance1`'s lists are "the lists that were printed". The third column of the table is "the eight as they were printed".
+- **The boxes, which he did not name.** The front page, `/box` and `/box/plans` said two test boxes were ready to order and none had been cut. The bench's records (workspace `the-bench/projects/commander-deck-carousel/README.md` and `test-boxes-build-notes.md`) say four were cut in birch and arrived by 14 December, and two were built by 17 December. The three pages now say so, with what he said at the bench: the lid's magnet catch pleases, the walls lean too much on glue, and the goal for the next set is parts that slot together. `/box/plans` says its pack is the first drawing for two boxes and is not the one that was cut. The drawings, sizes and pack themselves are untouched; they come from `export_box.py` and the bench has not redrawn them.
+- **These words are drafts in his voice.** He has not read them.
+- **Checked:** `npm run check` and `npm run build` pass. `check_sim.py`: 25 runs, 283 lists, every rate, range and game count matches. The changed parts of `/`, `/box`, `/box/plans`, `/data`, `/decks/frogs` and `/decks/wolves` looked at in Chromium at 1280 and 390 wide: no errors, no sideways scroll.
+- **Not changed:** the later adds' "as they will be printed", which still holds. Not tested: Safari, a real phone.
+
+Backlog: no item for this; nothing done against the backlog.
+
+Usage: `get_session` at 12:15pm PT returned no rate-limit status; cost n/a; tokens n/a (context usage read 0 of 400,000).
+
 ## 7 December 2026, 11:10am PT: the lists and cards as ordered on 6 December (branch `as-ordered`)
 
 Workspace backlog item P1-39. The eight were ordered on 6 December (order one 608 cards, order two 562) and the site still showed them as they stood on 3 December. Everything here is copied from the workspace print path as it stood at the order (`8211a57`); nothing in the print path was changed to suit the site.

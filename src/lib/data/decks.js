@@ -171,7 +171,7 @@ function build([key, name, colours, line, why], cut, later = false) {
 		line,
 		cut,
 		later,
-		status: later ? (LATER_STATUS[key] ?? 'A side deck, wired in after the eight. It is not part of the set yet.') : null,
+		status: later ? (LATER_STATUS[key] ?? 'A side deck, wired in after the eight. It is not one of the eight that were printed.') : null,
 		howtoCard: HOWTO_CARD.has(key),
 		printed: PRINTED.has(key),
 		og: OG.has(key),
@@ -186,7 +186,7 @@ function build([key, name, colours, line, why], cut, later = false) {
 
 /** The eight decks in the set. */
 export const decks = IN_THE_SET.map((d) => build(d, false));
-/** The later adds: wired in after the eight, not part of the set yet. */
+/** The later adds: wired in after the eight, not part of the set and not printed. */
 export const laterDecks = LATER.map((d) => build(d, false, true));
 /** The one that was cut. */
 export const cutDecks = CUT.map((d) => build(d, true));

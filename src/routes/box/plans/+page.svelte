@@ -30,10 +30,14 @@
 		<p class="eyebrow">For the one building it</p>
 		<h1>The full plans</h1>
 		<p class="lead">
-			Every part of the box, the files to cut them from, what to buy, and how it goes together. This is the working
-			pack for the first two test boxes, as it stands today.
+			Every part of the box, the files to cut them from, what to buy, and how it goes together. This is the pack as
+			first drawn, for two test boxes.
 		</p>
-		<p class="status">Nothing here has been cut. Every fit is from the drawings, and the instructions say where they are unsure.</p>
+		<p class="status">
+			This pack is not the one that was cut. The four test boxes cut in December 2026 were this box in birch and three
+			leaner versions of it, and what they showed (walls that should slot together) is not in these drawings yet.
+			Every fit here is from the drawings, and the instructions say where they are unsure.
+		</p>
 		<p class="actions">
 			<a class="btn" href="/box/test-boxes.zip" download>The whole pack (.zip)</a>
 			<a class="btn quiet" href="/box/deck-box-standard.pdf">The concept sheet (PDF)</a>

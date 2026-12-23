@@ -35,8 +35,10 @@
 				inside, and the deck’s animal on the lid.
 			</p>
 			<p class="status">
-				Two test boxes are drawn and ready to order, the first in pale birch all through and the second with a walnut
-				shell. Their lids carry my mark and a helmet face; the animals come later. The magnets and paint are bought. None has been cut, so every size and fit here is still on paper.
+				Four test boxes were laser-cut in birch in December 2026: the three-layer box drawn here, and three leaner
+				versions of it. Two of the leaner ones were built by the 17th. The lid’s magnet catch feels right. The walls
+				lean too much on glue, so the goal for the next set is parts that slot together and stand before any glue. The
+				sizes and drawings below are still the first plan’s; the animals on the lids come later.
 			</p>
 		</div>
 		<Lid deck={deck('squirrels')} />
@@ -114,7 +116,7 @@
 						lets a thumb push the card back up.
 					</li>
 					<li>
-						<b>The lid.</b> A flat slab of three pale layers, engraved; the two test boxes have one engraved face and one plain. It drops in at the back and slides
+						<b>The lid.</b> A flat slab of three pale layers, engraved; the test boxes have one engraved face and one plain. It drops in at the back and slides
 						forward a few millimetres to lock under four small hooks in the rim, so it stays on with the box any way
 						up. Magnets hidden inside it settle it in place, and turned over it seats with its other face up.
 					</li>

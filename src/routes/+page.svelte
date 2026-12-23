@@ -72,7 +72,8 @@
 				{/each}
 			</ul>
 			<p class="status">
-				In the making, November 2026. Nothing is printed or cut yet, so everything here can still change.
+				The eight are printed and in hand, December 2026, and the set is settled. The boxes are at the test stage:
+				four have been cut and two built.
 			</p>
 		</div>
 		<div class="fan" aria-hidden="true">
@@ -137,9 +138,9 @@
 		<div class="cutnote" id="later">
 			<h3>Later adds</h3>
 			<p>
-				Side decks, wired in after the eight and not part of the set yet. The bears and cats moved here from the eight on
-				1 December, and the bats, birds and rats came back from the cut. Each has a page with its plan, its how-to card
-				and every card as it prints, and each can be led by either of two commanders.
+				Side decks, wired in after the eight. They are not part of the set, and none is printed yet. The bears and cats
+				moved here from the eight on 1 December, and the bats, birds and rats came back from the cut. Each has a page
+				with its plan, its how-to card and every card as it would print, and each can be led by either of two commanders.
 			</p>
 		</div>
 		<div class="decks later">
@@ -267,8 +268,9 @@
 					</li>
 				</ul>
 				<p class="status dark">
-					Two test boxes are drawn and ready to order, and their magnets and paint are bought. None has been cut, so every
-					fit is still on paper.
+					Four test boxes were laser-cut in December 2026, and two were built by the 17th. The lid’s magnet catch
+					feels right. The walls lean too much on glue, so the goal for the next set is parts that slot together and
+					stand before any glue. No deck has its own box yet.
 				</p>
 				<p class="listlink"><a class="btn dark" href="/box">See the plan of the box</a></p>
 			</div>
@@ -301,7 +303,8 @@
 			<p>
 				Later leagues played all sixteen decks that are not cut, the frogs and otters among them. On 1 December the
 				eight changed: the bears and cats moved to the later adds and the lizards and turtles came in. A league of
-				the new eight is next, and every run is on the data page.
+				the new eight followed, then one round of trades between each deck’s hundred and its own sideboard. The eight
+				were printed as that round left them, and every run is on the data page.
 			</p>
 			</details>
 			<p class="listlink"><a class="btn dark" href="/data">All the data, with charts</a></p>
@@ -315,8 +318,9 @@
 			<div class="split">
 				<div class="prose">
 					<p>
-						The first eight decks went to the printer on 6 December. The later adds have not yet, and none of this is
-						finished until people have played it, so an opinion is still useful. Anything at all, and especially:
+						The first eight decks are printed, and the set is settled as it stands. The later adds are not printed, and
+						none of this is finished until people have played it, so an opinion is still useful. Anything at all, and
+						especially:
 					</p>
 					<ul class="facts">
 						<li>Which animal would you pick up first, and why?</li>
